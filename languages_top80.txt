@@ -1,0 +1,85 @@
+# 80 most used target languages of Google Translate
+# all codes verified against the live gtx language list (249 languages)
+# format: <code><TAB><English name>
+# last line = ready-to-paste value for --lang
+en	English
+zh-CN	Chinese (Simplified)
+hi	Hindi
+es	Spanish
+ar	Arabic
+fr	French
+bn	Bengali
+pt	Portuguese (Brazil)
+ru	Russian
+ur	Urdu
+id	Indonesian
+de	German
+ja	Japanese
+mr	Marathi
+te	Telugu
+tr	Turkish
+ta	Tamil
+yue	Cantonese
+vi	Vietnamese
+tl	Filipino
+ko	Korean
+fa	Persian
+ha	Hausa
+sw	Swahili
+jw	Javanese
+it	Italian
+gu	Gujarati
+th	Thai
+am	Amharic
+kn	Kannada
+bho	Bhojpuri
+ml	Malayalam
+pa	Punjabi (Gurmukhi)
+or	Odia (Oriya)
+my	Myanmar (Burmese)
+su	Sundanese
+ceb	Cebuano
+uk	Ukrainian
+pl	Polish
+nl	Dutch
+yo	Yoruba
+sd	Sindhi
+ne	Nepali
+uz	Uzbek
+ms	Malay
+si	Sinhala
+km	Khmer
+az	Azerbaijani
+kk	Kazakh
+ro	Romanian
+hu	Hungarian
+cs	Czech
+el	Greek
+sv	Swedish
+iw	Hebrew
+be	Belarusian
+sr	Serbian
+bg	Bulgarian
+hr	Croatian
+sk	Slovak
+da	Danish
+fi	Finnish
+no	Norwegian
+ca	Catalan
+lt	Lithuanian
+lv	Latvian
+sl	Slovenian
+et	Estonian
+sq	Albanian
+mk	Macedonian
+bs	Bosnian
+ka	Georgian
+hy	Armenian
+mn	Mongolian
+tg	Tajik
+tk	Turkmen
+ky	Kyrgyz
+ug	Uyghur
+ps	Pashto
+ku	Kurdish (Kurmanji)
+en,zh-CN,hi,es,ar,fr,bn,pt,ru,ur,id,de,ja,mr,te,tr,ta,yue,vi,tl,ko,fa,ha,sw,jw,it,gu,th,am,kn,bho,ml,pa,or,my,su,ceb,uk,pl,nl,yo,sd,ne,uz,ms,si,km,az,kk,ro,hu,cs,el,sv,iw,be,sr,bg,hr,sk,da,fi,no,ca,lt,lv,sl,et,sq,mk,bs,ka,hy,mn,tg,tk,ky,ug,ps,ku

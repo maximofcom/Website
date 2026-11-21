@@ -6,8 +6,8 @@
   'use strict';
 
   var root = document.documentElement;
-  var data = window.BOOK_DATA;
-  var lang = (data && data.lang) || (root.getAttribute('lang') || 'en').toLowerCase().split('-')[0];
+  var ui = window.SITE_UI || {};
+  var lang = ui.lang || (root.getAttribute('lang') || 'en').toLowerCase().split('-')[0];
 
   var UI = {
     ru: {
@@ -21,7 +21,12 @@
       themeToLight: 'Switch to light theme'
     }
   };
-  var strings = UI[lang] || UI.en;
+  var fallback = UI[lang] || UI.en;
+  var strings = {
+    loadError: ui.loadError || fallback.loadError,
+    themeToDark: ui.themeToDark || fallback.themeToDark,
+    themeToLight: ui.themeToLight || fallback.themeToLight
+  };
 
   /* ---------------- Theme ---------------- */
 
@@ -324,12 +329,7 @@
     return true;
   }
 
-  if (grid && data && data.chapters && data.chapters.length) {
-    var fragment = document.createDocumentFragment();
-    data.chapters.forEach(function (chapter) {
-      fragment.appendChild(buildChapter(chapter));
-    });
-    grid.appendChild(fragment);
+  if (grid && grid.querySelector('.tile')) {
     tiles = Array.prototype.slice.call(grid.querySelectorAll('.tile'));
 
     tiles.forEach(function (tile) {
