@@ -28,9 +28,11 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 import urllib.parse
 import urllib.request
+from language_registry import load_registry, replace_navigation
 
 END_POINT = "https://clients5.google.com/translate_a/t"
 END_PARAMS = {"client": "dict-chrome-ex"}
@@ -151,142 +153,44 @@ def sub_once(text, old, new):
     return text[:match.start()] + new + text[match.end():]
 
 
-HREFLANG_RU = """  <link rel="canonical" href="https://maximofcom.github.io/Website/ru/">
-  <link rel="alternate" hreflang="en" href="https://maximofcom.github.io/Website/">
-    <link rel="alternate" hreflang="ru" href="https://maximofcom.github.io/Website/ru/">
-    <link rel="alternate" hreflang="es" href="https://maximofcom.github.io/Website/es/">
-    <link rel="alternate" hreflang="x-default" href="https://maximofcom.github.io/Website/">
-"""
+def load_metadata():
+    """Load structural translations independently of the translation code."""
+    directory = os.path.join(os.path.dirname(os.path.abspath(__file__)), "translations")
+    result = {}
+    for name in sorted(os.listdir(directory)):
+        if not name.endswith(".metadata.json"):
+            continue
+        path = os.path.join(directory, name)
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        code = name[:-len(".metadata.json")]
+        if (not isinstance(data, dict) or data.get("version") != 1
+                or data.get("language") != code or data.get("source") != "ru"
+                or not isinstance(data.get("replacements"), list)):
+            raise ValueError("invalid language metadata: " + path)
+        pairs = []
+        for item in data["replacements"]:
+            if (not isinstance(item, dict) or not isinstance(item.get("source"), str)
+                    or not item["source"] or not isinstance(item.get("target"), str)):
+                raise ValueError("invalid language metadata replacement: " + path)
+            pairs.append((item["source"], item["target"]))
+        if len({old for old, _ in pairs}) != len(pairs):
+            raise ValueError("duplicate language metadata replacement: " + path)
+        result[code] = pairs
+    return result
 
-HREFLANG_EN = """  <link rel="canonical" href="https://maximofcom.github.io/Website/">
-  <link rel="alternate" hreflang="en" href="https://maximofcom.github.io/Website/">
-    <link rel="alternate" hreflang="ru" href="https://maximofcom.github.io/Website/ru/">
-    <link rel="alternate" hreflang="es" href="https://maximofcom.github.io/Website/es/">
-    <link rel="alternate" hreflang="x-default" href="https://maximofcom.github.io/Website/">
-"""
 
-HREFLANG_ES = """  <link rel="canonical" href="https://maximofcom.github.io/Website/es/">
-  <link rel="alternate" hreflang="en" href="https://maximofcom.github.io/Website/">
-    <link rel="alternate" hreflang="ru" href="https://maximofcom.github.io/Website/ru/">
-    <link rel="alternate" hreflang="es" href="https://maximofcom.github.io/Website/es/">
-    <link rel="alternate" hreflang="x-default" href="https://maximofcom.github.io/Website/">
-"""
+REPLACEMENTS = load_metadata()
 
-OPTIONS_RU = ('<option value="en">&#127468;&#127463; English</option>'
-              '<option value="ru" selected>&#127479;&#127482; Русский</option>')
-OPTIONS_EN = ('<option value="en" selected>&#127468;&#127463; English</option>'
-              '<option value="ru">&#127479;&#127482; Русский</option>'
-              '<option value="es">&#127466;&#127480; Español</option>')
-OPTIONS_ES = ('<option value="en">&#127468;&#127463; English</option>'
-              '<option value="ru">&#127479;&#127482; Русский</option>'
-              '<option value="es" selected>&#127466;&#127480; Español</option>')
-
-# Structural strings are manual, one per language; the translator never sees them.
-REPLACEMENTS_ES = [
-    ('<html lang="ru" data-theme="light">',
-     '<html lang="es" data-theme="light">'),
-    ('<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>',
-     '<title>Cómo convertirte en hablante nativo de idiomas extranjeros en 4 meses — Maximov Alexander</title>'),
-    ('<meta name="description" content="Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.">',
-     '<meta name="description" content="El libro de Maximov Alexander: un método rápido para aprender idiomas extranjeros. Todos los capítulos en una sola página.">'),
-    (HREFLANG_RU, HREFLANG_ES),
-    ('<meta property="og:title" content="Как стать носителем иностранных языков за 4 месяца">',
-     '<meta property="og:title" content="Cómo convertirte en hablante nativo de idiomas extranjeros en 4 meses">'),
-    ('<meta property="og:description" content="Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.">',
-     '<meta property="og:description" content="Un método rápido para aprender idiomas extranjeros: primero comprensión auditiva, sin memorizar gramática. El libro completo en línea.">'),
-    ('<meta property="og:url" content="https://maximofcom.github.io/Website/ru/">',
-     '<meta property="og:url" content="https://maximofcom.github.io/Website/es/">'),
-    ('<meta property="og:image" content="https://maximofcom.github.io/Website/assets/img/og-ru.png">',
-     '<meta property="og:image" content="https://maximofcom.github.io/Website/assets/img/og-en.png">'),
-    ('<meta property="og:image:alt" content="Обложка книги: Как стать носителем иностранных языков за 4 месяца">',
-     '<meta property="og:image:alt" content="Portada del libro: Cómo convertirte en hablante nativo de idiomas extranjeros en 4 meses">'),
-    ('<meta property="og:locale" content="ru_RU">',
-     '<meta property="og:locale" content="es_ES">'),
-    ('<meta name="twitter:title" content="Как стать носителем иностранных языков за 4 месяца">',
-     '<meta name="twitter:title" content="Cómo convertirte en hablante nativo de idiomas extranjeros en 4 meses">'),
-    ('<meta name="twitter:description" content="Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.">',
-     '<meta name="twitter:description" content="Un método rápido para aprender idiomas extranjeros: primero comprensión auditiva, sin memorizar gramática. El libro completo en línea.">'),
-    ('<meta name="twitter:image" content="https://maximofcom.github.io/Website/assets/img/og-ru.png">',
-     '<meta name="twitter:image" content="https://maximofcom.github.io/Website/assets/img/og-en.png">'),
-    ('"name":"Как стать носителем иностранных языков за 4 месяца"',
-     '"name":"Cómo convertirte en hablante nativo de idiomas extranjeros en 4 meses"'),
-    ('"inLanguage":"ru"', '"inLanguage":"es"'),
-    ('"url":"https://maximofcom.github.io/Website/ru/"',
-     '"url":"https://maximofcom.github.io/Website/es/"'),
-    ('"description":"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн."',
-     '"description":"Un método rápido para aprender idiomas extranjeros: primero comprensión auditiva, sin memorizar gramática. El libro completo en línea."'),
-    ('"image":"https://maximofcom.github.io/Website/assets/img/og-ru.png"',
-     '"image":"https://maximofcom.github.io/Website/assets/img/og-en.png"'),
-    ('aria-label="Разделы сайта"', 'aria-label="Secciones del sitio"'),
-    ('aria-label="Переключить светлую и тёмную тему"',
-     'aria-label="Cambiar entre tema claro y oscuro"'),
-    ('<label class="visually-hidden" for="lang-select">Язык сайта</label>',
-     '<label class="visually-hidden" for="lang-select">Idioma del sitio</label>'),
-    ('<label class="visually-hidden" for="lang-select-footer">Язык сайта</label>',
-     '<label class="visually-hidden" for="lang-select-footer">Idioma del sitio</label>'),
-    ('<span>HTML, CSS и JavaScript без внешних библиотек</span>',
-     '<span>HTML, CSS y JavaScript sin bibliotecas externas</span>'),
-    ('<script>window.SITE_UI = {"lang":"ru","loadError":"Не удалось загрузить текст книги: проверьте файл данных.","themeToDark":"Включить тёмную тему","themeToLight":"Включить светлую тему"};</script>',
-     '<script>window.SITE_UI = {"lang":"es","loadError":"No se pudo cargar el texto del libro.","themeToDark":"Activar el tema oscuro","themeToLight":"Activar el tema claro"};</script>'),
-]
-
-REPLACEMENTS_EN = [
-    ('<html lang="ru" data-theme="light">',
-     '<html lang="en" data-theme="light">'),
-    ('<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>',
-     '<title>How to become a native speaker of foreign languages in 4 months — Maximov Alexander</title>'),
-    ('<meta name="description" content="Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.">',
-     '<meta name="description" content="Maximov Alexander&#39;s book: a fast method for learning foreign languages. Read all chapters on one page.">'),
-    (HREFLANG_RU, HREFLANG_EN),
-    ('<meta property="og:title" content="Как стать носителем иностранных языков за 4 месяца">',
-     '<meta property="og:title" content="How to become a native speaker of foreign languages in 4 months">'),
-    ('<meta property="og:description" content="Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.">',
-     '<meta property="og:description" content="A fast method for learning foreign languages: listening comprehension first, no grammar drills. Read the complete book online.">'),
-    ('<meta property="og:url" content="https://maximofcom.github.io/Website/ru/">',
-     '<meta property="og:url" content="https://maximofcom.github.io/Website/">'),
-    ('<meta property="og:image" content="https://maximofcom.github.io/Website/assets/img/og-ru.png">',
-     '<meta property="og:image" content="https://maximofcom.github.io/Website/assets/img/og-en.png">'),
-    ('<meta property="og:image:alt" content="Обложка книги: Как стать носителем иностранных языков за 4 месяца">',
-     '<meta property="og:image:alt" content="Book cover: How to become a native speaker of foreign languages in 4 months">'),
-    ('<meta property="og:locale" content="ru_RU">',
-     '<meta property="og:locale" content="en_EN">'),
-    ('<meta name="twitter:title" content="Как стать носителем иностранных языков за 4 месяца">',
-     '<meta name="twitter:title" content="How to become a native speaker of foreign languages in 4 months">'),
-    ('<meta name="twitter:description" content="Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.">',
-     '<meta name="twitter:description" content="A fast method for learning foreign languages: listening comprehension first, no grammar drills. Read the complete book online.">'),
-    ('<meta name="twitter:image" content="https://maximofcom.github.io/Website/assets/img/og-ru.png">',
-     '<meta name="twitter:image" content="https://maximofcom.github.io/Website/assets/img/og-en.png">'),
-    ('"name":"Как стать носителем иностранных языков за 4 месяца"',
-     '"name":"How to become a native speaker of foreign languages in 4 months"'),
-    ('"inLanguage":"ru"', '"inLanguage":"en"'),
-    ('"url":"https://maximofcom.github.io/Website/ru/"',
-     '"url":"https://maximofcom.github.io/Website/"'),
-    ('"description":"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн."',
-     '"description":"A fast method for learning foreign languages: listening comprehension first, no grammar drills. Read the complete book online."'),
-    ('"image":"https://maximofcom.github.io/Website/assets/img/og-ru.png"',
-     '"image":"https://maximofcom.github.io/Website/assets/img/og-en.png"'),
-    ('aria-label="Разделы сайта"', 'aria-label="Site sections"'),
-    ('aria-label="Переключить светлую и тёмную тему"',
-     'aria-label="Toggle light and dark theme"'),
-    ('<label class="visually-hidden" for="lang-select">Язык сайта</label>',
-     '<label class="visually-hidden" for="lang-select">Site language</label>'),
-    ('<label class="visually-hidden" for="lang-select-footer">Язык сайта</label>',
-     '<label class="visually-hidden" for="lang-select-footer">Site language</label>'),
-    ('<span>HTML, CSS и JavaScript без внешних библиотек</span>',
-     '<span>HTML, CSS and vanilla JavaScript</span>'),
-    ('<script>window.SITE_UI = {"lang":"ru","loadError":"Не удалось загрузить текст книги: проверьте файл данных.","themeToDark":"Включить тёмную тему","themeToLight":"Включить светлую тему"};</script>',
-     '<script>window.SITE_UI = {"lang":"en","loadError":"The book text could not be loaded. Check the data file.","themeToDark":"Switch to dark theme","themeToLight":"Switch to light theme"};</script>'),
-]
-
-REPLACEMENTS = {"en": REPLACEMENTS_EN, "es": REPLACEMENTS_ES}
-OPTIONS = {"en": OPTIONS_EN, "es": OPTIONS_ES}
 
 def localize_structure(text, lang):
     for old, new in REPLACEMENTS[lang]:
         text = sub_once(text, old, new)
-    if text.count(OPTIONS_RU) != 2:
-        raise RuntimeError("expected two language selects in the source")
-    return text.replace(OPTIONS_RU, OPTIONS[lang])
+    text = replace_navigation(text, load_registry(), lang)
+    if lang == "en":
+        # The English page lives at the site root, unlike the source in ru/.
+        text = text.replace('../assets/', 'assets/')
+    return text
 
 
 def read_text(path):
@@ -300,12 +204,30 @@ def write_text(path, text):
         f.write(text)
 
 
+def write_text_atomic(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    fd, temp_path = tempfile.mkstemp(dir=os.path.dirname(path), suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(temp_path, path)
+    finally:
+        if os.path.exists(temp_path):
+            os.unlink(temp_path)
+
+
 def source_path(root):
     return os.path.join(root, "ru", "index.html")
 
 
 def target_path(root, lang):
-    return os.path.join(root, lang, "index.html")
+    registry = load_registry()
+    directory = next((item["dir"] for item in registry["languages"] if item["code"] == lang), None)
+    if directory is None:
+        raise ValueError("language not in registry: " + lang)
+    return os.path.join(root, directory, "index.html")
 
 
 def source_hashes(source):
@@ -313,6 +235,83 @@ def source_hashes(source):
         m.group("id"): hash_of(m.group("body"))
         for m in SEGMENT.finditer(source)
     }
+
+
+def translation_path(root, lang):
+    if lang not in REPLACEMENTS:
+        raise ValueError("unsupported language: " + lang)
+    return os.path.join(root, "translations", lang + ".json")
+
+
+def segments(text):
+    matches = list(SEGMENT.finditer(text))
+    result = {m.group("id"): {"hash": m.group("hash"), "body": m.group("body")}
+              for m in matches}
+    if not matches or len(result) != len(matches):
+        raise ValueError("missing or duplicate TXT segments")
+    return result
+
+
+def save_translations(root, lang, entries):
+    path = translation_path(root, lang)
+    data = {"version": 1, "source": "ru", "language": lang, "segments": entries}
+    write_text_atomic(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    return path
+
+
+def load_translations(root, lang):
+    path = translation_path(root, lang)
+    data = json.loads(read_text(path))
+    if (not isinstance(data, dict) or data.get("version") != 1
+            or data.get("source") != "ru" or data.get("language") != lang
+            or not isinstance(data.get("segments"), dict)):
+        raise ValueError("invalid translation file: " + path)
+    for key, entry in data["segments"].items():
+        if (not isinstance(entry, dict) or not isinstance(entry.get("body"), str)
+                or not isinstance(entry.get("hash"), str)):
+            raise ValueError("invalid translation segment: " + key)
+    return data["segments"]
+
+
+def import_translations(root, lang):
+    path = translation_path(root, lang)
+    if os.path.exists(path):
+        raise FileExistsError("translation file already exists: " + path)
+    source = read_text(source_path(root))
+    src_segments = segments(source)
+    entries = segments(read_text(target_path(root, lang)))
+    hashes = source_hashes(source)
+    if (src_segments.keys() != entries.keys()
+            or any(entries[key]["hash"] != hashes[key] for key in hashes)):
+        raise ValueError("page segments or hashes do not match the Russian source")
+    return save_translations(root, lang, entries)
+
+
+def render_page(source, lang, entries):
+    source_entries = segments(source)
+    hashes = source_hashes(source)
+    if source_entries.keys() != entries.keys():
+        raise ValueError("translation IDs do not match the Russian source")
+    stale = [key for key in hashes if entries[key]["hash"] != hashes[key]]
+    if stale:
+        raise ValueError("translation hashes are out of date: " + ", ".join(stale))
+
+    def replace(match):
+        key = match.group("id")
+        return begin_marker(key, hashes[key]) + entries[key]["body"] + end_marker(key)
+
+    return localize_structure(SEGMENT.sub(replace, source), lang)
+
+
+def build_page(root, lang, check=False):
+    result = render_page(read_text(source_path(root)), lang, load_translations(root, lang))
+    path = target_path(root, lang)
+    if check:
+        if not os.path.exists(path) or read_text(path) != result:
+            raise ValueError("generated page differs from existing page: " + path)
+    else:
+        write_text_atomic(path, result)
+    return path
 
 
 def rewrite_markers(text, hashes, drop_stale=False):
@@ -336,23 +335,8 @@ def rewrite_markers(text, hashes, drop_stale=False):
 
 
 def update_shared_files(root):
-    langs_path = os.path.join(root, "assets", "js", "langs.js")
-    langs = read_text(langs_path)
-    old = '    { code: "ru", name: "🇷🇺 Русский", dir: "ru/" }'
-    new = old + ',\n    { code: "es", name: "🇪🇸 Español", dir: "es/" }'
-    if 'code: "es"' not in langs:
-        write_text(langs_path, sub_once(langs, old, new))
-
-    insertion = ('    <link rel="alternate" hreflang="ru" '
-                 'href="https://maximofcom.github.io/Website/ru/">\n')
-    es_link = ('    <link rel="alternate" hreflang="es" '
-               'href="https://maximofcom.github.io/Website/es/">\n')
-    for rel in ("index.html", os.path.join("ru", "index.html")):
-        path = os.path.join(root, rel)
-        page = read_text(path)
-        if 'hreflang="es"' in page:
-            continue
-        write_text(path, sub_once(page, insertion, insertion + es_link))
+    # Shared navigation is generated separately by sync_languages.py.
+    return None
 
 
 def seed_source(root):
@@ -369,6 +353,9 @@ def seed_source(root):
 
 
 def sync_hashes(root, lang):
+    if os.path.exists(translation_path(root, lang)):
+        raise RuntimeError("sync-hashes is unavailable when a translation file exists; "
+                           "use --changed-only to translate changed segments")
     source = read_text(source_path(root))
     hashes = source_hashes(source)
     path = target_path(root, lang)
@@ -384,6 +371,28 @@ def sync_hashes(root, lang):
     return path
 
 
+def progress_path(root, src, lang):
+    """Keep unfinished translations outside the published site."""
+    key = hashlib.sha256(os.path.abspath(root).encode("utf-8")).hexdigest()[:16]
+    return os.path.join(tempfile.gettempdir(), "website-translation-" + key,
+                        "%s-%s.json" % (src, lang))
+
+
+def save_progress(path, progress):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    # Atomic replacement keeps the previous checkpoint if writing is interrupted.
+    fd, temp_path = tempfile.mkstemp(dir=os.path.dirname(path), suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(progress, f, ensure_ascii=False)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(temp_path, path)
+    finally:
+        if os.path.exists(temp_path):
+            os.unlink(temp_path)
+
+
 def translate_page(root, src, lang, pause, changed_only):
     source = read_text(source_path(root))
     matches = list(SEGMENT.finditer(source))
@@ -391,21 +400,44 @@ def translate_page(root, src, lang, pause, changed_only):
     if total == 0:
         raise RuntimeError("no TXT segments found in the source")
     hashes = {m.group("id"): hash_of(m.group("body")) for m in matches}
+    if len(hashes) != total:
+        raise RuntimeError("duplicate TXT segment IDs in the source")
 
     # Validate all structural replacements before spending time on requests.
     localize_structure(source, lang)
 
     path = target_path(root, lang)
-    existing_text = read_text(path) if os.path.exists(path) else ""
-    existing = {m.group("id"): m for m in SEGMENT.finditer(existing_text)}
+    data_path = translation_path(root, lang)
+    if os.path.exists(data_path):
+        existing = load_translations(root, lang)
+    else:
+        existing_text = read_text(path) if os.path.exists(path) else ""
+        existing = segments(existing_text) if SEGMENT.search(existing_text) else {}
+    checkpoint = progress_path(root, src, lang)
+    progress = {}
+    if os.path.exists(checkpoint):
+        with open(checkpoint, encoding="utf-8") as f:
+            progress = json.load(f)
+        if not isinstance(progress, dict):
+            raise ValueError("invalid translation checkpoint: " + checkpoint)
+        log("[%s] resuming saved progress from %s" % (lang, checkpoint))
+
+    def source_key(match):
+        return hashlib.sha256(match.group("body").encode("utf-8")).hexdigest()
+
+    def cached(match):
+        item = progress.get(match.group("id"))
+        return (isinstance(item, dict) and item.get("source") == source_key(match)
+                and isinstance(item.get("body"), str))
 
     def needs_translation(seg_id):
         if not changed_only:
             return True
         prev = existing.get(seg_id)
-        return prev is None or prev.group("hash") != hashes[seg_id]
+        return prev is None or prev.get("hash") != hashes[seg_id]
 
-    pending = {m.group("id") for m in matches if needs_translation(m.group("id"))}
+    pending = {m.group("id") for m in matches
+               if needs_translation(m.group("id")) and not cached(m)}
     log("[%s] %d segments, %d requests, ~%.0f min of pauses alone"
         % (lang, total, len(pending), len(pending) * pause / 60))
 
@@ -413,14 +445,20 @@ def translate_page(root, src, lang, pause, changed_only):
         urllib.request.build_opener(), src, lang, pause, len(pending)
     )
     pieces = []
+    entries = {}
     cursor = 0
     for m in matches:
         seg_id = m.group("id")
         pieces.append(source[cursor:m.start()])
         if seg_id in pending:
             new_body = translator.run(m.group("body"))
+            progress[seg_id] = {"source": source_key(m), "body": new_body}
+            save_progress(checkpoint, progress)
+        elif cached(m) and needs_translation(seg_id):
+            new_body = progress[seg_id]["body"]
         else:
-            new_body = existing[seg_id].group("body")
+            new_body = existing[seg_id]["body"]
+        entries[seg_id] = {"hash": hashes[seg_id], "body": new_body}
         pieces.append(begin_marker(seg_id, hashes[seg_id]))
         pieces.append(new_body)
         pieces.append(end_marker(seg_id))
@@ -428,8 +466,11 @@ def translate_page(root, src, lang, pause, changed_only):
     pieces.append(source[cursor:])
 
     result = localize_structure("".join(pieces), lang)
-    write_text(path, result)
+    save_translations(root, lang, entries)
+    write_text_atomic(path, result)
     update_shared_files(root)
+    if os.path.exists(checkpoint):
+        os.remove(checkpoint)
     log("[%s] done, %d requests -> %s" % (lang, translator.sent, path))
     return path
 
@@ -442,15 +483,26 @@ def main():
     ap.add_argument("--src", default="ru")
     ap.add_argument("--lang", default="es")
     ap.add_argument("--pause", type=float, default=5.0)
-    ap.add_argument("--seed-source", action="store_true",
-                    help="put hashes into ru/index.html without requests")
-    ap.add_argument("--sync-hashes", action="store_true",
+    modes = ap.add_mutually_exclusive_group()
+    modes.add_argument("--import-page", action="store_true",
+                       help="import existing marked page into translations/<lang>.json")
+    modes.add_argument("--build", action="store_true",
+                       help="build page from saved translations without network requests")
+    modes.add_argument("--check-build", action="store_true",
+                       help="check whether saved translations reproduce the current page")
+    modes.add_argument("--seed-source", action="store_true",
+                     help="put hashes into ru/index.html without requests")
+    modes.add_argument("--sync-hashes", action="store_true",
                     help="copy ru hashes into the target page without requests")
     ap.add_argument("--changed-only", action="store_true",
                     help="retranslate only segments whose hash differs")
     args = ap.parse_args()
 
-    if args.seed_source:
+    if args.import_page:
+        print(import_translations(args.root, args.lang))
+    elif args.build or args.check_build:
+        print(build_page(args.root, args.lang, check=args.check_build))
+    elif args.seed_source:
         print(seed_source(args.root))
     elif args.sync_hashes:
         print(sync_hashes(args.root, args.lang))

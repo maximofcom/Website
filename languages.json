@@ -1,0 +1,10 @@
+{
+  "base_url": "https://maximofcom.github.io/Website/",
+  "default": "en",
+  "source": "ru",
+  "languages": [
+    { "code": "en", "name": "🇬🇧 English", "dir": "" },
+    { "code": "ru", "name": "🇷🇺 Русский", "dir": "ru/" },
+    { "code": "es", "name": "🇪🇸 Español", "dir": "es/" }
+  ]
+}

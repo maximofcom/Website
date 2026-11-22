@@ -1,0 +1,907 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "en",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Go to book chapters</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Book</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Applications</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Support</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">How to become a native speaker of foreign languages ​​in 4 months</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">The fastest method of learning foreign languages.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">The main idea of ​​the method is to quickly achieve an aural understanding of television channels, understanding the general meaning, without analyzing the details. The entire book is below: click on a chapter to expand it.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Read a book</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Author's Applications</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Support the author</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Book</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">The fastest method of learning foreign languages.</span>"
+    },
+    "ch1-preview-1": {
+      "hash": "5461e49c82c30347",
+      "body": "<span class=\"tile-preview-item\">The main idea of ​​my method is to quickly achieve an aural understanding of television channels, understanding the general meaning, without understanding the details.</span>"
+    },
+    "ch1-preview-2": {
+      "hash": "654bbbf3136dff8f",
+      "body": "<span class=\"tile-preview-item\">At this level, a foreign language is maintained and developed effortlessly.</span>"
+    },
+    "ch1-p1": {
+      "hash": "b3e10b7fcf262cde",
+      "body": "<p><mark></mark>The main idea of ​​my method is to quickly achieve an aural understanding of television channels, understanding the general meaning, without understanding the details. Television channels have high speed and high density of spoken language, which will allow you to achieve maximum grammar and vocabulary. At this level, a foreign language is maintained and developed effortlessly. And your goal is to reach this level, otherwise learning a foreign language will take forever.<mark></mark></p>"
+    },
+    "ch1-p2": {
+      "hash": "89eadb22b331aea0",
+      "body": "<p>The next step is to watch the maximum number of TV series, films, and TV shows every day, trying to understand the details of foreign speech. In six months you will understand up to 80 percent of foreign speech. In a few more years, you will understand up to 95 percent of foreign speech. After understanding foreign TV channels by ear, it will be easy to learn to read, write and speak a foreign language.</p>"
+    },
+    "ch2-title": {
+      "hash": "cc216bb24107079d",
+      "body": "<span class=\"tile-title\">Do not read books or subtitles if you do not understand a foreign language by ear.</span>"
+    },
+    "ch2-preview-1": {
+      "hash": "56bc0561957236c2",
+      "body": "<span class=\"tile-preview-item\">Books, subtitles are spoken language converted from the auditory system to the visual system.</span>"
+    },
+    "ch2-preview-2": {
+      "hash": "8f504da2690e67db",
+      "body": "<span class=\"tile-preview-item\">Written language is one of the ways of compressing and transmitting spoken language, so learning a foreign language in this way is impossible.</span>"
+    },
+    "ch2-preview-3": {
+      "hash": "43eb97a723f87bbb",
+      "body": "<span class=\"tile-preview-item\">A person is limited by the spectrum of his native language, that is, he speaks and hears at certain sound frequencies.</span>"
+    },
+    "ch2-preview-4": {
+      "hash": "985d18f235608adc",
+      "body": "<span class=\"tile-preview-item\">Linguistics reduces the endless spoken language to a small number of words and grammatical rules.</span>"
+    },
+    "ch2-preview-5": {
+      "hash": "f06e7e43d2ea7ceb",
+      "body": "<span class=\"tile-preview-item\">At the same time, linguistics specifically complicates the written language, which moves us even further away from the original spoken language.</span>"
+    },
+    "ch2-preview-6": {
+      "hash": "f942dbd0163740a3",
+      "body": "<span class=\"tile-preview-item\">And it turns out that English and Arabic are also partly hieroglyphic writing, like the Chinese language.</span>"
+    },
+    "ch2-preview-7": {
+      "hash": "0d082145ca53865d",
+      "body": "<span class=\"tile-preview-item\">Is it possible to train your muscles just mentally?</span>"
+    },
+    "ch2-preview-8": {
+      "hash": "60ad9f4b7014f82f",
+      "body": "<span class=\"tile-preview-item\">A real “foreign language” means hearing a “foreign language” and necessarily seeing a “foreign language”.</span>"
+    },
+    "ch2-preview-9": {
+      "hash": "a849e3cb276d75c0",
+      "body": "<span class=\"tile-preview-item\">If you learn a foreign language through television series with subtitles in a foreign language, then in fact, you are learning two different foreign languages ​​at the same time - a written language and a spoken language.</span>"
+    },
+    "ch2-preview-10": {
+      "hash": "2202ee328bfcaa78",
+      "body": "<span class=\"tile-preview-item\">And because the human visual system is ten times more powerful than the auditory system, you remember a foreign word as a picture of several foreign letters, and the audio word is suppressed by this picture.</span>"
+    },
+    "ch2-preview-11": {
+      "hash": "7f1b77e0d65549fe",
+      "body": "<span class=\"tile-preview-item\">Therefore, it is very easy to learn to read in a foreign language, and it is impossible to learn to listen to television series in a foreign language.</span>"
+    },
+    "ch2-p1": {
+      "hash": "f57ec0ce980a5228",
+      "body": "<p><mark></mark>Books, subtitles are spoken language converted from the auditory system to the visual system. It's like converting smell and taste into text: \"Banana is potatoes and sugar.\" Written language is one of the ways of compressing and transmitting spoken language, so learning a foreign language in this way is impossible. For example, compare the sizes of a small dialogue in a movie that you saved as a video file, an audio file, and a text file. The difference between these files is thousands of times - do you think this is unnecessary information?<mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>For example, the phrase “What are you doing today?” is the only way you can write it. In spoken language, this phrase has thousands of pronunciations. It depends on the characteristics of the native speaker:</p>"
+    },
+    "ch2-li1": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Native language</li>"
+    },
+    "ch2-li2": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Place of residence</li>"
+    },
+    "ch2-li3": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Social status</li>"
+    },
+    "ch2-li4": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Speech defects, diseases</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>A person is limited by the spectrum of his native language, that is, he speaks and hears at certain sound frequencies. Accordingly, only at these frequencies can he hear foreign languages ​​and speak foreign languages.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistics reduces the endless spoken language to a small number of words and grammatical rules. At the same time, linguistics specifically complicates the written language, which moves us even further away from the original spoken language.</mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>What is hieroglyphic writing? This is when the spelling of a word and its transcription differ from each other. And it turns out that English and Arabic are also partly hieroglyphic writing, like the Chinese language. How is it possible to learn a foreign language this way?<mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>You can read foreign letters as you like, such as the letter \"A\" as the letter \"B\", the letter \"B\" as \"274\", the letter \"C\" as \"ABC\" and so on! But this will not prevent you from understanding a written foreign language. In this way, you create your own version of a foreign language, but if you want to communicate with a native speaker of a foreign language, you will not be able to understand each other. This happens, for example, if you learn a foreign language with the help of textbooks, tutorials, where the phonetics of a foreign language are approximately described by the sounds of your native language.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Is it possible to train your muscles just mentally? Why do you think that in this way you can learn to understand foreign speech by ear (movement of the eardrums). Or learn to speak a foreign language (movement of the muscles of the lips and tongue)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>A real “foreign language” means hearing a “foreign language” and necessarily seeing a “foreign language”. If you only listen to foreign speech, but don't see the full context, then you don't know exactly what's going on. You are supposed to guess everything from the book, but it is impossible to describe everything. This raises the problem of how to choose the correct translation for a foreign word from several options.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark>If you learn a foreign language through television series with subtitles in a foreign language, then in fact, you are learning two different foreign languages ​​at the same time - a written language and a spoken language. And because the human visual system is ten times more powerful than the auditory system, you remember a foreign word as a picture of several foreign letters, and the audio word is suppressed by this picture. Therefore, it is very easy to learn to read in a foreign language, and it is impossible to learn to listen to television series in a foreign language.<mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Which foreign words you should memorize now, which words later, and which words you should never memorize.</span>"
+    },
+    "ch3-preview-1": {
+      "hash": "45f5c6ce1eded8a4",
+      "body": "<span class=\"tile-preview-item\">Your mother tongue is also constantly being forgotten and regenerated because you constantly listen, speak and think in your mother tongue.</span>"
+    },
+    "ch3-preview-2": {
+      "hash": "b234221c59bd6ab3",
+      "body": "<span class=\"tile-preview-item\">That is, the less you listen, speak and think in your native or foreign language, the smaller your vocabulary.</span>"
+    },
+    "ch3-preview-3": {
+      "hash": "21e5d567f628a978",
+      "body": "<span class=\"tile-preview-item\">Every attempt you make to remember a foreign word (time spent approximately 5-30 seconds per word) or if you hear this foreign word in films or texts (less than a second per word) increases the “storage time” of the word in your memory.</span>"
+    },
+    "ch3-preview-4": {
+      "hash": "5ef810d11a6ebfff",
+      "body": "<span class=\"tile-preview-item\">Therefore, in order not to waste time memorizing foreign words, you should constantly review your vocabulary.</span>"
+    },
+    "ch3-preview-5": {
+      "hash": "fc3281fdc0fa115e",
+      "body": "<span class=\"tile-preview-item\">It turns out that each word has its own speed when you can memorize this word.</span>"
+    },
+    "ch3-preview-6": {
+      "hash": "6a51ac0e926f6498",
+      "body": "<span class=\"tile-preview-item\">If your listening comprehension speed is lower, then you will definitely forget this word.</span>"
+    },
+    "ch3-p1": {
+      "hash": "ab59ab3a75249c6a",
+      "body": "<p>The most difficult thing when learning a foreign language is vocabulary. Almost all the foreign words that you tried to remember, you forget after a while. The reason for this is very simple, the main superpower of the brain is to forget. Your mother tongue is also constantly being forgotten and regenerated because you constantly listen, speak and think in your mother tongue. That is, the less you listen, speak and think in your native or foreign language, the smaller your vocabulary.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>It is impossible to remember a foreign word the first time! Every attempt you make to remember a foreign word (time spent approximately 5-30 seconds per word) or if you hear this foreign word in films or texts (less than a second per word) increases the “storage time” of the word in your memory.<mark></mark></p>"
+    },
+    "ch3-p3": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<p>The first attempt to remember a foreign word - the “storage life” of a foreign word in your memory is about 15 minutes (look at Wikipedia “Ebbinghaus Curve”.)</p>"
+    },
+    "ch3-p4": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<p>The second attempt to remember a foreign word or the first recognition of a foreign word in a film or text.. 1 hour.</p>"
+    },
+    "ch3-p5": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<p>Third attempt to remember a foreign word or second recognition of a foreign word in a film or text.. 8 hours.</p>"
+    },
+    "ch3-p6": {
+      "hash": "37856c063b4fc453",
+      "body": "<p>The fourth attempt to remember a foreign word or the third recognition of a foreign word in a film or text.. 24 hours.</p>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Pay attention to the difference in how long it takes to remember one foreign word and how long it takes to repeat this foreign word once. The difference is 100 times, but the effect is the same!!! Therefore, in order not to waste time memorizing foreign words, you should constantly review your vocabulary. What could be better than TV news channels that repeat 100-300 words per minute for you?<mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Why are cards with foreign words useless? Let's say you want to remember the foreign word \"papaya\". Every day you read and hear one thousand foreign words. The frequency of this word in the text is once per 20,000 words, that is, you will see this word once every three weeks and will forget this word after 15 minutes. How many such words do you have? Almost everything...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>That is why, after many years of studying a foreign language, your vocabulary is several dozen words. But if you watch television channels at a speed of 100-200 words per minute for several hours a day, then you can remember such rare words as “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>It turns out that each word has its own speed when you can memorize this word. If your listening comprehension speed is lower, then you will definitely forget this word.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">How to learn a foreign word correctly and quickly.</span>"
+    },
+    "ch4-preview-1": {
+      "hash": "f15cafa9d7144d61",
+      "body": "<span class=\"tile-preview-item\">It's like you're not learning a foreign language, but you're expanding your native language with synonyms.</span>"
+    },
+    "ch4-p1": {
+      "hash": "da71eb9288070707",
+      "body": "<p>For example, you want to remember the foreign word \"bird\". In your native language, this foreign word roughly sounds like “tree”, “red”, “wheel”. \"Bird\" and \"tree\" are not good enough options for memorizing the word. One more try. It seems to you that this foreign word sounds approximately like the words “work”, “chicken” in your native language. \"Chicken\" is a great option for memorizing a foreign word.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark>It's like you're not learning a foreign language, but you're expanding your native language with synonyms. And then by changing your internal frequency, you switch from your native language to a foreign language, just as you switch from your native language to an obscene language.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>How would you answer the question “ha ha ha?” (frequency of a certain foreign language)? I think your answer would be “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammar prevents you from learning a foreign language.</span>"
+    },
+    "ch5-preview-1": {
+      "hash": "e272f86f28dad6d9",
+      "body": "<span class=\"tile-preview-item\">You must independently analyze foreign speech and memorize each “grammatical rule” as one word.</span>"
+    },
+    "ch5-preview-2": {
+      "hash": "527328576e0d4ca3",
+      "body": "<span class=\"tile-preview-item\">Very important: there should be no grammar: adjectives, nouns, twenty-fifth passive form of the future tense.</span>"
+    },
+    "ch5-preview-3": {
+      "hash": "d09f508909e97629",
+      "body": "<span class=\"tile-preview-item\">When you define the word “work” as a verb, you overload yourself with unnecessary information that prevents you from learning a foreign language.</span>"
+    },
+    "ch5-preview-4": {
+      "hash": "7e48559735047cb2",
+      "body": "<span class=\"tile-preview-item\">Your goal is not to memorize a grammatical rule, but to train until it becomes completely automatic, as in your native spoken language.</span>"
+    },
+    "ch5-preview-5": {
+      "hash": "97bc9c978a662345",
+      "body": "<span class=\"tile-preview-item\">Grammar is a pseudoscience.</span>"
+    },
+    "ch5-preview-6": {
+      "hash": "414fe9804113c814",
+      "body": "<span class=\"tile-preview-item\">If the unthinkable happens and you remember all the grammar, then you will not be able to communicate with native speakers.</span>"
+    },
+    "ch5-p1": {
+      "hash": "3236e2944e34254b",
+      "body": "<p><mark>You must independently analyze foreign speech and memorize each “grammatical rule” as one word. Very important: there should be no grammar: adjectives, nouns, twenty-fifth passive form of the future tense. When you define the word “work” as a verb, you overload yourself with unnecessary information that prevents you from learning a foreign language. Your goal is not to memorize a grammatical rule, but to train until it becomes completely automatic, as in your native spoken language.</mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar is a pseudoscience. For example, if in colloquial speech the number “5” is often found after the number “26,” then this is a grammatical rule. If another number appears after the number \"26\", then this is an exception or an idiom. Therefore, grammar describes only 5-10% of spoken language. That is, grammar is mathematics, which consists of twenty to thirty digits (a, m, s...), but here two times two does not equal four.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark>If the unthinkable happens and you remember all the grammar, then you will not be able to communicate with native speakers. Have you seen how slow people speak using grammar books? This is because their brain processors are overloaded with grammatical rules. Why do these people later speak without pause? Because they are gradually automating the grammar of a foreign language. \"Rapping\" \"Rhyming\" “MCing.” “La-la-la.” Why memorize all the math of a foreign language. You can start rhyming right away, gradually making the grammar rules more complex.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Learn only one foreign language at a time.</span>"
+    },
+    "ch6-preview-1": {
+      "hash": "76740f50088476ad",
+      "body": "<span class=\"tile-preview-item\">Don't learn two or more foreign languages ​​at the same time, otherwise you won't learn any language.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Don't be greedy! Don't learn two or more foreign languages ​​at the same time, otherwise you won't learn any language. Example:<mark></mark></p>"
+    },
+    "ch6-p2": {
+      "hash": "804c7cd715ffc116",
+      "body": "<p>If you learn two foreign languages ​​sequentially, you will spend six months on each foreign language.</p>"
+    },
+    "ch6-p3": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<p>If you study two foreign languages ​​at the same time, you will spend 2 years on it. If you study two foreign languages ​​at the same time, then you will spend 2 years on it (the number of foreign languages ​​studied simultaneously to the power of two).</p>"
+    },
+    "ch7-title": {
+      "hash": "245f077cd8ab1401",
+      "body": "<span class=\"tile-title\">Every day 5-10 lessons of 5-10 minutes.</span>"
+    },
+    "ch7-preview-1": {
+      "hash": "af9301dd195040b1",
+      "body": "<span class=\"tile-preview-item\">In total, the duration of classes should be an hour or more every day!</span>"
+    },
+    "ch7-preview-2": {
+      "hash": "c3dd2ab54f7bd59f",
+      "body": "<span class=\"tile-preview-item\">Achieve minimum intervals between lessons.</span>"
+    },
+    "ch7-preview-3": {
+      "hash": "90468e08525b2b76",
+      "body": "<span class=\"tile-preview-item\">The longer the pause between classes, the more foreign words are forgotten (see Wikipedia “Ebbinghaus Curve”).</span>"
+    },
+    "ch7-preview-4": {
+      "hash": "3f7d947f62e3fdfe",
+      "body": "<span class=\"tile-preview-item\">10 lessons of 5 minutes each are better than 5 lessons of 10 minutes each.</span>"
+    },
+    "ch7-p1": {
+      "hash": "547a2c8b64c4f09f",
+      "body": "<p><mark></mark>In total, the duration of classes should be an hour or more every day! Achieve minimum intervals between lessons. The longer the pause between classes, the more foreign words are forgotten (see Wikipedia “Ebbinghaus Curve”). 10 lessons of 5 minutes each are better than 5 lessons of 10 minutes each. The longer the lessons, the worse your productivity... Limit the duration of the lesson to no more than 10-15 minutes. If you have exceeded the time limits, be sure to stop the lesson and go eat, relax, and play. The minimum duration of the lesson is not limited, for example, go to the toilet and watch your favorite TV series there at the same time. Example:</p>"
+    },
+    "ch7-p2": {
+      "hash": "62a93103544b9e27",
+      "body": "<p>You have a two-hour lesson in a foreign language once a week. Let's say you memorized 100 words in one lesson. The Ebbinghaus Curve estimates that after a week you will be able to recall about 10-20 words. But due to your attempt to memorize too many foreign words at one time and a very long lesson, you will only be able to remember 0-5 words.</p>"
+    },
+    "ch7-p3": {
+      "hash": "0784b2e3e388fef1",
+      "body": "<p>Every day you have five lessons of five minutes. You memorize 15 new foreign words per day and repeat foreign words from previous lessons. Thus, within a week you will remember 100 foreign words.</p>"
+    },
+    "ch8-title": {
+      "hash": "951fd97808fcd832",
+      "body": "<span class=\"tile-title\">All foreign languages ​​are the same in difficulty.</span>"
+    },
+    "ch8-preview-1": {
+      "hash": "d99ba2348928c13a",
+      "body": "<span class=\"tile-preview-item\">Another fantastic effect of my method is that all foreign languages ​​have the same difficulty.</span>"
+    },
+    "ch8-preview-2": {
+      "hash": "3ff446d35332eac0",
+      "body": "<span class=\"tile-preview-item\">Chinese = English = Russian = Turkish and so on.</span>"
+    },
+    "ch8-p1": {
+      "hash": "2a0c0576f973c8f4",
+      "body": "<p><mark></mark>Another fantastic effect of my method is that all foreign languages ​​have the same difficulty. Chinese = English = Russian = Turkish and so on. Let's try to calculate:</p>"
+    },
+    "ch8-p2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<p>The number of words in all foreign languages ​​is almost the same.</p>"
+    },
+    "ch8-p3": {
+      "hash": "30432047618d283c",
+      "body": "<p>The complexity of European and Asian languages ​​is almost the same.</p>"
+    },
+    "ch8-p4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<p>In my experience, uneducated people learn foreign languages ​​faster.</p>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>What makes Eastern languages ​​more difficult than other languages? Writing! In European languages, each sound has its own letter, and in Chinese, each word has its own character, which is a thousand times more complex. Even when studying “easy” European languages, reading in a foreign language completely suppresses listening comprehension; when learning Chinese, it all turns into a nightmare...</p>"
+    },
+    "ch9-title": {
+      "hash": "61ac6a24292c6b48",
+      "body": "<span class=\"tile-title\">How is it possible to speak a foreign language if you cannot understand by ear?</span>"
+    },
+    "ch9-preview-1": {
+      "hash": "fc5ff6b8bf66bd34",
+      "body": "<span class=\"tile-preview-item\">Therefore, do not try to speak a foreign language before you can understand the foreign language by ear.</span>"
+    },
+    "ch9-preview-2": {
+      "hash": "8677da868df0c819",
+      "body": "<span class=\"tile-preview-item\">Stupid people create a paradox using grammatical formulas, when a person can “speak” a foreign language, but does not understand foreign speech by ear.</span>"
+    },
+    "ch9-preview-3": {
+      "hash": "c29c9f7bfc107743",
+      "body": "<span class=\"tile-preview-item\">Do you really need correct pronunciation in a foreign language?</span>"
+    },
+    "ch9-preview-4": {
+      "hash": "00c9c412f5c4c544",
+      "body": "<span class=\"tile-preview-item\">Why do you speak your native language without an accent?</span>"
+    },
+    "ch9-preview-5": {
+      "hash": "249f2206ca0c119a",
+      "body": "<span class=\"tile-preview-item\">Reading books out loud to improve your pronunciation in a foreign language is boring.</span>"
+    },
+    "ch9-preview-6": {
+      "hash": "39613cde5d59ec68",
+      "body": "<span class=\"tile-preview-item\">You only need to memorize one or two songs in a foreign language, because we train our tongue and lips to pronounce the phonemes of a foreign language.</span>"
+    },
+    "ch9-p1": {
+      "hash": "882baa7b10907d10",
+      "body": "<p>Have you heard how unusually people who were born deaf speak? Although they control every movement of their tongue, lips, breathing for the “correct” pronunciation of every sound, letter, word. But they never heard the speech! Therefore, do not try to speak a foreign language before you can understand the foreign language by ear. Stupid people create a paradox using grammatical formulas, when a person can “speak” a foreign language, but does not understand foreign speech by ear.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Do you really need correct pronunciation in a foreign language? If yes, then listen and speak a lot in a foreign language and your brain will tune your pronunciation. Why do you speak your native language without an accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Reading books out loud to improve your pronunciation in a foreign language is boring. And songs are the best option! I chose rap to practice pronunciation. The louder the better. You don't need to memorize a lot of songs. You only need to memorize one or two songs in a foreign language, because we train our tongue and lips to pronounce the phonemes of a foreign language.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Why do you need to see someone speaking a foreign language? When you see the speaker's movements, it is easier for you to understand his speech. Later, when you try to speak a foreign language, you will unconsciously repeat these movements of the speaker.</p>"
+    },
+    "ch10-title": {
+      "hash": "8460fea2fd1f6ee9",
+      "body": "<span class=\"tile-title\">Can't hear the phonemes of a foreign language?</span>"
+    },
+    "ch10-preview-1": {
+      "hash": "83094808ecec4bb7",
+      "body": "<span class=\"tile-preview-item\">Do you have difficulty hearing some letters or words of a foreign language?</span>"
+    },
+    "ch10-preview-2": {
+      "hash": "2efca056e01aaf53",
+      "body": "<span class=\"tile-preview-item\">Notice, for example, how you yourself distort your native language.</span>"
+    },
+    "ch10-p1": {
+      "hash": "dac22106915419df",
+      "body": "<p><mark></mark>Do you have difficulty hearing some letters or words of a foreign language? Don't worry, this won't stop you from learning a foreign language. Notice, for example, how you yourself distort your native language. Don't study phonetics of a foreign language.<mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Have you seen an interesting experiment with text where all the letters in words are random, except for the first and last letters? But the text still remains understandable! This also happens when learning a foreign language. Some letters of a foreign language you hear immediately, some letters you begin to hear only after a few months.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Some languages ​​have multiple o's, such as Vietnamese. Or several letters \"s\", as for example in Russian. How to explain the difference between them? The only way out is to watch and listen to a foreign language for a long time.</p>"
+    },
+    "ch10-p4": {
+      "hash": "1e7fa87253b85308",
+      "body": "<p>Would you like to learn how to repair your car? You rarely need to repair your car, and it takes a long time to learn. That's why you prefer to go to a car repair shop. Do you want to learn to write? Can you at least write like an artificial intelligence? No…</p>"
+    },
+    "ch11-title": {
+      "hash": "f73255e1b2647e64",
+      "body": "<span class=\"tile-title\">How much foreign language does a cleaner and translator need?</span>"
+    },
+    "ch11-preview-1": {
+      "hash": "4d386611ba706a2d",
+      "body": "<span class=\"tile-preview-item\">Do you want to work as a simultaneous interpreter in China or travel around France?</span>"
+    },
+    "ch11-preview-2": {
+      "hash": "ab708545a0cca6fd",
+      "body": "<span class=\"tile-preview-item\">If you want to work in Saudi Arabia or China for a short period of time, then why do you need Arabic or Chinese?</span>"
+    },
+    "ch11-preview-3": {
+      "hash": "8ebb815ed06d65c1",
+      "body": "<span class=\"tile-preview-item\">Why would you spend six months learning a foreign language if you only need a foreign language for one year?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>What level of foreign language do you need? Do you want to work as a simultaneous interpreter in China or travel around France? Maybe you want to surprise everyone with your perfect pronunciation, a vocabulary of 100 million words? If you need a foreign language for everyday communication, then training and support will not take you much time.<mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>If you want to work in Saudi Arabia or China for a short period of time, then why do you need Arabic or Chinese? Why would you spend six months learning a foreign language if you only need a foreign language for one year?</mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>If you are soon going to go abroad for a long time, then train your listening comprehension of foreign speech as much as possible. A few months before leaving for another country, activate your foreign speech.</p>"
+    },
+    "ch11-p4": {
+      "hash": "db5212a270e2b53c",
+      "body": "<p>If you are going to leave in 1-2 years, then also train your listening comprehension of foreign speech as much as possible. And when you reach the desired level of a foreign language, then you must maintain the foreign language in memory with the help of TV channels (standby mode). And also, a few months before leaving for another country, activate your speech.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Age limit 14+.</span>"
+    },
+    "ch12-preview-1": {
+      "hash": "78b0c1e508029157",
+      "body": "<span class=\"tile-preview-item\">The claim that children learn a foreign language faster than adults is nonsense.</span>"
+    },
+    "ch12-preview-2": {
+      "hash": "f3adb544e0b6b087",
+      "body": "<span class=\"tile-preview-item\">I think this is why children under 14-15 years old should not learn foreign languages.</span>"
+    },
+    "ch12-preview-3": {
+      "hash": "00cf0fbf0b7eaa56",
+      "body": "<span class=\"tile-preview-item\">If parents or peers are not native speakers, then children will not know a foreign language.</span>"
+    },
+    "ch12-preview-4": {
+      "hash": "3f8bb0275a11d4e4",
+      "body": "<span class=\"tile-preview-item\">Don't torment your children with foreign languages!</span>"
+    },
+    "ch12-p1": {
+      "hash": "6d6192570712ec4d",
+      "body": "<p><mark></mark>The claim that children learn a foreign language faster than adults is nonsense. Adults analyze grammar faster and memorize foreign words faster. I think this is why children under 14-15 years old should not learn foreign languages. Children spend 7-10 years in their native language environment to reach the level that adults reach in six months. If parents or peers are not native speakers, then children will not know a foreign language. Don't torment your children with foreign languages! If you are not sure that your children are going to study or work in another country, then do not force them to learn a foreign language.<mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms for training vocabulary, grammar, listening in a foreign language and speaking in a foreign language.</span>"
+    },
+    "ch14-title": {
+      "hash": "c975f74b284ea419",
+      "body": "<span class=\"tile-title\">Choosing TV series for learning a foreign language.</span>"
+    },
+    "ch14-preview-1": {
+      "hash": "9adf97a683fda454",
+      "body": "<span class=\"tile-preview-item\">If you want to learn a foreign language, do not use films, podcasts, use only TV series, anime.</span>"
+    },
+    "ch14-preview-2": {
+      "hash": "b127e1d4a6de8b8f",
+      "body": "<span class=\"tile-preview-item\">Because every film, cartoon has its own unique vocabulary.</span>"
+    },
+    "ch14-preview-3": {
+      "hash": "57af6e86a2c4fb49",
+      "body": "<span class=\"tile-preview-item\">And you have to listen to the most common words of a foreign language for a long time in order to remember these words.</span>"
+    },
+    "ch14-preview-4": {
+      "hash": "c325ae89d3920a2c",
+      "body": "<span class=\"tile-preview-item\">Not all TV series are suitable for learning a foreign language.</span>"
+    },
+    "ch14-preview-5": {
+      "hash": "0771ec1dcf429e66",
+      "body": "<span class=\"tile-preview-item\">If you are learning American English, then ignore all TV shows with British and Italian accents.</span>"
+    },
+    "ch14-preview-6": {
+      "hash": "6c15b6406f48f462",
+      "body": "<span class=\"tile-preview-item\">First you need to learn American English, then you can easily learn British and Indian accents.</span>"
+    },
+    "ch14-preview-7": {
+      "hash": "06140f2635b217b8",
+      "body": "<span class=\"tile-preview-item\">Before learning a foreign language, choose television series with a high density of dialogue.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark>If you want to learn a foreign language, do not use films, podcasts, use only TV series, anime. Because every film, cartoon has its own unique vocabulary. And you have to listen to the most common words of a foreign language for a long time in order to remember these words. For example, you watched a film about doctors and memorized the word “stethoscope” in a foreign language. Then you watch a movie about dinosaurs, and the word “stethoscope” is forgotten. As a result, you lost 10-30 seconds.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark>Not all TV series are suitable for learning a foreign language. If you are learning American English, then ignore all TV shows with British and Italian accents. This is the same as learning 2-3-4 foreign languages ​​at the same time. First you need to learn American English, then you can easily learn British and Indian accents.<mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>My method uses only one subtitle:</p>"
+    },
+    "ch14-p4": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<p>The first subtitles are the original subtitles, which are translated by any Online Translator (for example, automatic translation from YouTube) into your native language. The Online Translator sometimes has problems with grammar. But Online Translator does a good translation of words, taking into account the general context. This saves us from guessing the translation of words from 10-20 options in the dictionary. And especially your useless attempts to remember all the translation options for a foreign word. It is very important that the order of the translated words in the subtitle is almost the same as in the original video. And most importantly, you cannot read in a foreign language: dictionaries, original subtitles, books, if you have not reached the level of listening comprehension of foreign television channels.</p>"
+    },
+    "ch14-p5": {
+      "hash": "00b4e80a0266868a",
+      "body": "<p>The second subtitles are the original subtitles. Use them, for example, for international entrance exams.</p>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark>Before learning a foreign language, choose television series with a high density of dialogue. If it is an unknown TV series, then watch it a little in your native language to evaluate the quality, complexity and density of dialogue in the TV series.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>The table shows the TV series that I used to learn English. Try to reduce the number of transitions from simple television series to complex television channels. But gradually increase the difficulty of TV series so that there are not too many new words and grammar rules.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vocabulary.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammar.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Speech.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Entry level.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Alf series,\nFriends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV series Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Average level.</td>"
+    },
+    "ch14-table-td5": {
+      "hash": "de67a017758a7ee6",
+      "body": "<td>TV series American Dad,\nFamily Guy,\nHow I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>High level.</td>"
+    },
+    "ch14-table-td9": {
+      "hash": "ac3bcc5346e12e8b",
+      "body": "<td>The Simpsons series,\nThe Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Fluent listening comprehension of television channels.</td>"
+    },
+    "ch14-p8": {
+      "hash": "899e357f229cbbaf",
+      "body": "<p>If you haven’t found a series or anime in the desired foreign language, then use any video with subtitles (YouTube, Netflix, artificial intelligence).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>There is no need to watch television series from the beginning until the very last season, or to fully understand television series by ear. Sometimes watch more complex television series or foreign TV channels; if you understand the general meaning of the dialogues, then jump to the next level of complexity of the television series. For example, after four seasons of Friends, you begin to understand most of the dialogue in The Big Bang Theory, then jump to watching The Big Bang Theory. And if, after five seasons of The Simpsons, you have begun to understand the political commentators on CNN, then move on to the highest level...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>I was bored of learning a foreign language with the help of one television series, so I simultaneously watched 3-5 television series of equal complexity, switching between them every 2-5 minutes. For example, the television series “Two and a Half Men” is equal in complexity to the television series “Friends,” and “American Dad” is approximately equal to “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "2b51827fbb7d8947",
+      "body": "<span class=\"tile-title\">Level \"Chaos\". The first 1-2 months will be very difficult.</span>"
+    },
+    "ch15-preview-1": {
+      "hash": "a41b57054f8cce1a",
+      "body": "<span class=\"tile-preview-item\">Listen especially carefully to the words in foreign speech that form a grammatical rule, and remember them as one word, a rhyme.</span>"
+    },
+    "ch15-preview-2": {
+      "hash": "762c168be117acb0",
+      "body": "<span class=\"tile-preview-item\">You have to listen to \"5, 6, 2, 2\" for a long time to automate this grammar rule.</span>"
+    },
+    "ch15-p1": {
+      "hash": "f9a7081632306a0b",
+      "body": "<p>You should choose the easiest TV series to learn foreign languages. At this level, we do not understand where the beginning and end of words in foreign speech are. If you understand a little dialogue in a television series, then be sure to continue watching the television series, no need to look up all the words you don’t understand in the dictionary. If you do not understand the dialogue, then rewind the video 1-2-3 times. Divide long dialogues into 1-2 second segments, for example, where the actor pauses or takes a breath. Next is the following algorithm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Did you understand the dialogue after 1-2-3 repetitions?</p>"
+    },
+    "ch15-p3": {
+      "hash": "4a8370778d767a71",
+      "body": "<p>Yes. We continue to watch the TV series.</p>"
+    },
+    "ch15-p4": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<p>No. We follow the algorithm.</p>"
+    },
+    "ch15-p5": {
+      "hash": "86ff2e9e1d642aa1",
+      "body": "<p>2. Do you often hear an incomprehensible word in a foreign speech that forms a word or half a word or several words in a foreign speech? If yes, have you heard this word before?</p>"
+    },
+    "ch15-p6": {
+      "hash": "3d2f487ff1f7dfc8",
+      "body": "<p>Yes. This can be a standard word (\"table\", \"we\", \"dirty\", \"do\") or a word that is modified by a grammatical rule (\"greener\", \"done\", \"mine\"). First, select only the most common words in foreign speech to memorize. And memorize words as a word used in a certain situation, and not as a word in the form of an “irregular past tense verb.”</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>The same mistake happens here when you memorize all the numbers at the same time. And when you try to say the number \"5\", you are forced to count from the number \"1\" to the number \"5\". Each number must be memorized separately; you will encounter the numbers “0” and “1” in the first month of learning a foreign language as the most common numbers, and the number “9” will come across you a couple of months later. The words “I”, “my”, “chair”, “me” are four different words, there is no need to group them.</p>"
+    },
+    "ch15-p8": {
+      "hash": "e55c8775bfeef20e",
+      "body": "<p>Yes. You have definitely heard some unknown word in foreign speech several times. Try to find this word in the subtitle in your native language. If you are not sure that you have found the correct word in a subtitle in your native language, then skip that word next time. If you are sure, then listen to the part of the dialogue 1-2-3 times where this word is located in order to hear and remember this word well. If it is a really common word in foreign speech, then you will see this word again and again. After each encounter with this word, the storage period of this word in your memory will increase. Don't pay attention to rare words! Fight the urge to memorize all the words in a foreign language that you don’t understand! It's no use! If you can’t find a synonym to remember a word within 10-20 seconds, then leave this word for next time.</p>"
+    },
+    "ch15-p9": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<p>No. Move further along the algorithm.</p>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. You know almost all the words in a foreign language, but you don’t understand the dialogues?</p>"
+    },
+    "ch15-p11": {
+      "hash": "50963050242799d4",
+      "body": "<p>Yes. This means the problem is related to grammar. Within 20-30 seconds you need to analyze the dialogue in the television series, what foreign words and how these words form a grammatical rule (“If.., then..”, “They should have..”, “.. was built..”). If you feel that this is too difficult for you, then skip this dialogue next time.</p>"
+    },
+    "ch15-p12": {
+      "hash": "f30d0e6f84e40758",
+      "body": "<p>If you understand which foreign words form the grammatical structure of a dialogue, evaluate how often you encounter this grammatical rule (“I will,” “you won’t”). If you think you rarely see such a grammatical construction, then do not repeat this dialogue in a television series. If it seems to you that you often come across such grammatical phrases, then listen to this dialogue in the television series a few more times. Listen especially carefully to the words in foreign speech that form a grammatical rule, and remember them as one word, a rhyme. For example, like the pronunciation of your phone number. \"1, 2, 3, 4, 5\" sounds better than \"5, 6, 2, 2\" or \"56, 22.\" You have to listen to \"5, 6, 2, 2\" for a long time to automate this grammar rule. “He must”, “You need because” are two different words.<mark></mark><mark></mark></p>"
+    },
+    "ch15-p13": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<p>No. Read the subtitle and continue watching the TV series.</p>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">The hardest part is over! We are trying to speak a foreign language.</span>"
+    },
+    "ch16-preview-1": {
+      "hash": "7c15e945d0337f1f",
+      "body": "<span class=\"tile-preview-item\">If you don't understand foreign language at the level you want to speak, you need to continue to improve your vocabulary and grammar.</span>"
+    },
+    "ch16-preview-2": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<span class=\"tile-preview-item\">At the beginning you should speak without endings of nouns, verb tenses, idioms.</span>"
+    },
+    "ch16-p1": {
+      "hash": "125835be7ef26762",
+      "body": "<p>If you think that you have enough level to watch simple TV series, then just watch TV series for 1-2 hours a day to maintain a foreign language in your memory. Thus, within 1-2 years, you will reach a level of understanding of television channels. But if you want to quickly reach the highest level, then let's change the algorithm a little.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>You must constantly listen to the words in foreign speech that make up the grammar of a foreign language. But because of this, the number of episodes of television series watched decreases, and therefore the growth of your vocabulary stops. How to solve this problem?</p>"
+    },
+    "ch16-p3": {
+      "hash": "c679df86b36deba2",
+      "body": "<p>Watch challenging TV series to increase your vocabulary; Don't analyze the grammar in these TV series; Spend 70% of your time on these TV series.</p>"
+    },
+    "ch16-p4": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<p>To study grammar, use television series with a small number of unknown words of a foreign language; do not memorize words when watching these television series; Spend 30% of your time on these TV series.</p>"
+    },
+    "ch16-p5": {
+      "hash": "610467dfdaeb8caa",
+      "body": "<p>At this level you can train your speech. If you don't understand foreign language at the level you want to speak, you need to continue to improve your vocabulary and grammar.<mark></mark></p>"
+    },
+    "ch16-p6": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<p><mark></mark>At the beginning you should speak without endings of nouns, verb tenses, idioms.</p>"
+    },
+    "ch16-p7": {
+      "hash": "86b43722c557a4c7",
+      "body": "<p>Use only words and grammar rules that you remembered within the first 2-3 seconds!</p>"
+    },
+    "ch16-p8": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<p>Do not use textbooks and dictionaries!</p>"
+    },
+    "ch16-p9": {
+      "hash": "e94ca14f282af132",
+      "body": "<p>Don't worry about the correct pronunciation!</p>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>For example, you want to say the phrase “You should go to the store and buy milk”:</p>"
+    },
+    "ch16-p11": {
+      "hash": "b59ad63d52f764eb",
+      "body": "<p>\"You. There. Very” is your first attempt to say. Next, you point in the direction of the store and towards the empty bottles of milk.</p>"
+    },
+    "ch16-p12": {
+      "hash": "e17558b56c742443",
+      "body": "<p>\"Milk. You must” is your second attempt in a week.</p>"
+    },
+    "ch16-p13": {
+      "hash": "0b29f485165ee84c",
+      "body": "<p>\"You. Sell. Shop. Milk\" - in three weeks.</p>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>No need to memorize unknown foreign words and grammar rules here! You need to try to say the phrase several times, then you will say it automatically.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Congratulations! You are now a native speaker. Listening to foreign speech and speaking a foreign language is processed by your brain without the participation of your conscious mind.</span>"
+    },
+    "ch17-p1": {
+      "hash": "f0ac1a7c93e63244",
+      "body": "<p>When you get to the level of difficult TV series, you don't separate TV series for grammar and TV series for vocabulary. Watch TV series at maximum speed, try to pause less to watch as many TV series as possible. But you have to understand most of the dialogue in a TV series to be interested. Memorize only the most frequent foreign words in dialogues every 2-5 minutes and analyze the grammar of incomprehensible sentences in a television series every 3-10 minutes. Constantly speed up, try to make fewer stops...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>The main problem with this level is that you must constantly force yourself to learn. You want to relax and watch TV series, but you can't do that. You must constantly listen carefully to foreign speech when watching television series.</p>"
+    },
+    "ch17-p3": {
+      "hash": "a100258457ef8d49",
+      "body": "<p>When you begin to understand complex television series, sometimes turn on foreign news channels. Are you ready to move on to the most difficult level - the level of TV channels? You should understand most of the dialogue on foreign news channels.</p>"
+    },
+    "ch17-p4": {
+      "hash": "4b11e183d95ffb7a",
+      "body": "<p>The first few days you will be in a stupor due to the fact that you do not understand foreign speech on foreign TV channels. Wait a bit. Most of the foreign words you don't understand that you hear on TV are ones you actually already know. After a while you will feel that you have begun to understand. The algorithm for TV channels is the same as the algorithm for complex television series. Just don't watch slow or difficult TV channels. Watch channels like “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Foreign language learning is completed.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Mathematical proof of my method of learning foreign languages.</span>"
+    },
+    "ch18-p1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<p>Learn only one foreign language at a time.</p>"
+    },
+    "ch18-p2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<p>Don't study a foreign language for a long time.</p>"
+    },
+    "ch18-p3": {
+      "hash": "d628de62f63909c3",
+      "body": "<p>Learn a foreign language every day.</p>"
+    },
+    "ch18-p4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<p>Yellow lines are forgotten words. The less you study a foreign language, the greater the slope of the curve, the more foreign words you forget (duration of a foreign language lesson is 2 hours, 1 hour and 30 minutes).</p>"
+    },
+    "ch18-p5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<p>The red solid line is your goal to learn 1000 words in 100 days.</p>"
+    },
+    "ch18-p6": {
+      "hash": "1c06c5503d841027",
+      "body": "<p>Green dotted line - lesson duration is 1 hour each day; memorizing 1000 words in 150 days (red solid line + yellow line 1 hour).</p>"
+    },
+    "ch18-p7": {
+      "hash": "2829a55fdde2e899",
+      "body": "<p>Blue dotted line - lesson duration is 0.5 hours each day; memorizing 1000 words in 400 days (red solid line + yellow line 30 minutes).</p>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Applications</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Author's applications for teaching listening comprehension and speaking in any foreign language.</p>"
+    },
+    "apps-card1-tag": {
+      "hash": "97722d5048c85013",
+      "body": "<span class=\"tag\">In development</span>"
+    },
+    "apps-card1-title": {
+      "hash": "f3233bf59e096da3",
+      "body": "<h3 class=\"card-title\">Android app</h3>"
+    },
+    "apps-card1-text": {
+      "hash": "d7285fe1a659cf9c",
+      "body": "<p class=\"card-text\">Listening and speaking comprehension training using the book-on-the-phone method.</p>"
+    },
+    "apps-card2-tag": {
+      "hash": "97722d5048c85013",
+      "body": "<span class=\"tag\">In development</span>"
+    },
+    "apps-card2-title": {
+      "hash": "2217ef58c4f7b2fb",
+      "body": "<h3 class=\"card-title\">Chrome Extension</h3>"
+    },
+    "apps-card2-text": {
+      "hash": "87a6aa68a2eab663",
+      "body": "<p class=\"card-text\">An assistant for learning a language using the book method directly in the browser.</p>"
+    },
+    "apps-note": {
+      "hash": "3da3e733cfd5d3a3",
+      "body": "<p class=\"note\">Applications in development. There are no public builds yet.</p>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Support</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">The book and website are free. If the method helped you, tell others about it or write to the author.</p>"
+    },
+    "support-card1-title": {
+      "hash": "bb2b96c720d0a318",
+      "body": "<h3 class=\"card-title\">Tell your friends</h3>"
+    },
+    "support-card1-text": {
+      "hash": "4a70c8caebd65959",
+      "body": "<p class=\"card-text\">Share the book with someone who wants to learn a foreign language.</p>"
+    },
+    "support-card2-title": {
+      "hash": "38e9a540783066cf",
+      "body": "<h3 class=\"card-title\">Contact the author</h3>"
+    },
+    "support-card2-text": {
+      "hash": "b871225bddab088c",
+      "body": "<p class=\"card-text\">Questions, feedback and other ways to help.</p>"
+    },
+    "support-btn-contact": {
+      "hash": "86f4d9a055578531",
+      "body": "<a class=\"btn\" href=\"mailto:maximof.com@gmail.com\">Write to the author</a>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Book</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“How to become a native speaker of foreign languages ​​in 4 months”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Contacts</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Site language</h2>"
+    }
+  }
+}

@@ -92,146 +92,6 @@
 
   var grid = document.getElementById('chapters');
 
-  function buildParagraph(block) {
-    var paragraph = document.createElement('p');
-    var text = block.text || '';
-    var ranges = block.hl || [];
-    var position = 0;
-    ranges.forEach(function (range) {
-      var start = range[0];
-      var end = range[1];
-      if (start > position) paragraph.appendChild(document.createTextNode(text.slice(position, start)));
-      var mark = document.createElement('mark');
-      mark.textContent = text.slice(start, end);
-      paragraph.appendChild(mark);
-      position = end;
-    });
-    if (position < text.length) paragraph.appendChild(document.createTextNode(text.slice(position)));
-    return paragraph;
-  }
-
-  function buildList(block) {
-    var ordered = block.ordered === true;
-    var list = document.createElement(ordered ? 'ol' : 'ul');
-    list.className = 'tile-list';
-    (block.items || []).forEach(function (item) {
-      var li = document.createElement('li');
-      li.textContent = item;
-      list.appendChild(li);
-    });
-    return list;
-  }
-
-  function buildTable(block) {
-    var wrapper = document.createElement('div');
-    wrapper.className = 'table-scroll';
-    var table = document.createElement('table');
-    var head = document.createElement('thead');
-    var body = document.createElement('tbody');
-    (block.rows || []).forEach(function (row, rowIndex) {
-      var tr = document.createElement('tr');
-      row.forEach(function (cell) {
-        var cellEl = document.createElement(rowIndex === 0 ? 'th' : 'td');
-        cellEl.textContent = cell;
-        tr.appendChild(cellEl);
-      });
-      (rowIndex === 0 ? head : body).appendChild(tr);
-    });
-    table.appendChild(head);
-    table.appendChild(body);
-    wrapper.appendChild(table);
-    return wrapper;
-  }
-
-  function assetUrl(path) {
-    if (!path) return '';
-    if (/^(https?:)?\/\//i.test(path) || path.charAt(0) === '/') return path;
-    var base = window.SITE_ROOT || './';
-    return new URL(path, base).href;
-  }
-
-  function buildFigure(block) {
-    var figure = document.createElement('figure');
-    var image = document.createElement('img');
-    image.src = assetUrl(block.src);
-    image.alt = block.alt || '';
-    image.loading = 'lazy';
-    image.decoding = 'async';
-    if (block.width) image.setAttribute('width', String(block.width));
-    if (block.height) image.setAttribute('height', String(block.height));
-    figure.appendChild(image);
-    return figure;
-  }
-
-  function buildChapter(chapter) {
-    var article = document.createElement('article');
-    article.className = 'tile';
-    article.id = chapter.id;
-
-    var heading = document.createElement('h3');
-    heading.className = 'tile-heading';
-
-    var toggle = document.createElement('button');
-    toggle.type = 'button';
-    toggle.className = 'tile-toggle';
-    toggle.id = chapter.id + '-toggle';
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-controls', chapter.id + '-body');
-    toggle.setAttribute('aria-label', chapter.title);
-
-    var head = document.createElement('span');
-    head.className = 'tile-head';
-
-    var marker = document.createElement('span');
-    marker.className = 'tile-marker';
-    marker.setAttribute('aria-hidden', 'true');
-    marker.textContent = '+';
-    head.appendChild(marker);
-
-    toggle.appendChild(head);
-
-    var title = document.createElement('span');
-    title.className = 'tile-title';
-    title.textContent = chapter.title;
-    toggle.appendChild(title);
-
-    if (chapter.preview && chapter.preview.length) {
-      var preview = document.createElement('span');
-      preview.className = 'tile-preview';
-      chapter.preview.forEach(function (sentence) {
-        var item = document.createElement('span');
-        item.className = 'tile-preview-item';
-        item.textContent = sentence;
-        preview.appendChild(item);
-      });
-      toggle.appendChild(preview);
-    }
-
-    heading.appendChild(toggle);
-    article.appendChild(heading);
-
-    var body = document.createElement('div');
-    body.className = 'tile-body';
-    body.id = chapter.id + '-body';
-
-    var inner = document.createElement('div');
-    inner.className = 'tile-body-inner';
-
-    var content = document.createElement('div');
-    content.className = 'tile-content';
-    (chapter.blocks || []).forEach(function (block) {
-      if (block.type === 'p') content.appendChild(buildParagraph(block));
-      else if (block.type === 'list') content.appendChild(buildList(block));
-      else if (block.type === 'table') content.appendChild(buildTable(block));
-      else if (block.type === 'img') content.appendChild(buildFigure(block));
-    });
-
-    inner.appendChild(content);
-    body.appendChild(inner);
-    article.appendChild(body);
-    return article;
-  }
-
   function setChapterOpen(article, toggle, body, open) {
     article.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -335,6 +195,12 @@
     tiles.forEach(function (tile) {
       var toggle = tile.querySelector('.tile-toggle');
       var body = tile.querySelector('.tile-body');
+      var title = toggle && toggle.querySelector('.tile-title');
+      if (!toggle || !body) return;
+      if (title) {
+        title.id = tile.id + '-title';
+        toggle.setAttribute('aria-labelledby', title.id);
+      }
       setChapterOpen(tile, toggle, body, false);
 
       var openNow = function (open) {
