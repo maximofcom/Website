@@ -4,6 +4,10 @@
   "source": "ru",
   "replacements": [
     {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"Graph of remembering and forgetting words\""
+    },
+    {
       "source": "<html lang=\"ru\" data-theme=\"light\">",
       "target": "<html lang=\"en\" data-theme=\"light\">"
     },

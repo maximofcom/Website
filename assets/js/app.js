@@ -161,6 +161,8 @@
 
   function findTile(id) {
     if (!id || !grid) return null;
+    /* The former chapter 14 is now part of chapter 13 in the revised book. */
+    if (id === 'chapter-14') id = 'chapter-13';
     var tile = document.getElementById(id);
     return tile && tile.classList.contains('tile') ? tile : null;
   }

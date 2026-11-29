@@ -576,6 +576,10 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   gap: 16px;
 }
 
+#apps .cards {
+  align-items: start;
+}
+
 .card {
   display: flex;
   flex-direction: column;
@@ -595,6 +599,31 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   flex: 1 1 auto;
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+.app-details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.app-details h4 {
+  margin: 20px 0 8px;
+}
+
+.app-details p,
+.app-details ol,
+.app-details ul {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+}
+
+.app-details ol,
+.app-details ul {
+  padding-left: 1.4em;
+}
+
+.app-details li + li {
+  margin-top: 8px;
 }
 
 .card-actions {
