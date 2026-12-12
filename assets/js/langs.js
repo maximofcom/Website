@@ -442,6 +442,16 @@
     "code": "sn",
     "name": "Shauna",
     "dir": "sn/"
+  },
+  {
+    "code": "ckb",
+    "name": "سۆرانی (کوردی ناوەندی)",
+    "dir": "ckb/"
+  },
+  {
+    "code": "ilo",
+    "name": "Ilocano",
+    "dir": "ilo/"
   }
 ];
   var DEFAULT_LANGUAGE = 'en';
@@ -452,7 +462,7 @@
 
   window.SITE_LANGS = LANGS;
 
-  var current = (document.documentElement.getAttribute('lang') || DEFAULT_LANGUAGE).toLowerCase().split('-')[0];
+  var pageLang = (document.documentElement.getAttribute('lang') || DEFAULT_LANGUAGE).toLowerCase();
   var byCode = {};
   var byBase = {};
   var redirects = {};

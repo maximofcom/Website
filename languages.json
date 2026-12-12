@@ -447,6 +447,16 @@
       "code": "ckb",
       "name": "سۆرانی (کوردی ناوەندی)",
       "dir": "ckb/"
+    },
+    {
+      "code": "ilo",
+      "name": "Ilocano",
+      "dir": "ilo/"
+    },
+    {
+      "code": "ug",
+      "name": "Uigur",
+      "dir": "ug/"
     }
   ]
 }

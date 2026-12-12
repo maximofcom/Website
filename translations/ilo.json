@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ilo",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Mapanka kadagiti kapitulo ti libro</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Libro</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Dagiti Aplikasion</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Suporta</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kasano ti agbalin a katutubo nga agsasao kadagiti ganggannaet a pagsasao iti 4 a bulan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ti kapartakan a pamay-an ti panagsursuro kadagiti ganggannaet a pagsasao.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ti kangrunaan nga ideya ti pamay-an ket ti napardas a pananggun-od iti aural a pannakaawat kadagiti kanal ti telebision, a pannakaawat iti sapasap a kaipapanan, a di analisaren dagiti detalye. Ti intero a libro ket adda iti baba: i-click ti maysa a kapitulo tapno mapalawa dayta.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Basaen ti libro</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Dagiti Aplikasion ti Autor</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Suportaran ti autor</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Libro</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ti kapartakan a pamay-an ti panagsursuro kadagiti ganggannaet a pagsasao.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ti kangrunaan nga ideya ti pamay-ak ket ti napartak a pananggun-od iti aural a pannakaawat kadagiti channel ti telebision, a maawatan ti sapasap a kaipapanan, a di maawatan dagiti detalye. Saanka nga agsursuro iti ganggannaet a pagsasao, agbalinka a katutubo nga agsasao iti ganggannaet a pagsasao. Dagiti channel ti telebision ket addaan iti napartak ken nangato a densidad ti naisasao a pagsasao, a mangipalubos kenka a manggun-od iti kangatuan a gramatika ken bokabulario. Iti daytoy a tukad, ti ganggannaet a pagsasao ket mataginayon ken maparang-ay nga awan ti panagregget. Ket ti kalatmo ket maragpat daytoy a tukad, ta no saan, agnanayon ti panagsursuro iti ganggannaet a pagsasao.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Ti sumaganad nga addang ket ti panagbuya iti adu a serye ti TV, pelikula, ken pabuya iti TV aginggat’ mabalin iti inaldaw, a padasen a tarusan dagiti detalye ti ganggannaet a panagsao. Iti innem a bulan maawatanyon ti agingga iti 80 a porsiento iti ganggannaet a panagsao.  Iti sumagmamano pay a tawen, maawatanyon ti agingga iti 95 a porsiento iti ganggannaet a panagsao. Kalpasan a maawatan dagiti ganggannaet a TV channel babaen ti lapayag, nalakaton a masursuro ti agbasa, agsurat ken agsao iti ganggannaet a pagsasao.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Dikay agbasa kadagiti libro wenno subtitulo iti ganggannaet a pagsasao no diyo maawatan ti ganggannaet a pagsasao babaen ti lapayag.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Dagiti libro, dagiti subtitulo ket naisasao a pagsasao a nakomberte manipud iti sistema ti panagdengngeg aginggana iti sistema ti panagkita. Kasla pagbalinen ti angot ken raman iti teksto: \"Ti sabong ket patatas ken asukar.\" Ti naisurat a pagsasao ket maysa kadagiti wagas ti panangkompresion ken panangiyallatiw iti naisasao a pagsasao, isu nga imposible ti panagsursuro iti ganggannaet a pagsasao iti kastoy a pamay-an. Kas pagarigan, idiligmo dagiti kadakkel ti bassit a dialogo iti pelikula nga in-save-mo kas video file, audio file, ken text file. Ti nagdumaan dagitoy a file ket rinibu a daras - pagarupem kadi a daytoy ket saan a kasapulan nga impormasion?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Kas pagarigan, ti ragup ti sasao nga “Ania ti ar-aramidem ita?” ti kakaisuna a wagas a mabalinmo nga isurat dayta. Iti pagsasao a pagsasao, daytoy a ragup ti sasao ket addaan iti rinibu a pannakaibalikas. Agpannuray dayta kadagiti kababalin ti katutubo nga agsasao:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Katutubo a pagsasao</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Lugar a pagnanaedan</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Kasasaad iti kagimongan</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Depekto ti panagsao, sakit</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Limitado ti maysa a tao gapu iti espektro ti katutubona a pagsasao, kayatna a sawen, agsao ken makangngeg iti sumagmamano a frequency ti uni. Maitunos iti dayta, kadagitoy laeng a kasansan a makangngeg kadagiti ganggannaet a pagsasao ken makasao kadagiti ganggannaet a pagsasao.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Ti lingguistika ket mangkissay ti awan patinggana a naisasao a pagsasao iti bassit a bilang dagiti balikas ken dagiti pagannurotan ti gramatikal. Maigiddato iti dayta, espesipiko a komplikado ti lingguistika ti naisurat a pagsasao, nga ad-adda pay nga umadayo kadatayo iti orihinal a naisasao a pagsasao.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Ania ti hieroglyphic writing? Daytoy ket no agduma ti ispeling ti maysa a sao ken ti transkripsionna. Ket agparang a ti Ingles ken Arabic ket paset met a hieroglyphic writing, kas iti pagsasao nga Insik. Kasano a posible ti agsursuro iti ganggannaet a pagsasao iti kastoy a wagas?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Mabalinmo a basaen dagiti ganggannaet a letra kas kayatmo, kas iti letra \"A\" kas letra \"B\", ti letra \"B\" kas \"274\", ti letra \"C\" kas \"ABC\" ken dadduma pay! Ngem saannaka a lapdan daytoy a mangtarus iti naisurat a ganggannaet a pagsasao. Iti kasta, mangparnuayka iti bukodmo a bersion ti ganggannaet a pagsasao, ngem no kayatmo ti makikomunikar iti katutubo nga agsasao iti ganggannaet a pagsasao, saankayto a makaawat iti tunggal maysa. Mapasamak daytoy, kas pagarigan, no agsursuroka iti ganggannaet a pagsasao babaen ti tulong dagiti libro a pagadalan, tutorial, a sadiay ti ponetika ti ganggannaet a pagsasao ket agarup a mailadawan babaen dagiti uni ti katutubo a pagsasao.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Posible kadi a sanayem dagiti piskelmo iti mental laeng? Apay a pagarupem a iti kastoy a pamay-an masursurom a maawatan ti ganggannaet a panagsao babaen ti lapayag (panaggaraw dagiti raman ti lapayag). Wenno sursuruem ti agsao iti ganggannaet a pagsasao (panaggaraw dagiti piskel ti bibig ken dila)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ti pudno a “ganggannaet a pagsasao” kaipapananna ti pannakangngeg iti “ganggannaet a pagsasao” ken nasken a pannakakita iti “ganggannaet a pagsasao”. No dumngegka laeng iti ganggannaet a panagsao, ngem dimo makita ti naan-anay a konteksto, ngarud dimo ammo no ania ti eksakto a mapaspasamak. Pugtuanyo kano ti amin manipud iti libro, ngem imposible a mailadawan ti amin. Daytoy ti mangpataud iti parikut no kasano ti agpili iti umiso a patarus para iti ganggannaet a sao manipud iti sumagmamano a pagpilian.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>No makasursuroka iti ganggannaet a pagsasao babaen ti serye ti telebision nga addaan kadagiti subtitulo iti ganggannaet a pagsasao, ngarud iti kinapudnona, aggigiddan nga agsursuroka iti dua a nagduduma a ganggannaet a pagsasao - ti naisurat a pagsasao ken ti naisasao a pagsasao. Ket gapu ta maminsangapulo a daras a nabilbileg ti sistema ti panagkita ti tao ngem ti sistema ti panagdengngeg, malagipmo ti ganggannaet a sao kas ladawan ti sumagmamano a ganggannaet a letra, ket ti audio a sao ket lapdan daytoy a ladawan. Gapuna, nalaka unay ti agsursuro nga agbasa iti ganggannaet a pagsasao, ken imposible a sursuruen ti dumngeg kadagiti serye iti telebision iti ganggannaet a pagsasao.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ania dagiti ganggannaet a sasao a rumbeng nga imemorizem ita, no ania dagiti balikas inton agangay, ken no ania a sasao ti saanmo a pulos a imemorize.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ti karirigatan no agsursuro iti ganggannaet a pagsasao ket ti bokabulario. Dandani amin dagiti ganggannaet a sasao nga inkagumaam a lagipen, malipatam kalpasan ti sumagmamano a tiempo. Simple unay ti rason iti daytoy, ti kangrunaan a superpower ti utek ket ti pananglipat. Kanayon met a malipatan ken mapabaro ti nakayanakanmo a pagsasao gapu ta kanayon a dumngeg, agsao ken agpanunotka iti nakayanakanmo a pagsasao. Kayatna a sawen, no basbassit ti dumngeg, agsao ken agpanunot iti nakayanakan wenno ganggannaet a pagsasao, basbassit ti bokabulariom.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Imposible a malagip ti ganggannaet a sao iti umuna a gundaway! Tunggal panangpadasmo a manglagip iti ganggannaet a sao (panawen a mabusbos iti agarup 5-30 a segundo iti tunggal sao) wenno no mangngegmo daytoy ganggannaet a sao kadagiti pelikula wenno teksto (kurang a maysa a segundo iti kada sao) ket mangpaadu iti “panawen ti pannakaidulin” ti sao iti memoriam.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ti umuna a panangpadas a manglagip iti ganggannaet a sao - ti “biag ti panagidulin” ti ganggannaet a sao iti lagipmo ket agarup 15 a minuto (kitaen ti Wikipedia “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Ti maikadua a panangpadas a manglagip iti ganggannaet a sao wenno ti umuna a pannakabigbig ti ganggannaet a sao iti pelikula wenno teksto.. 1 nga oras.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Maikatlo a panangpadas a manglagip iti ganggannaet a sao wenno maikadua a pannakabigbig ti ganggannaet a sao iti pelikula wenno teksto.. 8 nga oras.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ti maikapat a panangpadas a manglagip iti ganggannaet a sao wenno maikatlo a pannakabigbig ti ganggannaet a sao iti pelikula wenno teksto.. 24 nga oras.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Asikasuem ti nagdumaan no kasano kabayag ti pananglagip iti maysa a ganggannaet a sao ken no kasano kabayag ti panangulit iti daytoy ganggannaet a sao iti maminsan. Ti nagdumaan ket 100 a daras, ngem agpapada ti epektona!!! Gapuna, tapno saan a masayang ti panawenmo a mangimemorize kadagiti ganggannaet a sasao, kanayon koma a repasuem ti bokabulariom. Ania ti nasaysayaat ngem dagiti TV news channels a mangulit-ulit iti 100-300 a sasao iti kada minuto para kenka?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Apay nga awan serserbi dagiti kard nga addaan kadagiti ganggannaet a sasao? Ibagatayo a kayatmo a laglagipen ti ganggannaet a sao a \"papaya\". Inaldaw a basaem ken mangngegmo ti sangaribu a ganggannaet a sasao. Ti kasansan daytoy a balikas iti teksto ket maminsan iti kada 20,000 a balikas, kayatna a sawen, makitam daytoy a sao maminsan iti kada tallo a lawas ket malipatam daytoy a balikas kalpasan ti 15 a minuto. Mano a kakasta a sasao ti adda kenka? Dandani amin...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Dayta ti gapuna a kalpasan ti adu a tawen a panagadalmo iti ganggannaet a pagsasao, sumagmamano a dosena a sasao ti bokabulariom. Ngem no agbuyaka kadagiti channel ti telebision iti kapartak a 100-200 a sasao iti kada minuto iti sumagmamano nga oras iti inaldaw, ngarud malagipmo dagiti manmano a sasao a kas iti “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Agparang a tunggal sao ket addaan iti bukodna a kapartak no kabaelam nga imemorize daytoy a sao. No nababbaba ti kapartak ti pannakaawatmo iti panagdengngeg, ngarud sigurado a malipatam daytoy a sao.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kasano nga umiso ken napartak nga adalen ti ganggannaet a sao.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Kas pagarigan, kayatmo a laglagipen ti ganggannaet a sao a \"tumatayab\". Iti nakayanakanmo a pagsasao, daytoy ganggannaet a sao ket agarup kasla “kayo”, “nalabaga”, “pilid”. Ti \"tumatayab\" ken \"kayo\" ket saan nga umdas a nasayaat a pagpilian para iti panangimemorize iti sao. Maysa pay a padasen. Kasla kenka a daytoy ganggannaet a sao ket agarup kasla kadagiti balikas a “trabaho”, “manok” iti katutubo a pagsasao. Ti \"Manoko\" ket maysa a nasayaat a pagpilian para iti panangimemorize iti ganggannaet a sao.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kasla saanmo nga agsursuro iti ganggannaet a pagsasao, ngem palawaem ti katutubo a pagsasao babaen kadagiti sinonimo. Ket kalpasanna babaen ti panangbalbaliwmo iti internal frequency-mo, agbaliwka manipud iti nakayanakanmo a pagsasao nga agturong iti ganggannaet a pagsasao, no kasano nga agbaliwka manipud iti nakayanakanmo a pagsasao nga agturong iti naalas a pagsasao.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kasano ti panangsungbatmo iti saludsod a “ha ha ha?” (masansan ti maysa a partikular a ganggannaet a pagsasao)? Panagkunak, ti ​​sungbatmo ket “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ti gramatika lapdannaka nga agsursuro iti ganggannaet a pagsasao.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Masapul nga agwaywayas nga usigem ti ganggannaet a pagsasao ken imemorize-mo ti tunggal “grammatikal a pagannurotan” kas maysa a sao. Napateg unay, awan koma ti gramatika: adjective, noun, maikaduapulo ket lima a passive form ti future tense. No depinarem ti sao nga “trabaho” kas berbo, sobra ti kargana ti bagim kadagiti di kasapulan nga impormasion a manglapped kenka nga agsursuro iti ganggannaet a pagsasao. Ti kalatmo ket saan a mangimemorize iti gramatikal a pagannurotan, no di ket agsanay agingga nga agbalin a naan-anay nga automatiko, kas iti katutubo a pagsasaom.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ti gramatika ket maysa a pseudoscience. Kas pagarigan, no iti kolokial a panagsao masansan a masarakan ti numero a “5” kalpasan ti numero a “26,” ngarud daytoy ket gramatikal a pagannurotan. No ti sabali a numero ket mapasamak kalpasan ti numero a \"26\", kalpasanna daytoy ket maysa a pannakailaksid wenno maysa nga idioma. Ngarud, ti gramatika ket mangiladawan laeng iti 5-10% iti naisasao a pagsasao. Kayatna a sawen, ti gramatika ket matematika, a buklen ti duapulo agingga iti tallopulo a digito (a, m, s...), ngem ditoy ti dua a daras a ti dua ket saan a kapada ti uppat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>No mapasamak ti di mapanunot ket malagipmo amin a gramatika, ngarud saankanto a makakomunikar kadagiti katutubo nga agsasao. Nakitam kadin no kasano ti kinabannayat ti panagsao dagiti tattao babaen ti panangusar kadagiti libro ti gramatika? Daytoy ket gapu ta dagiti processor ti utekda ket sobra ti kargana kadagiti gramatikal a pagannurotan. Apay nga agsao dagitoy a tattao inton agangay a di agsarday? Ngamin, in-inut nga automate-enda ti gramatika ti ganggannaet a pagsasao. \"Rapping\" \"Rhyming\" “ag-MCing.” “La-la-la.” Apay nga imemorize amin a matematika ti ganggannaet a pagsasao. Mabalinmo a rugian a dagus ti panagrima, nga in-inut a paaduem ti kinarikut dagiti pagannurotan ti gramatika.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Maysa laeng a ganggannaet a pagsasao ti adalem iti tunggal gundaway.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Dika agagum! Dika aggigiddan nga agsursuro iti dua wenno ad-adu pay a ganggannaet a pagsasao, ta no saan, awan ti masursurom a pagsasao. Pagwadan:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>No agsasaruno nga agsursuroka iti dua a ganggannaet a pagsasao, innem a bulan ti busbosem iti tunggal ganggannaet a pagsasao.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>No aggigiddan nga agadalmo ti dua a ganggannaet a pagsasao, mangbusboska iti 2 a tawen iti dayta. No aggigiddan nga agadalmo ti dua a ganggannaet a pagsasao, kalpasanna mangbusboska iti 2 a tawen iti dayta (ti bilang dagiti ganggannaet a pagsasao a naadal nga aggigiddan iti bileg ti dua).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Inaldaw nga adda koma 5-10 nga adalen nga 10-5 minutos.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Iti pakabuklan, ti kapaut dagiti klase ket rumbeng nga oras wenno nasursurok pay iti kada aldaw! Maragpat ti kabassitan nga aggigiddan iti nagbaetan dagiti leksion. No napapaut ti panagsardeng iti nagbaetan dagiti klase, ad-adu ti malipatan a ganggannaet a balikas (kitaen ti Wikipedia “Ebbinghaus Curve”). Nasaysayaat ti 10 nga adalen nga addaan iti 5 a minuto ti tunggal maysa ngem ti 5 nga adalen nga addaan iti 10 a minuto ti tunggal maysa. No napapaut dagiti leksion, nakarkaro ti produktibidadmo... Limitaram ti kapaut ti leksion iti saan a nasursurok ngem 10-15 a minuto. No nalabsam dagiti limitasion ti oras, siguraduem nga isardengmo ti leksion ket mapanka mangan, agrelaks, ken agay-ayam. Saan a limitado ti kabassitan a kapaut ti leksion, kas pagarigan, mapanka iti kasilyas ket buyaem ti paboritom a serye ti TV sadiay nga aggigiddan. Pagwadan:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Adda dua nga oras a leksionmo iti ganggannaet a pagsasao maminsan iti makalawas. Ipapantayon a nakamemorizeka iti 100 a balikas iti maysa nga adalen. Pattapattaen ti Ebbinghaus Curve a kalpasan ti makalawas ket makalagipka iti agarup 10-20 a sasao. Ngem gapu iti panangpadasmo a mangimemorize iti adu unay a ganggannaet a sasao iti maminsan ken atiddog ​​unay a leksion, 0-5 laeng a balikas ti malagipmo.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Adda lima a leksionmo a lima a minuto iti kada aldaw. Imemorize-mo ti 15 a baro a ganggannaet a sasao iti kada aldaw ken ulitem dagiti ganggannaet a sasao manipud kadagiti napalabas nga adalen. Gapuna, iti las-ud ti makalawas malagipmo ti 100 a ganggannaet a sasao.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Agpada ti rigat ti amin a ganggannaet a pagsasao.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ti sabali pay a karkarna nga epekto ti pamay-ak ket agpapada ti rigat ti amin a ganggannaet a pagsasao. Insik = Ingles = Ruso = Turko ken dadduma pay. Padasentayo a kalkularen:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Dandani agpapada ti bilang dagiti sasao iti amin a ganggannaet a pagsasao.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Dandani agpapada ti kinarikut dagiti pagsasao ti Europa ken Asia.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Iti kapadasak, naparpartak a makasursuro dagiti di nakaadal kadagiti ganggannaet a pagsasao.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ania ti mamagbalin kadagiti pagsasao iti Daya a narigrigat ngem iti dadduma a pagsasao? Panagsurat! Kadagiti pagsasao ti Europa, tunggal uni ket addaan iti bukodna a letra, ken iti Insik, tunggal sao ket addaan iti bukodna a karakter, a maminribu a daras a narikrikut. Uray no agadal kadagiti “nalaka” a pagsasao ti Europa, ti panagbasa iti ganggannaet a pagsasao naan-anay a lapdanna ti panagdengngeg a pannakaawat; no agsursuro iti Insik, agbalin amin a bang-ar...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kasano a posible ti agsao iti ganggannaet a pagsasao, ngem saan a maawatan ti ganggannaet a pagsasao babaen ti lapayag?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Nangngegyo kadin no kasano a naisangsangayan ti panagsao dagiti tattao a nayanak a tuleng? Nupay kontrolenda ti tunggal garaw ti dila, bibig, panagangesda para iti “umiso” a pannakaibalikas ti tunggal uni, letra, sao. Ngem pulos a dida nangngeg ti palawag! Gapuna, dikay padasen ti agsao iti ganggannaet a pagsasao sakbay a maawatanyo daytoy ganggannaet a pagsasao babaen ti lapayag. Mangparnuay dagiti maag a tattao iti paradox babaen ti panangusar kadagiti pormula ti gramatikal, no ti maysa a tao ket makasao iti ganggannaet a pagsasao, ngem dina maawatan ti ganggannaet a panagsao babaen ti lapayag.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Talaga kadi a kasapulam ti umiso a panangibalikas iti ganggannaet a pagsasao? No wen, ngarud dumngeg ken agsaoka iti adu iti ganggannaet a pagsasao ket ti utekmo ti mangituno iti panagibalikasmo. Apay nga awan ti aksento ti pagsasaoyo a katutuboyo?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Makauma ti panagbasa kadagiti libro iti napigsa tapno mapasayaat ti panagibalikasmo iti ganggannaet a pagsasao.  Ket dagiti kanta ti kasayaatan a pagpilian! Pinilik ti rap tapno agsanayak iti panagibalikas. No napigpigsa nasaysayaat. Saan a kasapulan nga ikabesa ti adu a kanta. Masapul laeng nga ikabesam ti maysa wenno dua a kanta iti ganggannaet a pagsasao, ta sanayentayo ti dila ken bibigtayo a mangibalikas kadagiti ponema ti ganggannaet a pagsasao.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Apay a kasapulan a makitam ti maysa nga agsasao iti ganggannaet a pagsasao?  No makitam ti panaggaraw ti agsasao, nalaklaka a maawatanmo ti panagsasaona. Inton agangay, no padasem ti agsao iti ganggannaet a pagsasao, dimo mapupuotan nga uliten dagitoy a panaggaraw ti agsasao.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Saan a makangngeg wenno marigatan a makangngeg iti sumagmamano a ponema ti ganggannaet a pagsasao?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Marigatanka kadi a dumngeg iti sumagmamano a letra wenno sasao ti ganggannaet a pagsasao? Dika madanagan, saannaka a pasardengen daytoy nga agsursuro iti ganggannaet a pagsasao. Paliiwem, kas pagarigan, no kasano a sika a mismo ti mangballikug iti nakayanakanmo a pagsasao. Dika agadal iti ponetika ti ganggannaet a pagsasao.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Nakitam kadin ti makapainteres nga eksperimento iti teksto a sadiay amin a letra kadagiti sasao ket naiparna, malaksid iti umuna ken maudi a letra? Ngem agtalinaed latta a maawatan ti teksto! Mapasamak met daytoy no agsursuro iti ganggannaet a pagsasao. Dadduma a letra ti ganggannaet a pagsasao mangngegmo a dagus, dadduma a letra ti mangrugi laeng a mangngegmo kalpasan ti sumagmamano a bulan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Dadduma a pagsasao ket addaan iti adu nga o, kas iti Vietnamese. Wenno sumagmamano a letra a \"s\", kas pagarigan iti Ruso. Kasano nga ilawlawag ti nagdumaan dagitoy? Ti laeng pagruaran ket ti panagbuya ken panagdengngeg iti ganggannaet a pagsasao iti napaut a panawen.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Kayatmo kadi a sursuruen no kasano a tarimaanen ti luganmo? Manmano a kasapulam a tarimaanen ti luganmo, ken mabayag ti panagsursurom. Gapuna, kaykayatmo ti makiuman iti pagtarimaanan iti kotse. Kayatmo kadi ti agsursuro nga agsurat? Mabalin kadi nga uray la makasuratka a kas iti artipisial a kinasaririt? Saan..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Ania a tukad ti ganggannaet a pagsasao ti kasapulan ti nadaldalus ken agipatpatarus?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Ania a lebel ti ganggannaet a pagsasao ti kasapulam? Kayatmo kadi ti agtrabaho kas aggigiddan nga agipatarus idiay China wenno agbiahe iti aglawlaw ti Francia? Mabalin a kayatmo a sorpresaen ti amin babaen ti perpekto a panangibalikasmo, a bokabulario nga addaan iti 100 milion a sasao? No kasapulam ti ganggannaet a pagsasao para iti inaldaw a komunikasion, ngarud ti panagsanay ken suporta ket saan a mangala kenka iti adu a panawen.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>No kayatmo ti agtrabaho idiay Saudi Arabia wenno China iti ababa a panawen, apay ngarud a kasapulam ti Arabic wenno Chinese? Apay a busbosem ti innem a bulan nga agsursuro iti ganggannaet a pagsasao no kasapulam laeng ti ganggannaet a pagsasao iti maysa a tawen?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>No asidegen a mapanka iti ballasiw-taaw iti napaut a panawen, kalpasanna sanayem ti panagdengngegmo a pannakaawat iti ganggannaet a panagsao agingga a mabalin. Sumagmamano a bulan sakbay a pumanawka nga agturong iti sabali a pagilian, aktiboem ti ganggannaet a panagsaom.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>No pumanawka iti 1-2 a tawen, kalpasanna sanayem met ti panagdengngegmo a pannakaawat iti ganggannaet a panagsao agingga a mabalin. Ket no makadanonka iti tarigagayan a lebel ti ganggannaet a pagsasao, kalpasanna masapul a taginayonem ti ganggannaet a pagsasao iti memoria babaen ti tulong dagiti TV channel (standby mode). Ken kasta met, sumagmamano a bulan sakbay a pumanawka nga agturong iti sabali a pagilian, aktiboem ti panagsaom.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limitado ti edad 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Ti panagkuna a naparpartak a makasursuro dagiti ubbing iti ganggannaet a pagsasao ngem kadagiti nataengan ket kinaaleng-aleng. Naparpartak nga analisaren dagiti nataengan ti gramatika ken naparpartak ti panangikabesada kadagiti ganggannaet a sasao. Panagkunak daytoy ti gapuna a dagiti ubbing nga awan pay 14-15 ti tawenda ket saan koma nga agsursuro kadagiti ganggannaet a pagsasao. Busbosen dagiti ubbing ti 7-10 a tawen iti aglawlaw ti katutubo a pagsasaoda tapno makadanonda iti lebel a madanon dagiti nataengan iti innem a bulan. No dagiti nagannak wenno kapatadanda ket saan a katutubo nga agsasao, ngarud saan nga ammo dagiti annak ti ganggannaet a pagsasao. Diyo parigaten dagiti annakyo babaen kadagiti ganggannaet a pagsasao! No dikay masigurado nga agadal wenno agtrabaho dagiti annakyo iti sabali a pagilian, ngarud dikay piliten ida nga agsursuro iti ganggannaet a pagsasao.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmo para iti panagsanay iti bokabulario, gramatika, panagdengngeg iti ganggannaet a pagsasao ken panagsao iti ganggannaet a pagsasao.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>No kayatmo ti agsursuro iti ganggannaet a pagsasao, dika agusar kadagiti pelikula, podcast, agusar laeng kadagiti serye ti TV, anime. Ngamin, tunggal pelikula, adda bukodna a naisangsangayan a bokabulario ti cartoon. Ket masapul a mabayag a dumngegka kadagiti kadawyan a sasao ti ganggannaet a pagsasao tapno malagipmo dagitoy a sasao. Kas pagarigan, nagbuyaka iti pelikula maipapan kadagiti doktor ket inmemorize-mo ti sao nga “stethoscope” iti ganggannaet a pagsasao. Kalpasanna, agbuyaka iti pelikula maipapan kadagiti dinosaur, ket malipatan ti sao nga “stethoscope.” Kas resultana, napukawmo ti 10-30 a segundo.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Saan nga amin a serye ti TV ket maibagay iti panagsursuro iti ganggannaet a pagsasao. No agsursurokayo iti American English, ngarud di ikankano ti amin a pabuya iti TV nga addaan iti aksento a Briton ken Italiano. Daytoy ket isu met laeng ti panagsursuro iti 2-3-4 a ganggannaet a pagsasao nga aggigiddan. Umuna masapul nga agsursuroka iti American English, kalpasanna nalaka laeng nga adalem dagiti British ken Indian accent.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Ti pamay-ak ket agus-usar laeng iti maysa a subtitulo:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Dagiti umuna a subtitulo ket dagiti orihinal a subtitulo, nga ipatarus ti ania man nga Online Translator (kas pagarigan, automatiko a panagipatarus manipud iti YouTube) iti katutubo a pagsasao. No dadduma, adda parikut ti Online Translator iti gramatika. Ngem nasayaat ti panagipatarus ti Online Translator kadagiti sasao, nga ikabilanganna ti sapasap a konteksto.  Daytoy ti mangisalakan kadatayo manipud iti panangpugto iti pannakaipatarus dagiti balikas manipud iti 10-20 a pagpilian iti diksionario. Ket nangnangruna dagiti awan serserbina a panangpadasmo a manglagip iti amin a pagpilian iti panagipatarus para iti ganggannaet a sao. Napateg unay a ti panagsasaruno dagiti naipatarus a sasao iti subtitle ket dandani kapada ti orihinal a video. Ket ti kapatgan, dika makabasa iti ganggannaet a pagsasao: diksionario, orihinal a subtitulo, libro, no dika pay nakadanon iti lebel ti panagdengngeg a pannakaawat dagiti ganggannaet a channel ti telebision.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ti maikadua a subtitle ket dagiti orihinal a subtitle. Usaren dagitoy, kas pagarigan, para kadagiti internasional nga eksamen ti entrance.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sakbay nga agsursuro iti ganggannaet a pagsasao, pilien dagiti serye iti telebision nga addaan iti nangato a densidad ti dialogo. No di ammo a serye ti TV, buyaem ngarud bassit iti katutubo a pagsasao tapno matingiting ti kalidad, kinarikut ken kinadensidad ti dialogo iti serye ti TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Ipakita iti lamisaan dagiti serye ti TV nga inusarko a nagsursuro iti Ingles. Padasem a kissayan ti bilang dagiti panagbalbaliw manipud simple a serye ti telebision nga agturong kadagiti komplikado a channel ti telebision. Ngem in-inut a paaduen ti rigat dagiti serye iti TV tapno saan unay nga adu dagiti baro a sasao ken pagannurotan iti gramatika.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Bokabulario.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Bitla.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Lebel ti iseserrek.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serye ti TV nga Alf, Gagayyem.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serye ti TV nga Alf ken Gagayyemna.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Promedio a lebel.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serye ti TV nga American Dad, Family Guy, Kasano a Naam-ammok ni Nanangmo.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serye Dua ket Kagudua a Lallaki.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serye Dua ket Kagudua a Lallaki.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Nangato a lebel.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Dagiti serye ti TV a Dagiti Simpson, Ti Teoria ti Big Bang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Nalaing a panagdengngeg a pannakaawat kadagiti channel ti telebision.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>No dika pay nakasarak iti serye wenno anime iti kayatmo a ganggannaet a pagsasao, kalpasanna usarem ti aniaman a video nga addaan iti subtitle (Youtube, Netflix, artificial intelligence).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Saan a kasapulan ti agbuya kadagiti serye ti telebision manipud rugi agingga iti maudi unay a season, wenno naan-anay a maawatan dagiti serye ti telebision babaen ti lapayag. No dadduma agbuya iti mas komplikado a serye ti telebision wenno ganggannaet a TV channel; no maawatanyo ti sapasap a kaipapanan dagiti dialogo, kalpasanna agluksawkayo iti sumaganad a tukad ti kinarikut ti serye ti telebision. Kas pagarigan, kalpasan ti uppat a season ti Friends, mangrugin a maawatanmo ti kaaduan a dialogo iti The Big Bang Theory, kalpasanna agluksawka iti panagbuya iti The Big Bang Theory. Ket no, kalpasan ti lima a season ti The Simpsons, nangrugin a maawatanyo dagiti politikal a komentarista iti CNN, kalpasanna umakarkayo iti kangatuan a lebel...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Naumaak nga agsursuro iti ganggannaet a pagsasao babaen ti tulong ti maysa a serye ti telebision, isu nga aggigiddan a nagbuyaak iti 3-5 a serye ti telebision nga agpapada ti kinarikutda, nga agsisinnukat kadagitoy iti tunggal 2-5 a minuto. Kas pagarigan, ti serye ti telebision a “Two and a Half Men” ket kapada ti kinarikut ti serye ti telebision a “Friends,” ken ti “American Dad” ket agarup kapada ti “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Lebel \"Gulo\". Iti panagsursuro iti ganggannaet a pagsasao, ti laeng umuna a 2-3 a bulan ti narigat.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Rumbeng a piliem ti kalalakaan a serye iti TV tapno makasursuroka kadagiti ganggannaet a pagsasao. Iti daytoy a tukad, saantayo a maawatan no sadino ti ayan ti pangrugian ken ngudo dagiti balikas iti ganggannaet a panagsao. No maawatanyo ti bassit a dialogo iti serye ti telebision, ngarud siguraduenyo nga itultuloyyo a buyaen ti serye ti telebision, saan a kasapulan a kitaenyo amin a sasao a diyo maawatan iti diksionario. No dikay maawatan ti dialogo, kalpasanna, i-rewind-yo ti video iti 1-2-3 a daras. Biningay dagiti atiddog ​​a dialogo iti 1-2 a segundo a paset, kas iti pagsardengan wenno panaganges ti aktor. Sumaganad ti sumaganad nga algorithm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Naawatam kadi ti dialogo kalpasan ti 1-2-3 a panagulit?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Wen. Itultuloymi a buyaen ti serye ti TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Saan.Surotentayo ti algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Masansan kadi a mangngegmo ti di maawatan a sao iti ganggannaet a pagsasao a mangbukel iti maysa a sao wenno kagudua a sao wenno sumagmamano a balikas iti ganggannaet a pagsasao? Daytoy ket mabalin a maysa a pagalagadan a balikas (\"lamisaan\", \"kami\", \"narugit\", \"aramiden\") wenno ti balikas a nabaliwan babaen ti gramatikal a pagannurotan (\"naberberde\", \"naaramid\", \"kuak\"). Imemorize dagiti balikas kas sao a nausar iti espesipiko a kasasaad, ken saan a kas sao iti porma nga “irregular past tense verb.”</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kasta met laeng ti biddut a mapasamak ditoy no aggigiddan nga imemorize-am amin a numero. Ket no padasem nga ibaga ti numero a \"5\", mapilitanka nga agbilang manipud iti numero a \"1\" agingga iti numero a \"5\".  Masapul a maimemorize ti tunggal numero a naisina; masabetmo dagiti numero a “0” ken “1” iti umuna a bulan ti panagsursuro iti ganggannaet a pagsasao kas kadawyan a numero, ket ti numero a “9” ket makasabat kenka kalpasan ti dua a bulan. Uppat a nagduduma a balikas dagiti balikas a “Siak”, “kuak”, “tugaw”, “siak”, saan a kasapulan a magrupo dagitoy.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pilien laeng dagiti kadawyan a balikas nga imemorize iti ganggannaet a panagsao. Kalpasan ti umuna a panangpadasmo a manglagip iti maysa a sao iti lagipmo, no iti las-ud ti 15 a minuto saanmo manen a masarakan daytoy a sao iti serye ti telebision, ngarud malipatam daytoy a sao. Kalpasan ti maikadua a panangpadasmo a manglagip iti maysa a sao, addanto agarup 1 nga oras a masabetmo daytoy a sao iti serye ti TV, ti maikatlo a panangpadasmo ket 8 nga oras, ti maikapat a panangpadas ket 24 nga oras. Kayatna a sawen, masansan koma nga agparang daytoy a sao kadagiti serye ti telebision tapno saanmo a malipatan daytoy a sao. No saan a makapidut ti eroplano iti kapartak a nasurok a 180 a kilometro iti kada oras, pulos a di agtayab.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Wen. Talaga a namin-adu a nangngegyo ti sumagmamano a di ammo a sao iti ganggannaet a pagsasao. Padasem a sapulen daytoy a sao iti subtitle iti nakayanakanmo a pagsasao. No saanmo a sigurado a nasarakam ti umiso a sao iti subtitulo iti katutubo a pagsasao, kalpasanna laksidem dayta a sao iti sumaganad. No siguradoka, kalpasanna dumngegka iti paset ti dialogo iti 1-2-3 a daras a pakasarakan daytoy a sao tapno mangngeg ken malagipmo a naimbag daytoy a sao. No talaga a gagangay a sao dayta iti ganggannaet a pagsasao, ngarud maulit-ulit a makitam daytoy a sao. Kalpasan ti tunggal pannakilangen iti daytoy a sao, dumakkel ti panawen ti pannakaidulin daytoy a sao iti memoriam. Dimo ipangag dagiti manmano a sasao! Labanan ti tarigagay a mangimemorize iti amin a sasao iti ganggannaet a pagsasao a dimo maawatan! Awan serserbina! No dika makasarak iti sinonimo a manglagip iti maysa a sao iti uneg ti 10-20 a segundo, kalpasanna bay-am daytoy a sao para iti sumaruno a gundaway.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Saan.Ad-adda pay nga umakar iti algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Ammom ti dandani amin a balikas iti ganggannaet a pagsasao, ngem dimo maawatan dagiti dialogo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Wen. Kayatna a sawen a mainaig ti parikut iti gramatika. Iti uneg ti 20-30 a segundo kasapulam nga analisaren ti dialogo iti serye ti telebision, no ania dagiti ganggannaet a balikas ken no kasano a dagitoy a balikas ket mangbukel iti gramatikal a pagannurotan (“No.., ngarud..”, “Rumbeng koma..”, “.. was built..”). No mariknam a narigat unay daytoy para kenka, kalpasanna laksidem daytoy a dialogo inton sumaruno.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>No maawatanyo no ania dagiti ganggannaet a sasao ti mangbukel iti gramatikal nga estruktura ti maysa a dialogo, sukimatem no kasano kasansan a masabetmo daytoy a gramatikal a pagannurotan (“I will,” “you won’t”). No pagarupem a manmano a makitam ti kasta a gramatikal a konstruksion, ngarud dika uliten daytoy a dialogo iti serye ti telebision. No kasla kenka masansan a makasarakka kadagita a gramatikal nga ebkas, ngarud dumngegka iti daytoy a dialogo iti serye ti telebision iti sumagmamano pay a daras. Nangnangruna a dumngegkayo a naimbag kadagiti balikas iti ganggannaet a pagsasao a mangbukel iti gramatikal a pagannurotan, ken laglagipenyo dagitoy kas maysa a sao, maysa a rima. Kas pagarigan, kas iti pannakaibalikas ti numero ti teleponom. Nasaysayaat ti uni ti \"1, 2, 3, 4, 5\" ngem ti \"5, 6, 2, 2\" wenno \"56, 22.\" Masapul a dumngegka iti \"5, 6, 2, 2\" iti napaut a panawen tapno ma-automate daytoy a pagannurotan ti gramatika. “Masapul”, “Kasapulan gapu ta” ket dua a nagduma a balikas.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Saan.Basaen ti subtitle ket itultuloyyo ti agbuya iti serye ti TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Nalpasen ti karirigatan a paset! Ikagkagumaanmi ti agsao iti ganggannaet a pagsasao.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>No pagarupem nga addaanka iti umdas a lebel a mangbuya kadagiti simple a serye ti TV, kalpasanna basta agbuyaka kadagiti serye ti TV iti 1-2 nga oras iti inaldaw tapno mataginayon ti ganggannaet a pagsasao iti memoriam. Gapuna, iti uneg ti 1-2 a tawen, makadanonka iti lebel ti pannakaawat kadagiti channel ti telebision. Ngem no kayatmo ti napardas a makadanon iti kangatuan a lebel, kalpasanna baliwantayo bassit ti algorithm.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Masapul a kanayon a dumngegka kadagiti balikas iti ganggannaet a pagsasao a mangbukel iti gramatika ti ganggannaet a pagsasao. Ngem gapu iti daytoy, bumassit ti bilang dagiti episode ti serye ti telebision a mabuya, ket ngarud agsardeng ti panagdakkel ti bokabulariom. Kasano a marisut daytoy a parikut?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Buyaem dagiti makakarit a serye ti TV tapno mapaadu ti bokabulariom; Dimo analisaren ti gramatika kadagitoy a serye ti TV; Busbosem ti 70% ti panawenmo kadagitoy a serye ti TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Tapno makaadal iti gramatika, agusar kadagiti serye iti telebision nga addaan iti bassit a bilang dagiti di ammo a sasao ti ganggannaet a pagsasao; saan nga agmemorize kadagiti sasao no agbuya kadagitoy a serye iti telebision; Busbosem ti 30% ti panawenmo kadagitoy a serye ti TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Iti daytoy a lebel mabalinmo a sanayen ti panagsaom. No dikay maawatan ti ganggannaet a pagsasao iti lebel a kayatyo nga agsao, kasapulan nga itultuloyyo ti agsursuro iti bokabulario ken gramatika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Iti rugi rumbeng nga agsao nga awan ti panagpatingga dagiti nombre, berbo a panawen, idioma.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Usaren laeng dagiti balikas ken pagannurotan ti gramatika a nalagipmo iti uneg ti umuna a 2-3 a segundo!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Dikay agusar kadagiti libro a pagadalan ken diksionario!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Dikay madanagan iti umiso a pannakaibalikas!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Kas pagarigan, kayatmo nga ibaga ti ragup ti sasao a “Rumbeng a mapanka iti tiendaan ket gumatangka iti gatas”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"You. There. Very” ti umuna a panangpadasmo nga ibaga. Sumaganad, itudom ti direksion ti tiendaan ken agturong kadagiti awan kargana a botelia ti gatas.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Gatas. Masapul nga” - maikadua a panangpadasmo iti makalawas.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Sika. Aglako. Tienda. Gatas\" - iti tallo a lawas.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Saan a kasapulan nga imemorize ditoy dagiti di ammo a ganggannaet a sasao ken pagannurotan ti gramatika!  Masapul a padasem nga ibaga ti ragup ti sasao iti sumagmamano a daras, kalpasanna automatiko nga ibagam dayta.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Kablaaw! Maysaka itan a katutubo nga agsasao. Ti panagdengngeg iti ganggannaet a pagsasao ken panagsao iti ganggannaet a pagsasao ket iproseso ti utekmo nga awan ti pannakipaset ti sipupuot nga isipmo.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>No makadanonka iti lebel ti narigat a serye ti TV, saanmo nga isina dagiti serye ti TV para iti gramatika ken serye ti TV para iti bokabulario. Buyaen dagiti serye ti TV iti kapartakan a kapartak, padasem ti agsardeng a basbassit tapno makabuya iti adu a serye ti TV agingga a mabalin. Ngem masapul a maawatanmo ti kaaduan a dialogo iti serye ti TV tapno interesadoka. Imemorize laeng dagiti masansan a ganggannaet a balikas kadagiti dialogo iti tunggal 2-5 a minuto ken analisaren ti gramatika dagiti di maawatan a sentensia iti serye ti telebision iti tunggal 3-10 a minuto. Kanayon nga agpartak, padasen ti agaramid iti basbassit a panagsardeng...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ti kangrunaan a parikut iti daytoy a lebel ket masapul a kanayon a pilitem ti bagim nga agsursuro. Kayatmo ti agrelaks ken agbuya kadagiti serye ti TV, ngem dimo maaramid dayta. Masapul a kanayon a dumngegka a naimbag iti ganggannaet a panagsao no agbuyaka kadagiti serye iti telebision.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>No mangrugin a maawatanyo dagiti komplikado a serye ti telebision, no dadduma, ilukatyo dagiti ganggannaet a news channel. Nakasaganaka kadi nga umakar iti karirigatan a lebel - ti lebel dagiti TV channel? Rumbeng a maawatanyo ti kaaduan a dialogo kadagiti ganggannaet a news channel.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Iti umuna a sumagmamano nga aldaw ma-stupor-ka gapu iti kinapudno a dimo maawatan ti ganggannaet a panagsao kadagiti ganggannaet a TV channel. Agurayka bassit. Kaaduan kadagiti ganggannaet a sasao a dimo maawatan a mangngegmo iti TV ket dagidiay aktual nga ammom. Kalpasan ti apagbiit mariknamto a nangrugika a makaawat. Ti algorithm para kadagiti channel ti TV ket isu met laeng ti algorithm para kadagiti komplikado a serye ti telebision. Basta dikay’ agbuya kadagiti nabannayat wenno narigat a TV channel, kas iti “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Nalpasen ti panagsursuro iti ganggannaet a pagsasao.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematikal a pammaneknek ti pamay-ak nga agsursuro kadagiti ganggannaet a pagsasao.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Maysa laeng a ganggannaet a pagsasao ti adalem iti tunggal gundaway.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Dika agadal iti ganggannaet a pagsasao iti mabayag.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Inaldaw nga agsursuro iti ganggannaet a pagsasao.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Dagiti duyaw a linia ket nalipatan a sasao. No basbassit ti panagadalmo iti ganggannaet a pagsasao, dakdakkel ti bakras ti kurba, ad-adu ti malipatam a ganggannaet a sasao (2 nga oras, 1 nga oras ken 30 a minuto ti kapaut ti leksion ti ganggannaet a pagsasao).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Ti nalabaga a solid line ti kalatmo a makasursuro iti 1000 a sasao iti 100 nga aldaw.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Berde a tulnek a linia - kapaut ti leksion 1 nga oras iti kada aldaw; panangimemorize iti 1000 a sasao iti 150 nga aldaw (nalabaga a solido a linia + duyaw a linia 1 nga oras).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Asul a tulnek a linia - ti kapaut ti leksion ket 0.5 nga oras iti kada aldaw; panangimemorize iti 1000 a sasao iti 400 nga aldaw (nalabaga a solido a linia + duyaw a linia 30 a minuto).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Dagiti Aplikasion</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Dagiti aplikasion ti autor para iti panangisuro iti panagdengngeg a pannakaawat ken panagsao iti aniaman a ganggannaet a pagsasao.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android application para iti panagensayo nga agsao iti ganggannaet a pagsasao.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ad-adu pay maipapan iti aplikasion</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Dagiti kangrunaan a parikut iti panagsursuro</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Adu unay dagiti di kasapulan a sasao. No mangrugika nga agsursuro, kasapulam laeng a mangngeg ken usaren dagiti 100–300 a kadawyan a balikas. Ngem iti gagangay a panagbiag, maminsan laeng a mangngegmo ti intero a ganggannaet a pagsasao. Gapu iti daytoy, in-inut nga agsursuroka. 70–80% kadagiti balikas ti saan a kasapulan iti rugi - dagitoy ket mangsinga iti pananglagip kadagiti napateg a balikas. Ti aplikasiontayo ikkatenna dagiti di kasapulan a sasao manipud iti ganggannaet a panagsao.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Narigat ti agsapul kadagiti makapainteres a teksto. Narigat ti agsapul kadagiti libro ken website iti lengguahe nga ad-adalem. Iti daytoy nga aplikasion mabalinmo a denggen ti aniaman a libro ken site. Mabalin pay ketdi nga isurat dagitoy iti maikatlo a pagsasao a dimo pulos ammo.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Kombeniente ti agsanay iti panagdaliasat. Ti kasayaatan a wagas ti panagensayo iti panagsao ket bayat ti pannagna wenno iti dalan nga agturong iti trabaho. Tapno maliklikan ti panagkita iti iskrin, mabalinmo a kontrolen ti aplikasion babaen kadagiti buton iti headphone, telepono, Bluetooth mouse, remote control wenno joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Panagsagana para iti trabaho</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pilien ti kadakkel ti diksionario. Ipamatmat no mano a sasao ti kayatmo a sanayen. Kas pagarigan, 100–300 a balikas. Siguraduenyo nga i-on ti AI translation. No awan dayta, agtrabaho ti regular nga agipatpatarus (Google wenno Bing), a dina ammo no kasano a pasimpleen ti teksto.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pilien ti kaatiddog ​​ti ragup ti sasao. Ibaga ti kabassitan ken kangatuan a balikas a basaen ti aplikasion iti maminsan. Kas pangrugian, nasaysayaat no agpili iti 2-5 a balikas (wenno hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pilien dagiti pagsasao. Ipamatmatmo ti nakayanakanmo a pagsasao ken ti ganggannaet a pagsasao nga ad-adalem.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Mangisaad kadagiti kontrol. Mangituding kadagiti swipe wenno buton iti telepono ken headphone-mo para iti dua nga aramid: iboses ti agdama a ragup ti sasao iti ganggannaet a pagsasao; umakarka iti sumaruno a ragup ti sasao ket ibosesmo dayta iti katutubo a pagsasao (daytoy ti kasayaatan a wagas ti panagsanay).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kasano ti agsanay</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>I-click ti sadinoman iti teksto iti website wenno iti libro. Mabasa ti app ti umuna a ragup ti sasao iti katutubo a pagsasao.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Padasem nga ibaga daytoy a ragup ti sasao iti napigsa iti lengguahe nga ad-adalem.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-click ti buton tapno mangngeg daytoy a ragup ti sasao iti ganggannaet a pagsasao. Idiligmo ti pagpiliam iti pagpilian ti AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-click ti sumaruno a buton. Basaen ti app ti sumaruno a ragup ti sasao iti katutubo a pagsasao.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Dagiti tampok ti aplikasion</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Luktanna dagiti site kadagiti tab ken file manipud iti device (FB2, EPUB, DOCX, TXT ken archives).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Basaenna ti teksto iti katutubo ken ganggannaet a pagsasao iti nagduduma a kapartak. Mabalinmo a pabannayaten ti ganggannaet a panagsao tapno ad-adda a maawatanmo dayta.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Ipatarusna ti teksto babaen kadagiti built-in translators wenno babaen ti AI a piliem.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Suportaranna dagiti serbisio a maitunos iti OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Agtrabaho iti likudan. Mabalin nga iddepen ti iskrin, agtultuloy ti panagbasa ken panangtarawidwid iti teksto.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Suportaranna ti panangkontrol iti aniaman a buton: iti telepono, Bluetooth mouse, remote control wenno keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome extension para iti panangsanay iti panagdengngeg a pannakaawat iti ganggannaet a panagsao.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ad-adu pay maipapan iti aplikasion</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Dagiti kangrunaan a parikut iti panagsursuro kadagiti pagsasao</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Iti rugi ti panagsanay, ti maysa a tao ket rumbeng a mangngegna laeng dagiti 100–300 a kadawyan a balikas. Ngem iti ordinario a panagsao mangngeg amin a sasao ti ganggannaet a pagsasao. Gapu iti daytoy, nabannayat unay ti panagsursuro. Iti rugi, 70–80% kadagiti balikas ti saan a kasapulan. Masingada laeng iti pananglagip kadagiti kangrunaan a sasao. Gapuna, ti aplikasiontayo ikkatenna dagiti di kasapulan a sasao manipud iti panagsao.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Adda dagiti makaisuro a video a simple laeng a sasao ti mangngeg. Ngem makauma unay dagitoy, ket insardeng dagiti tattao ti agadal. Masarakam pay laeng dagiti makapainteres a makaisuro a video para iti lima a kalatakan a pagsasao iti lubong. Para kadagiti dadduma a pagsasao dandani imposible daytoy. Ngem kayat dagiti tattao ti agsursuro kadagiti pagsasao manipud iti aniaman a kita ti video, kas kadagiti inaldaw a buybuyaenda.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Panagsagana</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pilien ti kadakkel ti diksionario. Ipamatmat no mano a sasao ti kayatmo a sanayen. Kas pagarigan, manipud 100 agingga iti 300 a sasao.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Pagbalinen nga AI ti panagipatarus. Masapul daytoy. No awan ti AI, agtrabaho ti regular a panagipatarus ken voice acting manipud iti Google wenno Bing.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pilien dagiti pagsasao. Pangngaasiyo ta ipamatmatyo ti nakayanakanyo a pagsasao ken ti lengguahe nga ad-adalem.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Itakderan ti rewind step. Pilien ti oras ti rewind ken forward. Para kadagiti agrugi, ti kasayaatan a pagpilian ket 1 a segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kasano ti agsanay</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>I-click ti sadinoman iti teksto iti website wenno iti libro. Mabasa ti app ti umuna a ragup ti sasao iti katutubo a pagsasao.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Padasem nga ibaga daytoy a ragup ti sasao iti napigsa iti lengguahe nga ad-adalem.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-click ti buton tapno mangngeg daytoy a ragup ti sasao iti ganggannaet a pagsasao. Idiligmo ti pagpiliam iti pagpilian ti AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-click ti sumaruno a buton. Basaen ti app ti sumaruno a ragup ti sasao iti katutubo a pagsasao.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Suporta</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Libre ti libro ken website. No nakatulong kenka ti pamay-an, ibagam kadagiti dadduma ti maipapan iti dayta wenno agsuratka iti autor.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Libro</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Kasano ti agbalin a katutubo nga agsasao kadagiti ganggannaet a pagsasao iti 4 a bulan”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Dagiti kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Lenguahe ti site</h2>"
+    }
+  }
+}

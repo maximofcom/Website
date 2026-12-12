@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "ug",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"سۆزلەرنى ئەستە تۇتۇش ۋە ئۇنتۇشنىڭ ۋاقىت جەدۋىلى\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"ug\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>4 ئاي ئىچىدە قانداق قىلىپ چەتئەل تىللىرىنىڭ ئانا تىلچىسى بولغىلى بولىدۇ - ماكىسىموف ئالېكساندىر</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"كىتاب ماكىسىموف ئالېكساندىر: چەتئەل تىلىنى ئۆگىنىشنىڭ تېز ئۇسۇلى. بىر بەتتىكى بارلىق بابلار.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"4 ئاي ئىچىدە قانداق قىلىپ چەتئەل تىللىرىنىڭ ئانا تىلىدا سۆزلىگىلى بولىدۇ\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"چەتئەل تىلىنى ئۆگىنىشنىڭ تېز ئۇسۇلى: بىرىنچى ، گرامماتىكىنى قىستىماي تۇرۇپ چۈشىنىش. توردا تولۇق كىتاب.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ug/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"كىتاب مۇقاۋىسى: قانداق قىلىپ 4 ئاي ئىچىدە چەتئەل تىللىرىنىڭ ئانا تىلىدا سۆزلىگىلى بولىدۇ\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"4 ئاي ئىچىدە قانداق قىلىپ چەتئەل تىللىرىنىڭ ئانا تىلىدا سۆزلىگىلى بولىدۇ\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"چەتئەل تىلىنى ئۆگىنىشنىڭ تېز ئۇسۇلى: بىرىنچى ، گرامماتىكىنى قىستىماي تۇرۇپ چۈشىنىش. توردا تولۇق كىتاب.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"كىتاب مۇقاۋىسى: قانداق قىلىپ 4 ئاي ئىچىدە چەتئەل تىللىرىنىڭ ئانا تىلىدا سۆزلىگىلى بولىدۇ\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"4 ئاي ئىچىدە قانداق قىلىپ چەتئەل تىللىرىنىڭ ئانا تىلىدا سۆزلىگىلى بولىدۇ\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"ug\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/ug/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"چەتئەل تىلىنى ئۆگىنىشنىڭ تېز ئۇسۇلى: بىرىنچى ، گرامماتىكىنى قىستىماي تۇرۇپ چۈشىنىش. توردا تولۇق كىتاب.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"بېكەت بۆلەكلىرى\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"يېنىك ۋە قاراڭغۇ تېمىنى ئالماشتۇرۇڭ\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">بېكەت تىلى</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">بېكەت تىلى</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>HTML ، CSS ۋە JavaScript سىرتقى كۇتۇپخانىلار يوق</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"ug\",\"loadError\":\"كىتاب تېكىستىنى يۈكلىيەلمىدى: سانلىق مەلۇمات ھۆججىتىنى تەكشۈرۈڭ.\",\"themeToDark\":\"قاراڭغۇ باشتېمىنى قوزغىتىڭ\",\"themeToLight\":\"يېنىك تېمىنى قوزغىتىڭ\"};</script>"
+    }
+  ]
+}
