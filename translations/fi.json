@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "fi",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Siirry kirjan lukuihin</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Kirja</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Sovellukset</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Tukea</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kuinka tulla vieraiden kielten äidinkielenään puhujaksi 4 kuukaudessa</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Nopein tapa oppia vieraita kieliä.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Menetelmän pääideana on saavuttaa nopeasti televisiokanavien äänellinen ymmärrys ymmärtämättä yleistä merkitystä analysoimatta yksityiskohtia. Koko kirja on alla: napsauta lukua laajentaaksesi sitä.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Lue kirja</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Tekijän sovellukset</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Tue kirjoittajaa</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Kirja</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Nopein tapa oppia vieraita kieliä.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Menetelmäni pääideana on saavuttaa nopeasti televisiokanavien äänellinen ymmärrys ymmärtämättä yleistä merkitystä ymmärtämättä yksityiskohtia. Et opi vierasta kieltä, sinusta tulee vieraan kielen äidinkielenään puhuja. Televisiokanavilla on suuri nopeus ja suuri puhutun kielen tiheys, minkä ansiosta voit saavuttaa maksimaalisen kieliopin ja sanaston. Tällä tasolla vieraita kieliä ylläpidetään ja kehitetään vaivattomasti. Ja tavoitteesi on saavuttaa tämä taso, muuten vieraan kielen oppiminen kestää ikuisuuden.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Seuraava askel on katsoa mahdollisimman monta tv-sarjoja, elokuvia ja TV-ohjelmia joka päivä yrittäen ymmärtää vieraan puheen yksityiskohtia. Kuudessa kuukaudessa ymmärrät jopa 80 prosenttia vieraasta puheesta.  Muutaman vuoden kuluttua ymmärrät jopa 95 prosenttia vieraasta puheesta. Kun olet ymmärtänyt ulkomaiset TV-kanavat korvalla, on helppo oppia lukemaan, kirjoittamaan ja puhumaan vierasta kieltä.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Älä lue kirjoja tai tekstityksiä vieraalla kielellä, jos et ymmärrä vierasta kieltä korvalla.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Kirjat, tekstitykset ovat puhuttua kieltä, joka muunnetaan kuulojärjestelmästä visuaaliseen järjestelmään. Se on kuin hajun ja maun muuttamista tekstiksi: \"Banaani on perunaa ja sokeria.\" Kirjoitettu kieli on yksi tapa tiivistää ja välittää puhuttua kieltä, joten vieraan kielen oppiminen tällä tavalla on mahdotonta. Vertaa esimerkiksi videotiedostona, äänitiedostona ja tekstitiedostona tallennetun elokuvan pienen dialogin kokoa. Ero näiden tiedostojen välillä on tuhansia kertoja – onko tämä mielestäsi tarpeetonta tietoa?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Esimerkiksi lause \"Mitä teet tänään?\" on ainoa tapa kirjoittaa se. Puhutulla kielellä tällä lauseella on tuhansia ääntämismuotoja. Se riippuu äidinkielenään puhujan ominaisuuksista:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Äidinkieli</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Asuinpaikka</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sosiaalinen asema</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Puhehäiriöt, sairaudet</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Henkilöä rajoittaa äidinkielensä spektri, eli hän puhuu ja kuulee tietyillä äänitaajuuksilla. Näin ollen vain näillä taajuuksilla hän voi kuulla vieraita kieliä ja puhua vieraita kieliä.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Kielitiede supistaa loputtoman puhutun kielen pieneen määrään sanoja ja kielioppisääntöjä. Samalla kielitiede monimutkaistaa erityisesti kirjoitettua kieltä, mikä vie meidät entistä kauemmas alkuperäisestä puhutusta kielestä.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Mikä on hieroglyfikirjoitus? Tällöin sanan oikeinkirjoitus ja sen transkriptio eroavat toisistaan. Ja käy ilmi, että myös englanti ja arabia ovat osittain hieroglyfikirjoituksia, kuten kiinan kieli. Miten on mahdollista oppia vierasta kieltä tällä tavalla?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Voit lukea vieraita kirjaimia kuten haluat, kuten kirjaimen \"A\" kirjaimeksi \"B\", kirjaimen \"B\" muodossa \"274\", kirjaimen \"C\" muodossa \"ABC\" ja niin edelleen! Mutta tämä ei estä sinua ymmärtämästä kirjoitettua vierasta kieltä. Tällä tavalla luot oman version vieraasta kielestä, mutta jos haluat kommunikoida vieraan kielen äidinkielenään puhuvan kanssa, ette voi ymmärtää toisianne. Näin tapahtuu esimerkiksi, jos opit vierasta kieltä oppikirjojen, opetusohjelmien avulla, joissa vieraan kielen fonetiikkaa kuvaavat suunnilleen äidinkielesi äänet.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Onko mahdollista harjoitella lihaksia vain henkisesti? Miksi luulet, että tällä tavalla voit oppia ymmärtämään vieraan puhetta korvalla (korvan tärykalvon liike). Tai oppia puhumaan vierasta kieltä (huulten ja kielen lihasten liikettä)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Todellinen \"vieras kieli\" tarkoittaa \"vieraan kielen\" kuulemista ja välttämättä \"vieraan kielen\" näkemistä. Jos kuuntelet vain vierasta puhetta, mutta et näe koko kontekstia, et tiedä tarkalleen, mitä tapahtuu. Sinun pitäisi arvata kaikki kirjasta, mutta kaikkea on mahdotonta kuvailla. Tämä herättää ongelman, kuinka valita oikea käännös vieraalle sanalle useista vaihtoehdoista.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jos opit vieraan kielen televisiosarjoilla, joissa on tekstitys vieraalla kielellä, opit itse asiassa kahta eri vierasta kieltä samanaikaisesti - kirjoitetun kielen ja puhutun kielen. Ja koska ihmisen visuaalinen järjestelmä on kymmenen kertaa tehokkaampi kuin kuulojärjestelmä, muistat vieraan sanan kuvana useista vieraista kirjaimista, ja tämä kuva tukahduttaa äänisanan. Siksi on erittäin helppoa oppia lukemaan vieraalla kielellä, ja on mahdotonta oppia kuuntelemaan televisiosarjoja vieraalla kielellä.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Mitä vieraita sanoja sinun tulisi opetella ulkoa nyt, mitkä sanat myöhemmin ja mitä sanoja ei koskaan tulisi muistaa.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Vaikein asia vieraiden kielten oppimisessa on sanasto. Melkein kaikki vieraat sanat, jotka yritit muistaa, unohdat hetken kuluttua. Syy tähän on hyvin yksinkertainen, aivojen tärkein supervoima on unohtaa. Myös äidinkielesi unohtuu ja uusiutuu jatkuvasti, koska kuuntelet, puhut ja ajattelet jatkuvasti äidinkielelläsi. Eli mitä vähemmän kuuntelet, puhut ja ajattelet äidinkielelläsi tai vieraalla kielelläsi, sitä pienempi on sanavarastosi.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>On mahdotonta muistaa vierasta sanaa ensimmäisellä kerralla! Jokainen yritys muistaa vieras sana (aika noin 5-30 sekuntia sanaa kohden) tai jos kuulet tämän vieraan sanan elokuvissa tai teksteissä (alle sekunti sanaa kohden) lisää sanan \"tallennusaikaa\" muistissasi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ensimmäinen yritys muistaa vieras sana - vieraan sanan \"varastointiaika\" muistissasi on noin 15 minuuttia (katso Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Toinen yritys muistaa vieras sana tai ensimmäinen vieraan sanan tunnistaminen elokuvassa tai tekstissä.. 1 tunti.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Kolmas yritys muistaa vieras sana tai toinen vieraan sanan tunnistaminen elokuvassa tai tekstissä.. 8 tuntia.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Neljäs yritys muistaa vieras sana tai kolmas vieraan sanan tunnistaminen elokuvassa tai tekstissä.. 24 tuntia.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Kiinnitä huomiota eroon siinä, kuinka kauan kestää yhden vieraan sanan muistaminen ja kuinka kauan kestää tämän vieraan sanan toistaminen kerran. Ero on 100-kertainen, mutta vaikutus on sama!!! Siksi, jotta et tuhlaa aikaa vieraiden sanojen ulkoamiseen, sinun tulee jatkuvasti tarkistaa sanavarastosi. Mikä voisi olla sinulle parempaa kuin TV-uutiskanavat, jotka toistavat 100-300 sanaa minuutissa?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Miksi vieraita sanoja sisältävät kortit ovat hyödyttömiä? Oletetaan, että haluat muistaa vieraan sanan \"papaija\". Joka päivä luet ja kuulet tuhat vierasta sanaa. Tämän sanan esiintymistiheys tekstissä on kerran 20 000 sanaa kohden, eli näet tämän sanan kerran kolmessa viikossa ja unohdat tämän sanan 15 minuutin kuluttua. Kuinka monta tällaista sanaa sinulla on? Melkein kaikki...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Siksi monien vuosien vieraan kielen opiskelun jälkeen sanavarastosi on useita kymmeniä sanoja. Mutta jos katsot televisiokanavia nopeudella 100-200 sanaa minuutissa useita tunteja päivässä, voit muistaa sellaisia ​​harvinaisia ​​sanoja kuin \"papaija\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Osoittautuu, että jokaisella sanalla on oma nopeus, kun osaat muistaa tämän sanan. Jos kuullun ymmärtämisen nopeus on alhaisempi, unohdat varmasti tämän sanan.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kuinka oppia vieras sana oikein ja nopeasti.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Haluat esimerkiksi muistaa vieraan sanan \"lintu\". Omalla äidinkielelläsi tämä vieras sana kuulostaa karkeasti kuin \"puu\", \"punainen\", \"pyörä\". \"Lintu\" ja \"puu\" eivät ole tarpeeksi hyviä vaihtoehtoja sanan ulkoa oppimiseen. Vielä yksi yritys. Sinusta näyttää siltä, ​​​​että tämä vieras sana kuulostaa suunnilleen sanoilta \"työ\", \"kana\" äidinkielelläsi. \"Kana\" on loistava vaihtoehto vieraan sanan muistamiseen.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>On kuin et opiskelisi vierasta kieltä, vaan laajentaisit äidinkieltäsi synonyymeillä. Ja sitten vaihtamalla sisäistä taajuuttasi vaihdat äidinkielestäsi vieraaseen kieleen, aivan kuten vaihdat äidinkielestäsi säädyttömään kieleen.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Miten vastaisit kysymykseen \"ha ha ha?\" (tietyn vieraan kielen käyttötiheys)? Luulen, että vastauksesi olisi \"la la la\".</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Kielioppi estää sinua oppimasta vierasta kieltä.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Sinun on analysoitava itsenäisesti vieras puhe ja opetettava ulkoa jokainen \"kielisääntö\" yhtenä sanana. Erittäin tärkeää, kielioppia ei pitäisi olla: adjektiivit, substantiivit, tulevaisuuden ajan kahdeskymmenesviides passiivinen muoto. Kun määrittelet sanan \"työ\" verbiksi, ylikuormitat itsesi tarpeettomalla tiedolla, joka estää sinua oppimasta vierasta kieltä. Tavoitteesi ei ole opetella ulkoa kielioppisääntöä, vaan harjoitella, kunnes se muuttuu täysin automaattiseksi, kuten äidinkielelläsi.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Kielioppi on pseudotiedettä. Esimerkiksi, jos puhekielessä luku \"5\" löytyy usein numeron \"26\" jälkeen, tämä on kielioppisääntö. Jos luvun \"26\" jälkeen esiintyy toinen numero, tämä on poikkeus tai idioomi. Siksi kielioppi kuvaa vain 5-10 % puhutusta kielestä. Eli kielioppi on matematiikkaa, joka koostuu 20-30 numerosta (a, m, s...), mutta tässä kaksi kertaa kaksi ei ole neljä.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Jos uskomatonta tapahtuu ja muistat kaiken kieliopin, et pysty kommunikoimaan äidinkielenään puhuvien kanssa. Oletko nähnyt kuinka hitaita ihmiset puhuvat kielioppikirjojen avulla? Tämä johtuu siitä, että heidän aivoprosessorit ovat ylikuormitettuja kieliopillisilla säännöillä. Miksi nämä ihmiset puhuvat myöhemmin ilman taukoa? Koska he automatisoivat vähitellen vieraan kielen kielioppia. \"Räppäily\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Miksi opetella ulkoa kaikki vieraan kielen matematiikka. Voit aloittaa riimimisen heti, lisäämällä asteittain kielioppisääntöjen monimutkaisuutta.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Opi vain yksi vieras kieli kerrallaan.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Älä ole ahne! Älä opi kahta tai useampaa vierasta kieltä samanaikaisesti, muuten et opi yhtään kieltä. Esimerkki:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Jos opit kahta vierasta kieltä peräkkäin, käytät kuusi kuukautta kummallekin vieraalle kielelle.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Jos opiskelet kahta vierasta kieltä samanaikaisesti, käytät siihen 2 vuotta. Jos opiskelet kahta vierasta kieltä samanaikaisesti, vietät siihen 2 vuotta (samanaikaisesti opiskeltujen vieraiden kielten lukumäärä kahden teholla).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Joka päivä tulisi olla 5-10 oppituntia 10-5 minuuttia.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Kurssien kokonaiskeston tulisi olla tunti tai enemmän joka päivä! Saavuta vähimmäisvälit oppituntien välillä. Mitä pidempi tauko luokkien välillä, sitä enemmän vieraita sanoja unohtuu (katso Wikipedia \"Ebbinghaus Curve\"). 10 5 minuutin oppituntia kukin on parempi kuin 5 10 minuutin oppituntia. Mitä pidemmät oppitunnit ovat, sitä huonompi tuottavuutesi... Rajoita oppitunnin kesto enintään 10-15 minuuttiin. Jos olet ylittänyt aikarajat, muista keskeyttää oppitunti ja mennä syömään, rentoutumaan ja leikkimään. Oppitunnin vähimmäiskestoa ei ole rajoitettu, esimerkiksi mene wc:hen ja katso siellä suosikki-TV-sarjojasi samaan aikaan. Esimerkki:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Sinulla on kahden tunnin vieraan kielen oppitunti kerran viikossa. Oletetaan, että opettelit ulkoa 100 sanaa yhdellä oppitunnilla. Ebbinghaus Curve arvioi, että viikon kuluttua pystyt muistamaan noin 10-20 sanaa. Mutta koska yrität muistaa liian monta vierasta sanaa kerralla ja oppitunti on erittäin pitkä, pystyt muistamaan vain 0-5 sanaa.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Sinulla on viisi viiden minuutin oppituntia joka päivä. Opit ulkoa 15 uutta vierasta sanaa päivässä ja toistat vieraita sanoja edellisiltä tunneilta. Näin viikon sisällä muistat 100 vierasta sanaa.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Kaikilla vierailla kielillä on sama vaikeus.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Toinen menetelmäni fantastinen vaikutus on, että kaikilla vierailla kielillä on sama vaikeus. kiina = englanti = venäjä = turkki ja niin edelleen. Yritetään laskea:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Sanojen määrä kaikilla vierailla kielillä on lähes sama.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Euroopan ja Aasian kielten monimutkaisuus on lähes sama.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Kokemukseni mukaan kouluttamattomat ihmiset oppivat vieraita kieliä nopeammin.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Mikä tekee itämaisista kielistä vaikeampia kuin muut kielet? Kirjoittaminen! Eurooppalaisissa kielissä jokaisella äänellä on oma kirjain, ja kiinassa jokaisella sanalla on oma merkki, joka on tuhat kertaa monimutkaisempi. Jopa \"helppoja\" eurooppalaisia ​​kieliä opiskellessa vieraalla kielellä lukeminen tukahduttaa täysin kuullun ymmärtämisen; kun opettelet kiinaa, kaikki muuttuu painajaiseksi...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kuinka on mahdollista puhua vierasta kieltä, mutta ei ymmärrä vierasta kieltä korvalla?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Oletko kuullut kuinka epätavallisesti kuuroiksi syntyneet ihmiset puhuvat? Vaikka he hallitsevat jokaista kielensä, huultensa liikettä ja hengitystä saadakseen jokaisen äänen, kirjaimen, sanan \"oikean\" ääntämisen. Mutta he eivät koskaan kuulleet puhetta! Siksi älä yritä puhua vierasta kieltä ennen kuin ymmärrät tämän vieraan kielen korvalla. Tyhmät ihmiset luovat kieliopin kaavoilla paradoksin, kun ihminen osaa \"puhua\" vierasta kieltä, mutta ei ymmärrä vierasta puhetta korvalla.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Tarvitsetko todella oikean ääntämisen vieraalla kielellä? Jos kyllä, kuuntele ja puhu paljon vieraalla kielellä, niin aivosi säätävät ääntämistäsi. Miksi puhut äidinkieltäsi ilman aksenttia?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Kirjojen lukeminen ääneen parantaaksesi ääntämistä vieraalla kielellä on tylsää.  Ja laulut ovat paras vaihtoehto! Valitsin rapin harjoittamaan ääntämistä. Mitä kovempaa sen parempi. Sinun ei tarvitse opetella ulkoa paljon kappaleita. Sinun tarvitsee vain opetella ulkoa yksi tai kaksi kappaletta vieraalla kielellä, koska harjoittelemme kieltämme ja huuletmme ääntämään vieraan kielen foneemit.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Miksi sinun täytyy nähdä joku puhuu vierasta kieltä?  Kun näet puhujan liikkeet, sinun on helpompi ymmärtää hänen puheensa. Myöhemmin, kun yrität puhua vierasta kieltä, toistat alitajuisesti näitä puhujan liikkeitä.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Etkö kuule tai sinulla on vaikeuksia kuulla joitakin vieraan kielen foneemeja?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Onko sinulla vaikeuksia kuulla vieraan kielen kirjaimia tai sanoja? Älä huoli, tämä ei estä sinua oppimasta vierasta kieltä. Huomaa esimerkiksi, kuinka sinä itse vääristät äidinkieltäsi. Älä opiskele vieraan kielen fonetiikkaa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Oletko nähnyt mielenkiintoisen kokeilun tekstillä, jossa kaikki sanojen kirjaimet ovat satunnaisia, paitsi ensimmäinen ja viimeinen kirjain? Mutta teksti on silti ymmärrettävää! Näin tapahtuu myös vieraita kieliä opiskellessa. Jotkut vieraan kielen kirjaimet kuulet heti, jotkut kirjaimet kuulet vasta muutaman kuukauden kuluttua.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Joillakin kielillä on useita o-merkkejä, kuten vietnam. Tai useita kirjaimia \"s\", kuten esimerkiksi venäjäksi. Kuinka selittää niiden ero? Ainoa tie ulos on katsoa ja kuunnella vierasta kieltä pitkään.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Haluatko oppia korjaamaan autosi? Sinun tarvitsee harvoin korjata autoasi, ja sen oppiminen kestää kauan. Siksi kannattaa ottaa yhteyttä autokorjaamoon. Haluatko oppia kirjoittamaan? Voitko ainakin kirjoittaa kuin tekoäly? Ei..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Minkä tason vieraan kielen siivooja ja kääntäjä tarvitsee?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Minkä tason vieraan kielen taitoa tarvitset? Haluatko työskennellä simultaanitulkina Kiinassa tai matkustaa ympäri Ranskaa? Ehkä haluat yllättää kaikki täydellisellä ääntämiselläsi, 100 miljoonan sanan sanavarastolla? Jos tarvitset vierasta kieltä jokapäiväiseen viestintään, koulutus ja tuki eivät vie paljon aikaa.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Jos haluat työskennellä Saudi-Arabiassa tai Kiinassa lyhyen aikaa, niin miksi tarvitset arabiaa tai kiinaa? Miksi vietät kuusi kuukautta vieraan kielen opiskeluun, jos tarvitset vierasta kieltä vain vuodeksi?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Jos aiot pian matkustaa ulkomaille pitkäksi aikaa, harjoittele vieraan puheen kuullun ymmärtämistä mahdollisimman paljon. Aktivoi vieraspuheesi muutama kuukausi ennen lähtöä toiseen maahan.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Jos aiot lähteä 1-2 vuoden kuluttua, harjoittele myös vieraan puheen kuullun ymmärtämistä mahdollisimman paljon. Ja kun saavutat vieraan kielen halutun tason, sinun on säilytettävä vieras kieli muistissa TV-kanavien avulla (valmiustila). Ja myös muutama kuukausi ennen lähtöä toiseen maahan, aktivoi puheesi.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Ikäraja 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Väite, että lapset oppivat vieraan kielen nopeammin kuin aikuiset, on hölynpölyä. Aikuiset analysoivat kielioppia nopeammin ja muistavat vieraita sanoja nopeammin. Mielestäni tämän vuoksi alle 14-15-vuotiaiden ei pitäisi oppia vieraita kieliä. Lapset viettävät 7-10 vuotta äidinkielellään saavuttaakseen tason, jonka aikuiset saavuttavat kuudessa kuukaudessa. Jos vanhemmat tai ikätoverit eivät ole äidinkielenään puhuvia, lapset eivät osaa vierasta kieltä. Älä kiusaa lapsiasi vierailla kielillä! Jos et ole varma, että lapsesi aikovat opiskella tai työskennellä toisessa maassa, älä pakota heitä opiskelemaan vierasta kieltä.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmit sanaston, kieliopin, vieraan kielen kuunteluun ja vieraalla kielellä puhumiseen.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jos haluat oppia vierasta kieltä, älä käytä elokuvia, podcasteja, käytä vain TV-sarjoja, animea. Koska jokaisella elokuvalla, sarjakuvalla on oma ainutlaatuinen sanastonsa. Ja sinun on kuunneltava vieraan kielen yleisimpiä sanoja pitkään, jotta voit muistaa nämä sanat. Katsoit esimerkiksi elokuvan lääkäreistä ja opettelit ulkoa sanan \"stetoskooppi\" vieraalla kielellä. Sitten katsot elokuvan dinosauruksista, ja sana \"stetoskooppi\" unohtuu. Tämän seurauksena menetit 10-30 sekuntia.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Kaikki tv-sarjat eivät sovellu vieraan kielen oppimiseen. Jos opit amerikkalaista englantia, jätä huomiotta kaikki TV-ohjelmat, joissa on brittiläisiä ja italialaisia ​​aksentteja. Tämä on sama kuin 2-3-4 vieraan kielen oppiminen samanaikaisesti. Ensin sinun on opittava amerikkalainen englanti, sitten voit helposti oppia brittiläisiä ja intialaisia ​​aksentteja.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Menetelmäni käyttää vain yhtä alaotsikkoa:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ensimmäiset tekstitykset ovat alkuperäisiä tekstityksiä, jotka mikä tahansa online-kääntäjä kääntää (esimerkiksi automaattinen käännös YouTubesta) äidinkielellesi. Online-kääntäjällä on joskus ongelmia kieliopin kanssa. Online-kääntäjä kuitenkin kääntää sanat hyvin ottaen huomioon yleisen kontekstin.  Tämä säästää meidät arvaamasta sanojen käännöksiä sanakirjan 10-20 vaihtoehdosta. Ja varsinkin turhat yrityksesi muistaa kaikki vieraan sanan käännösvaihtoehdot. On erittäin tärkeää, että käännettyjen sanojen järjestys tekstityksessä on lähes sama kuin alkuperäisessä videossa. Ja mikä tärkeintä, et voi lukea vieraalla kielellä: sanakirjoja, alkuperäisiä tekstityksiä, kirjoja, jos et ole saavuttanut ulkomaisten televisiokanavien kuullun ymmärtämisen tasoa.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Toiset tekstitykset ovat alkuperäisiä tekstityksiä. Käytä niitä esimerkiksi kansainvälisiin pääsykokeisiin.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ennen kuin opit vieraan kielen, valitse tv-sarja, jossa on paljon dialogia. Jos kyseessä on tuntematon TV-sarja, katso sitä hieman äidinkielelläsi arvioidaksesi TV-sarjan dialogin laatua, monimutkaisuutta ja tiheyttä.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Taulukossa näkyvät tv-sarjat, joilla opin englantia. Yritä vähentää siirtymien määrää yksinkertaisista televisiosarjoista monimutkaisiin televisiokanaviin. Mutta lisää vähitellen TV-sarjojen vaikeutta, jotta uusia sanoja ja kielioppisääntöjä ei ole liikaa.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Sanasto.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Kielioppi.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Puhe.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Lähtötaso.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV-sarja Alf, ystävät.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV-sarja Alf ja ystävät.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Keskimääräinen taso.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV-sarja American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sarja Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sarja Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Korkea taso.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV-sarja Simpsonit, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Sujuva televisiokanavien kuullunymmärtäminen.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Jos et ole löytänyt sarjaa tai animea haluamallasi vieraalla kielellä, käytä mitä tahansa tekstitettyä videota (Youtube, Netflix, tekoäly).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Televisiosarjoja ei tarvitse katsoa alusta aina viimeiseen kauteen asti tai ymmärtää televisiosarjoja täysin korvalla. Joskus katso monimutkaisempia televisiosarjoja tai ulkomaisia ​​tv-kanavia; Jos ymmärrät vuoropuhelujen yleisen merkityksen, siirry televisiosarjan seuraavalle monimutkaisuuden tasolle. Esimerkiksi neljän Friends-kauden jälkeen alat ymmärtää suurimman osan The Big Bang Theory -teorian dialogista ja siirryt sitten katsomaan Alkuräjähdysteoriaa. Ja jos olet viiden Simpsonien kauden jälkeen alkanut ymmärtää CNN:n poliittisia kommentaattoreita, siirry korkeimmalle tasolle...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Olin kyllästynyt vieraan kielen opiskeluun yhden tv-sarjan avulla, joten katsoin samanaikaisesti 3-5 yhtä monimutkaista televisiosarjaa vaihtaen niitä 2-5 minuutin välein. Esimerkiksi tv-sarja \"Kaksi ja puoli miestä\" on yhtä monimutkainen kuin tv-sarja \"Friends\" ja \"American Dad\" on suunnilleen sama kuin \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Taso \"kaaos\". Vieraan kielen oppimisessa vain ensimmäiset 2-3 kuukautta ovat vaikeita.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Sinun tulisi valita helpoin tv-sarja vieraiden kielten oppimiseen. Tällä tasolla emme ymmärrä, missä vieraan kielen sanojen alku ja loppu ovat. Jos ymmärrät pienen dialogin televisiosarjassa, muista jatkaa televisiosarjan katsomista, sinun ei tarvitse etsiä sanakirjasta kaikkia sanoja, joita et ymmärrä. Jos et ymmärrä dialogia, kelaa videota taaksepäin 1-2-3 kertaa. Jaa pitkät dialogit 1-2 sekunnin pituisiin jaksoihin, kuten silloin, kun näyttelijä pysähtyy tai hengittää. Seuraava on seuraava algoritmi:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ymmärsitkö dialogin 1-2-3 toiston jälkeen?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Kyllä. Jatkamme tv-sarjojen katsomista.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ei. Noudatamme algoritmia.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Kuuletko usein vieraassa puheessa käsittämättömän sanan, joka muodostaa sanan tai puolisanan tai useita sanoja vieraassa puheessa? Tämä voi olla vakiosana (\"taulukko\", \"me\", \"likainen\", \"tehdä\") tai sana, jota on muokattu kielioppisäännöllä (\"vihreämpi\", \"tehty\", \"minun\"). Muista sanat sanana, jota käytetään tietyssä tilanteessa, älä sanana \"epäsäännöllisen menneen ajan verbi\" muodossa.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Sama virhe tapahtuu tässä, kun muistat kaikki numerot samanaikaisesti. Ja kun yrität sanoa numeron \"5\", sinun on laskettava numerosta \"1\" numeroon \"5\".  Jokainen numero on muistettava erikseen; kohtaat numerot \"0\" ja \"1\" ensimmäisen vieraan kielen opiskelukuukauden aikana yleisimpinä numeroina, ja numero \"9\" tulee vastaan ​​muutaman kuukauden kuluttua. Sanat \"minä\", \"minun\", \"tuoli\", \"minä\" ovat neljä eri sanaa, niitä ei tarvitse ryhmitellä.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Valitse vain yleisimmät sanat ulkoa vieraassa kielessä. Ensimmäisen yrityksensi muistaa sana muistissasi, jos et 15 minuutin kuluessa kohtaa tätä sanaa uudelleen televisiosarjassa, unohdat tämän sanan. Kun olet yrittänyt muistaa sanan, sinulla on noin 1 tunti aikaa kohdata tämä sana TV-sarjassa, kolmas yritys on 8 tuntia ja neljäs yritys 24 tuntia. Toisin sanoen tämän sanan pitäisi esiintyä televisiosarjoissa tarpeeksi usein, jotta et unohda tätä sanaa. Jos kone ei nouse yli 180 kilometriä tunnissa, se ei koskaan nouse.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Kyllä. Olet varmasti kuullut jonkun tuntemattoman sanan vieraassa kielessä useita kertoja. Yritä löytää tämä sana äidinkielesi tekstityksestä. Jos et ole varma, että olet löytänyt oikean sanan äidinkielesi tekstityksestä, ohita se seuraavalla kerralla. Jos olet varma, kuuntele dialogin osaa 1-2-3 kertaa, jossa tämä sana sijaitsee, jotta kuulet ja muistat tämän sanan hyvin. Jos se on todella yleinen sana vieraassa kielessä, näet tämän sanan uudestaan ​​​​ja uudestaan. Jokaisen tämän sanan kohtaamisen jälkeen tämän sanan säilytysaika muistissasi kasvaa. Älä kiinnitä huomiota harvinaisiin sanoihin! Taistele halusta oppia ulkoa kaikki sanat vieraalla kielellä, joita et ymmärrä! Ei siitä mitään hyötyä! Jos et löydä synonyymiä sanan muistamiseksi 10–20 sekunnissa, jätä tämä sana seuraavaan kertaan.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ei. Siirry algoritmia pidemmälle.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Tiedät melkein kaikki sanat vieraalla kielellä, mutta et ymmärrä dialogeja?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Kyllä. Tämä tarkoittaa, että ongelma liittyy kielioppiin. 20-30 sekunnin kuluessa sinun on analysoitava televisiosarjan dialogi, mitkä vieraat sanat ja miten nämä sanat muodostavat kieliopin säännön (\"Jos..., niin...\", \"Heillä olisi pitänyt olla...\", \".. rakennettiin..\"). Jos sinusta tuntuu, että tämä on sinulle liian vaikeaa, ohita tämä dialogi ensi kerralla.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Jos ymmärrät, mitkä vieraat sanat muodostavat dialogin kieliopin rakenteen, arvioi, kuinka usein kohtaat tämän kieliopin säännön (\"Minä tulen\", \"et\"). Jos luulet harvoin näkeväsi tällaista kielioppirakennetta, älä toista tätä vuoropuhelua televisiosarjassa. Jos sinusta tuntuu, että törmäät usein tällaisiin kieliopillisiin ilmaisuihin, kuuntele tätä vuoropuhelua televisiosarjassa vielä muutaman kerran. Kuuntele erityisen tarkasti vieraan kielen sanoja, jotka muodostavat kieliopin säännön, ja muista ne yhtenä sanana, riiminä. Esimerkiksi puhelinnumerosi ääntäminen. \"1, 2, 3, 4, 5\" kuulostaa paremmalta kuin \"5, 6, 2, 2\" tai \"56, 22\". Sinun on kuunneltava \"5, 6, 2, 2\" pitkään automatisoidaksesi tämän kielioppisäännön. \"Hänen täytyy\", \"Tarvitset koska\" ovat kaksi eri sanaa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ei. Lue tekstitys ja jatka TV-sarjan katsomista.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Vaikein osa on ohi! Yritämme puhua vierasta kieltä.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Jos uskot, että sinulla on tarpeeksi tasoa katsoaksesi yksinkertaisia ​​TV-sarjoja, katso vain TV-sarjoja 1-2 tuntia päivässä säilyttääksesi vieraan kielen muistissasi. Siten 1-2 vuoden sisällä saavutat televisiokanavien ymmärtämisen tason. Mutta jos haluat nopeasti saavuttaa korkeimman tason, muutetaan algoritmia hieman.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Sinun on jatkuvasti kuunneltava vieraan kielen sanoja, jotka muodostavat vieraan kielen kieliopin. Mutta tämän vuoksi katsottujen televisiosarjojen jaksojen määrä vähenee, ja siksi sanavarastosi kasvu pysähtyy. Kuinka ratkaista tämä ongelma?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Lisää sanavarastoasi katsomalla haastavia TV-sarjoja; Älä analysoi näiden TV-sarjojen kielioppia; Vietä 70 % ajasta näissä TV-sarjoissa.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Opiskele kielioppia käyttämällä televisiosarjoja, joissa on pieni määrä tuntemattomia vieraan kielen sanoja; älä muista sanoja katsoessasi näitä televisiosarjoja; Vietä 30 % ajasta näissä TV-sarjoissa.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Tällä tasolla voit harjoitella puhettasi. Jos et ymmärrä vierasta kieltä sillä tasolla, jota haluat puhua, sinun on jatkettava sanaston ja kieliopin oppimista.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Alussa sinun tulee puhua ilman substantiivien, verbien aikamuotojen, idiomien päätteitä.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Käytä vain sanoja ja kielioppisääntöjä, jotka muistit ensimmäisten 2-3 sekunnin aikana!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Älä käytä oppikirjoja ja sanakirjoja!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Älä ole huolissasi oikeasta ääntämisestä!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Haluat esimerkiksi sanoa lauseen \"Sinun pitäisi mennä kauppaan ostamaan maitoa\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Sinä. Siellä. Hyvin\" on ensimmäinen yritys sanoa. Seuraavaksi osoitat myymälän suuntaan ja kohti tyhjiä maitopulloja.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Maito. Sinun täytyy\" - toinen yritys viikon sisällä.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Sinä. Myy. Shop. Maito\" - kolmen viikon kuluttua.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Täällä ei tarvitse muistaa tuntemattomia vieraita sanoja ja kielioppisääntöjä!  Sinun täytyy yrittää sanoa lause useita kertoja, niin sanot sen automaattisesti.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Onnittelut! Olet nyt äidinkielenään puhuva. Vieraan puheen kuuntelemista ja vieraan kielen puhumista aivosi käsittelevät ilman tietoisen mielesi osallistumista.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kun pääset vaikeiden TV-sarjojen tasolle, et erota tv-sarjoja kieliopin ja tv-sarjojen sanaston perusteella. Katso TV-sarjoja maksiminopeudella, yritä pitää taukoja vähemmän katsoaksesi mahdollisimman monta TV-sarjaa. Mutta sinun on ymmärrettävä suurin osa TV-sarjan dialogista ollaksesi kiinnostunut. Muista vain yleisimmät vieraat sanat dialogeissa 2-5 minuutin välein ja analysoi televisiosarjan käsittämättömien lauseiden kielioppia 3-10 minuutin välein. Nopeuta jatkuvasti, yritä tehdä vähemmän pysähdyksiä...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Suurin ongelma tällä tasolla on, että sinun on jatkuvasti pakotettava itsesi oppimaan. Haluat rentoutua ja katsella tv-sarjoja, mutta et voi tehdä sitä. Televisiosarjoja katsoessasi sinun on jatkuvasti kuunneltava tarkkaan vieraita puheita.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kun alat ymmärtää monimutkaisia ​​televisiosarjoja, ota joskus käyttöön ulkomaiset uutiskanavat. Oletko valmis siirtymään vaikeimmalle tasolle - TV-kanavien tasolle? Sinun pitäisi ymmärtää suurin osa ulkomaisten uutiskanavien dialogista.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Ensimmäisinä päivinä olet umpikujassa, koska et ymmärrä vieraskielistä puhetta ulkomaisilla televisiokanavilla. Odota vähän. Suurin osa vieraista sanoista, joita et ymmärrä ja joita kuulet televisiossa, ovat sellaisia, jotka jo tiedät. Jonkin ajan kuluttua sinusta tuntuu, että olet alkanut ymmärtää. TV-kanavien algoritmi on sama kuin monimutkaisten televisiosarjojen algoritmi. Älä katso hitaita tai vaikeita TV-kanavia, kuten \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Vieraiden kielten opiskelu on suoritettu.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matemaattinen todiste menetelmästäni oppia vieraita kieliä.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Opi vain yksi vieras kieli kerrallaan.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Älä opiskele vierasta kieltä pitkään.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Opi vieras kieli joka päivä.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Keltaiset viivat ovat unohdettuja sanoja. Mitä vähemmän opiskelet vierasta kieltä, sitä suurempi käyrän kaltevuus, sitä enemmän vieraita sanoja unohtuu (vieraan kielen oppitunnin kesto on 2 tuntia, 1 tunti ja 30 minuuttia).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Punainen yhtenäinen viiva on tavoitteesi oppia 1000 sanaa 100 päivässä.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Vihreä katkoviiva - oppitunnin kesto 1 tunti joka päivä; muistaa 1000 sanaa 150 päivässä (punainen yhtenäinen viiva + keltainen viiva 1 tunti).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Sininen katkoviiva - oppitunnin kesto on 0,5 tuntia joka päivä; muistaa 1000 sanaa 400 päivässä (punainen yhtenäinen viiva + keltainen viiva 30 minuuttia).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Sovellukset</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Tekijän sovellukset kuullun ymmärtämisen ja puhumisen opettamiseen millä tahansa vieraalla kielellä.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android-sovellus vieraan kielen puhumisen harjoitteluun.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Lisää sovelluksesta</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Oppimisen pääongelmat</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Liikaa tarpeettomia sanoja. Kun aloitat oppimisen, sinun tarvitsee kuulla ja käyttää vain 100–300 yleisintä sanaa. Mutta tavallisessa elämässä kuulet koko vieraan kielen kerralla. Tämän ansiosta opit hitaasti. 70–80 % sanoista ei tarvita alussa – ne häiritsevät tärkeiden sanojen muistamista. Sovelluksemme poistaa tarpeettomat sanat vieraasta puheesta.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Mielenkiintoisia tekstejä on vaikea löytää. On vaikea löytää kirjoja ja verkkosivustoja opiskelukielellä. Tässä sovelluksessa voit kuunnella mitä tahansa kirjoja ja sivustoja. Ne voidaan jopa kirjoittaa kolmannella kielellä, jota et osaa ollenkaan.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Kätevä harjoitella tien päällä. Paras tapa harjoitella puhetta on kävellessä tai työmatkalla. Välttääksesi katselemasta näyttöä voit ohjata sovellusta kuulokkeiden, puhelimen, Bluetooth-hiiren, kaukosäätimen tai joystickin painikkeilla.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Valmistautuminen työhön</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Valitse sanakirjan koko. Ilmoita kuinka monta sanaa haluat harjoitella. Esimerkiksi 100-300 sanaa. Muista ottaa AI-käännös käyttöön. Ilman sitä toimii tavallinen kääntäjä (Google tai Bing), joka ei osaa yksinkertaistaa tekstiä.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Valitse lauseen pituus. Määritä vähimmäis- ja enimmäissanat, jotka sovellus lukee kerralla. Aluksi on parempi valita 2-5 sanaa (tai hieroglyfiä).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Valitse kielet. Ilmoita äidinkielesi ja vieras kieli, jota opiskelet.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Aseta säätimet. Määritä puhelimesi ja kuulokkeiden pyyhkäisy tai painikkeet kahdelle toiminnolle: lausu nykyinen lause vieraalla kielellä; siirry seuraavaan lauseeseen ja lausu se äidinkielelläsi (tämä on paras tapa harjoitella).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kuinka treenata</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Napsauta mitä tahansa tekstin kohtaa verkkosivustolla tai kirjassa. Sovellus lukee ensimmäisen lauseen äidinkielelläsi.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Yritä sanoa tämä lause ääneen kielellä, jota opit.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Napsauta painiketta kuullaksesi tämän lauseen vieraalla kielellä. Vertaa vaihtoehtoasi tekoälyn vaihtoehtoon.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Napsauta seuraavaa painiketta. Sovellus lukee seuraavan lauseen äidinkielelläsi.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Sovelluksen ominaisuudet</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Avaa sivustot välilehdissä ja tiedostoissa laitteesta (FB2, EPUB, DOCX, TXT ja arkistot).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Lukee tekstiä äidinkielellä ja vieraalla kielellä eri nopeuksilla. Voit hidastaa vierasta puhetta ymmärtääksesi sen paremmin.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Kääntää tekstiä sisäänrakennettujen kääntäjien tai valitsemasi tekoälyn avulla.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Tukee OpenAI:n kanssa yhteensopivia palveluita: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Toimii taustalla. Voit sammuttaa näytön, lukeminen ja tekstinhallinta jatkuvat.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Tukee kaikkien painikkeiden ohjausta: puhelimen, Bluetooth-hiiren, kaukosäätimen tai näppäimistön.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome-laajennus vieraan puheen kuullun ymmärtämisen harjoitteluun.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Lisää sovelluksesta</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Tärkeimmät ongelmat kielten oppimisessa</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Harjoittelun alussa ihmisen tulisi kuulla vain 100–300 yleisintä sanaa. Mutta tavallisessa puheessa kuullaan kaikki vieraan kielen sanat. Tästä johtuen oppiminen on erittäin hidasta. Alussa 70–80 % sanoista ei tarvita. Ne vain häiritsevät tärkeimpien sanojen muistamista. Siksi sovelluksemme poistaa tarpeettomat sanat puheesta.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>On opetusvideoita, joissa kuullaan vain yksinkertaisia ​​sanoja. Mutta ne ovat erittäin tylsiä, ja ihmiset lopettavat opiskelun. Löydät edelleen mielenkiintoisia opetusvideoita viidelle maailman suosituimmalle kielelle. Muilla kielillä tämä on lähes mahdotonta. Mutta ihmiset haluavat oppia kieliä mistä tahansa videosta, kuten niistä, joita he katsovat päivittäin.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Valmistelu</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Valitse sanakirjan koko. Ilmoita kuinka monta sanaa haluat harjoitella. Esimerkiksi 100 - 300 sanaa.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Ota AI-käännös käyttöön. Tämä on välttämätöntä. Ilman tekoälyä Googlen tai Bingin tavallinen käännös ja äänitoiminta toimivat.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Valitse kielet. Ilmoita äidinkielesi ja kieli, jota opiskelet.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Aseta taaksepäinkelausvaihe. Valitse kelausaika taaksepäin ja eteenpäin. Aloittelijoille paras vaihtoehto on 1 sekunti.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kuinka treenata</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Napsauta mitä tahansa tekstin kohtaa verkkosivustolla tai kirjassa. Sovellus lukee ensimmäisen lauseen äidinkielelläsi.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Yritä sanoa tämä lause ääneen kielellä, jota opit.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Napsauta painiketta kuullaksesi tämän lauseen vieraalla kielellä. Vertaa vaihtoehtoasi tekoälyn vaihtoehtoon.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Napsauta seuraavaa painiketta. Sovellus lukee seuraavan lauseen äidinkielelläsi.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Tukea</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Kirja ja nettisivut ovat ilmaisia. Jos menetelmä auttoi sinua, kerro siitä muille tai kirjoita kirjoittajalle.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Kirja</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Kuinka tulla äidinkielenään vieraiden kielten puhujaksi 4 kuukaudessa\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Yhteystiedot</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Sivuston kieli</h2>"
+    }
+  }
+}

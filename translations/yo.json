@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "yo",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Lọ si awọn ipin iwe</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Iwe</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Awọn ohun elo</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Atilẹyin</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Bii o ṣe le di agbọrọsọ abinibi ti awọn ede ajeji ni oṣu mẹrin 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ọna ti o yara ju ti kikọ awọn ede ajeji.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ero akọkọ ti ọna naa ni lati ṣaṣeyọri oye aural ti awọn ikanni tẹlifisiọnu, ni oye itumọ gbogbogbo, laisi itupalẹ awọn alaye. Gbogbo iwe wa ni isalẹ: tẹ lori ipin kan lati faagun rẹ.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Ka iwe kan</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Awọn ohun elo onkọwe</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Ṣe atilẹyin fun onkọwe</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Iwe</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ọna ti o yara ju ti kikọ awọn ede ajeji.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ero akọkọ ti ọna mi ni lati ṣaṣeyọri oye aural ti awọn ikanni tẹlifisiọnu, ni oye itumọ gbogbogbo, laisi agbọye awọn alaye naa. O ko kọ ede ajeji, o di agbọrọsọ abinibi ti ede ajeji. Awọn ikanni tẹlifisiọnu ni iyara giga ati iwuwo giga ti ede sisọ, eyiti yoo gba ọ laaye lati ṣaṣeyọri ilo-ọrọ ati awọn fokabulari ti o pọju. Ni ipele yii, ede ajeji ti wa ni itọju ati idagbasoke lainidi. Ati pe ibi-afẹde rẹ ni lati de ipele yii, bibẹẹkọ kikọ ede ajeji yoo gba lailai.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Igbese ti o tẹle ni lati wo ọpọlọpọ awọn jara TV, awọn fiimu, ati awọn ifihan TV bi o ti ṣee lojoojumọ, ni igbiyanju lati loye awọn alaye ti ọrọ ajeji. Ni oṣu mẹfa iwọ yoo loye to 80 ogorun ti ọrọ ajeji.  Ni awọn ọdun diẹ sii, iwọ yoo loye to 95 ogorun ti ọrọ ajeji. Lẹhin ti oye awọn ikanni TV ajeji nipasẹ eti, yoo rọrun lati kọ ẹkọ lati ka, kọ ati sọ ede ajeji.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Maṣe ka awọn iwe tabi awọn atunkọ ni ede ajeji ti o ko ba lo ede ajeji nipasẹ eti.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Awọn iwe, awọn atunkọ jẹ ede sisọ ti yipada lati eto igbọran si eto wiwo. O dabi iyipada õrùn ati itọwo sinu ọrọ: \"Banana jẹ poteto ati suga.\" Èdè tí a kọ̀wé jẹ́ ọ̀kan lára ​​àwọn ọ̀nà tí a fi ń kọ́ èdè tí a ń sọ̀rọ̀ pọ̀, nítorí náà kíkọ́ èdè àjèjì ní ọ̀nà yìí kò ṣeé ṣe. Fun apẹẹrẹ, ṣe afiwe awọn iwọn ti ibaraẹnisọrọ kekere kan ninu fiimu ti o fipamọ bi faili fidio, faili ohun, ati faili ọrọ. Iyatọ laarin awọn faili wọnyi jẹ ẹgbẹẹgbẹrun igba - ṣe o ro pe eyi jẹ alaye ti ko wulo?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Fun apẹẹrẹ, gbolohun naa “Kini iwọ nṣe loni?” nikan ni ona ti o le kọ. Ni ede sisọ, gbolohun yii ni ẹgbẹẹgbẹrun awọn pronunciations. O da lori awọn abuda ti agbọrọsọ abinibi:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Abinibi ede</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Ibi ibugbe</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Ipo awujo</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Awọn abawọn ọrọ, awọn arun</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Èèyàn ní ààlà nípa bí èdè ìbílẹ̀ rẹ̀ ṣe wúlò, ìyẹn ni pé ó máa ń sọ̀rọ̀, ó sì ń gbọ́ ní àwọn ìró ohùn kan. Nitorinaa, nikan ni awọn igbohunsafẹfẹ wọnyi o le gbọ awọn ede ajeji ati sọ awọn ede ajeji.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistics dinku ede sisọ ailopin si nọmba kekere ti awọn ọrọ ati awọn ofin girama. Lẹ́sẹ̀ kan náà, ẹ̀kọ́ èdè máa ń díjú èdè tí a kọ sílẹ̀, èyí tó mú ká túbọ̀ jìnnà sí èdè ìpilẹ̀ṣẹ̀.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kini kikọ hieroglyphic? Eyi jẹ nigbati akọtọ ọrọ ati kikọ rẹ yatọ si ara wọn. Ati pe o wa ni pe Gẹẹsi ati Larubawa tun jẹ kikọ hieroglyphic ni apakan, bii ede Kannada. Bawo ni o ṣe ṣee ṣe lati kọ ede ajeji ni ọna yii?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>O le ka awọn lẹta ajeji bi o ṣe fẹ, gẹgẹbi lẹta \"A\" gẹgẹbi lẹta \"B\", lẹta \"B\" bi \"274\", lẹta \"C\" bi \"ABC\" ati bẹbẹ lọ! Ṣugbọn eyi kii yoo ṣe idiwọ fun ọ lati ni oye ede ajeji ti a kọ. Ni ọna yii, o ṣẹda ẹya tirẹ ti ede ajeji, ṣugbọn ti o ba fẹ sọrọ pẹlu agbọrọsọ abinibi ti ede ajeji, iwọ kii yoo ni anfani lati ni oye ara wọn. Eyi ṣẹlẹ, fun apẹẹrẹ, ti o ba kọ ede ajeji pẹlu iranlọwọ ti awọn iwe-ọrọ, awọn ikẹkọ, nibiti awọn ohun orin ti ede ajeji ti ṣe apejuwe nipasẹ awọn ohun ti ede abinibi rẹ.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Ṣe o ṣee ṣe lati kọ awọn iṣan rẹ ni ọpọlọ nikan? Kini idi ti o ro pe ni ọna yii o le kọ ẹkọ lati ni oye ọrọ ajeji nipasẹ eti (iṣipopada ti awọn eardrums). Tabi kọ ẹkọ lati sọ ede ajeji (iṣipopada awọn iṣan ti awọn ète ati ahọn)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Ede ajeji” gidi tumọ si gbigbọ “ede ajeji” ati dandan lati rii “ede ajeji”. Ti o ba tẹtisi ọrọ ajeji nikan, ṣugbọn ko rii ọrọ kikun, lẹhinna o ko mọ pato ohun ti n ṣẹlẹ. O yẹ ki o gboju ohun gbogbo lati inu iwe, ṣugbọn ko ṣee ṣe lati ṣe apejuwe ohun gbogbo. Eyi gbe iṣoro dide bi o ṣe le yan itumọ to pe fun ọrọ ajeji lati awọn aṣayan pupọ.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ti o ba kọ ede ajeji nipasẹ jara tẹlifisiọnu pẹlu awọn atunkọ ni ede ajeji, lẹhinna ni otitọ, o nkọ awọn ede ajeji meji ti o yatọ ni akoko kanna - ede kikọ ati ede ti a sọ. Ati pe nitori eto wiwo eniyan ni agbara ni ìlọpo mẹwa ju eto igbọran lọ, o ranti ọrọ ajeji bi aworan ti awọn lẹta ajeji pupọ, ati pe ọrọ ohun ti wa ni idinku nipasẹ aworan yii. Nitorina, o rọrun pupọ lati kọ ẹkọ kika ni ede ajeji, ati pe ko ṣee ṣe lati kọ ẹkọ lati tẹtisi awọn jara tẹlifisiọnu ni ede ajeji.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Awọn ọrọ ajeji wo ni o yẹ ki o ṣe akori ni bayi, awọn ọrọ wo nigbamii, ati awọn ọrọ wo ni iwọ ko gbọdọ ṣe akori.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ohun ti o nira julọ nigbati o nkọ ede ajeji jẹ awọn fokabulari. Fere gbogbo awọn ọrọ ajeji ti o gbiyanju lati ranti, o gbagbe lẹhin igba diẹ. Idi fun eyi rọrun pupọ, agbara akọkọ ti ọpọlọ ni lati gbagbe. Ede abinibi rẹ tun jẹ igbagbe nigbagbogbo ati atunṣe nitori pe o ngbọ nigbagbogbo, sọrọ ati ronu ni ede abinibi rẹ. Ìyẹn ni pé, bí o bá ṣe ń gbọ́, tí o sì ń sọ̀rọ̀, tí o sì ń ronú ní èdè ìbílẹ̀ rẹ tàbí èdè àjèjì, bẹ́ẹ̀ ni ọ̀rọ̀ rẹ yóò ṣe dín kù.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ko ṣee ṣe lati ranti ọrọ ajeji ni igba akọkọ! Gbogbo igbiyanju ti o ṣe lati ranti ọrọ ajeji kan (akoko ti o lo ni iwọn 5-30 awọn aaya fun ọrọ kan) tabi ti o ba gbọ ọrọ ajeji yii ni awọn fiimu tabi awọn ọrọ (kere ju iṣẹju kan fun ọrọ kan) mu \"akoko ipamọ\" ti ọrọ naa pọ si ni iranti rẹ.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Igbiyanju akọkọ lati ranti ọrọ ajeji - “igbesi aye ipamọ” ti ọrọ ajeji ninu iranti rẹ jẹ bii iṣẹju 15 (wo Wikipedia “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Igbiyanju keji lati ranti ọrọ ajeji tabi idanimọ akọkọ ti ọrọ ajeji ni fiimu tabi ọrọ .. 1 wakati.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Igbiyanju kẹta lati ranti ọrọ ajeji tabi idanimọ keji ti ọrọ ajeji ni fiimu tabi ọrọ .. Awọn wakati 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Igbiyanju kẹrin lati ranti ọrọ ajeji tabi idanimọ kẹta ti ọrọ ajeji ni fiimu tabi ọrọ .. Awọn wakati 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>San ifojusi si iyatọ ninu bi o ṣe gun lati ranti ọrọ ajeji kan ati bi o ṣe pẹ to lati tun ọrọ ajeji yii ṣe lẹẹkan. Iyatọ naa jẹ igba 100, ṣugbọn ipa naa jẹ kanna !!! Nitorina, ni ibere ki o má ba ṣe akoko ti o ni iranti awọn ọrọ ajeji, o yẹ ki o ṣe ayẹwo awọn ọrọ-ọrọ rẹ nigbagbogbo. Kini o le dara julọ ju awọn ikanni iroyin TV ti o tun ṣe awọn ọrọ 100-300 fun iṣẹju kan fun ọ?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Kilode ti awọn kaadi pẹlu awọn ọrọ ajeji jẹ asan? Jẹ ká sọ pé o fẹ lati ranti awọn ajeji ọrọ \"papaya\". Lojoojumọ o ka ati gbọ ẹgbẹrun ọrọ ajeji. Awọn igbohunsafẹfẹ ti ọrọ yii ninu ọrọ jẹ ẹẹkan fun awọn ọrọ 20,000, iyẹn ni, iwọ yoo rii ọrọ yii lẹẹkan ni gbogbo ọsẹ mẹta ati pe yoo gbagbe ọrọ yii lẹhin iṣẹju 15. Bawo ni ọpọlọpọ iru awọn ọrọ ni o ni? Fere ohun gbogbo...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ti o ni idi, lẹhin opolopo odun ti keko a ajeji ede, rẹ fokabulari ni orisirisi awọn mejila ọrọ. Ṣugbọn ti o ba wo awọn ikanni tẹlifisiọnu ni iyara ti awọn ọrọ 100-200 fun iṣẹju kan fun awọn wakati pupọ ni ọjọ kan, lẹhinna o le ranti iru awọn ọrọ toje bi “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>O wa ni pe ọrọ kọọkan ni iyara tirẹ nigbati o le ṣe akori ọrọ yii. Ti iyara oye gbigbọ rẹ ba dinku, lẹhinna o yoo dajudaju gbagbe ọrọ yii.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Bii o ṣe le kọ ọrọ ajeji ni deede ati yarayara.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Fun apẹẹrẹ, o fẹ lati ranti ọrọ ajeji \"eye\". Ni ede abinibi rẹ, ọrọ ajeji yii dabi “igi”, “pupa”, “kẹkẹ”. \"Ẹyẹ\" ati \"igi\" ko dara to awọn aṣayan fun akori ọrọ naa. Igbiyanju kan diẹ sii. O dabi fun ọ pe ọrọ ajeji yii dabi awọn ọrọ “iṣẹ”, “adie” ni ede abinibi rẹ. \"Adie\" jẹ aṣayan nla fun akori ọrọ ajeji kan.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>O dabi pe o ko kọ ede ajeji, ṣugbọn o n gbooro ede abinibi rẹ pẹlu awọn itumọ ọrọ-ọrọ. Ati lẹhin naa nipa yiyipada igbohunsafẹfẹ inu rẹ, o yipada lati ede abinibi rẹ si ede ajeji, gẹgẹ bi o ṣe yipada lati ede abinibi rẹ si ede irira.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Bawo ni iwọ yoo ṣe dahun ibeere naa “ha ha ha?” (igbohunsafẹfẹ ti awọn ajeji ede)? Mo ro pe idahun rẹ yoo jẹ \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Giramu ṣe idiwọ fun ọ lati kọ ede ajeji.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>O gbọdọ ṣe itupalẹ ọrọ ajeji ni ominira ati ṣe akori “ofin Gírámọ” kọọkan gẹgẹbi ọrọ kan. Pataki pupọ, ko yẹ ki o jẹ girama: awọn adjectives, nouns, fọọmu palolo karun-marun ti igba iwaju. Nigbati o ba ṣalaye ọrọ naa “iṣẹ” gẹgẹbi ọrọ-ìse kan, o gbe ararẹ pọ pẹlu alaye ti ko wulo ti o ṣe idiwọ fun ọ lati kọ ede ajeji kan. Ibi-afẹde rẹ kii ṣe lati ṣe akori ofin girama kan, ṣugbọn lati ṣe adaṣe titi yoo fi di adaaṣe patapata, gẹgẹ bi ninu ede abinibi rẹ.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Giramu jẹ pseudoscience. Fun apẹẹrẹ, ti o ba jẹ pe ninu ọrọ sisọ nọmba “5” nigbagbogbo ni a rii lẹhin nọmba “26,” lẹhinna eyi jẹ ofin girama kan. Ti nọmba miiran ba waye lẹhin nọmba \"26\", lẹhinna eyi jẹ iyasọtọ tabi idiom kan. Nitorinaa, girama ṣe apejuwe 5-10% ti ede sisọ. Iyẹn ni, girama jẹ mathimatiki, eyiti o ni awọn nọmba ogun si ọgbọn (a, m, s...), ṣugbọn nibi ni igba meji meji ko dọgba mẹrin.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ti ohun airotẹlẹ ba ṣẹlẹ ati pe o ranti gbogbo girama, lẹhinna o kii yoo ni anfani lati ṣe ibaraẹnisọrọ pẹlu awọn agbọrọsọ abinibi. Njẹ o ti rii bi awọn eniyan ti lọra sọrọ nipa lilo awọn iwe girama? Eyi jẹ nitori awọn olutọsọna ọpọlọ wọn jẹ apọju pẹlu awọn ofin girama. Kí nìdí tí àwọn èèyàn yìí fi ń sọ̀rọ̀ láìdánudúró? Nítorí pé díẹ̀díẹ̀ ni wọ́n ń ṣe aládàáṣiṣẹ́ gírámà èdè àjèjì. \"Rapping\" \"Rhying\" \"MCing.\" \"La-la-la.\" Kini idi ti o ṣe akori gbogbo iṣiro ti ede ajeji kan. O le bẹrẹ rhying lẹsẹkẹsẹ, ni diėdiẹ jijẹ idiju ti awọn ofin girama.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Kọ ede ajeji kan ṣoṣo ni akoko kan.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Maṣe jẹ ojukokoro! Maṣe kọ awọn ede ajeji meji tabi diẹ sii ni akoko kanna, bibẹẹkọ iwọ kii yoo kọ ede eyikeyi. Apeere:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ti o ba kọ awọn ede ajeji meji ni atẹlera, iwọ yoo lo oṣu mẹfa lori ede ajeji kọọkan.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ti o ba ka awọn ede ajeji meji ni akoko kanna, iwọ yoo lo ọdun 2 lori rẹ. Ti o ba ka awọn ede ajeji meji ni akoko kanna, lẹhinna o yoo lo ọdun 2 lori rẹ (nọmba awọn ede ajeji ti o kẹkọọ ni akoko kanna si agbara meji).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Ni gbogbo ọjọ o yẹ ki o jẹ awọn ẹkọ 5-10 ti awọn iṣẹju 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Ni apapọ, iye akoko awọn kilasi yẹ ki o jẹ wakati kan tabi diẹ sii lojoojumọ! Ṣe aṣeyọri awọn aaye arin ti o kere julọ laarin awọn ẹkọ. Bi idaduro duro laarin awọn kilasi, diẹ sii awọn ọrọ ajeji ti gbagbe (wo Wikipedia “Ebbinghaus Curve”). Awọn ẹkọ 10 ti awọn iṣẹju 5 kọọkan dara julọ ju awọn ẹkọ 5 ti iṣẹju mẹwa 10 kọọkan. Awọn ẹkọ ti o gun julọ, iṣẹ-ṣiṣe rẹ buru si ... Idinwo iye akoko ẹkọ si ko ju awọn iṣẹju 10-15 lọ. Ti o ba ti kọja awọn opin akoko, rii daju pe o da ẹkọ naa duro ki o lọ jẹun, sinmi, ati ṣere. Iye akoko ti o kere julọ ti ẹkọ ko ni opin, fun apẹẹrẹ, lọ si igbonse ki o wo jara TV ayanfẹ rẹ nibẹ ni akoko kanna. Apeere:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>O ni ikẹkọ wakati meji ni ede ajeji lẹẹkan ni ọsẹ kan. Jẹ ki a sọ pe o ti kọ awọn ọrọ 100 sori ni ẹkọ kan. Ebbinghaus Curve ṣe iṣiro pe lẹhin ọsẹ kan iwọ yoo ni anfani lati ranti awọn ọrọ 10-20. Ṣugbọn nitori igbiyanju rẹ lati ṣe akori ọpọlọpọ awọn ọrọ ajeji ni akoko kan ati ẹkọ ti o gun pupọ, iwọ yoo ni anfani lati ranti awọn ọrọ 0-5 nikan.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>O ni awọn ẹkọ marun ti iṣẹju marun ni ọjọ kọọkan. O ṣe akori awọn ọrọ ajeji tuntun 15 fun ọjọ kan ati tun awọn ọrọ ajeji ṣe lati awọn ẹkọ iṣaaju. Nitorinaa, laarin ọsẹ kan iwọ yoo ranti awọn ọrọ ajeji 100.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Gbogbo awọn ede ajeji ni iṣoro kanna.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ipa ikọja miiran ti ọna mi ni pe gbogbo awọn ede ajeji ni iṣoro kanna. Chinese = English = Russian = Turkish ati be be lo. Jẹ ki a gbiyanju lati ṣe iṣiro:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Nọmba awọn ọrọ ni gbogbo awọn ede ajeji jẹ fere kanna.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Idiju ti awọn ede Yuroopu ati Esia fẹrẹ jẹ kanna.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Ninu iriri mi, awọn eniyan ti ko kọ ẹkọ ni iyara kọ awọn ede ajeji.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Kini o jẹ ki awọn ede Ila-oorun nira ju awọn ede miiran lọ? Kikọ! Ni awọn ede Yuroopu, ohun kọọkan ni lẹta tirẹ, ati ni Kannada, ọrọ kọọkan ni ihuwasi tirẹ, eyiti o jẹ igba ẹgbẹrun diẹ sii. Paapaa nigba kikọ awọn ede Yuroopu “rọrun”, kika ni ede ajeji yoo dinku oye igbọran patapata; nigba kikọ Kannada, gbogbo rẹ yipada si alaburuku kan…</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Bawo ni o ṣe ṣee ṣe lati sọ ede ajeji, ṣugbọn ko loye ede ajeji nipasẹ eti?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ǹjẹ́ o ti gbọ́ bí àwọn èèyàn tí wọ́n bí ní adití ṣe ń sọ̀rọ̀ tó? Botilẹjẹpe wọn ṣakoso gbogbo iṣipopada ahọn wọn, awọn ète, mimi fun “pipe” pipe ti gbogbo ohun, lẹta, ọrọ. Ṣugbọn wọn ko gbọ ọrọ naa rara! Nitorinaa, maṣe gbiyanju lati sọ ede ajeji ṣaaju ki o to lo ede ajeji yii nipasẹ eti. Awọn eniyan aṣiwere ṣẹda paradox nipa lilo awọn agbekalẹ girama, nigbati eniyan le “sọ” ede ajeji, ṣugbọn ko loye ọrọ ajeji nipasẹ eti.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ṣe o nilo looto pronunciation ti o pe ni ede ajeji? Ti o ba jẹ bẹẹni, lẹhinna tẹtisi ki o sọ pupọ ni ede ajeji ati pe ọpọlọ rẹ yoo ṣe atunṣe pronunciation rẹ. Kini idi ti o fi sọ ede abinibi rẹ laisi ohun asẹnti?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Kika awọn iwe jade ni ariwo lati mu ilọsiwaju rẹ pọ si ni ede ajeji jẹ alaidun.  Ati awọn orin jẹ aṣayan ti o dara julọ! Mo yan rap lati ṣe adaṣe pronunciation. Awọn ti npariwo awọn dara. O ko nilo lati ṣe akori ọpọlọpọ awọn orin. O kan nilo lati ṣe akori orin kan tabi meji ni ede ajeji, nitori a kọ ahọn ati ète wa lati pe awọn foonu ti ede ajeji.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Kini idi ti o nilo lati rii ẹnikan ti n sọ ede ajeji?  Nigbati o ba ri awọn agbeka agbọrọsọ, o rọrun fun ọ lati ni oye ọrọ rẹ. Nigbamii, nigba ti o ba gbiyanju lati sọ ede ajeji, iwọ yoo tun awọn agbeka ti agbọrọsọ naa ṣe laiimọkan.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ṣe o ko le gbọ tabi ni iṣoro lati gbọ diẹ ninu awọn foonu foonu ti ede ajeji?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ṣe o ni iṣoro lati gbọ diẹ ninu awọn lẹta tabi awọn ọrọ ti ede ajeji? Maṣe yọ ara rẹ lẹnu, eyi kii yoo da ọ duro lati kọ ede ajeji kan. Ṣakiyesi, fun apẹẹrẹ, bi iwọ tikararẹ ṣe pa ede abinibi rẹ po. Maṣe ṣe iwadi awọn foonu ti ede ajeji.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Njẹ o ti rii idanwo ti o nifẹ pẹlu ọrọ nibiti gbogbo awọn lẹta ti o wa ninu awọn ọrọ jẹ laileto, ayafi fun awọn lẹta akọkọ ati ikẹhin? Ṣugbọn ọrọ naa ṣi wa ni oye! Eyi tun ṣẹlẹ nigbati o nkọ ede ajeji. Diẹ ninu awọn lẹta ti ede ajeji ti o gbọ lẹsẹkẹsẹ, diẹ ninu awọn lẹta ti o bẹrẹ lati gbọ nikan lẹhin oṣu diẹ.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Diẹ ninu awọn ede ni ọpọ o, gẹgẹbi Vietnamese. Tabi awọn lẹta pupọ \"s\", fun apẹẹrẹ ni Russian. Bawo ni lati ṣe alaye iyatọ laarin wọn? Ọna kan ṣoṣo ti o jade ni lati wo ati tẹtisi ede ajeji fun igba pipẹ.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Ṣe iwọ yoo fẹ lati kọ bi o ṣe le tun ọkọ ayọkẹlẹ rẹ ṣe? O ṣọwọn nilo lati tun ọkọ ayọkẹlẹ rẹ ṣe, ati pe o gba akoko pipẹ lati kọ ẹkọ. Nitorina, o fẹ lati kan si ile itaja titunṣe ọkọ ayọkẹlẹ kan. Ṣe o fẹ kọ ẹkọ lati kọ? Njẹ o le ni o kere ju kọ bi oye atọwọda? Rara..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Ipele ede ajeji wo ni olutọpa ati onitumọ nilo?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Kini ipele ede ajeji ti o nilo? Ṣe o fẹ ṣiṣẹ bi onitumọ nigbakanna ni Ilu China tabi rin irin-ajo ni ayika Faranse? Boya o fẹ lati ṣe ohun iyanu fun gbogbo eniyan pẹlu pipe pipe rẹ, fokabulari ti awọn ọrọ miliọnu 100? Ti o ba nilo ede ajeji fun ibaraẹnisọrọ ojoojumọ, lẹhinna ikẹkọ ati atilẹyin kii yoo gba akoko pupọ.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ti o ba fẹ ṣiṣẹ ni Saudi Arabia tabi China fun igba diẹ, lẹhinna kilode ti o nilo Arabic tabi Kannada? Kini idi ti iwọ yoo lo oṣu mẹfa lati kọ ede ajeji ti o ba nilo ede ajeji nikan fun ọdun kan?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ti o ba n lọ lati lọ si ilu okeere fun igba pipẹ, lẹhinna kọ oye gbigbọ rẹ ti ọrọ ajeji bi o ti ṣee ṣe. Oṣu diẹ ṣaaju ki o to lọ si orilẹ-ede miiran, mu ọrọ ajeji rẹ ṣiṣẹ.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ti o ba lọ kuro ni awọn ọdun 1-2, lẹhinna tun kọ oye igbọran rẹ ti ọrọ ajeji bi o ti ṣee ṣe. Ati nigbati o ba de ipele ti o fẹ ti ede ajeji, lẹhinna o gbọdọ ṣetọju ede ajeji ni iranti pẹlu iranlọwọ ti awọn ikanni TV (ipo imurasilẹ). Ati paapaa, awọn oṣu diẹ ṣaaju ki o to lọ si orilẹ-ede miiran, mu ọrọ rẹ ṣiṣẹ.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Iwọn ọjọ-ori 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Iwifun pe awọn ọmọde kọ ede ajeji ni iyara ju awọn agbalagba jẹ ọrọ isọkusọ. Awọn agbalagba ṣe itupalẹ girama yiyara ati ṣe akori awọn ọrọ ajeji ni iyara. Mo ro pe eyi ni idi ti awọn ọmọde labẹ ọdun 14-15 ko yẹ ki o kọ awọn ede ajeji. Awọn ọmọde lo ọdun 7-10 ni agbegbe ede abinibi wọn lati de ipele ti awọn agbalagba de ni osu mẹfa. Ti awọn obi tabi awọn ẹlẹgbẹ ko ba jẹ agbọrọsọ abinibi, lẹhinna awọn ọmọde ko ni mọ ede ajeji. Maṣe fi awọn ede ajeji jo awọn ọmọ rẹ loro! Bí o kò bá dá ọ lójú pé àwọn ọmọ rẹ yóò lọ kẹ́kọ̀ọ́ tàbí ṣiṣẹ́ ní orílẹ̀-èdè mìíràn, má ṣe fipá mú wọn láti kọ́ èdè àjèjì.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms fun ikẹkọ fokabulari, ilo, gbigbọ ni a ajeji ede ati soro ni a ajeji ede.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ti o ba fẹ kọ ede ajeji, maṣe lo awọn fiimu, awọn adarọ-ese, lo jara TV nikan, anime. Nitori gbogbo fiimu, cartoons ni o ni awọn oniwe-ara oto fokabulari. Ati pe o ni lati tẹtisi awọn ọrọ ti o wọpọ julọ ti ede ajeji fun igba pipẹ lati le ranti awọn ọrọ wọnyi. Fún àpẹẹrẹ, o wo fíìmù kan nípa àwọn dókítà, o sì ti há ọ̀rọ̀ náà “stethoscope” sórí ní èdè àjèjì. Lẹhinna o wo fiimu kan nipa awọn dinosaurs, ati pe ọrọ “stethoscope” ti gbagbe. Bi abajade, o padanu 10-30 awọn aaya.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Kii ṣe gbogbo jara TV ni o dara fun kikọ ede ajeji. Ti o ba n kọ Gẹẹsi Amẹrika, lẹhinna foju kọ gbogbo awọn ifihan TV pẹlu awọn asẹnti Ilu Gẹẹsi ati Ilu Italia. Eyi jẹ kanna bi kikọ awọn ede ajeji 2-3-4 ni akoko kanna. Ni akọkọ o nilo lati kọ Gẹẹsi Amẹrika, lẹhinna o le ni irọrun kọ ẹkọ Gẹẹsi ati awọn asẹnti India.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Ọna mi nlo atunkọ kan nikan:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Awọn atunkọ akọkọ jẹ awọn atunkọ atilẹba, eyiti o tumọ nipasẹ eyikeyi Onitumọ Ayelujara (fun apẹẹrẹ, itumọ aladaaṣe lati YouTube) si ede abinibi rẹ. Onitumọ Ayelujara nigba miiran ni awọn iṣoro pẹlu girama. Ṣugbọn Onitumọ Ayelujara ṣe itumọ awọn ọrọ ti o dara, ni akiyesi ọrọ-ọrọ gbogbogbo.  Eyi gba wa là lati lafaimo itumọ awọn ọrọ lati awọn aṣayan 10-20 ninu iwe-itumọ. Ati ni pataki awọn igbiyanju asan rẹ lati ranti gbogbo awọn aṣayan itumọ fun ọrọ ajeji. O ṣe pataki pupọ pe aṣẹ ti awọn ọrọ ti a tumọ ninu atunkọ jẹ fere kanna bi ninu fidio atilẹba. Ati ni pataki julọ, o ko le ka ni ede ajeji: awọn iwe-itumọ, awọn atunkọ atilẹba, awọn iwe, ti o ko ba de ipele ti oye gbigbọ ti awọn ikanni tẹlifisiọnu ajeji.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Awọn atunkọ keji jẹ awọn atunkọ atilẹba. Lo wọn, fun apẹẹrẹ, fun awọn idanwo ẹnu-ọna agbaye.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ṣaaju ki o to kọ ede ajeji, yan jara tẹlifisiọnu pẹlu iwuwo giga ti ijiroro. Ti o ba jẹ jara TV ti a ko mọ, lẹhinna wo diẹ ni ede abinibi rẹ lati ṣe iṣiro didara, idiju ati iwuwo ti ijiroro ninu jara TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Awọn tabili fihan awọn TV jara ti mo ti lo lati ko eko English. Gbiyanju lati dinku nọmba awọn iyipada lati jara tẹlifisiọnu ti o rọrun si awọn ikanni tẹlifisiọnu eka. Ṣugbọn diėdiẹ mu iṣoro ti jara TV pọ si ki ọpọlọpọ awọn ọrọ tuntun ati awọn ofin girama ko ba wa.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Fokabulari.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Giramu.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Ọrọ sisọ.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Ipele titẹsi.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV jara Alf, ọrẹ.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV jara Alf ati awọn ọrẹ.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Apapọ ipele.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV jara Baba Amerika, Ebi Guy, Bawo ni Mo Pade Iya Rẹ.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>jara Meji ati idaji Awọn ọkunrin.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>jara Meji ati idaji Awọn ọkunrin.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Ipele giga.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV jara The Simpsons, The Big Bang Yii.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Fluent gbigbọ oye ti tẹlifisiọnu awọn ikanni.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ti o ko ba rii jara tabi anime ni ede ajeji ti o fẹ, lẹhinna lo eyikeyi fidio pẹlu awọn atunkọ (Youtube, Netflix, oye atọwọda).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ko si iwulo lati wo jara tẹlifisiọnu lati ibẹrẹ titi di akoko to kẹhin, tabi lati loye jara tẹlifisiọnu ni kikun nipasẹ eti. Nigba miiran wo jara tẹlifisiọnu eka sii tabi awọn ikanni TV ajeji; ti o ba loye itumọ gbogbogbo ti awọn ijiroro, lẹhinna fo si ipele atẹle ti idiju ti jara tẹlifisiọnu. Fun apẹẹrẹ, lẹhin awọn akoko mẹrin ti Awọn ọrẹ, o bẹrẹ lati ni oye pupọ julọ ti ibaraẹnisọrọ ni The Big Bang Theory, lẹhinna fo si wiwo The Big Bang Theory. Ati pe ti, lẹhin awọn akoko marun ti Awọn Simpsons, o ti bẹrẹ lati loye awọn asọye oloselu lori CNN, lẹhinna lọ si ipele ti o ga julọ…</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>O rẹ mi lati kọ ede ajeji pẹlu iranlọwọ ti jara tẹlifisiọnu kan, nitorinaa Mo wo jara tẹlifisiọnu 3-5 ni igbakanna ti idiju dogba, yiyi laarin wọn ni gbogbo iṣẹju 2-5. Fún àpẹẹrẹ, ètò tẹlifíṣọ̀n “Àwọn Ọkùnrin méjì Àtààbọ̀” dọ́gba ní dídíjú pẹ̀lú ọ̀wọ́ tẹlifíṣọ̀n “Àwọn Ọ̀rẹ́,” àti “Bàbá Amẹ́ríkà” fẹ́rẹ̀ẹ́ dọ́gba pẹ̀lú “Guy Family.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Ipele \"Idarudapọ\". Ni kikọ ede ajeji, awọn oṣu 2-3 akọkọ nikan ni o nira.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>O yẹ ki o yan jara TV ti o rọrun julọ lati kọ awọn ede ajeji. Ni ipele yii, a ko loye ibiti ibẹrẹ ati opin awọn ọrọ ni ọrọ ajeji wa. Ti o ba loye ọrọ sisọ diẹ ninu jara tẹlifisiọnu, lẹhinna rii daju pe o tẹsiwaju wiwo jara tẹlifisiọnu, ko si ye lati wo gbogbo awọn ọrọ ti o ko loye ninu iwe-itumọ. Ti o ko ba loye ọrọ sisọ, lẹhinna yi fidio naa pada ni awọn akoko 1-2-3. Pin awọn ijiroro gigun si awọn abala iṣẹju-aaya 1-2, gẹgẹbi ibiti oṣere ti da duro tabi gba ẹmi. Nigbamii ni algorithm atẹle:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Njẹ o loye ọrọ sisọ lẹhin awọn atunwi 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Bẹẹni. A tesiwaju lati wo awọn TV jara.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Rara. A tẹle algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Ṣe o nigbagbogbo gbọ ọrọ ti ko ni oye ninu ọrọ ajeji ti o ṣe ọrọ kan tabi idaji ọrọ tabi awọn ọrọ pupọ ni ọrọ ajeji? Eyi le jẹ ọrọ boṣewa (\"tabili\", \"we\", \"idọti\", \"ṣe\") tabi ọrọ ti o jẹ atunṣe nipasẹ ofin girama (\"greener\", \"ṣee\", \"mi\"). Ṣe iranti awọn ọrọ sori bi ọrọ ti a lo ni ipo kan pato, kii ṣe bi ọrọ kan ninu fọọmu “ọrọ-ìse ti o ti kọja deede”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Aṣiṣe kanna yoo ṣẹlẹ nibi nigbati o ba ṣe akori gbogbo awọn nọmba ni akoko kanna. Ati nigbati o ba gbiyanju lati sọ nọmba naa \"5\", o fi agbara mu lati ka lati nọmba \"1\" si nọmba \"5\".  Nọmba kọọkan gbọdọ wa ni akori lọtọ; iwọ yoo pade awọn nọmba “0” ati “1” ni oṣu akọkọ ti kikọ ede ajeji bi awọn nọmba ti o wọpọ julọ, ati pe nọmba “9” yoo pade rẹ ni oṣu meji diẹ lẹhinna. Awọn ọrọ \"Emi\", \"mi\", \"alaga\", \"mi\" jẹ awọn ọrọ mẹrin ti o yatọ, ko si ye lati ṣe akojọpọ wọn.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Yan awọn ọrọ ti o wọpọ julọ lati ṣe akori ni ọrọ ajeji. Lẹhin igbiyanju akọkọ rẹ lati ranti ọrọ kan ninu iranti rẹ, ti o ba wa laarin iṣẹju 15 o ko ba pade ọrọ yii ni jara tẹlifisiọnu lẹẹkansi, lẹhinna o yoo gbagbe ọrọ yii. Lẹhin igbiyanju keji rẹ lati ranti ọrọ kan, iwọ yoo ni nipa wakati 1 lati pade ọrọ yii ni jara TV, igbiyanju kẹta jẹ awọn wakati 8, igbiyanju kẹrin jẹ wakati 24. Iyẹn ni, ọrọ yii yẹ ki o han ni jara tẹlifisiọnu nigbagbogbo to pe iwọ kii yoo gbagbe ọrọ yii. Ti ọkọ ofurufu ko ba gbe iyara ju 180 kilomita fun wakati kan, kii yoo gbe soke.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Bẹẹni. Dajudaju o ti gbọ ọrọ aimọ diẹ ninu ọrọ ajeji ni ọpọlọpọ igba. Gbiyanju lati wa ọrọ yii ni atunkọ ni ede abinibi rẹ. Ti o ko ba da ọ loju pe o ti rii ọrọ to pe ni atunkọ ni ede abinibi rẹ, lẹhinna fo ọrọ yẹn ni igba miiran. Ti o ba ni idaniloju, lẹhinna tẹtisi apakan ti ibaraẹnisọrọ ni awọn akoko 1-2-3 nibiti ọrọ yii wa lati gbọ ati ranti ọrọ yii daradara. Ti o ba jẹ ọrọ ti o wọpọ ni ọrọ ajeji, lẹhinna o yoo rii ọrọ yii lẹẹkansi ati lẹẹkansi. Lẹhin ipade kọọkan pẹlu ọrọ yii, akoko ipamọ ti ọrọ yii ninu iranti rẹ yoo pọ si. Maṣe san ifojusi si awọn ọrọ toje! Ja ijakadi lati ṣe akori gbogbo awọn ọrọ ni ede ajeji ti o ko loye! Eleyi ti koja siso! Ti o ko ba le rii ọrọ-ọrọ kan lati ranti ọrọ kan laarin awọn aaya 10-20, lẹhinna fi ọrọ yii silẹ fun igba miiran.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Rara. Gbe siwaju pẹlu algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. O fẹrẹ mọ gbogbo awọn ọrọ ni ede ajeji, ṣugbọn iwọ ko loye awọn ijiroro naa?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Bẹẹni. Eyi tumọ si pe iṣoro naa ni ibatan si girama. Laarin awọn aaya 20-30 o nilo lati ṣe itupalẹ ọrọ sisọ ninu jara tẹlifisiọnu, kini awọn ọrọ ajeji ati bii awọn ọrọ wọnyi ṣe jẹ ofin girama (“Ti… Ti o ba lero pe eyi le pupọ fun ọ, lẹhinna fo ọrọ sisọ yii ni igba miiran.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ti o ba loye iru awọn ọrọ ajeji wo ni o ṣe agbekalẹ igbekalẹ girama ti ibaraẹnisọrọ, ṣe ayẹwo igba melo ti o ba pade ofin girama yii (“Emi yoo,” “iwọ kii yoo”). Ti o ba ro pe o ṣọwọn rii iru ikole girama, lẹhinna ma ṣe tun ọrọ yii sọ ni jara tẹlifisiọnu kan. Ti o ba dabi si ọ pe o nigbagbogbo pade iru awọn ọrọ-ọrọ girama, lẹhinna tẹtisi ọrọ sisọ yii ni jara tẹlifisiọnu ni igba diẹ sii. Tẹ́tí sílẹ̀ ní pàtàkì sí àwọn ọ̀rọ̀ inú ọ̀rọ̀ àjèjì tí ó jẹ́ ìlànà gírámà, kí o sì rántí wọn gẹ́gẹ́ bí ọ̀rọ̀ kan, rhyme. Fun apẹẹrẹ, bii pronunciation nọmba foonu rẹ. \"1, 2, 3, 4, 5\" dun dara ju \"5, 6, 2, 2\" tabi \"56, 22.\" O ni lati tẹtisi \"5, 6, 2, 2\" fun igba pipẹ lati ṣe adaṣe ofin girama yii. \"O gbọdọ\", \"O nilo nitori\" jẹ awọn ọrọ oriṣiriṣi meji.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Rara. Ka atunkọ naa ki o tẹsiwaju wiwo jara TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Apakan ti o nira julọ ti pari! A n gbiyanju lati sọ ede ajeji.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ti o ba ro pe o ni ipele to lati wo jara TV ti o rọrun, lẹhinna kan wo jara TV fun awọn wakati 1-2 ni ọjọ kan lati ṣetọju ede ajeji ni iranti rẹ. Nitorinaa, laarin awọn ọdun 1-2, iwọ yoo de ipele oye ti awọn ikanni tẹlifisiọnu. Ṣugbọn ti o ba fẹ lati yara de ipele ti o ga julọ, lẹhinna jẹ ki a yi algorithm kekere kan pada.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>O gbọdọ tẹtisi nigbagbogbo si awọn ọrọ inu ọrọ ajeji ti o jẹ girama ti ede ajeji. Ṣugbọn nitori eyi, nọmba awọn iṣẹlẹ ti jara tẹlifisiọnu ti n wo dinku, ati nitorinaa idagba ti awọn ọrọ ọrọ rẹ duro. Bawo ni lati yanju isoro yi?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Wo jara TV ti o nija lati mu fokabulari rẹ pọ si; Maṣe ṣe itupalẹ awọn girama ninu jara TV wọnyi; Lo 70% ti akoko rẹ lori jara TV wọnyi.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Lati ṣe iwadi girama, lo jara tẹlifisiọnu pẹlu nọmba kekere ti awọn ọrọ aimọ ti ede ajeji; maṣe ṣe akori awọn ọrọ nigba wiwo jara tẹlifisiọnu wọnyi; Lo 30% ti akoko rẹ lori jara TV wọnyi.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ni ipele yii o le kọ ọrọ rẹ. Ti o ko ba lo ede ajeji ni ipele ti o fẹ sọ, iwọ yoo nilo lati tẹsiwaju kikọ awọn fokabulari ati girama.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Ni ibẹrẹ o yẹ ki o sọrọ laisi ipari awọn ọrọ-ọrọ, awọn akoko-ọrọ-ọrọ, awọn idiomu.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Lo awọn ọrọ nikan ati awọn ofin girama ti o ranti laarin iṣẹju-aaya 2-3 akọkọ!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Maṣe lo awọn iwe-ọrọ ati awọn iwe-itumọ!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Maṣe yọ ara rẹ lẹnu nipa pronunciation ti o tọ!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Fun apẹẹrẹ, o fẹ sọ gbolohun naa “O yẹ ki o lọ si ile itaja ki o ra wara”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Iwọ. Nibẹ. Pupọ\" jẹ igbiyanju akọkọ rẹ lati sọ. Nigbamii ti, o tọka si itọsọna ti ile itaja ati si awọn igo wara ti o ṣofo.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"wara. O gbọdọ \"- igbiyanju keji rẹ ni ọsẹ kan.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Iwọ. Ta. Itaja. Wara \"- ni ọsẹ mẹta.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ko si iwulo lati ṣe akori awọn ọrọ ajeji ti a ko mọ ati awọn ofin girama nibi!  O nilo lati gbiyanju lati sọ gbolohun naa ni igba pupọ, lẹhinna o yoo sọ ni aifọwọyi.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Oriire! O ti jẹ agbọrọsọ abinibi bayi. Gbigbọ ọrọ ajeji ati sisọ ede ajeji jẹ ilọsiwaju nipasẹ ọpọlọ rẹ laisi ikopa ti ọkan mimọ rẹ.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Nigbati o ba de ipele ti jara TV ti o nira, iwọ ko ya sọtọ jara TV fun ilo-ọrọ ati jara TV fun awọn fokabulari. Wo jara TV ni iyara to pọ julọ, gbiyanju lati sinmi diẹ lati wo ọpọlọpọ jara TV bi o ti ṣee ṣe. Ṣugbọn o ni lati loye pupọ julọ ti ibaraẹnisọrọ ni jara TV kan lati nifẹ. Ṣe akori nikan awọn ọrọ ajeji loorekoore julọ ni awọn ijiroro ni gbogbo iṣẹju 2-5 ki o ṣe itupalẹ ilo ọrọ ti awọn gbolohun ọrọ ti ko ni oye ninu jara tẹlifisiọnu ni gbogbo iṣẹju 3-10. Ni iyara nigbagbogbo, gbiyanju lati ṣe awọn iduro diẹ…</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Iṣoro akọkọ pẹlu ipele yii ni pe o gbọdọ fi ipa mu ararẹ nigbagbogbo lati kọ ẹkọ. O fẹ sinmi ati wo jara TV, ṣugbọn o ko le ṣe iyẹn. O gbọdọ tẹtisi nigbagbogbo si ọrọ ajeji nigbati o nwo jara tẹlifisiọnu.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Nigbati o ba bẹrẹ lati ni oye eka tẹlifisiọnu jara, ma tan awọn ajeji iroyin awọn ikanni. Ṣe o ṣetan lati lọ si ipele ti o nira julọ - ipele ti awọn ikanni TV? O yẹ ki o loye pupọ julọ ti ibaraẹnisọrọ lori awọn ikanni iroyin ajeji.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Awọn ọjọ diẹ akọkọ iwọ yoo wa ni aṣiwere nitori otitọ pe o ko loye ọrọ ajeji lori awọn ikanni TV ajeji. Duro diẹ. Pupọ julọ awọn ọrọ ajeji ti o ko loye ti o gbọ lori TV jẹ awọn ti o ti mọ tẹlẹ. Lẹhin igba diẹ iwọ yoo lero pe o ti bẹrẹ lati ni oye. Algoridimu fun awọn ikanni TV jẹ kanna bi algorithm fun jara tẹlifisiọnu eka. Ma ṣe wo awọn ikanni TV ti o lọra tabi ti o nira, gẹgẹbi “Ikanni Awari”, “Idaraya”, “Iroyin Agbaye India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Ẹkọ ede ajeji ti pari.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Ẹri mathematiki ti ọna mi ti kikọ awọn ede ajeji.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Kọ ede ajeji kan ṣoṣo ni akoko kan.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Maṣe kọ ede ajeji fun igba pipẹ.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Kọ ede ajeji ni gbogbo ọjọ.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Awọn ila ofeefee jẹ awọn ọrọ igbagbe. Ti o dinku ti o ṣe iwadi ede ajeji, ti o tobi ju ite ti tẹ, diẹ sii awọn ọrọ ajeji ti o gbagbe (akoko ti ẹkọ ede ajeji jẹ wakati 2, wakati 1 ati awọn iṣẹju 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Laini pupa to lagbara ni ibi-afẹde rẹ lati kọ ẹkọ awọn ọrọ 1000 ni awọn ọjọ 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Laini aami alawọ ewe - iye akoko ẹkọ 1 wakati ni ọjọ kọọkan; akosori 1000 ọrọ ni 150 ọjọ (pupa ri to ila + ofeefee ila 1 wakati).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Laini aami buluu - ipari ẹkọ jẹ awọn wakati 0,5 ni ọjọ kọọkan; akosori 1000 ọrọ ni 400 ọjọ (pupa ri to ila + ofeefee ila 30 iṣẹju).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Awọn ohun elo</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Awọn ohun elo onkọwe fun ikẹkọ igbọran oye ati sisọ ni eyikeyi ede ajeji.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Ohun elo Android fun adaṣe adaṣe ni ede ajeji.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Diẹ ẹ sii nipa ohun elo</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Awọn iṣoro akọkọ ni ẹkọ</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Ọpọlọpọ awọn ọrọ ti ko wulo. Nigbati o ba bẹrẹ ikẹkọ, iwọ nikan nilo lati gbọ ati lo awọn ọrọ 100-300 ti o wọpọ julọ. Ṣugbọn ni igbesi aye lasan, o gbọ gbogbo ede ajeji ni ẹẹkan. Nitori eyi, o kọ ẹkọ laiyara. 70-80% awọn ọrọ ko nilo ni ibẹrẹ - wọn dabaru pẹlu iranti awọn ọrọ pataki. Ohun elo wa yọ awọn ọrọ ti ko wulo kuro ni ọrọ ajeji.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>O ti wa ni soro lati ri awon awọn ọrọ. O nira lati wa awọn iwe ati awọn oju opo wẹẹbu ni ede ti o nkọ. Ninu ohun elo yii o le tẹtisi awọn iwe ati awọn aaye eyikeyi. Wọn le paapaa kọ ni ede kẹta ti o ko mọ rara.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Rọrun lati ṣe ikẹkọ lori lilọ. Ọna ti o dara julọ lati ṣe adaṣe ọrọ jẹ lakoko ti nrin tabi ni ọna lati ṣiṣẹ. Lati yago fun wiwo iboju, o le ṣakoso ohun elo nipa lilo awọn bọtini lori agbekọri rẹ, foonu, Asin Bluetooth, isakoṣo latọna jijin tabi joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Ngbaradi fun iṣẹ</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Yan iwọn iwe-itumọ. Tọkasi iye awọn ọrọ ti o fẹ kọ. Fun apẹẹrẹ, awọn ọrọ 100-300. Rii daju lati tan itumọ AI. Laisi rẹ, onitumọ deede (Google tabi Bing) yoo ṣiṣẹ, eyiti ko mọ bi o ṣe le ṣe irọrun ọrọ naa.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Yan ipari gbolohun naa. Pato awọn ọrọ ti o kere julọ ati ti o pọju ti ohun elo naa yoo ka ni akoko kan. Lati bẹrẹ pẹlu, o jẹ dara lati yan 2-5 ọrọ (tabi hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Yan awọn ede. Tọkasi ede abinibi rẹ ati ede ajeji ti o nkọ.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Ṣeto awọn idari. Fi awọn fifa tabi awọn bọtini lori foonu rẹ ati awọn agbekọri fun awọn iṣe meji: sọ gbolohun ọrọ lọwọlọwọ ni ede ajeji; tẹsiwaju si gbolohun ti o tẹle ki o sọ ọ ni ede abinibi rẹ (eyi ni ọna ti o dara julọ lati ṣe adaṣe).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Bawo ni lati ṣe ikẹkọ</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Tẹ ibikibi ninu ọrọ lori oju opo wẹẹbu tabi ninu iwe kan. Ohun elo naa yoo ka gbolohun akọkọ ni ede abinibi rẹ.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gbiyanju lati sọ gbolohun yii ni ariwo ni ede ti o nkọ.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Tẹ bọtini naa lati gbọ gbolohun yii ni ede ajeji. Ṣe afiwe aṣayan rẹ pẹlu aṣayan AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Tẹ bọtini atẹle. Ìfilọlẹ naa yoo ka gbolohun ti o tẹle ni ede abinibi rẹ.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Awọn ẹya ara ẹrọ ohun elo</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Ṣii awọn aaye ni awọn taabu ati awọn faili lati inu ẹrọ naa (FB2, EPUB, DOCX, TXT ati awọn ibi ipamọ).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Ka ọrọ ni awọn ede abinibi ati ajeji ni awọn iyara oriṣiriṣi. O le fa fifalẹ ọrọ ajeji lati loye rẹ daradara.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Tumọ ọrọ nipasẹ awọn onitumọ ti a ṣe sinu tabi nipasẹ AI ti o fẹ.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Ṣe atilẹyin awọn iṣẹ ti o ni ibamu pẹlu OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Ṣiṣẹ ni abẹlẹ. O le pa iboju naa, kika ati iṣakoso ọrọ yoo tẹsiwaju.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Ṣe atilẹyin iṣakoso awọn bọtini eyikeyi: lori foonu, Asin Bluetooth, iṣakoso latọna jijin tabi keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ifaagun Chrome fun adaṣe igbọran oye ti ọrọ ajeji.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Diẹ ẹ sii nipa ohun elo</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Awọn iṣoro akọkọ ni kikọ awọn ede</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Ni ibẹrẹ ikẹkọ, eniyan yẹ ki o gbọ nikan 100-300 awọn ọrọ ti o wọpọ julọ. Ṣugbọn ni ọrọ lasan gbogbo awọn ọrọ ti ede ajeji ni a gbọ. Nitori eyi, ẹkọ jẹ o lọra pupọ. Ni ibẹrẹ, 70-80% awọn ọrọ ko nilo. Wọn nikan dabaru pẹlu iranti awọn ọrọ akọkọ. Nitorinaa, ohun elo wa yọ awọn ọrọ ti ko wulo kuro ninu ọrọ sisọ.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Awọn fidio ẹkọ wa nibiti awọn ọrọ ti o rọrun nikan ti gbọ. Ṣugbọn wọn jẹ alaidun pupọ, awọn eniyan si fi ikẹkọ silẹ. O tun le rii awọn fidio ẹkọ ti o nifẹ fun awọn ede marun ti o gbajumọ julọ ni agbaye. Fun awọn ede miiran eyi ko ṣee ṣe. Ṣugbọn awọn eniyan fẹ lati kọ awọn ede lati eyikeyi iru fidio, gẹgẹbi awọn ti wọn nwo lojoojumọ.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Igbaradi</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Yan iwọn iwe-itumọ. Tọkasi iye awọn ọrọ ti o fẹ kọ. Fun apẹẹrẹ, lati 100 si 300 ọrọ.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Mu itumọ AI ṣiṣẹ. Eleyi jẹ a gbọdọ. Laisi AI, itumọ deede ati ṣiṣe ohun lati Google tabi Bing yoo ṣiṣẹ.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Yan awọn ede. Jọwọ tọka ede abinibi rẹ ati ede ti o nkọ.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ṣeto igbesẹ ẹhin. Yan akoko igbapada ati siwaju. Fun awọn olubere, aṣayan ti o dara julọ jẹ iṣẹju 1.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Bawo ni lati ṣe ikẹkọ</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Tẹ ibikibi ninu ọrọ lori oju opo wẹẹbu tabi ninu iwe kan. Ohun elo naa yoo ka gbolohun akọkọ ni ede abinibi rẹ.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gbiyanju lati sọ gbolohun yii ni ariwo ni ede ti o nkọ.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Tẹ bọtini naa lati gbọ gbolohun yii ni ede ajeji. Ṣe afiwe aṣayan rẹ pẹlu aṣayan AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Tẹ bọtini atẹle. Ìfilọlẹ naa yoo ka gbolohun ti o tẹle ni ede abinibi rẹ.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Atilẹyin</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Iwe ati oju opo wẹẹbu jẹ ọfẹ. Ti ọna naa ba ṣe iranlọwọ fun ọ, sọ fun awọn miiran nipa rẹ tabi kọ si onkọwe naa.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Iwe</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Bi o ṣe le di agbọrọsọ abinibi ti awọn ede ajeji ni oṣu mẹrin”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Awọn olubasọrọ</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Ede ojula</h2>"
+    }
+  }
+}

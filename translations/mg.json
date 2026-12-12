@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "mg",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Mandehana any amin'ny toko boky</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Boky</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Applications</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">MANAMPY</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Ahoana ny fomba hahatongavana ho mpandahateny amin'ny fiteny vahiny ao anatin'ny 4 volana</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ny fomba haingana indrindra amin'ny fianarana teny vahiny.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ny hevi-dehibe amin'ny fomba dia ny fahazoana haingana ny fahatakarana ny fantsona fahitalavitra, ny fahatakarana ny dikany ankapobeny, tsy misy famakafakana ny antsipiriany. Ny boky manontolo dia eto ambany: tsindrio eo amin'ny toko iray hanitarana azy.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Mamakia boky</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Fampiharan'ny mpanoratra</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Tohano ny mpanoratra</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Boky</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ny fomba haingana indrindra amin'ny fianarana teny vahiny.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ny hevi-dehibe amin'ny fomba fiasako dia ny fahazoana haingana ny fahatakarana ny onjam-peo amin'ny fahitalavitra, ny fahatakarana ny dikany ankapobeny, tsy ny fahazoana ny antsipiriany. Tsy mianatra teny vahiny ianao fa lasa mpandika teny vahiny. Ny fantsom-pahitalavitra dia manana hafainganam-pandeha avo sy avo lenta amin'ny fiteny ampiasaina, izay ahafahanao mahatratra ny fitsipi-pitenenana sy voambolana ambony indrindra. Amin'ity ambaratonga ity, ny teny vahiny dia tazonina sy mivelatra tsy misy olana. Ary ny tanjonao dia ny hahatratra io ambaratonga io, raha tsy izany dia haharitra mandrakizay ny fianarana teny vahiny.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Ny dingana manaraka dia ny mijery andian-tantara, sarimihetsika, ary fandaharana amin'ny fahitalavitra betsaka araka izay azo atao isan'andro, miezaka ny hahatakatra ny antsipirian'ny lahateny vahiny. Ao anatin'ny enim-bolana dia ho azonao hatramin'ny 80 isan-jaton'ny fiteny vahiny.  Afaka taona vitsivitsy dia ho azonao hatramin'ny 95 isan-jaton'ny fiteny vahiny. Aorian'ny fahazoana sofina amin'ny fahitalavitra vahiny dia ho mora ny mianatra mamaky teny, manoratra ary miteny fiteny vahiny.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Aza mamaky boky na dikanteny amin'ny fiteny vahiny raha tsy azonao ny teny vahiny amin'ny sofina.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Ny boky, dikanteny dia fiteny ampiasaina navadika avy amin'ny rafitra fandrenesana ho amin'ny rafitra hita maso. Toy ny hoe manova ny fofona sy ny tsiro ho lahatsoratra: \"Ny akondro dia ovy sy siramamy.\" Ny teny voasoratra dia iray amin'ireo fomba fanerena sy fampitana ny fiteny ampiasaina, ka tsy azo atao ny mianatra teny vahiny amin'izany fomba izany. Ampitahao, ohatra, ny haben'ny fifanakalozan-dresaka kely amin'ny sarimihetsika izay notehirizinao ho rakitra video, rakitra audio, ary rakitra lahatsoratra. Ny fahasamihafana misy eo amin'ireo rakitra ireo dia in'arivony - araka ny hevitrao dia fampahalalana tsy ilaina izany?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Ohatra, ny andian-teny hoe \"Inona no ataonao androany?\" no hany fomba ahafahanao manoratra izany. Amin'ny fiteny ampiasaina dia manana fanononana an'arivony io fehezanteny io. Miankina amin'ny toetran'ny mpiteny teratany izany:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Tenin-drazana</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Toerana onenana</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sata sosialy</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Ny fahadisoam-pitenenana, aretina</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Voafetra amin’ny fari-piainan’ny fitenin-drazany ny olona iray, izany hoe miteny sy mandre amin’ny feo sasany izy. Noho izany, amin'ireo matetika ireo ihany no afaka mandre teny vahiny sy miteny fiteny vahiny.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Ny Linguistics dia mampihena ny fiteny tsy misy fiafarana ho amin'ny teny vitsivitsy sy fitsipi-pitenenana. Mandritra izany fotoana izany, ny linguistika dia manasarotra manokana ny teny voasoratra, izay mamindra antsika lavitra kokoa amin'ny fiteny voalohany.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Inona no atao hoe soratra hieroglyphic? Izany dia rehefa tsy mitovy ny tsipelina ny teny iray sy ny fandikana azy. Ary hita fa ny teny anglisy sy arabo dia soratra hieroglyphique amin'ny ampahany, toy ny teny sinoa. Ahoana no ahafahana mianatra teny vahiny toy izany?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Azonao atao ny mamaky litera vahiny araka izay tianao, toy ny litera \"A\" ho an'ny litera \"B\", ny litera \"B\" ho \"274\", ny litera \"C\" ho \"ABC\" sy ny sisa! Tsy misakana anao tsy hahazo teny vahiny voasoratra anefa izany. Amin'izany fomba izany dia mamorona ny dikan-teninao manokana amin'ny teny vahiny ianao, fa raha te hifandray amin'ny teratany miteny vahiny ianao dia tsy ho afaka hifankahazo. Mitranga izany, ohatra, raha mianatra teny vahiny ianao miaraka amin'ny fanampian'ny boky fianarana, fampianarana, izay mamaritra ny feon'ny fitenin-drazanao ny phonetika amin'ny fiteny vahiny.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Azo atao ve ny mampiofana ny hozatrao ara-tsaina fotsiny? Nahoana araka ny hevitrao no afaka mianatra mahatakatra ny teny vahiny amin'ny alalan'ny sofina (fihetsehan'ny eardrum). Sa mianatra miteny vahiny (fihetsehan'ny hozatry ny molotra sy ny lela)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ny tena “fiteny vahiny” dia midika hoe mandre “fiteny vahiny” ary tsy maintsy mahita “fiteny vahiny”. Raha kabary vahiny ihany no henonao fa tsy hitanao ny contexte feno dia tsy fantatrao tsara ny zava-mitranga. Tokony ho maminavina ny zava-drehetra ao amin'ny boky ianao, saingy tsy azo atao ny mamaritra ny zava-drehetra. Izany dia miteraka olana amin'ny fomba hifidianana ny fandikan-teny marina ho an'ny teny vahiny avy amin'ny safidy maro.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Raha mianatra fiteny vahiny ianao amin'ny alàlan'ny andian-tantara amin'ny fahitalavitra misy dikanteny amin'ny fiteny vahiny, raha ny marina dia mianatra fiteny vahiny roa samy hafa ianao amin'ny fotoana iray - ny fiteny an-tsoratra sy ny fiteny miteny. Ary satria mahery folo heny noho ny rafi-pandrenesana ny rafi-maso olombelona, ​​dia tsaroanao ny teny vahiny iray ho sarin'ny litera vahiny maromaro, ary voafehin'ity sary ity ny teny feo. Noho izany dia tena mora ny mianatra mamaky teny vahiny, ary tsy azo atao ny mianatra mihaino andian-dahatsoratra amin'ny teny vahiny.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Inona no teny vahiny tokony hotadidinao izao, inona no teny any aoriana, ary inona no teny tsy tokony hotadidinao.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ny zavatra sarotra indrindra rehefa mianatra teny vahiny dia ny voambolana. Saika ny teny vahiny rehetra niezahanao hotadidina dia adinonao rehefa afaka kelikely. Ny anton'izany dia tena tsotra, ny hery lehibe indrindra amin'ny atidoha dia ny manadino. Ny tenin-drazanao koa dia hadino sy havaozina hatrany satria mihaino sy miteny ary mieritreritra tsy tapaka amin'ny fitenin-drazanao ianao. Izany hoe, arakaraka ny tsy fihainoanao sy fitenenanao ary fieritreretanao amin’ny tenin-drazanao na ny tenin-drazanao no mahakely ny voambolanao.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Tsy azo atao ny mitadidy teny vahiny tamin'ny voalohany! Ny ezaka rehetra ataonao mitadidy teny vahiny (fotoana 5-30 segondra eo ho eo isaky ny teny) na raha maheno an'io teny vahiny io amin'ny sarimihetsika na lahatsoratra ianao (latsaky ny iray segondra isaky ny teny) dia mampitombo ny \"fotoana fitahirizana\" ny teny ao amin'ny fitadidianao.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ny fanandramana voalohany mitadidy teny vahiny - ny \"fiainana fitahirizana\" ny teny vahiny ao amin'ny fitadidianao dia eo amin'ny 15 minitra eo ho eo (jereo ny Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Ny fanandramana faharoa mitadidy teny vahiny na ny fanekena voalohany ny teny vahiny amin'ny sarimihetsika na lahatsoratra.. 1 ora.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Andrana fahatelo mitadidy teny vahiny na fanekena faharoa ny teny vahiny amin'ny sarimihetsika na lahatsoratra.. 8 ora.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ny fanandramana fahefatra mitadidy teny vahiny na ny fanekena fahatelo ny teny vahiny amin'ny sarimihetsika na lahatsoratra.. 24 ora.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Tandremo ny fahasamihafan'ny faharetan'ny fitadidiana teny vahiny iray sy ny faharetan'ny famerenana indray mandeha io teny vahiny io. In-100 ny fahasamihafana fa mitovy ny vokany!!! Noho izany, mba tsy handany fotoana amin'ny fitadidiana ny teny vahiny, dia tokony handinika tsy tapaka ny voambolanao ianao. Inona no mety ho tsara kokoa noho ny fantsona vaovao amin'ny fahitalavitra izay mamerina teny 100-300 isa-minitra ho anao?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Nahoana no tsy ilaina ny karatra misy teny vahiny? Andeha atao hoe te hahatsiaro ilay teny vahiny hoe \"papaya\" ianao. Isan'andro dia mamaky sy mandre teny vahiny arivo ianao. Indray mandeha isaky ny teny 20.000 ny fatran'io teny io ao amin'ny lahatsoratra, izany hoe ho hitanao indray mandeha isaky ny telo herinandro io teny io ary hohadinoinao io teny io rehefa afaka 15 minitra. Firy ny teny toy izany anananao? Saika ny zavatra rehetra...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Izany no antony, taorian'ny taona maro nianarana teny vahiny, ny voambolanao dia teny am-polony maromaro. Fa raha mijery fahitalavitra amin'ny hafainganam-pandeha 100-200 isa-minitra mandritra ny ora maromaro isan'andro, dia afaka mahatsiaro ny teny tsy fahita firy toy ny \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Hita fa samy manana ny hafainganam-pandehany ny teny tsirairay rehefa mahatadidy io teny io. Raha ambany kokoa ny hafainganam-pandehan'ny fihainoanao, dia ho hadinonao tokoa io teny io.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Ahoana no hianarana teny vahiny marina sy haingana.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Ohatra, tianao hotadidina ny teny vahiny hoe \"vorona\". Amin'ny fiteninao, io teny vahiny io dia mitovitovy amin'ny hoe \"hazo\", \"mena\", \"kodiarana\". Ny \"vorona\" sy ny \"hazo\" dia tsy safidy tsara ho an'ny fitadidiana ny teny. Andrana indray. Araka ny hitanao, io teny vahiny io dia mitovy amin'ny teny hoe \"asa\", \"akoho\" amin'ny fiteninao. Ny \"akoho\" dia safidy tsara amin'ny fitadidiana teny vahiny.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Toy ny hoe tsy mianatra teny vahiny ianao, fa manitatra ny tenin-drazanao miaraka amin'ny teny mitovy hevitra. Ary avy eo, amin'ny fanovana ny matetika ao anatiny, dia mifindra avy amin'ny tenin-drazanao ho amin'ny fiteny vahiny ianao, toy ny mifindra avy amin'ny tenin-drazanao ho amin'ny fiteny vetaveta.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Ahoana no hamalianao ny fanontaniana hoe \"ha ha ha?\" (frequency amin'ny fiteny vahiny iray)? Heveriko fa \"la la la\" ny valinteninao.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ny fitsipi-pitenenana dia manakana anao tsy hianatra teny vahiny.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Tsy maintsy mamakafaka tsy miankina amin'ny fiteny vahiny ianao ary mitadidy ny \"fitsipika gramatika\" ho teny iray. Tena zava-dehibe, tsy tokony hisy fitsipi-pitenenana: adjectives, nouns, fahadimy amby roapolo endrika passive amin'ny ho avy. Rehefa mamaritra ny teny hoe \"asa\" ho toy ny matoanteny ianao, dia mameno ny tenanao amin'ny fampahalalana tsy ilaina izay manakana anao tsy hianatra teny vahiny. Ny tanjonao dia tsy ny fitadidiana fitsipika ara-pitsipi-pitenenana, fa ny fanazaran-tena mandra-pahatongany ho tonga ho azy tanteraka, toy ny amin'ny fitenin-drazanao.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ny fitsipi-pitenenana dia pseudoscience. Ohatra, raha ao amin'ny kabary mahazatra ny isa \"5\" dia hita matetika aorian'ny isa \"26\", dia fitsipika gramatika izany. Raha misy isa hafa miseho aorian'ny isa \"26\", izany dia fanavahana na fomba fiteny. Noho izany, ny fitsipi-pitenenana dia mamaritra afa-tsy 5-10% amin'ny fiteny ampiasaina. Izany hoe, ny fitsipi-pitenenana dia matematika, izay misy isa roapolo ka hatramin'ny telopolo (a, m, s...), fa eto ny roa heny dia tsy mitovy ny efatra.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Raha mitranga ny tsy ampoizina ary tadidinao ny fitsipi-pitenenana rehetra, dia tsy ho afaka hifandray amin'ny mpiteny teratany ianao. Hitanao ve fa miadana ny olona miteny amin'ny fampiasana boky fitsipi-pitenenana? Izany dia satria be loatra amin'ny fitsipi-pitenenana ny atidohany. Nahoana ireo olona ireo no miteny tsy misy fiatoana aty aoriana? Satria izy ireo dia manao automatique tsikelikely ny fitsipi-pitenenana amin'ny fiteny vahiny. \"Rapping\" \"Rhyming\" \"MCing.\" “La-la-la.” Nahoana no manao tsianjery ny matematika rehetra amin'ny fiteny vahiny. Afaka manomboka rima avy hatrany ianao, mampitombo tsikelikely ny fahasarotan'ny fitsipi-pitenenana.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Mianara fiteny vahiny iray ihany isaky ny mandeha.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Aza mitsiriritra! Aza mianatra fiteny vahiny roa na maromaro miaraka, raha tsy izany dia tsy hianatra fiteny ianao. Ohatra:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Raha mianatra fiteny vahiny roa misesy ianao dia handany enim-bolana amin'ny fiteny vahiny tsirairay.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Raha mianatra fiteny vahiny roa miaraka ianao dia handany 2 taona amin'izany. Raha mianatra fiteny vahiny roa amin'ny fotoana iray ianao, dia handany 2 taona amin'izany ianao (ny isan'ny fiteny vahiny nianatra miaraka amin'ny herin'ny roa).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Isan`andro dia tokony hisy 5-10 lesona 10-5 minitra.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Raha atambatra, tokony ho adiny iray na mihoatra isan'andro ny faharetan'ny kilasy! Mahazoa elanelana kely indrindra eo anelanelan'ny lesona. Arakaraka ny ela ny fiatoana eo anelanelan'ny kilasy no adino ny teny vahiny (jereo Wikipedia “Ebbinghaus Curve”). Ny lesona 10 misy 5 minitra tsirairay dia tsara kokoa noho ny lesona 5 misy 10 minitra tsirairay avy. Arakaraka ny ela ny lesona no ratsy kokoa ny vokatrao... Fehezo tsy hihoatra ny 10-15 minitra ny faharetan'ny lesona. Raha mihoatra ny fe-potoana ianao dia ataovy izay hampitsahatra ny lesona ary mandehana misakafo, miala sasatra ary milalao. Tsy voafetra ny faharetan'ny lesona, ohatra, mandehana any amin'ny trano fidiovana ary mijery ny televiziona tianao amin'ny fotoana iray. Ohatra:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Manana lesona adiny roa amin'ny fiteny vahiny indray mandeha isan-kerinandro ianao. Aoka hatao hoe nanao tsianjery teny 100 ianao tao anatin'ny lesona iray. Ny Ebbinghaus Curve dia manombana fa aorian'ny herinandro dia ho afaka hahatsiaro teny 10-20 eo ho eo ianao. Saingy noho ny fiezahanao mitadidy teny vahiny be loatra amin'ny fotoana iray sy lesona lava be dia teny 0-5 ihany no ho tadidinao.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Manana lesona dimy dimy minitra isan'andro ianao. Mitadidy teny vahiny 15 isan'andro ianao ary mamerina teny vahiny avy amin'ny lesona teo aloha. Noho izany, ao anatin'ny herinandro dia hahatsiaro teny vahiny 100 ianao.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Ny fiteny vahiny rehetra dia manana fahasarotana mitovy.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ny fiantraikany mahafinaritra hafa amin'ny fombako dia ny fiteny vahiny rehetra dia manana fahasarotana mitovy. Sinoa = Anglisy = Rosiana = Tiorka sy ny sisa. Andeha isika hanao kajy:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Saika mitovy ny isan'ny teny amin'ny fiteny vahiny rehetra.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Saika mitovy ny fahasarotan'ny fiteny eoropeana sy aziatika.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Araka ny traikefako, ny olona tsy nahita fianarana dia mianatra fiteny vahiny haingana kokoa.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Inona no mahatonga ny fiteny tatsinanana ho sarotra kokoa noho ny fiteny hafa? manoratra! Amin’ny fiteny eoropeanina, ny feo tsirairay dia samy manana ny literany, ary amin’ny teny sinoa, ny teny tsirairay dia manana ny toetrany, izay arivo heny kokoa. Na dia mianatra fiteny eoropeanina “mora” aza, ny famakiana amin'ny fiteny vahiny dia manakana tanteraka ny fihainoana; rehefa mianatra teny sinoa dia lasa nofy ratsy daholo...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Ahoana ny fomba fitenenana teny vahiny, nefa tsy takatry ny sofina ny teny vahiny?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Efa renao ve fa miteny tsy mahazatra ny olona teraka marenina? Na dia mifehy ny fihetsiky ny lelany, ny molony, ny fofonaina aza izy ireo ho an'ny fanononana \"marina\" ny feo, litera, teny rehetra. Tsy naheno an’ilay lahateny mihitsy anefa izy ireo! Noho izany, aza manandrana miteny teny vahiny vao afaka mahazo an'io teny vahiny io amin'ny sofina. Ny olona adala dia mamorona paradox amin'ny fampiasana formula gramatika, rehefa afaka \"miteny\" ny teny vahiny ny olona iray, nefa tsy mahazo teny vahiny amin'ny sofina.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Tena mila fanononana marina amin'ny fiteny vahiny ve ianao? Raha eny, dia mihainoa ary mitenena betsaka amin'ny fiteny vahiny dia ny atidohanao no hanitsy ny fanononanao. Nahoana ianao no miteny ny tenin-drazanao tsy misy lantom-peo?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Mankaleo ny mamaky boky amin'ny feo avo hanatsarana ny fanononanao amin'ny fiteny vahiny.  Ary ny hira no safidy tsara indrindra! Nifidy rap aho mba hampiharana fanononana. Ny mafy kokoa no tsara kokoa. Tsy mila manao tsianjery hira be dia be ianao. Hira iray na roa amin'ny teny vahiny ihany no ilainao, satria mampiofana ny lelantsika sy ny molotsika isika mba hanonona ny phonemes amin'ny fiteny vahiny.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Nahoana ianao no mila mahita olona miteny vahiny?  Rehefa hitanao ny fihetsiky ny mpandahateny, dia mora kokoa aminao ny mahazo ny teniny. Taty aoriana, rehefa miezaka miteny vahiny ianao, dia hamerina amin'ny tsy fahatsiarovan-tena ireo fihetsiky ny mpandahateny ireo.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Tsy maheno na manana olana amin'ny fandrenesana fonema amin'ny fiteny vahiny?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Sarotra aminao ve ny mandre litera na teny amin'ny fiteny vahiny? Aza manahy fa tsy hanakana anao tsy hianatra teny vahiny izany. Mariho, ohatra, ny fomba nanovanao ny tenin-drazanao. Aza mianatra fonetika amin'ny fiteny vahiny.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Efa nahita fanandramana mahaliana miaraka amin'ny lahatsoratra ve ianao izay tsy misy dikany ny litera rehetra amin'ny teny, afa-tsy ny litera voalohany sy farany? Mbola azo takarina ihany anefa ilay lahatsoratra! Izany koa no mitranga rehefa mianatra teny vahiny. Ny litera sasany amin'ny fiteny vahiny henonao avy hatrany, ny litera sasany dia manomboka renao raha tsy afaka volana vitsivitsy.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Ny fiteny sasany dia manana o maro, toy ny Vietnamiana. Na litera maromaro \"s\", ohatra amin'ny teny Rosiana. Ahoana no hanazavana ny fahasamihafana misy eo amin'izy ireo? Tsy misy afa-tsy ny mijery sy mihaino teny vahiny mandritra ny fotoana maharitra.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Te hianatra manamboatra ny fiaranao ve ianao? Mahalana ianao no mila manamboatra ny fiaranao, ary mila fotoana ela ny fianarana. Noho izany, aleonao mifandray amin'ny trano fanamboarana fiara. Te hianatra hanoratra ve ianao? Afaka manoratra toy ny faharanitan-tsaina artifisialy ve ianao? Tsia..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Inona ny haavon'ny fiteny vahiny ilain'ny mpanadio sy mpandika teny?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Inona ny haavon'ny teny vahiny ilainao? Te hiasa ho mpandika teny miaraka any Shina ve ianao na handehandeha manerana an'i Frantsa? Angamba ianao te hanaitra ny rehetra amin'ny fanononanao tonga lafatra, voambolana misy teny 100 tapitrisa? Raha mila teny vahiny ho an'ny fifandraisana isan'andro ianao, dia tsy haka fotoana be ny fampiofanana sy fanohanana.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Raha te hiasa ao Arabia Saodita na Shina ianao mandritra ny fotoana fohy, nahoana ianao no mila Arabo na Sinoa? Nahoana ianao no mandany enim-bolana hianarana teny vahiny raha toa ka herintaona monja no mila teny vahiny?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Raha tsy ho ela ianao dia handeha any ivelany mandritra ny fotoana maharitra, dia ampiofaho araka izay azo atao ny fahatakaranao ny fihainoana ny kabary vahiny. Volana vitsivitsy alohan'ny hiaingana ho any amin'ny firenena hafa dia velomy ny kabary vahiny.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Raha handeha ianao ao anatin'ny 1-2 taona, dia ampio ny fihainoanao ny fihainoanao ny kabary vahiny araka izay azo atao. Ary rehefa mahatratra ny haavon'ny teny vahiny ianao, dia tsy maintsy mitazona ny teny vahiny amin'ny fitadidiana miaraka amin'ny fanampian'ny fahitalavitra (mode standby). Ary koa, volana vitsivitsy alohan'ny hiaingana ho any amin'ny firenena hafa, ampio ny lahateninao.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Fetra taona 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Tsy misy dikany ny filazana fa ny ankizy mianatra teny vahiny haingana kokoa noho ny olon-dehibe. Ny olon-dehibe dia mamakafaka ny fitsipi-pitenenana haingana kokoa ary mitadidy teny vahiny haingana kokoa. Heveriko fa izany no mahatonga ny ankizy latsaky ny 14-15 taona tsy tokony hianatra teny vahiny. Mandany 7-10 taona ny ankizy amin'ny tontolon'ny fitenin-drazany mba hahatratrarana ny haavon'ny olon-dehibe ao anatin'ny enim-bolana. Raha tsy teratany ny ray aman-dreny na ny mitovy taona aminy, dia tsy hahay teny vahiny ny ankizy. Aza mampijaly ny zanakao amin'ny fiteny vahiny! Raha tsy azonao antoka fa hianatra na hiasa any an-tany hafa ny zanakao, dia aza terena hianatra teny vahiny.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithm amin'ny fanofanana voambolana, fitsipi-pitenenana, fihainoana amin'ny teny vahiny ary fitenenana amin'ny fiteny vahiny.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Raha te hianatra teny vahiny ianao dia aza mampiasa sarimihetsika, podcasts, mampiasa andian-dahatsoratra amin'ny fahitalavitra, anime ihany. Satria ny sarimihetsika tsirairay, ny sariitatra dia manana ny voambolany manokana. Ary tsy maintsy mihaino ny teny mahazatra indrindra amin'ny fiteny vahiny mandritra ny fotoana maharitra ianao mba hahatsiarovanao ireo teny ireo. Nijery filma momba ny dokotera, ohatra, ianao ary nitadidy ny teny hoe “stethoscope” tamin’ny fiteny vahiny. Avy eo ianao dia mijery sarimihetsika momba ny dinosaurs, ary ny teny hoe \"stethoscope\" dia hadino. Vokatr'izany dia very 10-30 segondra ianao.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Tsy ny andian-tantara rehetra amin'ny fahitalavitra dia mety amin'ny fianarana teny vahiny. Raha mianatra teny anglisy amerikana ianao, dia aza hadino ny fandaharana amin'ny fahitalavitra rehetra misy lantom-peo anglisy sy italiana. Izany dia mitovy amin'ny fianarana teny vahiny 2-3-4 amin'ny fotoana iray ihany. Voalohany dia mila mianatra teny anglisy amerikana ianao, avy eo dia afaka mianatra accent britanika sy indiana ianao.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Ny fombako dia mampiasa dikanteny iray ihany:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ny dikanteny voalohany dia ny dikanteny tany am-boalohany, izay nadikan'ny mpandika teny an-tserasera rehetra (ohatra, dikanteny mandeha ho azy avy amin'ny YouTube) amin'ny fiteninao. Ny mpandika teny amin'ny Internet indraindray dia manana olana amin'ny fitsipi-pitenenana. Fa ny mpandika teny amin'ny Internet dia manao fandikan-teny tsara, amin'ny fiheverana ny toe-javatra ankapobeny.  Izany dia mamonjy antsika amin'ny maminavina ny fandikana ny teny avy amin'ny safidy 10-20 ao amin'ny rakibolana. Ary indrindra ny fiezahanao tsy misy ilana azy hitadidy ireo safidy fandikan-teny rehetra ho an'ny teny vahiny. Tena zava-dehibe tokoa fa ny filaharan'ireo teny nadika ao amin'ny dikanteny dia saika mitovy amin'ny video tany am-boalohany. Ary ny tena zava-dehibe dia tsy afaka mamaky amin'ny fiteny vahiny ianao: rakibolana, dikanteny tany am-boalohany, boky, raha tsy nahatratra ny haavon'ny fahatakarana ny fihainoana ny fantsona fahitalavitra vahiny.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ny dikanteny faharoa dia ny dikanteny voalohany. Ampiasao izy ireo, ohatra, amin'ny fanadinana fidirana iraisam-pirenena.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Alohan'ny hianarana teny vahiny dia mifidiana andian-tantara amin'ny televiziona misy fifanakalozan-dresaka be dia be. Raha tantara mitohy amin'ny fahitalavitra tsy fantatra ilay izy, dia jereo kely amin'ny fitenin-drazanao mba hanombanana ny kalitao, ny fahasarotana ary ny hamafin'ny fifanakalozan-dresaka ao amin'ny andian-tantara.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Ny latabatra dia mampiseho ny tantara mitohy amin'ny fahitalavitra izay nianarako teny anglisy taloha. Andramo ny hampihenana ny isan'ny fifindrana avy amin'ny andian-dahatsoratra tsotra mankany amin'ny fantsona fahitalavitra sarotra. Ampitomboy tsikelikely anefa ny fahasahiranana amin’ny tantara mitohy amin’ny fahitalavitra mba tsy hisian’ny teny sy fitsipi-pitenenana vaovao be loatra.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>voambolana.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>fitsipi-pitenenana.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Kabary.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Ambaratonga fidirana.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Série TV Alf, Friends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Série TV Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Ambaratonga antonony.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Série TV American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>andiany roa lahy sy tapany.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>andiany roa lahy sy tapany.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Avo lenta.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Série TV The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Fahatakarana tsara ny fihainoana ny fantsona fahitalavitra.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Raha tsy nahita andian-dahatsoratra na anime amin'ny fiteny vahiny irina ianao, dia ampiasao izay horonan-tsary misy dikanteny (Youtube, Netflix, intelligence artificial).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Tsy ilaina ny mijery tantara mitohy amin'ny fahitalavitra hatrany am-piandohana ka hatramin'ny vanim-potoana farany indrindra, na hahatakatra tanteraka ny andian-tantara amin'ny sofina. Indraindray dia mijery andian-dahatsoratra saro-pady kokoa na fahitalavitra vahiny; raha azonao ny dikan'ny fifanakalozan-kevitra amin'ny ankapobeny, dia mitsambikina mankany amin'ny ambaratonga manaraka ny fahasarotan'ny andian-tantara amin'ny fahitalavitra. Ohatra, aorian'ny fizaran-taona efatra amin'ny namana dia manomboka mahazo ny ankamaroan'ny fifanakalozan-kevitra ao amin'ny The Big Bang Theory ianao, avy eo mitsambikina mijery ny The Big Bang Theory. Ary raha, taorian'ny fizaran-taona dimy an'ny The Simpsons, dia nanomboka nahatakatra ireo mpaneho hevitra ara-politika ao amin'ny CNN ianao, dia miroso amin'ny ambaratonga ambony indrindra...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Leo nianatra teny vahiny aho noho ny fanampian'ny andian-tantara iray, noho izany dia nijery andian-dahatsoratra 3-5 mitovy fahasarotana aho, mifamadika eo anelanelan'izy ireo isaky ny 2-5 minitra. Ohatra, ny andian-tantara ao amin'ny fahitalavitra \"Lehilahy roa sy tapany\" dia mitovy amin'ny saro-takarina amin'ny andian-tantara \"Namana\", ary ny \"American Dad\" dia mitovy amin'ny \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Level \"Chaos\". Amin'ny fianarana teny vahiny dia ny 2-3 volana voalohany ihany no sarotra.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Tokony hifidy ny andian-dahatsoratra mora indrindra hianarana teny vahiny ianao. Amin'ity ambaratonga ity dia tsy azontsika hoe aiza no misy ny fiandohana sy fiafaran'ny teny vahiny. Raha mahazo fifanakalozan-kevitra kely amin'ny andian-tantara iray ianao, dia aoka ho azo antoka ny hanohy ny fijerena ny fahitalavitra, tsy mila mitady ny teny rehetra tsy azonao ao amin'ny rakibolana. Raha tsy azonao ilay resaka dia avereno in-1-2-3 ilay video. Zarao ho fizarana 1-2 segondra ny fifanakalozan-kevitra lava, toy ny hoe miato na maka rivotra ilay mpilalao. Ny manaraka dia ny algorithm manaraka:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Azonao ve ny fifanakalozan-kevitra taorian'ny famerimberenana 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Eny. Manohy mijery ny tantara mitohy amin'ny fahitalavitra izahay.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Tsia. Manaraka ny algorithm izahay.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Matetika ve ianao no mandre teny tsy takatry ny saina amin'ny kabary vahiny izay mamorona teny iray na antsasaky ny teny na teny maromaro amin'ny fiteny vahiny? Mety ho teny mahazatra (\"latabatra\", \"isika\", \"maloto\", \"manao\") na teny ovain'ny fitsipika ara-pitsipi-pitenenana (\"maitso\", \"vita\", \"ny ahy\"). Ataovy tsianjery ny teny ho toy ny teny ampiasaina amin'ny toe-javatra iray manokana, fa tsy ho toy ny teny ao amin'ny endrika \"tsy ara-dalàna past tense\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Toy izany koa no mitranga eto rehefa manao tsianjery ny isa rehetra amin'ny fotoana iray ianao. Ary rehefa manandrana milaza ny isa \"5\" ianao dia voatery manisa manomboka amin'ny isa \"1\" ka hatramin'ny isa \"5\".  Ny isa tsirairay dia tsy maintsy atao tsianjery misaraka; Ho hitanao ny isa \"0\" sy \"1\" amin'ny volana voalohany amin'ny fianarana teny vahiny toy ny isa mahazatra indrindra, ary ny isa \"9\" dia ho tonga aminao roa volana aty aoriana. Ny teny hoe \"izaho\", \"my\", \"seza\", \"izaho\" dia teny efatra samy hafa, tsy ilaina ny manangona azy ireo.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Fidio fotsiny ny teny mahazatra indrindra hotadidina amin'ny fiteny vahiny. Aorian'ny fiezahanao voalohany hitadidy teny iray ao amin'ny fitadidianao, raha ao anatin'ny 15 minitra ianao dia tsy mahita an'io teny io amin'ny fahitalavitra indray, dia ho hadinonao io teny io. Aorian'ny andranao fanindroany mitadidy teny iray dia hanana adiny 1 eo ho eo ianao hihaona amin'io teny io amin'ny andian-tantara iray, ny andrana fahatelo dia 8 ora, ny andrana fahefatra dia 24 ora. Izany hoe, ity teny ity dia tokony hiseho matetika amin'ny fahitalavitra mba tsy hanadino ity teny ity. Raha tsy mahazo hafainganam-pandeha mihoatra ny 180 kilometatra isan'ora ilay fiaramanidina dia tsy hiainga mihitsy.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Eny. Efa imbetsaka ianao no nandre teny tsy fantatra tamin'ny fiteny vahiny. Andramo ity teny ity amin'ny dikanteny amin'ny fitenin-drazanao. Raha tsy azonao antoka fa nahita ny teny marina amin'ny dikanteny iray amin'ny fitenin-drazanao ianao dia tsidiho io teny io amin'ny manaraka. Raha matoky ianao dia henoy in-1-2-3 ny ampahany amin'ny fifanakalozan-kevitra izay misy an'io teny io mba handrenesana sy hahatsiarovana tsara an'io teny io. Raha tena teny mahazatra amin'ny fiteny vahiny izy io dia ho hitanao hatrany hatrany io teny io. Aorian'ny fihaonana tsirairay amin'ity teny ity dia hitombo ny fe-potoana fitahirizana an'io teny io ao amin'ny fitadidianao. Aza miraharaha ny teny tsy fahita firy! Miady amin'ny faniriana hanao tsianjery ny teny rehetra amin'ny fiteny vahiny izay tsy azonao! Tsy misy ilana azy izany! Raha tsy mahita teny mitovy hevitra hahatsiarovanao teny iray ao anatin'ny 10-20 segondra ianao dia avelao amin'ny manaraka ity teny ity.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Tsia. Mandrosoa amin'ny algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Saika fantatrao daholo ny teny amin'ny fiteny vahiny, nefa tsy azonao ny fifanakalozan-kevitra?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Eny. Midika izany fa mifandray amin'ny fitsipi-pitenenana ny olana. Ao anatin'ny 20-30 segondra dia mila mamakafaka ny fifanakalozan-kevitra ao amin'ny andian-dahatsoratra amin'ny fahitalavitra, inona ny teny vahiny ary ny fomba mahaforona fitsipi-pitenenana ireo teny ireo (\"Raha ..., dia ..\", \"Tokony ho ..\", \".. naorina ..\"). Raha tsapanao fa sarotra loatra aminao izany dia tsidiho ity fifanakalozan-kevitra ity amin'ny manaraka.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Raha takatrao hoe iza amin'ireo teny vahiny no mandrafitra ny rafitra ara-pitsipi-pitenenan'ny fifanakalozan-kevitra iray, dia diniho hoe impiry ianao no mifanena amin'io fitsipika ara-pitsipi-pitenenana io (\"Izaho no hanao\", \"tsy hanao izany ianao\"). Raha heverinao fa zara raha mahita fanorenana ara-pitsipi-pitenenana toy izany ianao, dia aza averina amin'ny fahitalavitra ity fifanakalozan-kevitra ity. Raha hitanao fa matetika ianao no mahita fomba fiteny toy izany, dia henoy imbetsaka ity fifanakalozan-kevitra ao amin'ny fahitalavitra ity. Henoy tsara indrindra ireo teny amin’ny fiteny vahiny izay mandrafitra fitsipika ara-pitsipi-pitenenana, ary tadidio ho teny iray, rima. Ohatra, toy ny fanononana ny nomeraon-telefaoninao. \"1, 2, 3, 4, 5\" dia tsara kokoa noho ny \"5, 6, 2, 2\" na \"56, 22.\" Tsy maintsy mihaino \"5, 6, 2, 2\" mandritra ny fotoana maharitra ianao raha te-hanao ho azy io fitsipi-pitenenana io. \"Tsy maintsy izy\", \"Ilainao satria\" dia teny roa samy hafa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Tsia. Vakio ny dikanteny ary tohizo ny fijerena ny tantara mitohy amin'ny fahitalavitra.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Tapitra ny sarotra indrindra! Miezaka miteny vahiny izahay.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Raha heverinao fa manana haavo ampy hijerena andian-tsarimihetsika tsotra ianao, dia jereo fotsiny ny andian-tsarimihetsika mandritra ny adiny 1-2 isan'andro mba hitazonana ny teny vahiny ao amin'ny fitadidianao. Noho izany, ao anatin'ny 1-2 taona dia hahatratra ny haavon'ny fahatakarana ny fantsona fahitalavitra ianao. Fa raha te-hatratra haingana ny haavon'ny avo indrindra, dia andao hanova kely ny algorithm.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Tsy maintsy mihaino tsy tapaka ny teny amin'ny fiteny vahiny izay mandrafitra ny fitsipi-pitenenana amin'ny fiteny vahiny ianao. Saingy noho izany dia mihena ny isan'ny fizarana amin'ny andian-tantara nojerena, ary noho izany dia mijanona ny fitomboan'ny voambolanao. Ahoana no hamahana ity olana ity?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Mijere andian-tantara amin'ny fahitalavitra sarotra hampitomboana ny voambolanao; Aza mamakafaka ny fitsipi-pitenenana amin'ireo andian-tantara ireo; Mandany 70% amin'ny fotoananao amin'ireo andian-tantara ireo.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Mba hianarana ny fitsipi-pitenenana, ampiasao andian-tantara amin'ny fahitalavitra misy teny tsy fantatra amin'ny fiteny vahiny; aza manao tsianjery teny rehefa mijery ireny andian-tantara ireny; Mandany 30% amin'ny fotoananao amin'ireo andian-tantara ireo.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Amin'ity ambaratonga ity dia afaka manofana ny kabary ianao. Raha tsy azonao ny teny vahiny amin'ny ambaratonga tianao hitenenana dia mila manohy mianatra voambolana sy fitsipi-pitenenana ianao.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Amin'ny voalohany dia tokony hiteny tsy misy fiafaran'ny teny, fehezanteny matoanteny, idioms.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Mampiasà teny sy fitsipi-pitenenana izay tadidinao tao anatin'ny 2-3 segondra voalohany!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Aza mampiasa boky fianarana sy diksionera!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Aza manahy momba ny fanononana marina!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Ohatra, te hilaza ilay andian-teny ianao hoe \"Tokony handeha any amin'ny fivarotana ianao ary hividy ronono\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ianao. Any. Tena\" no andrana voalohany lazainao. Avy eo, manondro ny lalana mankany amin'ny fivarotana ianao ary mankany amin'ireo tavoahangy feno ronono.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Rono. Tsy maintsy\" - andrana faharoa ao anatin'ny herinandro.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ianao. Mivarotra. Miantsena. Ronono\" - ao anatin'ny telo herinandro.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Tsy mila mitadidy teny vahiny tsy fantatra sy fitsipi-pitenenana eto!  Mila miezaka manonona imbetsaka ilay fehezanteny ianao, dia holazainao ho azy.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Arahabaina! Miteny teratany ianao izao. Ny fihainoana kabary vahiny sy fitenenana teny vahiny dia ataon'ny atidohanao tsy misy fandraisana anjaran'ny sainao.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Rehefa tonga amin'ny ambaratongan'ny andian-tantara sarotra amin'ny fahitalavitra ianao dia tsy manasaraka ny andian-tantara amin'ny fitsipi-pitenenana sy ny andian-dahatsoratra amin'ny voambolana. Mijere andian-tantara amin'ny hafainganam-pandeha ambony indrindra, miezaha miato kely mba hijery andian-tantara amin'ny fahitalavitra betsaka araka izay azo atao. Saingy tsy maintsy takatrao ny ankamaroan'ny fifanakalozan-kevitra amin'ny andian-tantara iray mba hahaliana anao. Ataovy tsianjery afa-tsy ny teny vahiny matetika indrindra amin'ny fifanakalozan-kevitra isaky ny 2-5 minitra ary diniho ny fitsipi-pitenenan'ny fehezanteny tsy takatry ny saina amin'ny andian-tantara iray isaky ny 3-10 minitra. Manafaingana hatrany, miezaha mijanona kely kokoa...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ny olana lehibe amin'ity ambaratonga ity dia tsy maintsy manery ny tenanao hianatra ianao. Te hiala sasatra sy hijery tantara an-tsarimihetsika ianao, saingy tsy vitanao izany. Tsy maintsy mihaino tsara foana ny kabary vahiny ianao rehefa mijery tantara mitohy amin'ny fahitalavitra.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Rehefa manomboka mahazo ny andian-tantara saro-takarina amin'ny fahitalavitra ianao, dia velomy indraindray ny fantsona vaovao vahiny. Vonona ve ianao hiroso amin'ny ambaratonga sarotra indrindra - ny haavon'ny fahitalavitra? Tokony ho azonao ny ankamaroan'ny fifanakalozan-kevitra amin'ny fantsom-baovao vahiny.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Amin'ny andro vitsivitsy voalohany dia ho donto ianao noho ny tsy fahazoanao teny vahiny amin'ny fahitalavitra vahiny. Andraso kely. Ny ankabeazan'ny teny vahiny tsy azonao henoinao amin'ny fahitalavitra dia efa fantatrao tokoa. Rehefa afaka kelikely, dia ho tsapanao fa nanomboka nahazo ianao. Ny algorithm ho an'ny fantsona fahitalavitra dia mitovy amin'ny algorithm ho an'ny andian-dahatsoratra sarotra. Aza mijery fahitalavitra miadana na sarotra fotsiny, toy ny \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Vita ny fianarana teny vahiny.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Porofo matematika momba ny fomba fianarako teny vahiny.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Mianara fiteny vahiny iray ihany isaky ny mandeha.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Aza mianatra teny vahiny ela.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Mianara teny vahiny isan'andro.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Ny tsipika mavo dia teny adino. Arakaraky ny tsy hianaranao teny vahiny no lehibe kokoa ny fisondrotry ny curve, ny teny vahiny adinonao (ny faharetan'ny lesona teny vahiny dia 2 ora, 1 ora ary 30 minitra).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Ny tsipika mivaingana mena no tanjonao hianatra teny 1000 ao anatin'ny 100 andro.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Tsipika maitso - ny faharetan'ny lesona 1 ora isan'andro; manao tsianjery teny 1000 ao anatin'ny 150 andro (tsipika mivaingana mena + tsipika mavo 1 ora).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Tsipika misy teboka manga - 0,5 ora isan'andro ny faharetan'ny lesona; manao tsianjery teny 1000 ao anatin'ny 400 andro (tsipika mivaingana mena + tsipika mavo 30 minitra).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Applications</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Fampiharan'ny mpanoratra amin'ny fampianarana ny fahatakarana ny fihainoana sy ny fitenenana amin'ny fiteny vahiny.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Fampiharana Android ho fanazaran-tena miteny amin'ny fiteny vahiny.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Bebe kokoa momba ny fampiharana</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ny olana lehibe amin'ny fianarana</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Be loatra ny teny tsy ilaina. Rehefa manomboka mianatra ianao dia mila mandre sy mampiasa ireo teny 100–300 mahazatra indrindra. Fa amin'ny fiainana andavanandro, dia mandre ny teny vahiny iray manontolo indray mandeha ianao. Noho izany dia mianatra miadana ianao. 70–80% amin'ny teny no tsy ilaina amin'ny voalohany - manelingelina ny fitadidiana ireo teny manan-danja. Ny fampiharana anay dia manaisotra teny tsy ilaina amin'ny fiteny vahiny.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Sarotra ny mahita lahatsoratra mahaliana. Sarotra ny mahita boky sy tranonkala amin'ny fiteny ianaranao. Amin'ity fampiharana ity dia afaka mihaino boky sy tranokala rehetra ianao. Azo soratana amin'ny fiteny fahatelo tsy hainao mihitsy aza izy ireo.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Mora ny manofana eny an-dalana. Ny fomba tsara indrindra hampiharana kabary dia rehefa mandeha na eny an-dalana ho any am-piasana. Mba tsy hijerena ny efijery dia azonao atao ny mifehy ny fampiharana amin'ny alàlan'ny bokotra amin'ny headphone, telefaona, totozy Bluetooth, fanaraha-maso lavitra na joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Miomana amin'ny asa</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Safidio ny haben'ny rakibolana. Tondroy ny isan'ny teny tianao hampiofanana. Ohatra, teny 100–300. Ataovy azo antoka fa velomina ny fandikana AI. Raha tsy misy izany dia hiasa ny mpandika teny mahazatra (Google na Bing), izay tsy mahafantatra ny fomba hanatsorana ny lahatsoratra.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Safidio ny halavan'ny fehezanteny. Lazao ny teny kely indrindra sy ambony indrindra hovakian'ny fampiharana indray mandeha. Hanombohana dia tsara kokoa ny misafidy teny 2-5 (na hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Mifidiana fiteny. Asehoy ny fitenin-drazanao sy ny fiteny vahiny ianaranao.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Mametraha fanaraha-maso. Omeo kisendrasendra na bokotra eo amin'ny findainao sy ny écouteur ho an'ny hetsika roa: teneno amin'ny fiteny vahiny ny fehezanteny ankehitriny; mandrosoa amin'ny andian-teny manaraka ary ambarao amin'ny fitenin-drazanao izany (io no fomba fanao tsara indrindra).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ahoana ny fampiofanana</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Tsindrio na aiza na aiza ao amin'ny lahatsoratra amin'ny tranokala na amin'ny boky. Ny fampiharana dia hamaky ny fehezanteny voalohany amin'ny fitenin-drazanao.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Andramo milaza mafy io fehezanteny io amin'ny fiteny ianaranao.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kitiho ny bokotra raha te hihaino io fehezanteny io amin'ny fiteny vahiny. Ampitahao amin'ny safidin'ny AI ny safidinao.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Tsindrio ny bokotra manaraka. Ny fampiharana dia hamaky ny andian-teny manaraka amin'ny fitenin-drazanao.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Endri-javatra fampiharana</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Manokatra tranokala amin'ny tabilao sy rakitra avy amin'ny fitaovana (FB2, EPUB, DOCX, TXT ary arisiva).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Mamaky lahatsoratra amin'ny fiteny teratany sy vahiny amin'ny hafainganam-pandeha samihafa. Azonao atao ny mampiadana ny teny vahiny mba hahazoana azy tsara kokoa.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Mandika lahatsoratra amin'ny alàlan'ny mpandika teny ao anatiny na amin'ny AI tianao.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Manohana serivisy mifanaraka amin'ny OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Miasa ao ambadika. Azonao atao ny mamono ny efijery, hitohy ny famakiana sy ny fitantanana lahatsoratra.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Manohana ny fanaraha-maso ny bokotra rehetra: amin'ny telefaona, totozy Bluetooth, fanaraha-maso lavitra na fitendry.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Fanitarana Chrome ho fanazaran-tena amin'ny fihainoana ny kabary vahiny.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Bebe kokoa momba ny fampiharana</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Ny olana lehibe amin'ny fianarana fiteny</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Amin'ny fiantombohan'ny fiofanana, ny teny 100-300 mahazatra indrindra no tokony henoin'ny olona iray. Fa amin'ny teny tsotra dia re ny teny rehetra amin'ny fiteny vahiny. Noho izany dia miadana be ny fianarana. Amin'ny voalohany, 70-80% ny teny no tsy ilaina. Izy ireo ihany no manelingelina ny fitadidiana ny teny fototra. Noho izany, ny fampiharana ataontsika dia manaisotra teny tsy ilaina amin'ny kabary.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Misy horonan-tsary fanabeazana izay teny tsotra ihany no heno. Mankaleo be anefa izy ireny, ka tsy mianatra intsony ny olona. Mbola afaka mahita horonantsary fanabeazana mahaliana ho an'ireo fiteny dimy malaza indrindra eran-tany ianao. Ho an'ny fiteny hafa dia saika tsy azo atao izany. Saingy ny olona dia te-hianatra fiteny amin'ny karazana horonan-tsary rehetra, toy ny hitany isan'andro.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Fanomanana</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Safidio ny haben'ny rakibolana. Tondroy ny isan'ny teny tianao hampiofanana. Ohatra, amin'ny teny 100 ka hatramin'ny 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Alefaso ny fandikana AI. Tsy maintsy izany. Raha tsy misy AI, dia hiasa ny fandikana tsy tapaka sy ny feo avy amin'ny Google na Bing.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Mifidiana fiteny. Asehoy azafady ny fitenin-drazanao sy ny fiteny ianaranao.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ataovy ny dingana famerenana. Safidio ny fotoana famerenana sy handrosoana. Ho an'ireo vao manomboka, ny safidy tsara indrindra dia 1 segondra.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ahoana ny fampiofanana</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Tsindrio na aiza na aiza ao amin'ny lahatsoratra amin'ny tranokala na amin'ny boky. Ny fampiharana dia hamaky ny fehezanteny voalohany amin'ny fitenin-drazanao.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Andramo milaza mafy io fehezanteny io amin'ny fiteny ianaranao.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kitiho ny bokotra raha te hihaino io fehezanteny io amin'ny fiteny vahiny. Ampitahao amin'ny safidin'ny AI ny safidinao.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Tsindrio ny bokotra manaraka. Ny fampiharana dia hamaky ny andian-teny manaraka amin'ny fitenin-drazanao.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">MANAMPY</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Maimaim-poana ny boky sy tranonkala. Raha nanampy anao ilay fomba, dia lazao amin'ny hafa ny momba izany na manorata amin'ny mpanoratra.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Boky</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Ahoana ny fomba hahatongavana ho mpandika teny vahiny ao anatin'ny 4 volana\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Fifandraisana</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Fiteny tranonkala</h2>"
+    }
+  }
+}

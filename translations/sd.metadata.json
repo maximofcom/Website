@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "sd",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"لفظن کي ياد ڪرڻ ۽ وسارڻ لاءِ ٽائيم ٽيبل\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"sd\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>ڪيئن 4 مهينن ۾ ڌارين ٻولين جي هڪ ڏيهي ڳالهائيندڙ بڻجي لاء - Maximov اليگزينڊر</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"ڪتاب Maximov اليگزينڊر: غير ملڪي ٻولين کي سکڻ جو هڪ تڪڙو طريقو. سڀ باب هڪ صفحي تي.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"ڪيئن 4 مهينن ۾ ڌارين ٻولين جي هڪ ڏيهي ڳالهائيندڙ بڻجي\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"غير ملڪي ٻولين کي سکڻ جو هڪ تڪڙو طريقو: پهريون، سمجھڻ ٻڌڻ، گرامر کي ڇڪڻ کان سواء. مڪمل ڪتاب آن لائن.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/sd/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"ڪتاب جو احاطو: ڪيئن 4 مهينن ۾ ڌارين ٻولين جو هڪ ڏيهي ڳالهائيندڙ بڻجي\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"ڪيئن 4 مهينن ۾ ڌارين ٻولين جي هڪ ڏيهي ڳالهائيندڙ بڻجي\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"غير ملڪي ٻولين کي سکڻ جو هڪ تڪڙو طريقو: پهريون، سمجھڻ ٻڌڻ، گرامر کي ڇڪڻ کان سواء. مڪمل ڪتاب آن لائن.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"ڪتاب جو احاطو: ڪيئن 4 مهينن ۾ ڌارين ٻولين جو هڪ ڏيهي ڳالهائيندڙ بڻجي\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"ڪيئن 4 مهينن ۾ ڌارين ٻولين جي هڪ ڏيهي ڳالهائيندڙ بڻجي\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"sd\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/sd/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"غير ملڪي ٻولين کي سکڻ جو هڪ تڪڙو طريقو: پهريون، سمجھڻ ٻڌڻ، گرامر کي ڇڪڻ کان سواء. مڪمل ڪتاب آن لائن.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"سائيٽ سيڪشن\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"روشني ۽ اونداهي موضوع کي تبديل ڪريو\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">سائيٽ جي ٻولي</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">سائيٽ جي ٻولي</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>HTML، CSS ۽ JavaScript بغير ٻاهرين لائبريرين جي</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"sd\",\"loadError\":\"ڪتاب جو متن لوڊ ڪرڻ ۾ ناڪام ٿيو: ڊيٽا فائل چيڪ ڪريو.\",\"themeToDark\":\"اونداهي موضوع کي فعال ڪريو\",\"themeToLight\":\"هلڪو موضوع کي فعال ڪريو\"};</script>"
+    }
+  ]
+}

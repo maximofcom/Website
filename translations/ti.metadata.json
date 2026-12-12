@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "ti",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"ቃላት ንምዝካርን ንምርሳዕን ዝሕግዝ ናይ ግዜ ሰሌዳ\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"ti\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>ከመይ ጌርካ ኣብ ውሽጢ 4 ወርሒ ተወላዲ ቋንቋታት ወጻኢ ትኸውን – ማክሲሞቭ ኣሌክሳንደር</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"መጽሓፍ ማክሲሞቭ ኣሌክሳንደር፡ ቅልጡፍ ኣገባብ ምምሃር ቋንቋታት ወጻኢ። ኩሉ ምዕራፋት ኣብ ሓደ ገጽ።\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"ከመይ ጌርና ኣብ ውሽጢ 4 ወርሒ ተወላዲ ቋንቋታት ወጻኢ ንኸውን\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"ቅልጡፍ ኣገባብ ምምሃር ቋንቋታት ወጻኢ፡ ቀዳማይ፡ ምስማዕ ምርዳእ፡ ብዘይ ምጽቃጥ ሰዋስው። ምሉእ መጽሓፍ ብኢንተርነት።\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ti/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"ሽፋን መጽሓፍ፡ ከመይ ጌርካ ኣብ ውሽጢ 4 ወርሒ ተወላዲ ቋንቋታት ወጻኢ ትኸውን\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"ከመይ ጌርና ኣብ ውሽጢ 4 ወርሒ ተወላዲ ቋንቋታት ወጻኢ ንኸውን\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"ቅልጡፍ ኣገባብ ምምሃር ቋንቋታት ወጻኢ፡ ቀዳማይ፡ ምስማዕ ምርዳእ፡ ብዘይ ምጽቃጥ ሰዋስው። ምሉእ መጽሓፍ ብኢንተርነት።\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"ሽፋን መጽሓፍ፡ ከመይ ጌርካ ኣብ ውሽጢ 4 ወርሒ ተወላዲ ቋንቋታት ወጻኢ ትኸውን\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"ከመይ ጌርና ኣብ ውሽጢ 4 ወርሒ ተወላዲ ቋንቋታት ወጻኢ ንኸውን\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"ti\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/ti/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"ቅልጡፍ ኣገባብ ምምሃር ቋንቋታት ወጻኢ፡ ቀዳማይ፡ ምስማዕ ምርዳእ፡ ብዘይ ምጽቃጥ ሰዋስው። ምሉእ መጽሓፍ ብኢንተርነት።\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"ክፍልታት ሳይት።\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"ብርሃንን ጸልማትን ቴማ ምቕያር\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">ቋንቋ ሳይት።</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">ቋንቋ ሳይት።</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>ኤችቲኤምኤል፣ ሲኤስኤስን ጃቫስክሪፕትን ብዘይ ናይ ደገ ቤተ-መጻሕፍቲ</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"ti\",\"loadError\":\"ጽሑፍ መጽሓፍ ምጽዓን ኣይተኻእለን: ፋይል ዳታ ምፍታሽ።\",\"themeToDark\":\"ጸሊም ቴማ ኣንቅሕ\",\"themeToLight\":\"ብርሃን ቴማ ኣኽእሉ።\"};</script>"
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ro",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Accesați capitolele din cărți</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Carte</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplicații</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Sprijin</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Cum să devii vorbitor nativ de limbi străine în 4 luni</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Cea mai rapidă metodă de învățare a limbilor străine.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ideea principală a metodei este de a realiza rapid o înțelegere auditivă a canalelor de televiziune, înțelegerea sensului general, fără a analiza detaliile. Întreaga carte este mai jos: faceți clic pe un capitol pentru a-l extinde.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Citește o carte</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplicațiile autorului</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Susține autorul</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Carte</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Cea mai rapidă metodă de învățare a limbilor străine.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ideea principală a metodei mele este de a obține rapid o înțelegere auditivă a canalelor de televiziune, înțelegerea sensului general, fără a înțelege detaliile. Nu înveți o limbă străină, devii vorbitor nativ al unei limbi străine. Canalele de televiziune au viteză mare și densitate mare a limbajului vorbit, ceea ce vă va permite să obțineți un nivel maxim de gramatică și vocabular. La acest nivel, o limbă străină este menținută și dezvoltată fără efort. Și scopul tău este să ajungi la acest nivel, altfel învățarea unei limbi străine va dura o veșnicie.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Următorul pas este să vizionezi cât mai multe seriale TV, filme și emisiuni TV în fiecare zi, încercând să înțelegi detaliile vorbirii străine. În șase luni vei înțelege până la 80 la sută din vorbirea străină.  Peste câțiva ani, vei înțelege până la 95 la sută din vorbirea străină. După ce ați înțeles canalele TV străine după ureche, va fi ușor să învățați să citiți, să scrieți și să vorbiți o limbă străină.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Nu citiți cărți sau subtitrări într-o limbă străină dacă nu înțelegeți limba străină după ureche.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Cărțile, subtitrarile sunt limba vorbită convertită din sistemul auditiv în sistemul vizual. Este ca și cum ai converti mirosul și gustul în text: „Banana este cartofi și zahăr”. Limba scrisă este una dintre modalitățile de comprimare și transmitere a limbajului vorbit, așa că învățarea unei limbi străine în acest mod este imposibilă. De exemplu, comparați dimensiunile unui dialog mic dintr-un film pe care l-ați salvat ca fișier video, fișier audio și fișier text. Diferența dintre aceste fișiere este de mii de ori - crezi că aceasta este o informație inutilă?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>De exemplu, expresia „Ce faci azi?” este singurul mod în care îl poți scrie. În limba vorbită, această expresie are mii de pronunții. Depinde de caracteristicile vorbitorului nativ:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Limba maternă</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Locul de resedinta</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Statutul social</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Defecte de vorbire, boli</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>O persoană este limitată de spectrul limbii sale materne, adică vorbește și aude la anumite frecvențe sonore. În consecință, numai la aceste frecvențe poate auzi limbi străine și poate vorbi limbi străine.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingvistica reduce limbajul vorbit nesfârșit la un număr mic de cuvinte și reguli gramaticale. În același timp, lingvistica complică în mod specific limbajul scris, ceea ce ne îndepărtează și mai mult de limba vorbită originală.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Ce este scrierea hieroglifică? Acesta este momentul în care ortografia unui cuvânt și transcrierea acestuia diferă una de cealaltă. Și se dovedește că engleza și arabă sunt, de asemenea, scriere parțial hieroglifică, ca și limba chineză. Cum este posibil să înveți o limbă străină în acest fel?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Puteți citi litere străine după cum doriți, cum ar fi litera „A” ca litera „B”, litera „B” ca „274”, litera „C” ca „ABC” și așa mai departe! Dar acest lucru nu vă va împiedica să înțelegeți o limbă străină scrisă. În acest fel, vă creați propria versiune a unei limbi străine, dar dacă doriți să comunicați cu un vorbitor nativ al unei limbi străine, nu vă veți putea înțelege. Acest lucru se întâmplă, de exemplu, dacă înveți o limbă străină cu ajutorul manualelor, tutorialelor, unde fonetica unei limbi străine este aproximativ descrisă de sunetele limbii tale materne.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Este posibil să-ți antrenezi mușchii doar mental? De ce crezi că în acest fel poți învăța să înțelegi vorbirea străină după ureche (mișcarea timpanelor). Sau să înveți să vorbești o limbă străină (mișcarea mușchilor buzelor și limbii)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>O adevărată „limbă străină” înseamnă să auzi o „limbă străină” și neapărat să vezi o „limbă străină”. Dacă asculți doar discursuri străine, dar nu vezi contextul complet, atunci nu știi exact ce se întâmplă. Ar trebui să ghicești totul din carte, dar este imposibil să descrii totul. Acest lucru ridică problema cum să alegeți traducerea corectă pentru un cuvânt străin din mai multe opțiuni.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Dacă înveți o limbă străină prin seriale de televiziune cu subtitrări într-o limbă străină, atunci, de fapt, înveți două limbi străine diferite în același timp - o limbă scrisă și o limbă vorbită. Și pentru că sistemul vizual uman este de zece ori mai puternic decât sistemul auditiv, vă amintiți un cuvânt străin ca o imagine a mai multor litere străine, iar cuvântul audio este suprimat de această imagine. Prin urmare, este foarte ușor să înveți să citești într-o limbă străină și este imposibil să înveți să asculți seriale de televiziune într-o limbă străină.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ce cuvinte străine ar trebui să memorezi acum, ce cuvinte mai târziu și ce cuvinte nu ar trebui să memorezi niciodată.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Cel mai dificil lucru când înveți o limbă străină este vocabularul. Aproape toate cuvintele străine pe care ai încercat să le amintești, le uiți după un timp. Motivul pentru aceasta este foarte simplu, principala superputere a creierului este să uite. Limba ta maternă este, de asemenea, în mod constant uitată și regenerată, deoarece asculți, vorbești și gândești în mod constant în limba ta maternă. Adică, cu cât asculți, vorbiți și gândiți mai puțin în limba maternă sau străină, cu atât vocabularul este mai mic.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Este imposibil să-ți amintești un cuvânt străin prima dată! Fiecare încercare pe care o faci să-ți amintești un cuvânt străin (timp petrecut aproximativ 5-30 de secunde pe cuvânt) sau dacă auzi acest cuvânt străin în filme sau texte (mai puțin de o secundă pe cuvânt) crește „timpul de stocare” al cuvântului în memoria ta.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Prima încercare de a vă aminti un cuvânt străin - „durata de stocare” a unui cuvânt străin în memoria dvs. este de aproximativ 15 minute (consultați Wikipedia „Curba Ebbinghaus”).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>A doua încercare de a aminti un cuvânt străin sau prima recunoaștere a unui cuvânt străin într-un film sau text.. 1 oră.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>A treia încercare de a aminti un cuvânt străin sau a doua recunoaștere a unui cuvânt străin într-un film sau text.. 8 ore.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>A patra încercare de a aminti un cuvânt străin sau a treia recunoaștere a unui cuvânt străin într-un film sau text.. 24 de ore.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Fiți atenți la diferența dintre cât timp este nevoie să vă amintiți un cuvânt străin și cât durează să repetați acest cuvânt străin o dată. Diferența este de 100 de ori, dar efectul este același!!! Prin urmare, pentru a nu pierde timpul memorând cuvinte străine, ar trebui să vă revizuiți în mod constant vocabularul. Ce poate fi mai bun decât canalele de știri TV care repetă 100-300 de cuvinte pe minut pentru tine?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>De ce sunt inutile cardurile cu cuvinte străine? Să presupunem că doriți să vă amintiți cuvântul străin „papaya”. În fiecare zi citești și auzi o mie de cuvinte străine. Frecvența acestui cuvânt în text este o dată la 20.000 de cuvinte, adică vei vedea acest cuvânt o dată la trei săptămâni și vei uita acest cuvânt după 15 minute. Câte astfel de cuvinte ai? Aproape totul...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>De aceea, după mulți ani de studiu a unei limbi străine, vocabularul tău este de câteva zeci de cuvinte. Dar dacă vă uitați la canale de televiziune cu o viteză de 100-200 de cuvinte pe minut timp de câteva ore pe zi, atunci vă puteți aminti cuvinte atât de rare precum „papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Se dovedește că fiecare cuvânt are propria viteză atunci când poți memora acest cuvânt. Dacă viteza ta de înțelegere a ascultării este mai mică, atunci cu siguranță vei uita acest cuvânt.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Cum să înveți un cuvânt străin corect și rapid.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>De exemplu, doriți să vă amintiți cuvântul străin „pasăre”. În limba ta maternă, acest cuvânt străin sună aproximativ ca „copac”, „roșu”, „roată”. „Pasăre” și „copac” nu sunt opțiuni suficient de bune pentru memorarea cuvântului. Încă o încercare. Ți se pare că acest cuvânt străin sună aproximativ ca cuvintele „muncă”, „pui” în limba ta maternă. „Pui” este o opțiune excelentă pentru memorarea unui cuvânt străin.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Este ca și cum nu înveți o limbă străină, dar îți extinzi limba maternă cu sinonime. Și apoi, schimbându-ți frecvența internă, treci de la limba maternă la o limbă străină, așa cum treci de la limba maternă la o limbă obscenă.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Cum ați răspunde la întrebarea „ha ha ha?” (frecvența unei anumite limbi străine)? Cred că răspunsul tău ar fi „la la la”.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramatica te împiedică să înveți o limbă străină.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Trebuie să analizați în mod independent vorbirea străină și să memorați fiecare „regulă gramaticală” ca un singur cuvânt. Foarte important, nu ar trebui să existe gramatică: adjective, substantive, a douăzeci și cincia formă pasivă a timpului viitor. Când definiți cuvântul „muncă” ca verb, vă supraîncărcați cu informații inutile care vă împiedică să învățați o limbă străină. Scopul tău nu este să memorezi o regulă gramaticală, ci să exersezi până când aceasta devine complet automată, ca în limba ta maternă.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramatica este o pseudoștiință. De exemplu, dacă în vorbirea colocvială numărul „5” este adesea găsit după numărul „26”, atunci aceasta este o regulă gramaticală. Dacă un alt număr apare după numărul „26”, atunci aceasta este o excepție sau un idiom. Prin urmare, gramatica descrie doar 5-10% din limbajul vorbit. Adică, gramatica este matematică, care constă din douăzeci până la treizeci de cifre (a, m, s...), dar aici două ori doi nu înseamnă patru.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Dacă se întâmplă de neconceput și vă amintiți toată gramatica, atunci nu veți putea comunica cu vorbitorii nativi. Ați văzut cât de încet vorbesc oamenii folosind cărțile de gramatică? Acest lucru se datorează faptului că procesoarele lor din creier sunt supraîncărcate cu reguli gramaticale. De ce vorbesc acești oameni mai târziu fără pauză? Pentru că automatizează treptat gramatica unei limbi străine. „Rapping” „Rhyming” „MCing”. „La-la-la.” De ce să memorezi toată matematica unei limbi străine. Puteți începe să rimeți imediat, crescând treptat complexitatea regulilor gramaticale.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Învață o singură limbă străină la un moment dat.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Nu fi lacom! Nu învățați două sau mai multe limbi străine în același timp, altfel nu veți învăța nicio limbă. Exemplu:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Dacă înveți două limbi străine succesiv, vei petrece șase luni pe fiecare limbă străină.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Dacă studiezi două limbi străine în același timp, vei petrece 2 ani pe ea. Dacă studiezi două limbi străine în același timp, atunci vei petrece 2 ani pe ea (numărul de limbi străine studiate simultan la puterea a două).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">În fiecare zi ar trebui să fie 5-10 lecții de 10-5 minute.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>În total, durata cursurilor ar trebui să fie de o oră sau mai mult în fiecare zi! Realizați intervale minime între lecții. Cu cât este mai lungă pauză între clase, cu atât mai multe cuvinte străine sunt uitate (vezi Wikipedia „Curba Ebbinghaus”). 10 lecții a câte 5 minute fiecare sunt mai bune decât 5 lecții a câte 10 minute fiecare. Cu cât lecțiile sunt mai lungi, cu atât productivitatea ta este mai slabă... Limitează durata lecției la cel mult 10-15 minute. Dacă ați depășit limitele de timp, asigurați-vă că opriți lecția și mergeți să mâncați, să vă relaxați și să vă jucați. Durata minimă a lecției nu este limitată, de exemplu, mergi la toaletă și urmărește-ți serialul TV preferat acolo în același timp. Exemplu:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Ai o lecție de două ore într-o limbă străină o dată pe săptămână. Să presupunem că ai memorat 100 de cuvinte într-o lecție. Curba Ebbinghaus estimează că după o săptămână vă veți putea reaminti aproximativ 10-20 de cuvinte. Dar din cauza încercării tale de a memora prea multe cuvinte străine simultan și a unei lecții foarte lungi, vei putea reține doar 0-5 cuvinte.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Ai cinci lecții de cinci minute în fiecare zi. Memorezi 15 cuvinte străine noi pe zi și repeți cuvinte străine din lecțiile anterioare. Astfel, într-o săptămână îți vei aminti 100 de cuvinte străine.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Toate limbile străine au aceeași dificultate.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Un alt efect fantastic al metodei mele este că toate limbile străine au aceeași dificultate. Chineză = engleză = rusă = turcă și așa mai departe. Să încercăm să calculăm:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Numărul de cuvinte în toate limbile străine este aproape același.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Complexitatea limbilor europene și asiatice este aproape aceeași.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Din experiența mea, oamenii needucați învață limbi străine mai repede.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ce face limbile orientale mai dificile decât alte limbi? Scris! În limbile europene, fiecare sunet are propria sa literă, iar în chineză, fiecare cuvânt are propriul său caracter, care este de o mie de ori mai complex. Chiar și atunci când studiezi limbi europene „ușoare”, citirea într-o limbă străină suprimă complet înțelegerea auditivă; când înveți limba chineză, totul se transformă într-un coșmar...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Cum este posibil să vorbești o limbă străină, dar să nu înțelegi limba străină după ureche?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ați auzit cât de neobișnuit vorbesc oamenii care s-au născut surzi? Deși își controlează fiecare mișcare a limbii, buzelor, respirației pentru pronunția „corectă” a fiecărui sunet, literă, cuvânt. Dar nu au auzit niciodată discursul! Prin urmare, nu încercați să vorbiți o limbă străină înainte de a putea înțelege această limbă străină după ureche. Oamenii proști creează un paradox folosind formule gramaticale, când o persoană poate „vorbi” o limbă străină, dar nu înțelege vorbirea străină după ureche.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Chiar ai nevoie de pronunție corectă într-o limbă străină? Dacă da, atunci ascultă și vorbește mult într-o limbă străină și creierul tău îți va regla pronunția. De ce vorbești limba ta maternă fără accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Citirea cărților cu voce tare pentru a vă îmbunătăți pronunția într-o limbă străină este plictisitoare.  Și melodiile sunt cea mai bună opțiune! Am ales rap pentru a exersa pronunția. Cu cât mai tare, cu atât mai bine. Nu trebuie să memorezi multe cântece. Trebuie doar să memorați una sau două cântece într-o limbă străină, deoarece ne antrenăm limba și buzele să pronunțe fonemele unei limbi străine.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>De ce ai nevoie să vezi pe cineva vorbind o limbă străină?  Când vezi mișcările vorbitorului, îți este mai ușor să-i înțelegi discursul. Mai târziu, când încerci să vorbești o limbă străină, vei repeta inconștient aceste mișcări ale vorbitorului.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Nu puteți auzi sau întâmpinați dificultăți în a auzi unele foneme ale unei limbi străine?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Aveți dificultăți în a auzi unele litere sau cuvinte dintr-o limbă străină? Nu vă faceți griji, acest lucru nu vă va împiedica să învățați o limbă străină. Observați, de exemplu, cum vă denaturați limba maternă. Nu studia fonetica unei limbi străine.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Ați văzut un experiment interesant cu text în care toate literele din cuvinte sunt aleatorii, cu excepția primei și ultimelor litere? Dar textul rămâne totuși de înțeles! Acest lucru se întâmplă și atunci când învățați o limbă străină. Unele litere dintr-o limbă străină le auzi imediat, unele litere le începi să auzi abia după câteva luni.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Unele limbi au mai multe O, cum ar fi vietnameza. Sau mai multe litere „s”, ca de exemplu în rusă. Cum să explic diferența dintre ele? Singura cale de ieșire este să vizionezi și să asculți o limbă străină mult timp.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Doriți să învățați cum să vă reparați mașina? Rareori trebuie să vă reparați mașina și este nevoie de mult timp pentru a învăța. Prin urmare, preferați să contactați un atelier de reparații auto. Vrei să înveți să scrii? Poți să scrii măcar ca o inteligență artificială? Nu..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">De ce nivel de limbă străină are nevoie un curățean și un traducător?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>De ce nivel de limbă străină aveți nevoie? Vrei să lucrezi ca interpret simultan în China sau să călătorești prin Franța? Poate vrei să surprinzi pe toată lumea cu pronunția ta perfectă, un vocabular de 100 de milioane de cuvinte? Dacă aveți nevoie de o limbă străină pentru comunicarea de zi cu zi, antrenamentul și sprijinul nu vă vor lua mult timp.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Dacă vrei să lucrezi în Arabia Saudită sau China pentru o perioadă scurtă de timp, atunci de ce ai nevoie de arabă sau chineză? De ce ai petrece șase luni învățând o limbă străină dacă ai nevoie de o limbă străină doar pentru un an?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Dacă urmează să pleci în străinătate pentru o lungă perioadă de timp, antrenează-ți cât mai mult posibil înțelegerea auditivă a vorbirii străine. Cu câteva luni înainte de a pleca în altă țară, activează-ți discursul străin.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Dacă urmează să pleci peste 1-2 ani, antrenează-ți cât mai mult posibil înțelegerea auditivă a vorbirii străine. Iar când ajungeți la nivelul dorit al unei limbi străine, atunci trebuie să mențineți limba străină în memorie cu ajutorul canalelor TV (mod standby). Și, de asemenea, cu câteva luni înainte de a pleca în altă țară, activează-ți discursul.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limită de vârstă 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Afirmația că copiii învață o limbă străină mai repede decât adulții este o prostie. Adulții analizează mai repede gramatica și memorează mai repede cuvintele străine. Cred că acesta este motivul pentru care copiii sub 14-15 ani nu ar trebui să învețe limbi străine. Copiii petrec 7-10 ani în mediul lor în limba maternă pentru a atinge nivelul pe care îl ating adulții în șase luni. Dacă părinții sau colegii nu sunt vorbitori nativi, atunci copiii nu vor cunoaște o limbă străină. Nu-ți chinui copiii cu limbi străine! Dacă nu ești sigur că copiii tăi vor studia sau vor lucra în altă țară, atunci nu-i forța să învețe o limbă străină.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmi pentru formarea vocabularului, gramatica, ascultarea într-o limbă străină și vorbirea într-o limbă străină.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Dacă doriți să învățați o limbă străină, nu folosiți filme, podcasturi, folosiți doar seriale TV, anime. Pentru că fiecare film, desen animat are propriul său vocabular unic. Și trebuie să ascultați cele mai comune cuvinte ale unei limbi străine mult timp pentru a vă aminti aceste cuvinte. De exemplu, ați vizionat un film despre medici și ați memorat cuvântul „stetoscop” într-o limbă străină. Apoi te uiți la un film despre dinozauri, iar cuvântul „stetoscop” este uitat. Drept urmare, ai pierdut 10-30 de secunde.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nu toate serialele TV sunt potrivite pentru învățarea unei limbi străine. Dacă înveți engleza americană, atunci ignoră toate emisiunile TV cu accente britanice și italiene. Este la fel ca învățarea a 2-3-4 limbi străine în același timp. Mai întâi trebuie să înveți engleza americană, apoi poți învăța cu ușurință accente britanice și indiene.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Metoda mea folosește un singur subtitrare:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Primele subtitrări sunt subtitrările originale, care sunt traduse de orice traducător online (de exemplu, traducere automată de pe YouTube) în limba ta maternă. Traducătorul online are uneori probleme cu gramatica. Dar Online Translator face o traducere bună a cuvintelor, ținând cont de contextul general.  Acest lucru ne scutește de a ghici traducerea cuvintelor din 10-20 de opțiuni din dicționar. Și mai ales încercările tale inutile de a-ți aminti toate opțiunile de traducere pentru un cuvânt străin. Este foarte important ca ordinea cuvintelor traduse în subtitrare să fie aproape aceeași ca în videoclipul original. Și cel mai important, nu poți citi într-o limbă străină: dicționare, subtitrări originale, cărți, dacă nu ai atins nivelul de înțelegere auditivă a canalelor de televiziune străine.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>A doua subtitrare sunt subtitrarile originale. Folosiți-le, de exemplu, pentru examenele internaționale de admitere.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Înainte de a învăța o limbă străină, alege serialele de televiziune cu o densitate mare de dialog. Dacă este un serial TV necunoscut, urmărește-l puțin în limba ta maternă pentru a evalua calitatea, complexitatea și densitatea dialogului din serialul TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabelul arată serialul TV cu care am învățat engleza. Încercați să reduceți numărul de tranziții de la serialele de televiziune simple la canalele de televiziune complexe. Dar crește treptat dificultatea serialelor TV, astfel încât să nu existe prea multe cuvinte noi și reguli gramaticale.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vocabular.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatică.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Vorbire.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Nivel de intrare.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serialul TV Alf, Prieteni.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serialul TV Alf și prietenii.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Nivel mediu.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Seriale TV American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seria Doi bărbați și jumătate.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seria Doi bărbați și jumătate.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Nivel înalt.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Seriale TV The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Înțelegerea fluentă a canalelor de televiziune.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Dacă nu ai găsit un serial sau anime în limba străină dorită, atunci folosește orice videoclip subtitrat (Youtube, Netflix, inteligență artificială).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Nu este nevoie să vizionați seriale de televiziune de la început până în ultimul sezon sau să înțelegeți pe deplin serialele de televiziune după ureche. Vizionați uneori seriale de televiziune mai complexe sau canale TV străine; dacă înțelegeți sensul general al dialogurilor, atunci treceți la următorul nivel de complexitate al serialului de televiziune. De exemplu, după patru sezoane din Friends, începi să înțelegi majoritatea dialogului din The Big Bang Theory, apoi treci la vizionarea Big Bang Theory. Și dacă, după cinci sezoane din The Simpsons, ați început să înțelegeți comentatorii politici de la CNN, atunci treceți la cel mai înalt nivel...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>M-am plictisit să învăț o limbă străină cu ajutorul unui serial de televiziune, așa că am urmărit simultan 3-5 seriale de televiziune de complexitate egală, comutând între ele la fiecare 2-5 minute. De exemplu, serialul de televiziune „Two and a Half Men” este egal ca complexitate cu seria de televiziune „Friends”, iar „American Dad” este aproximativ egal cu „Family Guy”.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivelul „Haos”. În învățarea unei limbi străine, doar primele 2-3 luni sunt dificile.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Ar trebui să alegeți cel mai simplu serial TV pentru a învăța limbi străine. La acest nivel, nu înțelegem unde sunt începutul și sfârșitul cuvintelor în vorbirea străină. Dacă înțelegeți puțin dialog într-un serial de televiziune, atunci asigurați-vă că continuați să vizionați seria de televiziune, nu este nevoie să căutați toate cuvintele pe care nu le înțelegeți în dicționar. Dacă nu înțelegeți dialogul, derulați înapoi videoclipul de 1-2-3 ori. Împărțiți dialogurile lungi în segmente de 1-2 secunde, cum ar fi acolo unde actorul face o pauză sau respiră. Urmează următorul algoritm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ai înțeles dialogul după 1-2-3 repetări?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Da. Continuăm să ne uităm la serialul TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nu. Urmăm algoritmul.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Auzi adesea un cuvânt de neînțeles într-un discurs străin care formează un cuvânt sau o jumătate de cuvânt sau mai multe cuvinte într-un discurs străin? Acesta poate fi un cuvânt standard (\"tabel\", \"noi\", \"murdar\", \"a face\") sau un cuvânt care este modificat de o regulă gramaticală (\"mai verde\", \"terminat\", \"al meu\"). Memorați cuvintele ca un cuvânt folosit într-o situație specifică și nu ca un cuvânt în forma „verb la timpul trecut neregulat”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Aceeași greșeală se întâmplă aici când memorezi toate numerele în același timp. Și când încerci să spui numărul „5”, ești forțat să numeri de la numărul „1” la numărul „5”.  Fiecare număr trebuie memorat separat; veți întâlni numerele „0” și „1” în prima lună de învățare a unei limbi străine ca fiind cele mai comune numere, iar numărul „9” vă va întâlni câteva luni mai târziu. Cuvintele „eu”, „meu”, „scaun”, „eu” sunt patru cuvinte diferite, nu este nevoie să le grupați.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Alegeți doar cele mai comune cuvinte pe care să le memorați în vorbirea străină. După prima încercare de a-ți aminti un cuvânt în memorie, dacă în 15 minute nu dai din nou peste acest cuvânt într-un serial de televiziune, atunci vei uita acest cuvânt. După a doua încercare de a vă aminti un cuvânt, veți avea aproximativ 1 oră pentru a întâlni acest cuvânt într-un serial TV, a treia încercare este de 8 ore, a patra încercare este de 24 de ore. Adică, acest cuvânt ar trebui să apară în serialele de televiziune suficient de des încât să nu uiți acest cuvânt. Dacă avionul nu crește viteză peste 180 de kilometri pe oră, nu va decola niciodată.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Da. Cu siguranță ați auzit de mai multe ori un cuvânt necunoscut în vorbirea străină. Încercați să găsiți acest cuvânt în subtitrare în limba dvs. maternă. Dacă nu ești sigur că ai găsit cuvântul corect într-un subtitrare în limba ta maternă, atunci sări peste acel cuvânt data viitoare. Dacă ești sigur, atunci ascultă partea din dialog de 1-2-3 ori în care se află acest cuvânt pentru a auzi și a-ți aminti bine acest cuvânt. Dacă este un cuvânt cu adevărat obișnuit în vorbirea străină, atunci veți vedea acest cuvânt din nou și din nou. După fiecare întâlnire cu acest cuvânt, perioada de stocare a acestui cuvânt în memoria ta va crește. Nu acordați atenție cuvintelor rare! Combateți dorința de a memora toate cuvintele într-o limbă străină pe care nu o înțelegeți! Nu are rost! Dacă nu puteți găsi un sinonim pentru a vă aminti un cuvânt în 10-20 de secunde, lăsați acest cuvânt pentru data viitoare.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nu. Deplasați-vă mai departe de-a lungul algoritmului.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Cunoști aproape toate cuvintele într-o limbă străină, dar nu înțelegi dialogurile?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Da. Aceasta înseamnă că problema este legată de gramatică. În 20-30 de secunde trebuie să analizați dialogul din serialul de televiziune, ce cuvinte străine și cum aceste cuvinte formează o regulă gramaticală („Dacă.., atunci..”, „Ar trebui să aibă..”, „.. a fost construit..”). Dacă simți că acest lucru este prea dificil pentru tine, atunci sări peste acest dialog data viitoare.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Dacă înțelegeți ce cuvinte străine formează structura gramaticală a unui dialog, evaluați cât de des întâlniți această regulă gramaticală („Voi,” „Nu vei”). Dacă credeți că vedeți rar o astfel de construcție gramaticală, atunci nu repeta acest dialog într-un serial de televiziune. Dacă vi se pare că întâlniți des astfel de expresii gramaticale, atunci mai ascultați de câteva ori acest dialog din serialul de televiziune. Ascultați cu atenție cuvintele din vorbire străină care formează o regulă gramaticală și amintiți-le ca un singur cuvânt, o rimă. De exemplu, cum ar fi pronunția numărului dvs. de telefon. „1, 2, 3, 4, 5” sună mai bine decât „5, 6, 2, 2” sau „56, 22”. Trebuie să ascultați „5, 6, 2, 2” mult timp pentru a automatiza această regulă gramaticală. „El trebuie”, „Ai nevoie pentru că” sunt două cuvinte diferite.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nu. Citiți subtitrarea și continuați să vizionați serialul TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Cea mai grea parte s-a terminat! Încercăm să vorbim o limbă străină.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Dacă credeți că aveți suficient nivel pentru a viziona seriale TV simple, atunci vizionați seriale TV timp de 1-2 ore pe zi pentru a păstra o limbă străină în memorie. Astfel, în 1-2 ani, vei ajunge la un nivel de înțelegere a canalelor de televiziune. Dar dacă vrei să ajungi rapid la cel mai înalt nivel, atunci hai să schimbăm puțin algoritmul.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Trebuie să ascultați în mod constant cuvintele din vorbirea străină care alcătuiesc gramatica unei limbi străine. Dar din această cauză, numărul de episoade din seriale de televiziune vizionate scade și, prin urmare, creșterea vocabularului tău se oprește. Cum se rezolvă această problemă?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Urmărește seriale TV provocatoare pentru a-ți crește vocabularul; Nu analizați gramatica din aceste seriale TV; Petreceți 70% din timp pe aceste seriale TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Pentru a studia gramatica, utilizați seriale de televiziune cu un număr mic de cuvinte necunoscute dintr-o limbă străină; nu memorați cuvinte când vă uitați la aceste seriale de televiziune; Petreceți 30% din timp pe aceste seriale TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>La acest nivel vă puteți antrena vorbirea. Dacă nu înțelegeți limba străină la nivelul pe care doriți să îl vorbiți, va trebui să continuați să învățați vocabularul și gramatica.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>La început ar trebui să vorbiți fără terminații de substantive, timpuri verbale, idiomuri.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Folosiți numai cuvinte și reguli gramaticale pe care le-ați amintit în primele 2-3 secunde!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Nu folosi manuale și dicționare!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Nu vă faceți griji pentru pronunția corectă!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>De exemplu, vrei să spui expresia „Ar trebui să mergi la magazin și să cumperi lapte”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>„Tu. Acolo. Foarte” este prima ta încercare de a spune. Apoi, arăți în direcția magazinului și spre sticlele goale de lapte.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Lapte. Trebuie să\" - a doua încercare într-o săptămână.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Tu. Vinde. Cumpără. Lapte\" - în trei săptămâni.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Nu este nevoie să memorați cuvinte străine necunoscute și reguli gramaticale aici!  Trebuie să încercați să rostiți fraza de mai multe ori, apoi o veți spune automat.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Felicitări! Acum ești vorbitor nativ. Ascultarea vorbirii străine și vorbirea unei limbi străine sunt procesate de creierul tău fără participarea minții tale conștiente.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Când ajungi la nivelul serialelor TV dificile, nu separă serialele pentru gramatică și serialele pentru vocabular. Urmăriți seriale TV la viteză maximă, încercați să faceți mai puține pauze pentru a viziona cât mai multe seriale TV. Dar trebuie să înțelegi majoritatea dialogurilor dintr-un serial TV pentru a fi interesat. Memorează doar cele mai frecvente cuvinte străine din dialoguri la fiecare 2-5 minute și analizează gramatica propozițiilor de neînțeles dintr-un serial de televiziune la fiecare 3-10 minute. Accelerează constant, încearcă să faci mai puține opriri...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Principala problemă cu acest nivel este că trebuie să te forțezi constant să înveți. Vrei să te relaxezi și să te uiți la seriale TV, dar nu poți face asta. Trebuie să ascultați în mod constant cu atenție discursurile străine atunci când vizionați seriale de televiziune.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Când începi să înțelegi seriale de televiziune complexe, uneori pornește canale de știri străine. Ești gata să treci la cel mai dificil nivel - nivelul canalelor TV? Ar trebui să înțelegeți majoritatea dialogului pe canalele de știri străine.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Primele zile vei fi într-o stupoare din cauza faptului că nu înțelegi vorbirea străină la canalele TV străine. Așteaptă puțin. Majoritatea cuvintelor străine pe care nu le înțelegi și pe care le auzi la televizor sunt pe care le cunoști deja. După un timp vei simți că ai început să înțelegi. Algoritmul pentru canalele TV este același cu algoritmul pentru serialele de televiziune complexe. Nu vă uitați la canale TV lente sau dificile, cum ar fi „Discovery Channel”, „Sport”, „News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Învățarea limbilor străine este finalizată.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Dovada matematică a metodei mele de a învăța limbi străine.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Învață o singură limbă străină la un moment dat.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Nu studia o limbă străină mult timp.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Învață o limbă străină în fiecare zi.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Liniile galbene sunt cuvinte uitate. Cu cât studiezi o limbă străină mai puțin, cu atât panta curbei este mai mare, cu atât uiți mai multe cuvinte străine (durata unei lecții de limbă străină este de 2 ore, 1 oră și 30 de minute).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Linia roșie continuă este scopul tău de a învăța 1000 de cuvinte în 100 de zile.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Linie verde punctată - durata lecției 1 oră în fiecare zi; memorarea a 1000 de cuvinte în 150 de zile (linie continuă roșie + linie galbenă 1 oră).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Linie punctată albastră - durata lecției este de 0,5 ore în fiecare zi; memorarea a 1000 de cuvinte în 400 de zile (linie roșie continuă + linie galbenă 30 de minute).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplicații</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplicații ale autorului pentru predarea înțelegerii auditive și a vorbirii în orice limbă străină.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplicație Android pentru exersarea vorbirii într-o limbă străină.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mai multe despre aplicație</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Principalele probleme în învățare</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Prea multe cuvinte inutile. Când începi să înveți, trebuie doar să auzi și să folosești cele 100-300 de cuvinte cele mai comune. Dar în viața obișnuită, auzi întreaga limbă străină deodată. Din această cauză, înveți încet. 70-80% din cuvinte nu sunt necesare la început - ele interferează cu amintirea cuvintelor importante. Aplicația noastră elimină cuvintele inutile din vorbirea străină.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Este greu să găsești texte interesante. Este dificil să găsești cărți și site-uri web în limba pe care o înveți. În această aplicație puteți asculta orice cărți și site-uri. Pot fi scrise chiar și într-o a treia limbă pe care nu o cunoști deloc.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Convenabil pentru antrenament din mers. Cel mai bun mod de a exersa vorbirea este în timp ce mergi sau în drum spre serviciu. Pentru a evita să vă uitați la ecran, puteți controla aplicația folosind butoanele de pe căști, telefon, mouse Bluetooth, telecomandă sau joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Pregătirea pentru muncă</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Selectați dimensiunea dicționarului. Indicați câte cuvinte doriți să instruiți. De exemplu, 100-300 de cuvinte. Asigurați-vă că activați traducerea AI. Fără el, va funcționa un traducător obișnuit (Google sau Bing), care nu știe să simplifice textul.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Selectați lungimea frazei. Specificați cuvintele minime și maxime pe care aplicația le va citi simultan. Pentru început, este mai bine să alegeți 2-5 cuvinte (sau hieroglife).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Selectați limbile. Indicați limba maternă și limba străină pe care o studiați.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Configurați controale. Atribuiți glisări sau butoane pe telefon și căști pentru două acțiuni: exprimați fraza curentă într-o limbă străină; treceți la următoarea frază și exprimați-o în limba maternă (acesta este cel mai bun mod de a practica).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Cum să te antrenezi</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Faceți clic oriunde în text pe un site web sau într-o carte. Aplicația va citi prima frază în limba ta maternă.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Încercați să rostiți această frază cu voce tare în limba pe care o învățați.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Faceți clic pe butonul pentru a auzi această frază într-o limbă străină. Comparați opțiunea dvs. cu opțiunea AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Faceți clic pe butonul următor. Aplicația va citi următoarea frază în limba ta maternă.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Caracteristicile aplicației</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Deschide site-uri în file și fișiere de pe dispozitiv (FB2, EPUB, DOCX, TXT și arhive).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Citește text în limbi materne și străine la viteze diferite. Puteți încetini vorbirea străină pentru a o înțelege mai bine.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Traduce text prin traducători încorporați sau prin AI la alegere.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Suporta servicii compatibile cu OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Lucrează în fundal. Puteți opri ecranul, citirea și gestionarea textului va continua.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Suporta controlul oricăror butoane: pe telefon, mouse Bluetooth, telecomandă sau tastatură.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Extensie Chrome pentru exersarea înțelegerii auditive a vorbirii străine.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mai multe despre aplicație</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Principalele probleme în învățarea limbilor străine</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>La începutul antrenamentului, o persoană ar trebui să audă doar cele 100-300 de cuvinte cele mai comune. Dar în vorbirea obișnuită se aud toate cuvintele unei limbi străine. Din această cauză, învățarea este foarte lentă. La început, 70-80% din cuvinte nu sunt necesare. Ele interferează doar cu amintirea cuvintelor principale. Prin urmare, aplicația noastră elimină cuvintele inutile din vorbire.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Există videoclipuri educaționale în care se aud doar cuvinte simple. Dar sunt foarte plictisitoare, iar oamenii renunță la studii. Puteți găsi în continuare videoclipuri educaționale interesante pentru cele mai populare cinci limbi din lume. Pentru alte limbi, acest lucru este aproape imposibil. Dar oamenii vor să învețe limbi străine din orice tip de videoclip, cum ar fi cele pe care le urmăresc în fiecare zi.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Pregătirea</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Selectați dimensiunea dicționarului. Indicați câte cuvinte doriți să instruiți. De exemplu, de la 100 la 300 de cuvinte.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Activați traducerea AI. Aceasta este o necesitate. Fără AI, traducerea obișnuită și interpretarea vocală de la Google sau Bing vor funcționa.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Selectați limbile. Vă rugăm să indicați limba dumneavoastră maternă și limba pe care o studiați.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Setați pasul de derulare înapoi. Selectați timpul de derulare înapoi și înainte. Pentru începători, cea mai bună opțiune este 1 secundă.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Cum să te antrenezi</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Faceți clic oriunde în text pe un site web sau într-o carte. Aplicația va citi prima frază în limba ta maternă.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Încercați să rostiți această frază cu voce tare în limba pe care o învățați.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Faceți clic pe butonul pentru a auzi această frază într-o limbă străină. Comparați opțiunea dvs. cu opțiunea AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Faceți clic pe butonul următor. Aplicația va citi următoarea frază în limba ta maternă.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Sprijin</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Cartea și site-ul sunt gratuite. Dacă metoda v-a ajutat, spuneți altora despre ea sau scrieți-i autorului.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Carte</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">„Cum să devii vorbitor nativ de limbi străine în 4 luni”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Contacte</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Limba site-ului</h2>"
+    }
+  }
+}

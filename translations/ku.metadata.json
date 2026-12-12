@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "ku",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"Demjimêra jibîrkirin û jibîrkirina peyvan\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"ku\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>Meriv çawa di 4 mehan de bibe axaftvanek zimanên biyanî - Maximov Alexander</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"Pirtûka Maximov Alexander: rêbazek bilez a fêrbûna zimanên biyanî. Hemû beş li ser yek rûpel.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"Meriv çawa di 4 mehan de bibe axaftvanê zimanên biyanî\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"Rêbazek bilez a fêrbûna zimanên biyanî: yekem, têgihîştina bihîstinê, bêyî rêziman. Pirtûka serhêl temam bikin.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ku/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"Berga pirtûkê: Meriv çawa di 4 mehan de dibe axaftvanê zimanên biyanî\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"Meriv çawa di 4 mehan de bibe axaftvanê zimanên biyanî\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"Rêbazek bilez a fêrbûna zimanên biyanî: yekem, têgihîştina bihîstinê, bêyî rêziman. Pirtûka serhêl temam bikin.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"Berga pirtûkê: Meriv çawa di 4 mehan de dibe axaftvanê zimanên biyanî\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"Meriv çawa di 4 mehan de bibe axaftvanê zimanên biyanî\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"ku\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/ku/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"Rêbazek bilez a fêrbûna zimanên biyanî: yekem, têgihîştina bihîstinê, bêyî rêziman. Pirtûka serhêl temam bikin.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"beşên malperê\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"Mijara ronahî û tarî biguherînin\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">Zimanê malperê</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Zimanê malperê</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>HTML, CSS û JavaScript bêyî pirtûkxaneyên derveyî</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"ku\",\"loadError\":\"Barkirina nivîsa pirtûkê bi ser neket: pelê daneyê kontrol bikin.\",\"themeToDark\":\"Mijara tarî çalak bike\",\"themeToLight\":\"Mijara ronahî çalak bike\"};</script>"
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "st",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">E-ea likhaolong tsa buka</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buka</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Lisebelisoa</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Tšehetso</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Mokhoa oa ho ba sebui sa matsoalloa a lipuo tse ling ka likhoeli tse 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Mokhoa o potlakileng oa ho ithuta lipuo tsa linaha tse ling.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Mohopolo o ka sehloohong oa mokhoa ona ke ho fihlella kapele kutloisiso ea liteishene tsa thelevishene, ho utloisisa moelelo o akaretsang, ntle le ho sekaseka lintlha. Buka eohle e ka tlase: tobetsa khaolo ho e atolosa.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Bala buka</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Likopo tsa Mongoli</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Tšehetsa mongoli</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buka</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Mokhoa o potlakileng oa ho ithuta lipuo tsa linaha tse ling.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Mohopolo o ka sehloohong oa mokhoa oa ka ke ho potlakela ho utloisisa kutloisiso ea liteishene tsa thelevishene, ho utloisisa moelelo o akaretsang, ntle le ho utloisisa lintlha. Ha u ithute puo esele, u fetoha motho ea buang puo esele. Liteishene tsa seea-le-moea-pono li na le lebelo le phahameng haholo la puo e buuoang, e leng se tla u lumella ho fihlela boholo ba sebōpeho-puo le mantsoe. Boemong bona, puo esele e bolokoa le ho ntlafatsoa ntle le matsapa. 'Me sepheo sa hau ke ho fihla boemong bona, ho seng joalo ho ithuta puo esele ho tla nka ka ho sa feleng.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Mohato o latelang ke ho shebella letoto la TV, lifilimi le mananeo a TV ka hohle kamoo ho ka khonehang letsatsi le leng le le leng, ho leka ho utloisisa lintlha tsa puo ea linaha tse ling. Ka likhoeli tse tšeletseng u tla utloisisa ho fihla ho karolo ea 80 lekholong ea lipuo tsa linaha tse ling.  Ka mor'a lilemo tse 'maloa, u tla utloisisa ho fihla ho karolo ea 95 lekholong ea lipuo tsa linaha tse ling. Kamora ho utloisisa liteishene tsa TV tsa kantle ho naha ka tsebe, ho tla ba bonolo ho ithuta ho bala, ho ngola le ho bua puo esele.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Se ke oa bala libuka kapa subtitles ka puo esele haeba u sa utloisise puo esele ka tsebe.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Libuka, subtitles ke puo e buuoang e fetoletsoeng ho tloha tsamaisong ea kutlo ho ea ho tsamaiso ea pono. Ho tšoana le ho fetolela monko le tatso hore e be mongolo: \"Banana ke litapole le tsoekere.\" Puo e ngotsoeng ke e 'ngoe ea litsela tsa ho hatella le ho fetisa puo e buuoang, kahoo ho ithuta puo esele ka tsela ena ha ho khonehe. Ka mohlala, bapisa boholo ba puisano e nyenyane filiming eo ue bolokileng e le faele ea video, faele ea molumo le faele ea mongolo. Phapang pakeng tsa lifaele tsena ke makhetlo a likete - na u nahana hore see ke boitsebiso bo sa hlokahaleng?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Ka mohlala, poleloana \"U etsa'ng kajeno?\" ke eona feela tsela eo u ka e ngolang ka eona. Ka puo e buuoang, poleloana ena e na le mantsoe a likete-kete. E itšetlehile ka litšobotsi tsa sebui sa letsoalloa:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Puo ea letsoele</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Sebaka sa bolulo</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Boemo sechabeng</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Bofokoli ba puo, mafu</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Motho o lekanyetsoa ke ho fapakana ha puo ea habo, ke hore, o bua le ho utloa ka maqhubu a itseng a utloahalang. Ka hona, ke ka makhetlo ana feela a ka utloang lipuo tse ling le ho bua lipuo tse ling.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistics ho fokotsa puo e sa feleng e buuoang ho palo e nyenyane ea mantsoe le melao ea sebōpeho-puo. Ka nako e tšoanang, lipuo tsa lipuo li thatafatsa puo e ngotsoeng ka ho khetheha, e leng se re suthisetsang hōle le puo ea pele e buuoang.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Mongolo oa hieroglyphic ke eng? Ke ha mopeleto oa lentsoe le mongolo oa lona o fapana ho tse ling. Mme ho ile ha fumaneha hore Senyesemane le Searabia le tsona ke mongolo oa hieroglyphic, joalo ka puo ea Sechaena. Ho ka khoneha joang ho ithuta puo esele ka tsela ee?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>U ka bala mangolo a tsoang linaheng tse ling kamoo u ratang kateng, joalo ka lengolo \"A\" joalo ka \"B\", \"B\" e le \"274\", \"C\" e le \"ABC\" joalo-joalo! Empa sena se ke ke sa u thibela ho utloisisa puo e ngotsoeng esele. Ka tsela ena, u iketsetsa mofuta oa hau oa puo esele, empa haeba u batla ho buisana le motho ea buang puo esele, u ke ke ua utloisisana. Sena se etsahala, ka mohlala, haeba u ithuta puo e 'ngoe ka thuso ea libuka, lithupelo, moo fonotiki ea puo esele e batlang e hlalosoa ke melumo ea puo ea hau.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Na hoa khoneha ho koetlisa mesifa ea hao ka kelello feela? Ke hobane'ng ha u nahana hore ka tsela ena u ka ithuta ho utloisisa puo esele ka tsebe (ho sisinyeha ha li-eardrums). Kapa u ithute ho bua puo esele (ho sisinyeha ha mesifa ea molomo le leleme)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>\"Puo esele\" ea sebele e bolela ho utloa \"puo esele\" 'me e hlile e le ho bona \"puo esele\". Haeba u mamela feela puo ea kantle ho naha, empa u sa bone moelelo o felletseng, joale ha u tsebe hantle hore na ho etsahalang. U tlameha ho hakanya ntho e 'ngoe le e' ngoe e tsoang bukeng, empa ho ke ke ha khoneha ho hlalosa ntho e 'ngoe le e' ngoe. Sena se hlahisa bothata ba mokhoa oa ho khetha phetolelo e nepahetseng bakeng sa lentsoe la kantle ho likhetho tse 'maloa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Haeba u ithuta puo esele ka letoto la lithelevishene tse nang le subtitles ka puo esele, ha e le hantle, u ntse u ithuta lipuo tse peli tse fapaneng ka nako e le 'ngoe - puo e ngotsoeng le puo e buuoang. 'Me kaha tsamaiso ea pono ea motho e matla ka makhetlo a leshome ho feta tsamaiso ea kutlo, u hopola lentsoe lesele e le setšoantšo sa litlhaku tse' maloa tsa linaha tse ling, 'me lentsoe la molumo le hatelloa ke setšoantšo sena. Ka hona, ho bonolo haholo ho ithuta ho bala ka puo e ’ngoe, ’me ho ke ke ha khoneha ho ithuta ho mamela letoto la thelevishene ka puo e ’ngoe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ke mantsoe afe a kantle ho naha ao u lokelang ho a hopola hona joale, mantsoe afe hamorao, le mantsoe afe ao u sa lokelang ho a tšoara ka hlooho.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ntho e thata ka ho fetisisa ha u ithuta puo esele ke mantsoe. Hoo e ka bang mantswe ohle a kantle ho naha ao o lekileng ho a hopola, o a lebala ka mora nakwana. Lebaka la sena le bonolo haholo, matla a ka sehloohong a boko ke ho lebala. Puo ea hau ea matsoalloa le eona e lula e lebaloa le ho nchafatsoa hobane u lula u mamela, u bua le ho nahana ka puo ea hau ea tlhaho. Ke hore, ha u mamela, u bua le ho nahana hanyenyane ka puo ea hau kapa puo esele, mantsoe a hau a fokotseha.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ho ke ke ha khoneha ho hopola lentsoe lesele ka lekhetlo la pele! Boiteko bo bong le bo bong boo u bo etsang ho hopola lentsoe le tsoang linaheng tse ling (nako e sebelisoang hoo e ka bang metsotsoana e 5-30 ka lentsoe) kapa ha u utloa lentsoe lena le tsoang lifiliming kapa litemana (ka tlase ho motsotsoana ka lentsoe) le eketsa \"nako ea ho boloka\" ea lentsoe mohopolong oa hau.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Boiteko ba pele ba ho hopola lentsoe lesele - \"bophelo ba polokelo\" ea lentsoe lesele mohopolong oa hau ke metsotso e ka bang 15 (sheba Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Boiteko ba bobeli ba ho hopola lentsoe le tsoang linaheng tse ling kapa temoho ea pele ea lentsoe le tsoang linaheng tse ling filiming kapa mongolong.. 1 hora.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Boiteko ba boraro ba ho hopola lentsoe lesele kapa temoho ea bobeli ea lentsoe la kantle filiming kapa mongolong.. Lihora tse 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Boiteko ba bone ba ho hopola lentsoe le tsoang linaheng tse ling kapa ho lemoha ha boraro lentsoe le tsoang linaheng tse ling ka filimi kapa mongolo .. Lihora tse 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Ela hloko phapang ea hore na ho nka nako e kae ho hopola lentsoe le le leng la linaha tse ling le hore na ho nka nako e kae ho pheta lentsoe lena la kantle ho naha hang. Phapang ke makhetlo a 100, empa phello e tšoana !!! Ka hona, e le hore u se ke ua senya nako ka ho tšoara mantsoe a tsoang linaheng tse ling ka hlooho, u lokela ho lula u hlahloba mantsoe a hau. Ke eng e ka bang molemo ho feta liteishene tsa litaba tsa TV tse phetang mantsoe a 100-300 ka motsotso bakeng sa hau?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Ke hobane'ng ha likarete tse nang le mantsoe a tsoang linaheng tse ling li se na thuso? Ha re re u batla ho hopola lentsoe la kantle ho naha \"papaya\". Letsatsi le letsatsi u bala le ho utloa sekete mantsoe a tsoang linaheng tse ling. Khafetsa ea lentsoe lena temaneng ke hang ka mantsoe a 20,000, ke hore, u tla bona lentsoe lena hang ka mor'a libeke tse ling le tse ling tse tharo 'me u tla lebala lentsoe lena kamora metsotso e 15. U na le mantsoe a makae a joalo? Hoo e ka bang tsohle...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ke kahoo, ka mor'a lilemo tse ngata tsa ho ithuta puo e 'ngoe, pokello ea mantsoe a hau e le mantsoe a' maloa. Empa haeba u shebella liteishene tsa thelevishene ka lebelo la mantsoe a 100-200 ka motsotso ka lihora tse 'maloa ka letsatsi, u ka hopola mantsoe a sa tloaelehang a kang \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Hoa etsahala hore lentsoe ka leng le na le lebelo la lona ha o ka tšoara lentsoe lena ka hlooho. Haeba lebelo la kutloisiso ea hau ea ho mamela le le tlase, joale ka sebele u tla lebala lentsoe lena.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Mokhoa oa ho ithuta lentsoe la kantle ho naha ka nepo le ka potlako.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Ka mohlala, u batla ho hopola lentsoe la linaheng tse ling \"nonyana\". Ka puo ea heno, lentsoe lena la kantle ho naha le batla le utloahala joalo ka \"sefate\", \"khubelu\", \"lebili\". \"Nonyana\" le \"sefate\" ha se khetho e lekaneng ea ho tšoara lentsoe ka hlooho. Teko e 'ngoe hape. Ho uena ho bonahala eka lentsoe lena la linaheng tse ling le utloahala joaloka \"mosebetsi\", \"khoho\" ka puo ea hau. \"Chicken\" ke khetho e ntle ea ho tšoara ka hlooho lentsoe le tsoang linaheng tse ling.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ho tšoana le ha u sa ithute puo esele, empa u holisa puo ea heno ka mantsoe a tšoanang. 'Me ka ho fetola khafetsa ea hau ea kahare, u fetohela puong ea heno ho ea puong esele, joalo ka ha u tloha puong ea heno ho ea puong e nyonyehang.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>U ka araba potso e reng \"ha ha ha?\" (khafetsa ea puo e itseng ea kantle)? Ke nahana hore karabo ea hau e tla ba \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Sebopeho-puo se u thibela ho ithuta puo esele.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>U tlameha ho itlhahloba ka boikemelo ba puo ea kantle ho naha le ho tšoara \"molao oa puo\" ka hlooho e le lentsoe le le leng. Habohlokoa haholo, ha hoa lokela ho ba le sebōpeho-puo: mahlaodi, mabitso, mashome a mabedi a metso e mehlano a sa sebetseng a nako e tlang. Ha u hlalosa lentsoe “sebetsa” e le leetsi, u imetsa ka boitsebiso bo sa hlokahaleng bo u sitisang ho ithuta puo e ’ngoe. Sepheo sa hao hase ho tšoara molao oa sebōpeho-puo ka hlooho, empa ke ho itloaetsa ho fihlela o fetoha o itlelang feela, joaloka puong ea heno e buuoang.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar ke pseudoscience. Ka mohlala, haeba ka puo ea colloquial palo \"5\" hangata e fumanoa ka mor'a palo \"26,\" joale sena ke molao oa sebōpeho-puo. Haeba nomoro e 'ngoe e hlaha ka mor'a palo \"26\", joale sena ke mokhelo kapa maele. Ka hona, sebōpeho-puo se hlalosa feela 5-10% ea puo e buuoang. Ke hore, sebōpeho-puo ke lipalo, tse nang le lipalo tse mashome a mabeli ho isa ho mashome a mararo (a, m, s...), empa mona habeli habeli ha e lekane le nne.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Haeba ntho e sa utloahaleng e etsahala 'me u hopola sebōpeho-puo kaofela, joale u ke ke ua khona ho buisana le batho ba buang puo eo. Na u bone kamoo batho ba liehang ho bua ba sebelisa libuka tsa sebōpeho-puo? Lebaka ke hobane li-prosesa tsa boko ba tsona li imetsoe ke melao ea sebōpeho-puo. Ke hobane’ng ha hamorao batho baa ba bua ntle le ho khefutsa? Hobane butle-butle ba ntse ba iketsetsa sebōpeho-puo sa puo esele. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Ke hobane'ng ha u tšoara ka hlooho lipalo tsohle tsa puo esele. U ka qala ho etsa morethetho hang-hang, butle-butle u eketsa ho rarahana ha melao ea sebōpeho-puo.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Ithute puo e le 'ngoe feela ea kantle ho naha ka nako.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>U se ke ua ba meharo! Se ke oa ithuta lipuo tse peli kapa ho feta tsa kantle ho naha ka nako e le 'ngoe, ho seng joalo u ke ke ua ithuta puo efe kapa efe. Mohlala:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Haeba u ithuta lipuo tse peli tsa kantle ho naha ka tatellano, u tla qeta likhoeli tse tšeletseng puong e 'ngoe le e 'ngoe ea kantle ho naha.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Haeba u ithuta lipuo tse peli tsa kantle ho naha ka nako e le 'ngoe, u tla qeta lilemo tse 2 ho eona. Haeba u ithuta lipuo tse peli tsa linaha tse ling ka nako e le 'ngoe, u tla qeta lilemo tse 2 ho eona (palo ea lipuo tse ling e ithutoang ka nako e le' ngoe ho ea ka matla a mabeli).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Letsatsi le leng le le leng ho lokela ho ba le lithuto tse 5-10 tsa metsotso e 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Ka kakaretso, nako ea litlelase e lokela ho ba hora kapa ho feta letsatsi ka leng! Fumana bonyane linako tse ling lipakeng tsa lithuto. Ha khefutso e telele lipakeng tsa litlelase, mantsoe a tsoang linaheng tse ling a lebaloa le ho feta (sheba Wikipedia \"Ebbinghaus Curve\"). Lithuto tse 10 tsa metsotso e 5 e 'ngoe le e 'ngoe e betere ho feta tse 5 tsa metsotso e 10 e 'ngoe le e 'ngoe. Ha lithuto li le telele, tlhahiso ea hau e mpefala ... Fokotsa nako ea thuto hore e se fete metsotso e 10-15. Haeba u tlotse meeli ea nako, etsa bonnete ba hore u emisa thuto 'me u e'o ja, u phomole 'me u bapale. Nako e fokolang ea thuto ha e na moeli, ka mohlala, e-ea ntloaneng 'me u shebelle letoto la TV leo u le ratang ka nako e le' ngoe. Mohlala:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>U na le thuto ea lihora tse peli ka puo esele hang ka beke. A re re u tšoere mantsoe a 100 ka hlooho thutong e le 'ngoe. Ebbinghaus Curve e hakanya hore ka mor'a beke u tla khona ho hopola mantsoe a ka bang 10-20. Empa ka lebaka la boiteko ba hau ba ho tšoara mantsoe a mangata ka hlooho ka nako e le 'ngoe le thuto e telele haholo, u tla khona ho hopola mantsoe a 0-5 feela.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>U na le lithuto tse hlano tsa metsotso e mehlano letsatsi ka leng. U tšoara mantsoe a macha a 15 ka hlooho ka letsatsi 'me u pheta mantsoe a tsoang linaheng tse ling lithutong tse fetileng. Kahoo, ka mor'a beke u tla hopola mantsoe a 100 a tsoang linaheng tse ling.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Lipuo tsohle tsa linaha tse ling li na le bothata bo tšoanang.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Phello e 'ngoe e ntle ea mokhoa oa ka ke hore lipuo tsohle tsa kantle ho naha li na le bothata bo tšoanang. Sechaena = Senyesemane = Serussia = Seturkey joalo-joalo. Ha re leke ho bala:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Palo ea mantsoe ka lipuo tsohle tsa linaha tse ling e batla e tšoana.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ho rarahana ha lipuo tsa Europe le Asia ho batla ho tšoana.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Boiphihlelong ba ka, batho ba sa rutehang ba ithuta lipuo tsa linaha tse ling kapele.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ke eng e etsang hore lipuo tsa Bochabela li be thata ho feta lipuo tse ling? Ho ngola! Lipuong tsa Europe, molumo o mong le o mong o na le tlhaku ea oona, ’me ka Sechaena, lentsoe ka leng le na le sebōpeho sa lona, ​​e leng se rarahaneng ka makhetlo a sekete. Esita le ha u ithuta lipuo tse “bonolo” tsa Europe, ho bala ka puo esele ho hatella ka ho feletseng kutloisiso ea ho mamela; ha u ithuta Sechaena, tsohle li fetoha toro e mpe...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Ho ka khoneha joang ho bua puo esele, empa u sa utloisise puo esele ka tsebe?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Na u kile ua utloa kamoo batho ba tsoetsoeng e le lithōlō ba buang ka tsela e sa tloaelehang? Le hoja ba laola motsamao o mong le o mong oa maleme a bona, melomo, ho phefumoloha bakeng sa ho bitsa “ka nepo” molumo o mong le o mong, tlhaku, lentsoe. Empa ha ba ka ba utlwa puo eo! Ka hona, u se ke ua leka ho bua puo esele pele u ka utloisisa puo ena esele ka tsebe. Batho ba hlokang kelello ba theha moferefere ba sebelisa mekhoa ea sebōpeho-puo, ha motho a khona ho \"bua\" puo esele, empa a sa utloisise puo esele ka tsebe.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Na u hlile u hloka mokhoa o nepahetseng oa ho bitsa mantsoe ka puo esele? Haeba ho joalo, mamela 'me u bue haholo ka puo esele' me boko ba hau bo tla fetola mokhoa oa ho bitsa mantsoe. Ke hobane'ng ha u bua puo ea heno ntle le mokhabiso?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ho bala libuka ka lentsoe le phahameng ho ntlafatsa mokhoa oa ho bitsa mantsoe ka puo esele hoa tena.  'Me lipina ke khetho e ntle ka ho fetisisa! Ke khethile rap ho itloaetsa ho bitsa mantsoe. Lerata le leholo le molemo. Ha ho hlokahale hore u hopole lipina tse ngata ka hlooho. U hloka feela ho tšoara pina e le 'ngoe kapa tse peli ka hlooho ka puo esele, hobane re koetlisa maleme le melomo ea rona ho bitsa melumo ea puo esele.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Ke hobane'ng ha u lokela ho bona motho ea buang puo esele?  Ha u bona metsamao ea sebui, ho bonolo hore u utloisise puo ea sona. Hamorao, ha u leka ho bua puo esele, u tla pheta-pheta metsamao ena ea sebui u sa hlokomele.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Na ha u utloe kapa u na le bothata ba ho utloa lifonomonomo tsa puo esele?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>A na u thatafalloa ho utloa litlhaku kapa mantsoe a puo esele? Se khathatsehe, sena se ke ke sa u thibela ho ithuta puo esele. Ka mohlala, hlokomela kamoo uena ka bouena u sothang puo ea heno kateng. Se ke oa ithuta lifonetiki tsa puo esele.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Na u bone teko e khahlisang ea mongolo moo litlhaku tsohle tsa mantsoe li sa sebetseng, ntle le litlhaku tsa pele le tsa ho qetela? Empa temana eo e ntse e utloahala! Sena se etsahala hape ha u ithuta puo esele. Litlhaku tse ling tsa puo e ’ngoe u li utloa hang-hang, mangolo a mang u qala ho li utloa feela ka mor’a likhoeli tse seng kae.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Lipuo tse ling li na le li-o tse ngata, joalo ka Sevietnam. Kapa litlhaku tse 'maloa \"s\", joalo ka mohlala ka Serussia. Tsela ea ho hlalosa phapang pakeng tsa bona? Tsela feela ea ho tsoa ke ho shebella le ho mamela puo esele nako e telele.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Na u ka rata ho ithuta ho lokisa koloi ea hau? Ke ka seoelo u hlokang ho lokisa koloi ea hau, 'me ho nka nako e telele ho ithuta. Ka hona, u khetha ho ikopanya le lebenkele la ho lokisa likoloi. Na u batla ho ithuta ho ngola? Na bonyane u ka ngola joalo ka bohlale ba maiketsetso? Che..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Motho ea hloekisang le mofetoleli o hloka boemo bofe ba puo esele?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>U hloka boemo bofe ba puo esele? A na u batla ho sebetsa u le mofetoleli ka nako e le 'ngoe China kapa ho potoloha Fora? Mohlomong u batla ho makatsa motho e mong le e mong ka polelo ea hau e phethahetseng, pokello ea mantsoe a limilione tse 100? Haeba o hloka puo esele bakeng sa puisano ea letsatsi le letsatsi, joale koetliso le tšehetso li ke ke tsa u nka nako e ngata.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Haeba u batla ho sebetsa Saudi Arabia kapa Chaena ka nako e khutšoanyane, joale ke hobane'ng ha u hloka Searabia kapa Sechaena? Ke hobane’ng ha u ka qeta likhoeli tse tšeletseng u ithuta puo e ’ngoe haeba u hloka puo e ’ngoe feela selemo se le seng?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Haeba haufinyane u tla ea mose ho maoatle ka nako e telele, joale koetlisa kutloisiso ea hau ea ho mamela ea puo esele ka hohle kamoo ho ka khonehang. Likhoeli tse 'maloa pele u ea naheng e' ngoe, kenya tšebetsong puo ea hau ea kantle ho naha.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Haeba u tla tsamaea ka mor'a lilemo tse 1-2, joale u koetlise kutloisiso ea hau ea ho mamela puo esele ka hohle kamoo u ka khonang. 'Me ha u fihla boemong bo lakatsehang ba puo esele, joale u tlameha ho boloka puo esele mohopolong ka thuso ea liteishene tsa TV (mokhoa oa standby). Hape, likhoeli tse 'maloa pele u ea naheng e' ngoe, kenya tšebetsong puo ea hau.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Tekanyetso ea lilemo 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Taba ea hore bana ba ithuta puo esele kapele ho feta batho ba baholo ke bohlanya. Batho ba baholo ba hlahloba sebōpeho-puo kapele le ho tšoara mantsoe a tsoang linaheng lisele ka hlooho kapele. Ke nahana hore ke ka lebaka leo bana ba ka tlase ho lilemo tse 14-15 ba sa lokelang ho ithuta lipuo tse ling. Bana ba qeta lilemo tse 7-10 tikolohong ea puo ea habo bona ho fihlela boemo boo batho ba baholo ba bo fihlelang ka likhoeli tse tšeletseng. Haeba batsoali kapa lithaka e se matsoalloa a moo, bana ba ke ke ba tseba puo esele. U se ke ua hlokofatsa bana ba hao ka lipuo tsa linaha tse ling! Haeba u sa kholiseha hore bana ba hao ba il’o ithuta kapa ba il’o sebetsa naheng e ’ngoe, joale u se ke ua ba qobella ho ithuta puo e ’ngoe.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms bakeng sa koetliso ea mantsoe, sebōpeho-puo, ho mamela ka puo esele le ho bua ka puo esele.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Haeba u batla ho ithuta puo e 'ngoe, u se ke ua sebelisa lifilimi, li-podcasts, sebelisa feela letoto la TV, anime. Hobane filimi e 'ngoe le e' ngoe, cartoon e na le mantsoe a eona a ikhethang. 'Me u tlameha ho mamela mantsoe a tloaelehileng ka ho fetisisa a puo esele ka nako e telele e le hore u hopole mantsoe ana. Ka mohlala, u ile ua shebella filimi e buang ka lingaka 'me ua tšoara lentsoe \"stethoscope\" ka hlooho ka puo esele. Ebe u shebella filimi e buang ka li-dinosaurs, 'me lentsoe \"stethoscope\" le lebetsoe. Ka lebaka leo, u lahlehetsoe ke metsotsoana e 10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ha se letoto lohle la TV le loketseng ho ithuta puo esele. Haeba u ntse u ithuta Senyesemane sa Amerika, joale hlokomoloha mananeo ohle a TV a nang le li-accents tsa Borithane le Setaliana. Sena se tšoana le ho ithuta lipuo tse 2-3-4 ka nako e le 'ngoe. Pele u lokela ho ithuta American English, ka nako eo o ka habonolo ithuta British le Indian accents.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Mokhoa oa ka o sebelisa mongolo o le mong feela:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Lingoloa tsa pele ke lingoloa tsa mantlha, tse fetoletsoeng ke Mofetoleli ofe kapa ofe oa Marang-rang (mohlala, phetolelo ea othomathiki ho tsoa ho YouTube) ho ea puong ea hau. Ka linako tse ling Mofetoleli oa Inthaneteng o na le bothata ba sebōpeho-puo. Empa Online Translator e etsa phetolelo e ntle ea mantsoe, ho ela hloko moelelo oa kakaretso.  Sena se re pholosa hore re se ke ra hakanya phetolelo ea mantsoe ho tsoa ho likhetho tse 10-20 bukeng ea mantsoe. 'Me haholo-holo boiteko ba hau bo se nang thuso ba ho hopola likhetho tsohle tsa phetolelo bakeng sa lentsoe le tsoang linaheng tse ling. Ke habohlokoa haholo hore tatellano ea mantsoe a fetoletsoeng ka subtitle e batla e tšoana le ea video ea pele. Habohlokoa le ho feta, u ke ke ua bala ka puo esele: didikishinari, subtitles, libuka, haeba u so fihle boemong ba kutloisiso ea ho mamela liteishene tsa thelevishene tsa kantle ho naha.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Lingoloa tsa bobeli ke lingoloa tsa mantlha. Li sebelise, ho etsa mohlala, bakeng sa litlhahlobo tsa machaba tsa ho kena.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Pele u ithuta puo e 'ngoe, khetha letoto la thelevishene le nang le lipuisano tse ngata haholo. Haeba e le letoto la TV le sa tsejoeng, joale le shebelle hanyane ka puo ea heno ho lekola boleng, ho rarahana le ho teteana ha lipuisano letotong la TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tafole e bontša letoto la TV leo ke neng ke ithuta Senyesemane ka lona. Leka ho fokotsa palo ea liphetoho ho tloha ho mananeo a bonolo a thelevishene ho ea ho likanale tse rarahaneng tsa thelevishene. Empa butle-butle eketsa bothata ba letoto la TV e le hore ho se be le mantsoe a mangata a macha le melao ea sebōpeho-puo.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Tlotlontswe.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Sebopeho-puo.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Puo.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Boemo ba ho kena.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Letoto la TV Alf, Metsoalle.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Lenaneo la TV la Alf le Metsoalle.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Boemo bo mahareng.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Letoto la lithelevishene tsa Ntate oa Amerika, Mothaka oa Lelapa, Kamoo ke Kopantseng 'M'e oa Hao.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>letoto la Banna ba Bobeli le Half.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>letoto la Banna ba Bobeli le Half.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Boemo bo phahameng.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Lenaneo la TV la The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Kutloisiso e thellang ea likanale tsa thelevishene.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Haeba ha u so fumane letoto kapa anime ka puo eo u e batlang, sebelisa video efe kapa efe e nang le mengolo e tlase (Youtube, Netflix, bohlale ba maiketsetso).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ha ho na lebaka la ho shebella letoto la lithelevishene ho tloha qalong ho fihlela sehleng sa ho qetela, kapa ho utloisisa letoto la lithelevishene ka tsebe. Ka linako tse ling shebella letoto la lithelevishene tse rarahaneng kapa likanale tsa TV tsa kantle ho naha; haeba u utloisisa moelelo o akaretsang oa lipuisano, joale qhomela boemong bo latelang ba ho rarahana ha letoto la lithelevishene. Ka mohlala, ka mor'a linako tse 'nè tsa Metsoalle, u qala ho utloisisa lipuisano tse ngata ho The Big Bang Theory, ebe u tlolela ho shebella The Big Bang Theory. 'Me haeba, ka mor'a linako tse hlano tsa The Simpsons, u se u qalile ho utloisisa bahlalosi ba lipolotiki ho CNN, joale u fetela boemong bo phahameng ka ho fetisisa ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ke ne ke jeoa ke bolutu ka ho ithuta puo esele ka thuso ea letoto le le leng la thelevishene, kahoo ka nako e le 'ngoe ke ile ka shebella letoto la lithelevishene tsa 3-5 tse rarahaneng tse lekanang, ke fetola pakeng tsa tsona metsotso e meng le e meng e 2-5. Ka mohlala, letoto la lihlooho tsa thelevishene “Banna ba Bobeli le Half” le lekana ka ho rarahana letoto la thelevishene la “Metsoalle,” ’me “Ntate oa Moamerika” o batla a lekana le “Moshanyana oa Lelapa.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Boemo \"Chaos\". Ho ithuta puo esele, ke likhoeli tse 2-3 feela tse thata.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>U lokela ho khetha letoto la TV le bonolo ka ho fetisisa ho ithuta lipuo tse ling. Boemong bona, ha re utloisise hore na qaleho le qetello ea mantsoe a puo ea kantle ho naha ke efe. Haeba u utloisisa puisano e nyenyane letotong la thelevishene, joale etsa bonnete ba hore u tsoela pele ho shebella letoto la thelevishene, ha ho hlokahale hore u shebe mantsoe ohle ao u sa a utloisiseng bukeng ea mantsoe. Haeba u sa utloisise puisano, joale khutlisetsa video ka makhetlo a 1-2-3. Arola lipuisano tse telele ka likarolo tsa bobeli ba 1-2, joalo ka moo setšoantšisi se khefutsang kapa se hemang. E latelang ke algorithm e latelang:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Na u ile ua utloisisa lipuisano ka mor'a ho pheta-pheta ha 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ee. Re tsoela pele ho shebella letoto la TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Che. Re latela algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Na hangata u utloa lentsoe le sa utloisiseheng puong esele le etsang lentsoe kapa halofo ea lentsoe kapa mantsoe a mangata puong esele? Lena e ka ba lentsoe le tloaelehileng (\"tafole\", \"re\", \"litšila\", \"etsa\") kapa lentsoe le fetotsoeng ka molao oa sebōpeho-puo (\"tala\", \"etsa\", \"mine\"). Tšoaea mantsoe ka hlooho joalo ka lentsoe le sebelisitsoeng boemong bo itseng, eseng joalo ka lentsoe le hlahang sebopehong sa “leetsi la nako e fetileng le sa tloaelehang”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Phoso e tšoanang e etsahala mona ha u tšoara linomoro tsohle ka hlooho ka nako e le 'ngoe. 'Me ha u leka ho re palo \"5\", u qobelloa ho bala ho tloha palo \"1\" ho ea ho \"5\".  Nomoro ka 'ngoe e tlameha ho tšoaroa ka hlooho ka thoko; u tla kopana le linomoro \"0\" le \"1\" khoeling ea pele ea ho ithuta puo e 'ngoe e le linomoro tse tloaelehileng,' me palo \"9\" e tla u fumana likhoeli tse 'maloa hamorao. Mantsoe “ke”, “ka”, “setulo”, “’na” ke mantsoe a mane a fapaneng, ha ho hlokahale ho a hlopha.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Khetha feela mantsoe a tloaelehileng ao u ka a tšoarang ka hlooho puong ea kantle ho naha. Ka mor'a teko ea hau ea pele ea ho hopola lentsoe mohopolong oa hau, haeba ka mor'a metsotso e 15 u sa kopane le lentsoe lena lenaneong la thelevishene hape, joale u tla lebala lentsoe lena. Ka mor'a teko ea hau ea bobeli ea ho hopola lentsoe, u tla ba le hoo e ka bang 1 hora ea ho kopana le lentsoe lena letotong la TV, teko ea boraro ke lihora tsa 8, teko ea bone ke lihora tse 24. Ke hore, lentsoe lena le lokela ho hlaha letotong la lithelevishene hangata hoo o ke keng oa lebala lentsoe lena. Haeba sefofane se sa nke lebelo le fetang lik’hilomithara tse 180 ka hora, se ke ke sa tloha.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ee. Ka sebele u utloile lentsoe le sa tsejoeng puong ea linaheng tse ling ka makhetlo a 'maloa. Leka ho fumana lentsoe lena ho subtitle puong ea heno. Haeba ha u na bonnete ba hore u fumane lentsoe le nepahetseng mongolong oa puo ea hau, joale u tlole lentsoe leo nakong e tlang. Haeba u na le bonnete, joale mamela karolo ea lipuisano ka makhetlo a 1-2-3 moo lentsoe lena le leng teng e le hore u utloe le ho hopola lentsoe lena hantle. Haeba e hlile e le lentsoe le tloaelehileng puong esele, joale u tla bona lentsoe lena khafetsa. Kamora ho kopana ka 'ngoe le lentsoe lena, nako ea polokelo ea lentsoe lena mohopolong oa hau e tla eketseha. U se ke ua ela hloko mantsoe a sa tloaelehang! Loana le takatso ea ho tšoara ka hlooho mantsoe 'ohle ka puo esele eo u sa e utloisiseng! Ha ho na thuso! Haeba u sa khone ho fumana mantsoe a tšoanang ho hopola lentsoe nakong ea metsotsoana e 10-20, tlohela lentsoe lena bakeng sa nako e tlang.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Che. Tsoela pele ho latela algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. U tseba hoo e batlang e le mantsoe ohle ka puo esele, empa ha u utloisise lipuisano?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ee. Sena se bolela hore bothata bo amana le sebōpeho-puo. Nakong ea metsotsoana ea 20-30 ho hlokahala hore u hlahlobe lipuisano letotong la thelevishene, ke mantsoe afe a tsoang linaheng tse ling le hore na mantsoe ana a theha molao oa sebōpeho-puo joang (\"Haeba .., joale ...\", \"Ba lokela ho ba le ...\", \".. e hahiloe..\"). Haeba u ikutloa hore sena se thata haholo ho uena, joale u tlole puisano ena nakong e tlang.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Haeba u utloisisa hore na ke mantsoe afe a tsoang linaheng tse ling a bōpang sebōpeho sa sebōpeho-puo sa moqoqo, hlahloba hore na ke hangata hakae u kopanang le molao ona oa sebōpeho-puo (“Ke tla,” “u ke ke ua etsa joalo”). Haeba u nahana hore ke ka seoelo u bonang kaho e joalo ea sebōpeho-puo, joale u se ke ua pheta puisano ena letotong la thelevishene. Haeba ho uena ho bonahala eka hangata u kopana le lipolelo tse joalo tsa sebōpeho-puo, joale mamela puisano ena letotong la thelevishene ka makhetlo a ’maloa hape. Mamela ka hloko haholo-holo mantsoe a puo esele a bōpang molao oa sebōpeho-puo, ’me u a hopole e le lentsoe le le leng, thothokiso. Ka mohlala, joalo ka mokhoa oa ho bitsa nomoro ea hau ea mohala. \"1, 2, 3, 4, 5\" e utloahala hantle ho feta \"5, 6, 2, 2\" kapa \"56, 22.\" U tlameha ho mamela \"5, 6, 2, 2\" nako e telele ho iketsetsa molao ona oa sebōpeho-puo. “O tlameha”, “O hloka hobane” ke mantsoe a mabeli a fapaneng.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Che. Bala sehloohoana 'me u tsoele pele ho shebella letoto la TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Karolo e thata ka ho fetisisa e felile! Re leka ho bua puo esele.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Haeba u nahana hore u na le boemo bo lekaneng ba ho shebella letoto le bonolo la TV, joale shebella letoto la TV bakeng sa lihora tse 1-2 ka letsatsi ho boloka puo esele mohopolong oa hau. Kahoo, nakong ea lilemo tse 1-2, u tla fihla boemong ba kutloisiso ea likanale tsa thelevishene. Empa haeba u batla ho potlakela ho fihla boemong bo phahameng ka ho fetisisa, joale a re fetoleng algorithm hanyenyane.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>U tlameha ho lula u mamela mantsoe a puo esele a etsang sebōpeho-puo sa puo esele. Empa ka lebaka la sena, palo ea mananeo a mananeo a seea-le-moea-pono a shebelloang ea fokotseha, ka hona, khōlo ea pokello ea mantsoe ea hao ea khaotsa. Joang ho rarolla bothata bona?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Shebella letoto la TV le thata ho eketsa pokello ea mantsoe; Se sekaseke sebōpeho-puo letotong lena la TV; Sebelisa 70% ea nako ea hau letotong lena la TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Ho ithuta sebōpeho-puo, sebelisa letoto la thelevishene le nang le mantsoe a fokolang a sa tsejoeng a puo esele; u se ke ua tšoara mantsoe ka hlooho ha u shebella letoto lena la thelevishene; Sebelisa 30% ea nako ea hau letotong lena la TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Boemong bona u ka koetlisa puo ea hau. Haeba u sa utloisise puo esele ka boemo boo u batlang ho bo bua, u tla hloka ho tsoela pele ho ithuta pokello ea mantsoe le sebōpeho-puo.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Qalong o lokela ho bua ntle le dipheletso tsa mabitso, maetsi, maelana.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Sebelisa feela mantsoe le melao ea sebōpeho-puo eo u e hopotseng nakong ea metsotsoana e 2-3 ea pele!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Se ke oa sebelisa libuka le libuka tse hlalosang mantsoe!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Se ke oa tšoenyeha ka mokhoa o nepahetseng oa ho bitsa mantsoe!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Ka mohlala, u batla ho re poleloana \"U lokela ho ea lebenkeleng 'me u reke lebese\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Uena. Moo. Haholo\" ke teko ea hau ea pele ea ho bua. Ka mor'a moo, u supa tsela ea lebenkele le ho ea ka libotlolong tse se nang letho tsa lebese.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Lebese. U tlameha \"- teko ea hau ea bobeli ka beke.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Uena. Rekisa. Reka. Lebese \"- ka libeke tse tharo.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ha ho hlokahale ho tšoara ka hlooho mantsoe a tsoang linaheng tse ling le melao ea sebōpeho-puo e sa tsejoeng mona!  U lokela ho leka ho bua poleloana ka makhetlo a 'maloa, joale u tla e bua ka mokhoa o itekanetseng.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Kea u babatsa! Hajoale u sebui sa letsoalloa. Ho mamela puo ea kantle ho naha le ho bua puo esele ho sebetsoa ke boko ba hau ntle le ho kenya letsoho ha kelello ea hau ea kelello.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Ha u fihla boemong ba letoto le thata la TV, ha u arole letoto la li-TV bakeng sa pokello ea mantsoe. Shebella letoto la TV ka lebelo le phahameng, leka ho khefutsa hanyane ho shebella mananeo a mangata a TV ka moo o ka khonang. Empa o tlameha ho utloisisa boholo ba lipuisano letotong la TV hore o thahaselle. Hopola feela mantsoe a tsoang kantle ho naha khafetsa lipuisanong metsotso e meng le e meng e 2-5 'me u hlahlobe sebōpeho-puo sa lipolelo tse sa utloisisoeng letotong la thelevishene metsotso e meng le e meng e 3-10. Kamehla potlakisa, leka ho emisa ho fokolang...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Bothata bo boholo ka boemo bona ke hore u tlameha ho lula u iqobella ho ithuta. U batla ho phomola le ho shebella letoto la TV, empa u ke ke ua etsa joalo. U tlameha ho lula u mamela ka hloko puo ea linaha tse ling ha u shebella letoto la thelevishene.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Ha u qala ho utloisisa letoto la lithelevishene tse rarahaneng, ka linako tse ling bula liteishene tsa litaba tsa kantle ho naha. Na u se u itokiselitse ho fetela boemong bo thata ka ho fetisisa - boemo ba liteishene tsa TV? U tlameha ho utloisisa lipuisano tse ngata ho likanale tsa litaba tsa kantle ho naha.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Matsatsi a seng makae a pele u tla be u tsielehile ka lebaka la hore ha u utloisise puo ea linaheng tse ling ho likanale tsa TV tsa linaheng tse ling. Ema hanyane. Bongata ba mantsoe a kantle ho naha ao u sa a utloisiseng ao u a utloang thelevisheneng ke ao u seng u ntse u a tseba. Ka mor’a nakoana u tla ikutloa hore u se u qalile ho utloisisa. Algorithm bakeng sa liteishene tsa TV e tšoana le algorithm bakeng sa letoto le rarahaneng la thelevishene. Se ke oa shebella liteishene tse liehang kapa tse thata tsa TV, joalo ka \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Ho phetheloa ho ithuta puo esele.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Bopaki ba lipalo ba mokhoa oa ka oa ho ithuta lipuo lisele.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Ithute puo e le 'ngoe feela ea kantle ho naha ka nako.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Se ke oa ithuta puo esele nako e telele.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Ithute puo e sele letsatsi le letsatsi.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Mela e mosehla ke mantsoe a lebetsoeng. Ha u ntse u ithuta puo e 'ngoe hanyenyane, ho na le letsoapo le leholo, ho feta moo u lebalang mantsoe a tsoang linaheng tse ling (nako ea thuto ea puo esele ke lihora tse 2, 1 hora le metsotso e 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Mohala o mofubelu o tiileng ke sepheo sa hau ho ithuta mantsoe a 1000 ka matsatsi a 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Mohala o matheba a matala - nako ea thuto hora e le 'ngoe ka letsatsi; ho tšoara ka hlooho mantsoe a 1000 ka matsatsi a 150 (mohala o mofubelu o tiileng + o mosehla hora e le 'ngoe).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mohala o matheba a maputsoa - nako ea thuto ke lihora tse 0.5 ka letsatsi; ho tšoara ka hlooho mantsoe a 1000 ka matsatsi a 400 (mohala o mofubelu o tiileng + mola o mosehla metsotso e 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Lisebelisoa</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Likopo tsa Mongoli tsa ho ruta kutloisiso ea ho mamela le ho bua ka puo efe kapa efe ea kantle ho naha.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Sesebelisoa sa Android sa ho itloaetsa ho bua ka puo esele.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Tse ling mabapi le kopo</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Mathata a mantlha a ho ithuta</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Mantsoe a mangata haholo a sa hlokahaleng. Ha o qala ho ithuta, o hloka feela ho utloa le ho sebelisa mantsoe a 100–300 a tloaelehileng haholo. Empa bophelong bo tloaelehileng, u utloa puo esele kaofela hang-hang. Ka lebaka la sena, u ithuta butle-butle. 70–80% ea mantsoe ha e hlokehe qalong - a kena-kenana le ho hopola mantsoe a bohlokoa. Sesebelisoa sa rona se tlosa mantsoe a sa hlokahaleng puong ea kantle ho naha.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Ho thata ho fumana litemana tse thahasellisang. Ho thata ho fumana libuka le liwebsaete ka puo eo u ithutang eona. Sesebelisoa sena u ka mamela libuka le libaka life kapa life. Li ka ba tsa ngoloa ka puo ea boraro eo u sa e tsebeng ho hang.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Ho bonolo ho ikoetlisa ha u le leetong. Tsela e molemohali ea ho itloaetsa ho bua ke ha u tsamaea kapa u le tseleng ea ho sebetsa. Ho qoba ho sheba skrineng, o ka laola sesebelisoa u sebelisa likonopo tse ho li-headphones, mohala, Bluetooth mouse, remote control kapa joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Ho itokisetsa mosebetsi</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Khetha boholo ba bukantswe. Bontša hore na u batla ho koetlisa mantsoe a makae. Ka mohlala, mantsoe a 100-300. Netefatsa hore o bulela phetolelo ea AI. Ntle le eona, mofetoleli oa kamehla (Google kapa Bing) o tla sebetsa, ea sa tsebeng ho nolofatsa mongolo.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Khetha bolelele ba poleloana. Hlalosa bonyane le boholo ba mantsoe ao kopo e tla ba bala ka nako e le 'ngoe. Ho qala, ho molemo ho khetha mantsoe a 2-5 (kapa hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Khetha lipuo. Bontša puo ea heno le puo esele eo u ithutang eona.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Beha li-control. Abela li-swipe kapa likonopo fonong ea hau le li-headphones bakeng sa liketso tse peli: bua poleloana ea hona joale ka puo esele; fetela polelong e latelang 'me u e bue ka puo ea heno (ena ke tsela e molemohali ea ho itloaetsa).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Mokhoa oa ho koetlisa</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Tobetsa kae kapa kae mongolong sebakeng sa marang-rang kapa bukeng. Sesebelisoa se tla bala poleloana ea pele puong ea hau.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Leka ho bua poleloana ena holimo ka puo eo u ithutang eona.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Tobetsa konopo ho utloa poleloana ena ka puo esele. Bapisa khetho ea hau le khetho ea AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Tobetsa konopo e latelang. Sesebelisoa se tla bala poleloana e latelang ka puo ea hau.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Likarolo tsa ts'ebeliso</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>E bula libaka tsa marang-rang ho li-tab le lifaele ho tsoa sesebelisoa (FB2, EPUB, DOCX, TXT le li-archives).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>E bala mongolo ka lipuo tsa matsoalloa le tsa kantle ho naha ka lebelo le fapaneng. U ka liehisa puo esele ho e utloisisa hamolemo.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>E fetolela mongolo ka bafetoleli ba ikahetseng kahare kapa ka AI eo u e ratang.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>E ts'ehetsa lits'ebeletso tse tsamaellanang le OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>E sebetsa ka morao. O ka tima skrineng, ho bala le ho laola mongolo ho tla tsoela pele.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>E ts'ehetsa taolo ea likonopo life kapa life: fonong, Bluetooth mouse, remote control kapa keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Katoloso ea Chrome bakeng sa ho itloaetsa ho mamela puo ea kantle ho naha.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Tse ling mabapi le kopo</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Mathata a ka sehloohong a ho ithuta lipuo</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Qalong ea koetliso, motho o lokela ho utloa mantsoe a 100-300 a tloaelehileng feela. Empa puong e tlwaelehileng ho utlwahala mantswe ohle a puo esele. Ka lebaka lena, thuto e lieha haholo. Qalong, 70–80% ea mantsoe ha e hlokehe. Li sitisa feela ho hopola mantsoe a sehlooho. Ka hona, ts'ebeliso ea rona e tlosa mantsoe a sa hlokahaleng puong.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ho na le livideo tse rutang moo ho utluoang mantsoe a bonolo feela. Empa ba tena haholo, ’me batho ba khaotsa ho ithuta. U ntse u ka fumana livideo tse khahlisang tsa thuto bakeng sa lipuo tse hlano tse tsebahalang haholo lefatšeng. Bakeng sa lipuo tse ling sena se batla se sa khonehe. Empa batho ba batla ho ithuta lipuo ho tsoa ho mofuta ofe kapa ofe oa livideo, joalo ka tseo ba li shebellang letsatsi le letsatsi.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Tokisetso</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Khetha boholo ba bukantswe. Bontša hore na u batla ho koetlisa mantsoe a makae. Ka mohlala, ho tloha ho 100 ho ea ho mantsoe a 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Lumella phetolelo ea AI. Sena sea hlokahala. Ntle le AI, phetolelo e tloaelehileng le mantsoe a tsoang ho Google kapa Bing a tla sebetsa.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Khetha lipuo. Ka kopo, bontša puo ea heno le puo eo u ithutang eona.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Beha mohato oa ho khutlisetsa morao. Khetha nako ea ho khutlisa le ho fetisa nako. Bakeng sa ba qalang, khetho e ntle ka ho fetisisa ke motsotsoana o le mong.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Mokhoa oa ho koetlisa</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Tobetsa kae kapa kae mongolong sebakeng sa marang-rang kapa bukeng. Sesebelisoa se tla bala poleloana ea pele puong ea hau.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Leka ho bua poleloana ena holimo ka puo eo u ithutang eona.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Tobetsa konopo ho utloa poleloana ena ka puo esele. Bapisa khetho ea hau le khetho ea AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Tobetsa konopo e latelang. Sesebelisoa se tla bala poleloana e latelang ka puo ea hau.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Tšehetso</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buka le webosaete ha li lefelloe. Haeba mokhoa ona o u thusitse, bolella ba bang ka oona kapa u ngolle mongoli.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buka</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Mokhoa oa ho ba sebui sa puo ea kantle ho naha ka likhoeli tse 4\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Mabitso</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Puo ea sebaka</h2>"
+    }
+  }
+}

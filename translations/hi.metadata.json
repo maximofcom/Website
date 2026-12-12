@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "hi",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"शब्दों को याद करने और भूलने की समय सारिणी\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"hi\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>4 महीने में विदेशी भाषाओं का मूल वक्ता कैसे बनें - मैक्सिमोव अलेक्जेंडर</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"मैक्सिमोव अलेक्जेंडर की पुस्तक: विदेशी भाषाएँ सीखने की एक त्वरित विधि। सभी अध्याय एक पृष्ठ पर.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"4 महीने में विदेशी भाषाओं का मूल वक्ता कैसे बनें\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"विदेशी भाषाएँ सीखने का एक त्वरित तरीका: पहला, व्याकरण को रटे बिना, सुनने की समझ। पूरी किताब ऑनलाइन.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/hi/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"पुस्तक का कवर: 4 महीने में विदेशी भाषाओं का मूल वक्ता कैसे बनें\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"4 महीने में विदेशी भाषाओं का मूल वक्ता कैसे बनें\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"विदेशी भाषाएँ सीखने का एक त्वरित तरीका: पहला, व्याकरण को रटे बिना, सुनने की समझ। पूरी किताब ऑनलाइन.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"पुस्तक का कवर: 4 महीने में विदेशी भाषाओं का मूल वक्ता कैसे बनें\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"4 महीने में विदेशी भाषाओं का मूल वक्ता कैसे बनें\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"hi\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/hi/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"विदेशी भाषाएँ सीखने का एक त्वरित तरीका: पहला, व्याकरण को रटे बिना, सुनने की समझ। पूरी किताब ऑनलाइन.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"साइट अनुभाग\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"प्रकाश और गहरे रंग की थीम स्विच करें\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">साइट भाषा</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">साइट भाषा</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>बाहरी पुस्तकालयों के बिना HTML, CSS और JavaScript</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"hi\",\"loadError\":\"पुस्तक पाठ लोड करने में विफल: डेटा फ़ाइल की जाँच करें।\",\"themeToDark\":\"डार्क थीम सक्षम करें\",\"themeToLight\":\"प्रकाश थीम सक्षम करें\"};</script>"
+    }
+  ]
+}

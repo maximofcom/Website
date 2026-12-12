@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ceb",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Lakaw ngadto sa mga kapitulo sa libro</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Libro</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Mga aplikasyon</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Suporta</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Giunsa nga mahimong lumad nga mamumulong sa langyaw nga mga sinultian sa 4 ka bulan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ang labing paspas nga paagi sa pagkat-on sa langyaw nga mga pinulongan.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ang panguna nga ideya sa pamaagi mao ang dali nga pagkab-ot sa usa ka pandungog nga pagsabut sa mga channel sa telebisyon, pagsabut sa kinatibuk-ang kahulugan, nga wala pag-analisar ang mga detalye. Ang tibuok libro anaa sa ubos: i-klik ang usa ka kapitulo aron mapalapad kini.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Magbasa ug libro</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Mga Aplikasyon sa Awtor</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Suportahi ang tagsulat</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Libro</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ang labing paspas nga paagi sa pagkat-on sa langyaw nga mga pinulongan.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ang panguna nga ideya sa akong pamaagi mao ang dali nga pagkab-ot sa usa ka pandungog nga pagsabut sa mga channel sa telebisyon, pagsabut sa kinatibuk-ang kahulugan, nga wala makasabut sa mga detalye. Dili ka makakat-on og langyaw nga pinulongan, nahimo kang lumad nga mamumulong sa langyaw nga pinulongan. Ang mga channel sa telebisyon adunay taas nga tulin ug taas nga density sa sinultihan nga sinultian, nga magtugot kanimo nga makab-ot ang labing kadaghan nga gramatika ug bokabularyo. Niini nga lebel, ang usa ka langyaw nga pinulongan gipadayon ug gipalambo nga walay kahago. Ug ang imong katuyoan mao ang pagkab-ot niini nga lebel, kung dili ang pagkat-on sa usa ka langyaw nga sinultian magdugay.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Ang sunod nga lakang mao ang pagtan-aw sa daghang mga serye sa TV, mga pelikula, ug mga salida sa TV kutob sa mahimo kada adlaw, naningkamot nga masabtan ang mga detalye sa langyaw nga sinultihan. Sa unom ka bulan imong masabtan ang hangtod sa 80 porsyento sa langyaw nga sinultihan.  Sa pipila pa ka tuig, imong masabtan ang hangtod sa 95 porsyento sa langyaw nga sinultihan. Human masabtan ang mga langyaw nga mga channel sa TV pinaagi sa dalunggan, kini mahimong sayon ​​sa pagkat-on sa pagbasa, pagsulat ug pagsulti sa usa ka langyaw nga pinulongan.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ayaw pagbasa og mga libro o subtitle sa langyaw nga pinulongan kon dili nimo masabtan ang langyaw nga pinulongan pinaagi sa dalunggan.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Ang mga libro, mga subtitle mao ang sinultian nga sinultian nga nakabig gikan sa auditory system hangtod sa visual system. Kini sama sa pag-convert sa baho ug lami ngadto sa teksto: \"Ang saging kay patatas ug asukar.\" Ang sinulat nga pinulongan usa sa mga paagi sa pag-compress ug pagpasa sa sinultihan nga pinulongan, busa ang pagkat-on sa langyaw nga pinulongan niining paagiha imposible. Pananglitan, itandi ang mga gidak-on sa usa ka gamay nga dayalogo sa usa ka salida nga imong gitipigan isip usa ka video file, usa ka audio file, ug usa ka text file. Ang kalainan tali sa kini nga mga file libu-libo ka beses - sa imong hunahuna kini ba wala kinahanglana nga kasayuran?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Pananglitan, ang mga pulong nga \"Unsa ang imong gibuhat karon?\" mao lamang ang paagi nga imong masulat kini. Sa sinultihan nga pinulongan, kini nga hugpong sa mga pulong adunay liboan ka mga paglitok. Nagdepende kini sa mga kinaiya sa lumad nga mamumulong:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Lumad nga pinulongan</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Dapit nga pinuy-anan</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sosyal nga kahimtang</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Mga depekto sa pagsulti, mga sakit</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Ang usa ka tawo limitado sa spectrum sa iyang lumad nga pinulongan, nga mao, siya makasulti ug makadungog sa pipila ka mga frequency sa tingog. Busa, sa niini nga mga frequency lamang siya makadungog sa mga langyaw nga mga pinulongan ug sa pagsulti sa langyaw nga mga pinulongan.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Ang linguistics nagpamenos sa walay katapusan nga sinultihan nga pinulongan ngadto sa gamay nga gidaghanon sa mga pulong ug gramatika nga mga lagda. Sa samang higayon, ang linguistics espesipikong nagpakomplikado sa sinulat nga pinulongan, nga nagpalayo kanato sa orihinal nga sinultihan nga pinulongan.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Unsa ang pagsulat sa hieroglyphic? Kini kung ang spelling sa usa ka pulong ug ang transkripsyon niini magkalainlain sa usag usa. Ug kini nahimo nga ang Ingles ug Arabiko usa usab ka bahin nga hieroglyphic nga pagsulat, sama sa sinultian nga Intsik. Sa unsang paagi posible nga makakat-on ug langyaw nga pinulongan niining paagiha?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Mahimo nimong basahon ang mga langyaw nga letra nga gusto nimo, sama sa letra nga \"A\" ingon ang letra nga \"B\", ang letra nga \"B\" ingon \"274\", ang letra nga \"C\" ingon \"ABC\" ug uban pa! Apan dili kini makapugong kanimo sa pagsabot sa usa ka sinulat nga langyaw nga pinulongan. Niining paagiha, naghimo ka sa imong kaugalingon nga bersyon sa usa ka langyaw nga sinultian, apan kung gusto nimo makigsulti sa usa ka lumad nga mamumulong sa usa ka langyaw nga sinultian, dili ka magkasinabot. Kini mahitabo, alang sa panig-ingnan, kon kamo makakat-on sa usa ka langyaw nga pinulongan uban sa tabang sa mga libro, mga panudlo, diin ang phonetics sa usa ka langyaw nga pinulongan gibana-bana nga gihulagway pinaagi sa mga tingog sa imong lumad nga pinulongan.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Posible ba nga bansayon ​​ang imong mga kaunuran sa mental? Ngano sa imong hunahuna nga niining paagiha makakat-on ka sa pagsabut sa langyaw nga sinultihan pinaagi sa dalunggan (lihok sa eardrums). O pagkat-on sa pagsulti sa langyaw nga pinulongan (lihok sa kaunoran sa mga ngabil ug dila)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ang tinuod nga \"langyaw nga pinulongan\" nagpasabut nga makadungog sa usa ka \"langyaw nga pinulongan\" ug kinahanglan nga makakita sa usa ka \"langyaw nga pinulongan\". Kung maminaw ka lang sa langyaw nga sinultihan, apan wala nimo makita ang tibuuk nga konteksto, nan wala ka mahibal-an kung unsa ang nanghitabo. Kinahanglang tag-an nimo ang tanan gikan sa libro, apan imposible nga ihulagway ang tanan. Nagpataas kini sa problema kung giunsa pagpili ang husto nga paghubad alang sa usa ka langyaw nga pulong gikan sa daghang mga kapilian.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kung nahibal-an nimo ang usa ka langyaw nga sinultian pinaagi sa mga serye sa telebisyon nga adunay mga subtitle sa usa ka langyaw nga sinultian, nan sa tinuud, nahibal-an nimo ang duha nga lainlaing mga langyaw nga sinultian sa parehas nga oras - usa ka sinultian nga sinultian ug sinultian nga sinultian. Ug tungod kay ang visual system sa tawo napulo ka pilo nga mas gamhanan kay sa auditory system, imong nahinumduman ang usa ka langyaw nga pulong isip usa ka hulagway sa daghang langyaw nga mga letra, ug ang audio nga pulong gipugngan niini nga hulagway. Busa, sayon ​​kaayo ang pagkat-on sa pagbasa sa langyaw nga pinulongan, ug imposible nga makat-on sa pagpamati sa mga serye sa telebisyon sa langyaw nga pinulongan.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Unsang langyaw nga mga pulong ang angay nimong sag-ulohon karon, unsang mga pulong sa ulahi, ug unsang mga pulong ang dili nimo kinahanglan sag-ulohon.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ang labing lisud nga butang sa pagkat-on sa usa ka langyaw nga pinulongan mao ang bokabularyo. Hapit tanan nga langyaw nga mga pulong nga gisulayan nimo nga hinumdoman, nakalimtan nimo pagkahuman. Ang rason niini kay simple ra, ang nag-unang superpower sa utok mao ang pagkalimot. Ang imong lumad nga pinulongan kanunay usab nga nakalimtan ug nabag-o tungod kay ikaw kanunay nga naminaw, nagsulti ug naghunahuna sa imong lumad nga pinulongan. Sa ato pa, kung gamay ang imong pagpaminaw, pagsulti ug paghunahuna sa imong lumad o langyaw nga pinulongan, mas gamay ang imong bokabularyo.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Imposible nga mahinumdom sa usa ka langyaw nga pulong sa unang higayon! Ang matag pagsulay nga imong gihimo sa paghinumdom sa usa ka langyaw nga pulong (oras nga gigugol sa gibana-bana nga 5-30 segundos matag pulong) o kung madungog nimo kini nga langyaw nga pulong sa mga pelikula o teksto (ubos sa usa ka segundo matag pulong) nagdugang ang \"panahon sa pagtipig\" sa pulong sa imong panumduman.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ang una nga pagsulay sa paghinumdom sa usa ka langyaw nga pulong - ang \"kinabuhi sa pagtipig\" sa usa ka langyaw nga pulong sa imong panumduman mga 15 minuto (tan-awa ang Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Ang ikaduha nga pagsulay sa paghinumdom sa usa ka langyaw nga pulong o ang unang pag-ila sa usa ka langyaw nga pulong sa usa ka pelikula o teksto.. 1 ka oras.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Ikatulo nga pagsulay sa paghinumdom sa usa ka langyaw nga pulong o ikaduha nga pag-ila sa usa ka langyaw nga pulong sa usa ka pelikula o teksto.. 8 ka oras.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ang ikaupat nga pagsulay sa paghinumdom sa usa ka langyaw nga pulong o ang ikatulo nga pag-ila sa usa ka langyaw nga pulong sa usa ka pelikula o teksto.. 24 oras.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Hatagi'g pagtagad ang kalainan kung unsa kadugay ang paghinumdom sa usa ka langyaw nga pulong ug kung unsa kadugay ang pag-usab niining langyaw nga pulong kausa. Ang kalainan mao ang 100 ka beses, apan ang epekto mao ang sama nga!!! Busa, aron dili mag-usik ug panahon sa pagsag-ulo sa langyaw nga mga pulong, kinahanglan nga kanunay nimong repasohon ang imong bokabularyo. Unsa man ang mas maayo kaysa sa mga channel sa balita sa TV nga nagsubli sa 100-300 nga mga pulong matag minuto para kanimo?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Ngano nga ang mga kard nga adunay langyaw nga mga pulong walay kapuslanan? Ingnon ta nga gusto nimong hinumdoman ang langyaw nga pulong nga \"papaya\". Kada adlaw magbasa ka ug makadungog sa usa ka libo nga langyaw nga mga pulong. Ang kasubsob niini nga pulong sa teksto usa ka higayon kada 20,000 ka pulong, nga mao, makita nimo kini nga pulong kausa matag tulo ka semana ug makalimtan kini nga pulong pagkahuman sa 15 minuto. Pila ka mga pulong ang naa nimo? Halos tanan...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Mao nga, pagkahuman sa daghang tuig nga pagtuon sa usa ka langyaw nga sinultian, ang imong bokabularyo usa ka dosena nga mga pulong. Apan kung nagtan-aw ka sa mga channel sa telebisyon sa tulin nga 100-200 nga mga pulong matag minuto sulod sa daghang oras sa usa ka adlaw, nan mahinumduman nimo ang talagsaon nga mga pulong sama sa \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Mogawas nga ang matag pulong adunay kaugalingon nga katulin kung mahimo nimong sag-ulohon kini nga pulong. Kung ang imong katulin sa pagsabot sa pagpaminaw mas ubos, nan siguradong makalimtan nimo kini nga pulong.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Giunsa pagkat-on ang usa ka langyaw nga pulong sa husto ug dali.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Pananglitan, gusto nimong hinumdoman ang langyaw nga pulong nga \"langgam\". Sa imong lumad nga pinulongan, kining langyaw nga pulong halos sama sa \"kahoy\", \"pula\", \"ligid\". Ang \"langgam\" ug \"kahoy\" dili igo nga mga kapilian sa pagsag-ulo sa pulong. Usa pa ka pagsulay. Para nimo nga kining langyaw nga pulong daw sama sa mga pulong nga \"trabaho\", \"manok\" sa imong lumad nga pinulongan. Ang \"manok\" usa ka maayong kapilian sa pagsag-ulo sa langyaw nga pulong.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sama sa wala ka nagkat-on sa langyaw nga pinulongan, apan gipalapdan nimo ang imong lumad nga pinulongan nga adunay mga synonyms. Ug dayon pinaagi sa pagbag-o sa imong internal nga frequency, mobalhin ka gikan sa imong lumad nga pinulongan ngadto sa langyaw nga pinulongan, sama sa imong pagbalhin gikan sa imong lumad nga pinulongan ngadto sa malaw-ay nga pinulongan.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Unsaon nimo pagtubag ang pangutana nga \"ha ha ha?\" (frequency sa usa ka langyaw nga pinulongan)? Sa akong hunahuna ang imong tubag mahimong \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ang gramatika nagpugong kanimo sa pagkat-on og langyaw nga pinulongan.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Kinahanglan nimo nga independente nga analisahon ang langyaw nga sinultihan ug sag-ulohon ang matag \"gramatikal nga lagda\" isip usa ka pulong. Importante kaayo, kinahanglan nga walay gramatika: adjectives, nouns, kawhaan ug lima nga passive nga porma sa umaabot nga tense. Kung imong gihubit ang pulong nga \"trabaho\" ingon usa ka berbo, gipasobrahan nimo ang imong kaugalingon sa wala kinahanglana nga kasayuran nga nagpugong kanimo sa pagkat-on sa usa ka langyaw nga sinultian. Ang imong tumong dili ang pagsag-ulo sa usa ka lagda sa gramatika, apan ang pagpraktis hangtud nga kini mahimong hingpit nga awtomatiko, sama sa imong lumad nga sinultihan nga pinulongan.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ang gramatika usa ka pseudoscience. Pananglitan, kung sa kolokyal nga sinultihan ang numero nga \"5\" kanunay nga makit-an pagkahuman sa numero nga \"26,\" nan kini usa ka lagda sa gramatika. Kung adunay lain nga numero pagkahuman sa numero nga \"26\", nan kini usa ka eksepsiyon o usa ka idiom. Busa, ang gramatika naghulagway lamang sa 5-10% sa sinultihan nga pinulongan. Sa ato pa, ang gramatika mao ang matematika, nga naglangkob sa kawhaan ngadto sa katloan ka digit (a, m, s...), apan dinhi duha ka pilo ang duha dili katumbas sa upat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Kung mahitabo ang dili mahunahuna ug mahinumduman nimo ang tanan nga gramatika, nan dili ka makahimo sa pagpakigsulti sa mga lumad nga mamumulong. Nakita ba nimo kung unsa ka hinay ang mga tawo sa pagsulti gamit ang mga libro sa gramatika? Kini tungod kay ang ilang mga utok nga nagproseso napuno sa mga lagda sa gramatika. Ngano nga kini nga mga tawo sa ulahi nagsulti nga wala’y paghunong? Tungod kay anam-anam nilang gi-automate ang gramatika sa langyaw nga pinulongan. \"Rapping\" \"Rhyming\" \"MCing.\" “La-la-la.” Nganong sag-ulohon ang tanang matematika sa langyaw nga pinulongan. Makasugod ka dayon sa pag-rhyming, anam-anam nga nagdugang ang pagkakomplikado sa mga lagda sa gramatika.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Pagkat-on lang ug usa ka langyaw nga pinulongan matag higayon.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ayaw pagkahakog! Ayaw pagkat-on og duha o daghan pa nga langyaw nga mga pinulongan sa samang higayon, kung dili, dili ka makakat-on sa bisan unsang pinulongan. Pananglitan:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Kung magkat-on ka sa duha ka langyaw nga sinultian nga sunud-sunod, mogugol ka unom ka bulan sa matag langyaw nga sinultian.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Kung magtuon ka sa duha ka langyaw nga mga pinulongan sa samang higayon, mogugol ka og 2 ka tuig niini. Kung magtuon ka sa duha ka langyaw nga mga pinulongan sa samang higayon, nan mogugol ka og 2 ka tuig niini (ang gidaghanon sa mga langyaw nga pinulongan nga gitun-an nga dungan sa gahum sa duha).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Kada adlaw kinahanglan adunay 5-10 nga mga leksyon sa 10-5 minuto.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Sa kinatibuk-an, ang gidugayon sa mga klase kinahanglan nga usa ka oras o labaw pa kada adlaw! Makab-ot ang labing gamay nga agwat tali sa mga leksyon. Kon mas dugay ang paghunong tali sa mga klase, mas daghang langyaw nga mga pulong ang makalimtan (tan-awa ang Wikipedia nga \"Ebbinghaus Curve\"). Ang 10 ka leksyon nga tag-5 ka minuto ang matag usa mas maayo kaysa 5 ka leksyon nga tag-10 ka minuto matag usa. Kon mas dugay ang mga leksyon, mas grabe ang imong pagkaproduktibo... Limitahi ang gidugayon sa leksyon nga dili molapas sa 10-15 ka minuto. Kon ikaw milapas na sa mga limitasyon sa oras, siguroha nga ihunong ang leksyon ug adto mokaon, magpahayahay, ug magdula. Ang minimum nga gidugayon sa leksyon dili limitado, pananglitan, adto sa kasilyas ug tan-awa ang imong paboritong serye sa TV didto sa samang higayon. Pananglitan:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Aduna kay duha ka oras nga leksyon sa langyaw nga pinulongan kausa sa usa ka semana. Ingnon ta nga nakamemorya ka og 100 ka pulong sa usa ka leksyon. Ang Ebbinghaus Curve nagbanabana nga pagkahuman sa usa ka semana mahimo nimong mahinumduman ang mga 10-20 nga pulong. Apan tungod sa imong pagsulay sa pagsag-ulo sa daghan kaayong langyaw nga mga pulong sa usa ka higayon ug taas kaayo nga leksyon, 0-5 lang ka pulong ang imong mahinumduman.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Adunay ka lima ka mga leksyon nga lima ka minuto matag adlaw. Gisag-ulo nimo ang 15 ka bag-ong langyaw nga mga pulong kada adlaw ug gisubli ang langyaw nga mga pulong gikan sa miaging mga leksyon. Busa, sulod sa usa ka semana mahinumduman nimo ang 100 ka langyaw nga mga pulong.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Ang tanan nga langyaw nga mga pinulongan adunay parehas nga kalisud.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ang laing talagsaon nga epekto sa akong pamaagi mao nga ang tanan nga langyaw nga mga pinulongan adunay parehas nga kalisud. Intsik = English = Russian = Turkish ug uban pa. Atong sulayan ang pagkalkulo:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Ang gidaghanon sa mga pulong sa tanang langyaw nga mga pinulongan halos pareho.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ang pagkakomplikado sa European ug Asian nga mga pinulongan halos parehas.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Sa akong kasinatian, ang mga dili edukado nga mga tawo mas paspas nga nakakat-on sa langyaw nga mga pinulongan.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Unsa ang nakapahimo sa mga pinulongan sa Sidlakan nga mas lisud kay sa ubang mga pinulongan? Pagsulat! Sa European nga mga pinulongan, ang matag tingog adunay kaugalingong letra, ug sa Chinese, ang matag pulong adunay kaugalingong kinaiya, nga usa ka libo ka pilo nga mas komplikado. Bisan sa pagtuon sa \"sayon\" nga mga pinulongan sa Uropa, ang pagbasa sa langyaw nga pinulongan bug-os nga makapugong sa pagpaminaw sa pagsabot; sa dihang nagkat-on sa Chinese, kining tanan nahimong usa ka damgo...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Sa unsang paagi posible ang pagsulti sa langyaw nga pinulongan, apan dili masabtan ang langyaw nga pinulongan pinaagi sa dalunggan?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Nakadungog ka na ba kung unsa ka talagsaon ang pagsulti sa mga tawo nga natawo nga bungol? Bisan tuod kontrolahon nila ang matag lihok sa ilang dila, ngabil, pagginhawa alang sa \"husto\" nga paglitok sa matag tingog, letra, pulong. Apan wala sila makadungog sa pakigpulong! Busa, ayaw pagsulay sa pagsulti og langyaw nga pinulongan sa dili pa nimo masabtan kining langyaw nga pinulongan pinaagi sa dalunggan. Ang mga hungog nga mga tawo naghimo og usa ka paradox gamit ang mga pormula sa gramatika, kung ang usa ka tawo \"makasulti\" sa usa ka langyaw nga pinulongan, apan dili makasabut sa langyaw nga sinultihan pinaagi sa dalunggan.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Kinahanglan ba gyud nimo ang husto nga paglitok sa langyaw nga sinultian? Kung oo, unya paminaw ug pagsulti og daghan sa usa ka langyaw nga pinulongan ug ang imong utok mag-tune sa imong paglitok. Nganong nagsulti ka sa imong lumad nga pinulongan nga walay accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ang pagbasa og kusog sa mga libro aron mapauswag ang imong paglitok sa langyaw nga lengguwahe makalaay.  Ug ang mga kanta mao ang labing kaayo nga kapilian! Gipili nako ang rap aron magpraktis sa paglitok. Ang mas kusog mas maayo. Dili nimo kinahanglan nga magmemorya og daghang mga kanta. Usa o duha lang ka kanta ang kinahanglan nimong sag-ulohon sa langyaw nga pinulongan, tungod kay gibansay nato ang atong dila ug ngabil sa paglitok sa mga ponema sa langyaw nga pinulongan.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Ngano nga kinahanglan nimo nga makakita sa usa ka tawo nga nagsulti sa usa ka langyaw nga pinulongan?  Kung makita nimo ang mga lihok sa mamumulong, mas dali nimo masabtan ang iyang sinultihan. Sa ulahi, sa dihang mosulay ka sa pagsulti ug langyawng pinulongan, sa walay panimuot imong sublion kining mga lihok sa mamumulong.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Dili makadungog o maglisud sa pagpaminaw sa pipila ka mga ponema sa langyaw nga pinulongan?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Naglisod ka ba sa pagpaminaw sa pipila ka mga letra o mga pulong sa langyaw nga pinulongan? Ayaw kabalaka, kini dili makapugong kanimo sa pagkat-on sa langyaw nga pinulongan. Matikdi, pananglitan, kung giunsa nimo pagtuis ang imong lumad nga pinulongan. Ayaw pagtuon sa phonetics sa usa ka langyaw nga pinulongan.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Nakakita ka ba usa ka makapaikag nga eksperimento sa teksto diin ang tanan nga mga letra sa mga pulong random, gawas sa una ug katapusan nga mga letra? Apan ang teksto nagpabilin nga masabtan! Mahitabo usab kini kung magkat-on ug langyaw nga pinulongan. Ang ubang mga letra sa langyaw nga pinulongan madungog dayon nimo, pipila ka mga letra nga imong madunggan human lang sa pipila ka bulan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Ang ubang mga pinulongan adunay daghang o, sama sa Vietnamese. O daghang mga letra nga \"s\", sama pananglitan sa Russian. Unsaon pagpatin-aw ang kalainan tali kanila? Ang bugtong paagi sa paggawas mao ang pagtan-aw ug pagpaminaw sa langyaw nga pinulongan sa dugay nga panahon.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Gusto ka bang makat-on unsaon pag-ayo sa imong sakyanan? Talagsa ra nimo kinahanglan nga ayohon ang imong awto, ug dugay kini aron makat-on. Busa, mas gusto nimo nga makontak ang usa ka tindahan sa pag-ayo sa awto. Gusto ka ba makakat-on sa pagsulat? Mahimo ka bang magsulat sama sa usa ka artipisyal nga paniktik? Dili..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Unsa nga lebel sa langyaw nga pinulongan ang gikinahanglan sa usa ka tiglimpyo ug tighubad?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Unsa nga lebel sa langyaw nga pinulongan ang imong gikinahanglan? Gusto ba nimo nga magtrabaho isip usa ka dungan nga tighubad sa China o magbiyahe sa palibot sa France? Tingali gusto nimo matingala ang tanan sa imong hingpit nga paglitok, usa ka bokabularyo nga 100 milyon nga mga pulong? Kung kinahanglan nimo ang usa ka langyaw nga sinultian alang sa adlaw-adlaw nga komunikasyon, nan ang pagbansay ug suporta dili magkinahanglan kanimo daghang oras.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Kung gusto nimo nga magtrabaho sa Saudi Arabia o China sa mubo nga panahon, nan nganong kinahanglan nimo ang Arabiko o Intsik? Ngano nga mogugol ka og unom ka bulan sa pagkat-on og langyaw nga pinulongan kung kinahanglan nimo ang usa ka langyaw nga pinulongan sulod sa usa ka tuig?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Kung sa dili madugay moadto ka sa gawas sa nasud sa dugay nga panahon, dayon bansaya ang imong pagsabut sa pagpaminaw sa langyaw nga sinultihan kutob sa mahimo. Pipila ka bulan sa dili pa molarga paingon sa laing nasod, i-activate ang imong langyaw nga sinultihan.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Kung mobiya ka sa 1-2 ka tuig, dayon bansayon ​​usab ang imong pagsabot sa pagpamati sa langyaw nga sinultihan kutob sa mahimo. Ug kung maabot nimo ang gitinguha nga lebel sa usa ka langyaw nga sinultian, kinahanglan nimo nga ipadayon ang panumduman sa langyaw nga sinultian sa tabang sa mga channel sa TV (standby mode). Ug usab, pipila ka bulan sa wala pa mobiya sa laing nasud, i-aktibo ang imong sinultihan.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limitado sa edad 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Ang pag-angkon nga ang mga bata makakat-on ug langyaw nga pinulongan nga mas paspas kay sa mga hamtong kay walay pulos. Ang mga hamtong mas paspas nga mag-analisar sa gramatika ug mas paspas ang pagsag-ulo sa langyaw nga mga pulong. Sa akong hunahuna kini ang hinungdan ngano nga ang mga bata nga ubos sa 14-15 ka tuig ang edad dili kinahanglan nga magtuon sa langyaw nga mga pinulongan. Ang mga bata mogugol ug 7-10 ka tuig sa ilang lumad nga pinulongan nga palibot aron maabot ang lebel nga maabot sa mga hamtong sulod sa unom ka bulan. Kung ang mga ginikanan o mga kaedad dili lumad nga mamumulong, nan ang mga bata dili makahibalo sa langyaw nga pinulongan. Ayaw paantosa ang imong mga anak sa langyaw nga mga pinulongan! Kung dili ka sigurado nga ang imong mga anak magtuon o magtrabaho sa laing nasud, nan ayaw sila pugsa sa pagkat-on ug langyaw nga pinulongan.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithm para sa pagbansay sa bokabularyo, gramatika, pagpaminaw sa langyaw nga pinulongan ug pagsulti sa langyaw nga pinulongan.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kung gusto nimong makat-on og langyaw nga pinulongan, ayaw gamita ang mga pelikula, podcast, gamita lang ang mga serye sa TV, anime. Tungod kay ang matag pelikula, ang cartoon adunay kaugalingon nga talagsaon nga bokabularyo. Ug kinahanglan nimo nga maminaw sa labing kasagaran nga mga pulong sa usa ka langyaw nga pinulongan sa dugay nga panahon aron mahinumduman kini nga mga pulong. Pananglitan, nagtan-aw ka ug pelikula bahin sa mga doktor ug gisag-ulo nimo ang pulong nga “stethoscope” sa langyawng pinulongan. Unya motan-aw ka ug salida bahin sa mga dinosaur, ug ang pulong nga “stethoscope” nakalimtan. Ingon usa ka sangputanan, nawala ka 10-30 segundos.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Dili tanang mga serye sa TV angayan sa pagkat-on ug langyaw nga pinulongan. Kung nagkat-on ka sa American English, unya ibaliwala ang tanan nga mga salida sa TV nga adunay mga accent sa British ug Italyano. Parehas kini sa pagkat-on sa 2-3-4 nga langyaw nga mga sinultian sa parehas nga oras. Una kinahanglan nimo nga makakat-on sa American English, unya dali ka makakat-on sa mga accent sa British ug Indian.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Ang akong pamaagi naggamit lang og usa ka subtitle:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ang unang mga subtitle mao ang orihinal nga mga subtitle, nga gihubad sa bisan unsang Online Translator (pananglitan, awtomatik nga paghubad gikan sa YouTube) sa imong lumad nga pinulongan. Ang Online Translator usahay adunay mga problema sa gramatika. Apan ang Online Translator naghimo usa ka maayong paghubad sa mga pulong, nga gikonsiderar ang kinatibuk-ang konteksto.  Kini nagluwas kanamo gikan sa pagtag-an sa paghubad sa mga pulong gikan sa 10-20 nga mga kapilian sa diksyonaryo. Ug labi na ang imong walay pulos nga mga pagsulay sa paghinumdom sa tanan nga mga kapilian sa paghubad alang sa usa ka langyaw nga pulong. Importante kaayo nga ang han-ay sa gihubad nga mga pulong sa subtitle halos parehas sa orihinal nga video. Ug labaw sa tanan, dili ka makabasa sa langyaw nga pinulongan: mga diksyonaryo, orihinal nga mga subtitle, mga libro, kung wala ka makaabot sa lebel sa pagsabot sa pagpaminaw sa mga langyaw nga channel sa telebisyon.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ang ikaduha nga mga subtitle mao ang orihinal nga mga subtitle. Gamita kini, pananglitan, alang sa internasyonal nga eksaminasyon sa pagsulod.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sa dili pa magtuon ug langyaw nga pinulongan, pilia ang mga serye sa telebisyon nga adunay taas nga densidad sa dayalogo. Kung kini usa ka wala mailhi nga serye sa TV, unya tan-awa kini gamay sa imong lumad nga sinultian aron masusi ang kalidad, kakomplikado ug densidad sa dayalogo sa serye sa TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Gipakita sa lamesa ang mga serye sa TV nga nagkat-on ko og English. Sulayi ang pagpakunhod sa gidaghanon sa mga transisyon gikan sa yano nga serye sa telebisyon ngadto sa komplikado nga mga channel sa telebisyon. Apan anam-anam nga dugangan ang kalisud sa mga serye sa TV aron dili kaayo daghang mga bag-ong pulong ug lagda sa gramatika.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Bokabularyo.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Pagsulti.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Entry level.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Mga serye sa TV nga Alf, Mga Higala.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Mga serye sa TV nga Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Average nga lebel.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Mga serye sa TV nga American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serye nga Duha ug tunga nga Lalaki.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serye nga Duha ug tunga nga Lalaki.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Taas nga lebel.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Mga serye sa TV nga The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Maayo nga pagpaminaw sa pagsabot sa mga channel sa telebisyon.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Kung wala ka nakit-an nga serye o anime sa gusto nga langyaw nga sinultian, gamita ang bisan unsang video nga adunay mga subtitle (Youtube, Netflix, artificial intelligence).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Dili kinahanglan nga motan-aw sa mga serye sa telebisyon gikan sa sinugdanan hangtod sa katapusan nga panahon, o aron hingpit nga masabtan ang mga serye sa telebisyon pinaagi sa dalunggan. Usahay motan-aw sa mas komplikado nga mga serye sa telebisyon o langyaw nga mga channel sa TV; kung nasabtan nimo ang kinatibuk-ang kahulugan sa mga dayalogo, dayon ambak sa sunod nga lebel sa pagkakomplikado sa serye sa telebisyon. Pananglitan, pagkahuman sa upat ka mga panahon sa Mga Higala, nagsugod ka sa pagsabut sa kadaghanan sa mga dayalogo sa The Big Bang Theory, unya ambak sa pagtan-aw sa The Big Bang Theory. Ug kung, pagkahuman sa lima ka mga panahon sa The Simpsons, nagsugod ka na nga masabtan ang mga komentarista sa politika sa CNN, unya magpadayon sa labing kataas nga lebel ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Napul-an ako sa pagkat-on sa langyaw nga pinulongan sa tabang sa usa ka serye sa telebisyon, mao nga dungan kong nagtan-aw sa 3-5 nga serye sa telebisyon nga managsama ang pagkakomplikado, nga nagbalhinbalhin tali kanila matag 2-5 ka minuto. Pananglitan, ang serye sa telebisyon nga “Two and a Half Men” parehas sa pagkakomplikado sa serye sa telebisyon nga “Friends,” ug ang “American Dad” halos katumbas sa “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Ang lebel nga \"Kagubot\". Sa pagkat-on sa langyaw nga pinulongan, ang unang 2-3 ka bulan lamang ang lisud.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Kinahanglan nimong pilion ang labing kadali nga serye sa TV aron mahibal-an ang mga langyaw nga sinultian. Niini nga lebel, wala kita makasabut kung asa ang sinugdanan ug katapusan sa mga pulong sa langyaw nga sinultihan. Kung nasabtan nimo ang gamay nga dayalogo sa usa ka serye sa telebisyon, nan siguruha nga magpadayon sa pagtan-aw sa serye sa telebisyon, dili kinahanglan pangitaon ang tanan nga mga pulong nga wala nimo masabtan sa diksyonaryo. Kung dili nimo masabtan ang dayalogo, i-rewind ang video 1-2-3 ka beses. Bahina ang taas nga mga dayalogo ngadto sa 1-2 ka segundo nga mga bahin, sama sa kung diin ang aktor mohunong o moginhawa. Sunod mao ang mosunod nga algorithm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Nakasabot ka ba sa dayalogo human sa 1-2-3 nga pagbalik-balik?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Oo. Nagpadayon kami sa pagtan-aw sa mga serye sa TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Dili. Gisunod namo ang algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Kanunay ka bang makadungog og dili masabtan nga pulong sa langyaw nga sinultihan nga nagporma og pulong o tunga sa pulong o daghang pulong sa langyaw nga sinultihan? Mahimo kini nga usa ka sumbanan nga pulong (\"lamesa\", \"kami\", \"hugaw\", \"buhaton\") o usa ka pulong nga giusab sa usa ka lagda sa gramatika (\"greener\", \"done\", \"mine\"). Sag-ulohon ang mga pulong isip usa ka pulong nga gigamit sa usa ka piho nga sitwasyon, ug dili isip usa ka pulong sa \"irregular past tense verb\" nga porma.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ang parehas nga sayup mahitabo dinhi kung imong gisag-ulo ang tanan nga mga numero sa parehas nga oras. Ug kung mosulay ka sa pagsulti sa numero nga \"5\", mapugos ka sa pag-ihap gikan sa numero nga \"1\" hangtod sa numero nga \"5\".  Ang matag numero kinahanglang sag-ulohon nga gilain; imong masugatan ang mga numero nga \"0\" ug \"1\" sa unang bulan sa pagkat-on sa usa ka langyaw nga pinulongan ingon nga ang labing komon nga mga numero, ug ang numero \"9\" moabut sa tibuok kaninyo sa usa ka magtiayon nga sa mga bulan sa ulahi. Ang mga pulong nga \"ako\", \"akong\", \"chair\", \"ako\" upat ka lain-laing mga pulong, dili na kinahanglan nga grupoon sila.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pagpili lamang sa labing komon nga mga pulong nga sag-ulohon sa langyaw nga sinultihan. Pagkahuman sa imong una nga pagsulay sa paghinumdom sa usa ka pulong sa imong panumduman, kung sa sulod sa 15 minuto dili nimo makita kini nga pulong sa usa ka serye sa telebisyon, nan makalimtan nimo kini nga pulong. Pagkahuman sa imong ikaduha nga pagsulay sa paghinumdom sa usa ka pulong, adunay ka mga 1 ka oras aron mahibal-an kini nga pulong sa usa ka serye sa TV, ang ikatulo nga pagsulay 8 oras, ang ikaupat nga pagsulay 24 oras. Sa ato pa, kini nga pulong kinahanglan nga makita kanunay sa mga serye sa telebisyon nga dili nimo makalimtan kini nga pulong. Kung ang ayroplano dili mokuha sa gikusgon nga labaw sa 180 kilometros matag oras, kini dili gayud molupad.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Oo. Siguradong nakadungog ka sa pipila ka wala mailhi nga pulong sa langyaw nga sinultihan sa daghang mga higayon. Sulayi nga pangitaon kini nga pulong sa subtitle sa imong lumad nga pinulongan. Kung dili ka sigurado nga nakit-an nimo ang husto nga pulong sa usa ka subtitle sa imong lumad nga pinulongan, unya laktawan kana nga pulong sa sunod. Kung sigurado ka, paminawa ang bahin sa dayalogo 1-2-3 ka beses kung diin nahimutang kini nga pulong aron madungog ug mahinumduman kini nga pulong. Kung kini usa ka kasagaran nga pulong sa langyaw nga sinultihan, nan makita nimo kini nga pulong balik-balik. Human sa matag engkwentro niini nga pulong, ang panahon sa pagtipig niini nga pulong sa imong panumduman modaghan. Ayaw pagtagad sa talagsaon nga mga pulong! Pakigsangka sa gana sa pagsag-ulo sa tanang mga pulong sa langyaw nga pinulongan nga dili nimo masabtan! Wala nay kapuslanan! Kung dili nimo makit-an ang usa ka synonym aron mahinumduman ang usa ka pulong sa sulod sa 10-20 segundos, dayon ibilin kini nga pulong sa sunod nga higayon.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Dili. Labaw pa sa algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Nahibal-an nimo ang halos tanan nga mga pulong sa usa ka langyaw nga pinulongan, apan wala nimo masabtan ang mga dayalogo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Oo. Kini nagpasabut nga ang problema adunay kalabotan sa gramatika. Sulod sa 20-30 segundos kinahanglan nimo nga analisahon ang dayalogo sa serye sa telebisyon, unsa nga langyaw nga mga pulong ug kung giunsa kini nga mga pulong nagporma usa ka lagda sa gramatika (\"Kung .., unya ..\", \"Kinahanglan unta sila ..\", \".. gitukod ..\"). Kung gibati nimo nga lisud kaayo kini alang kanimo, laktawan kini nga dayalogo sa sunod.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Kung nakasabut ka kung unsang mga langyaw nga pulong ang nagporma sa istruktura sa gramatika sa usa ka dayalogo, timbang-timbanga kung unsa ka sagad nimo masugatan kini nga lagda sa gramatika (\"Buot ko,\" \"dili ka\"). Kung sa imong hunahuna panagsa ra nimo makita ang ingon nga usa ka gramatika nga pagtukod, nan ayaw usba kini nga dayalogo sa usa ka serye sa telebisyon. Kung ingon nimo nga kanunay ka nga makit-an ang ingon nga mga ekspresyon sa gramatika, nan paminawa kini nga dayalogo sa serye sa telebisyon sa pipila ka mga higayon. Pamati pag-ayo sa mga pulong sa langyaw nga sinultihan nga nagporma usa ka lagda sa gramatika, ug hinumdomi sila ingon usa ka pulong, usa ka rhyme. Pananglitan, sama sa paglitok sa imong numero sa telepono. Ang \"1, 2, 3, 4, 5\" mas maayo kay sa \"5, 6, 2, 2\" o \"56, 22.\" Kinahanglan nimo nga maminaw sa \"5, 6, 2, 2\" sa dugay nga panahon aron ma-automate kini nga lagda sa gramatika. \"Kinahanglan siya\", \"Kinahanglan nimo tungod\" duha ka lainlaing mga pulong.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Dili. Basaha ang subtitle ug ipadayon ang pagtan-aw sa serye sa TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Ang pinakalisud nga bahin nahuman na! Kami naningkamot sa pagsulti sa usa ka langyaw nga pinulongan.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Kung sa imong hunahuna adunay ka igo nga lebel sa pagtan-aw sa yano nga mga serye sa TV, nan tan-aw lang ang mga serye sa TV sulod sa 1-2 ka oras sa usa ka adlaw aron mapadayon ang usa ka langyaw nga sinultian sa imong panumduman. Busa, sulod sa 1-2 ka tuig, makab-ot nimo ang lebel sa pagsabot sa mga channel sa telebisyon. Apan kung gusto nimo nga dali nga makaabut sa labing kataas nga lebel, unya usbon naton gamay ang algorithm.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Kinahanglan nga kanunay kang maminaw sa mga pulong sa langyaw nga sinultihan nga naglangkob sa gramatika sa langyaw nga pinulongan. Apan tungod niini, ang gidaghanon sa mga yugto sa mga serye sa telebisyon nga gitan-aw mikunhod, ug busa ang pagtubo sa imong bokabularyo mihunong. Unsaon pagsulbad kini nga problema?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Tan-awa ang mahagiton nga serye sa TV aron madugangan ang imong bokabularyo; Ayaw analisa ang gramatika niining mga serye sa TV; Paggahin ug 70% sa imong oras sa kini nga mga serye sa TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Aron magtuon sa gramatika, gamita ang mga serye sa telebisyon nga adunay gamay nga gidaghanon sa wala mailhi nga mga pulong sa langyaw nga pinulongan; ayaw pagsag-ulo sa mga pulong sa pagtan-aw niining mga serye sa telebisyon; Paggahin ug 30% sa imong oras sa kini nga mga serye sa TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Niini nga lebel mahimo nimong bansayon ​​ang imong sinultihan. Kung dili nimo masabtan ang langyaw nga pinulongan sa lebel nga gusto nimo isulti, kinahanglan nimo nga magpadayon sa pagkat-on sa bokabularyo ug gramatika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Sa sinugdanan kinahanglan ka nga mosulti nga wala’y katapusan sa mga noun, verb tenses, idioms.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gamita lang ang mga pulong ug lagda sa gramatika nga imong nahinumduman sulod sa unang 2-3 ka segundos!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ayaw gamita ang mga libro ug mga diksyonaryo!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ayaw kabalaka bahin sa husto nga paglitok!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Pananglitan, gusto nimong isulti ang hugpong sa mga pulong \"Kinahanglan nga moadto ka sa tindahan ug mopalit og gatas\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ikaw. Ana. Very\" mao ang imong unang pagsulay sa pagsulti. Sunod, itudlo nimo ang direksyon sa tindahan ug padulong sa walay sulod nga mga botelya sa gatas.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Gatas. Kinahanglan nimo\" - ang imong ikaduha nga pagsulay sa usa ka semana.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ikaw. Ibaligya. Tindahan. Gatas \"- sa tulo ka semana.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Dili kinahanglan nga pagsag-ulo sa wala mailhi nga langyaw nga mga pulong ug mga lagda sa gramatika dinhi!  Kinahanglan nimong sulayan nga isulti ang hugpong sa mga pulong sa daghang mga higayon, unya awtomatiko nimo kini isulti.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Mga pahalipay! Lumad nga mamumulong ka na karon. Ang pagpamati sa langyaw nga sinultihan ug pagsulti sa langyaw nga sinultian giproseso sa imong utok nga wala ang pag-apil sa imong nahunahuna nga hunahuna.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kung moabut ka sa lebel sa lisud nga mga serye sa TV, dili nimo ibulag ang mga serye sa TV alang sa gramatika ug mga serye sa TV alang sa bokabularyo. Pagtan-aw sa mga serye sa TV sa labing taas nga tulin, pagsulay sa paghunong sa gamay aron pagtan-aw sa daghang mga serye sa TV kutob sa mahimo. Apan kinahanglan nimong masabtan ang kadaghanan sa dayalogo sa usa ka serye sa TV aron mainteresado. Sag-ulo lang ang labing kanunay nga langyaw nga mga pulong sa mga dayalogo matag 2-5 minuto ug analisa ang gramatika sa dili masabtan nga mga tudling-pulong sa usa ka serye sa telebisyon matag 3-10 minuto. Kanunay nga paspas, sulayi ang paghimo og gamay nga paghunong ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ang panguna nga problema sa kini nga lebel mao nga kinahanglan nimo kanunay nga pugson ang imong kaugalingon sa pagkat-on. Gusto nimo nga mag-relax ug motan-aw sa mga serye sa TV, apan dili nimo mahimo kana. Kinahanglan ka kanunay nga maminaw pag-ayo sa langyaw nga sinultihan kung nagtan-aw sa mga serye sa telebisyon.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kung nagsugod ka sa pagsabut sa komplikado nga mga serye sa telebisyon, usahay i-on ang mga channel sa balita sa langyaw. Andam ka ba nga magpadayon sa labing lisud nga lebel - ang lebel sa mga channel sa TV? Kinahanglan nimong masabtan ang kadaghanan sa dayalogo sa mga channel sa balita sa langyaw.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Sa unang pipila ka mga adlaw mahikatulog ka tungod sa kamatuoran nga wala ka makasabut sa langyaw nga sinultihan sa mga langyaw nga channel sa TV. Paghulat gamay. Kadaghanan sa mga langyaw nga pulong nga dili nimo masabtan nga imong madungog sa TV kay nahibal-an na nimo. Pagkataudtaod imong mabati nga nagsugod na ka sa pagsabot. Ang algorithm alang sa mga channel sa TV parehas sa algorithm alang sa komplikado nga serye sa telebisyon. Ayaw lang pagtan-aw sa hinay o lisud nga mga channel sa TV, sama sa \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Ang pagkat-on sa langyaw nga pinulongan nahuman.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Ang pamatuod sa matematika sa akong pamaagi sa pagkat-on sa langyaw nga mga pinulongan.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Pagkat-on lang ug usa ka langyaw nga pinulongan matag higayon.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ayaw pagtuon ug langyaw nga pinulongan sa dugay nga panahon.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Pagkat-on ug langyaw nga pinulongan kada adlaw.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Ang mga dilaw nga linya kay nakalimtan nga mga pulong. Kon dili ka magtuon sa langyaw nga pinulongan, mas dako ang bakilid sa kurba, mas daghang langyaw nga mga pulong ang imong makalimtan (gidugayon sa leksyon sa langyaw nga pinulongan 2 ka oras, 1 ka oras ug 30 ka minuto).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Ang pula nga solidong linya mao ang imong tumong nga makat-on og 1000 ka pulong sa 100 ka adlaw.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Green dotted line - gidugayon sa leksyon 1 ka oras kada adlaw; pagsag-ulo sa 1000 ka pulong sulod sa 150 ka adlaw (pula nga solidong linya + yellow nga linya 1 ka oras).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Asul nga tuldok nga linya - ang gidugayon sa leksyon 0.5 ka oras kada adlaw; pagsag-ulo sa 1000 ka pulong sulod sa 400 ka adlaw (pula nga solidong linya + yellow nga linya 30 minutos).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Mga aplikasyon</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Mga aplikasyon sa tagsulat alang sa pagtudlo sa pagsabot sa pagpaminaw ug pagsulti sa bisan unsang langyaw nga pinulongan.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Ang aplikasyon sa Android alang sa pagbansay sa pagsulti sa usa ka langyaw nga sinultian.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Dugang pa bahin sa aplikasyon</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ang nag-unang mga problema sa pagkat-on</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Daghan kaayo nga wala kinahanglana nga mga pulong. Kung magsugod ka sa pagkat-on, kinahanglan ra nimo nga madungog ug gamiton ang 100-300 nga kasagarang mga pulong. Apan sa ordinaryong kinabuhi, madungog nimo ang tibuok langyaw nga pinulongan sa usa ka higayon. Tungod niini, hinay ka nga nakakat-on. 70–80% sa mga pulong wala kinahanglana sa pagsugod - kini makabalda sa paghinumdom sa importante nga mga pulong. Ang among aplikasyon nagtangtang sa dili kinahanglan nga mga pulong gikan sa langyaw nga sinultihan.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Lisod ang pagpangitag makaiikag nga mga teksto. Lisud ang pagpangita og mga libro ug mga website sa pinulongan nga imong gitun-an. Sa kini nga aplikasyon mahimo ka maminaw sa bisan unsang mga libro ug site. Mahimo pa gani kining isulat sa ikatulong pinulongan nga wala nimo mahibaloi.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Sayon sa pagbansay sa paglakaw. Ang labing maayo nga paagi sa pagbansay sa pagsulti mao ang samtang naglakaw o sa dalan padulong sa trabaho. Aron malikayan ang pagtan-aw sa screen, mahimo nimong kontrolon ang aplikasyon gamit ang mga buton sa imong headphone, telepono, Bluetooth mouse, remote control o joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Pagpangandam alang sa trabaho</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pilia ang gidak-on sa diksyonaryo. Ipakita kung pila ka mga pulong ang gusto nimong bansayon. Pananglitan, 100–300 ka pulong. Siguroha nga i-on ang paghubad sa AI. Kung wala kini, ang usa ka regular nga tighubad (Google o Bing) molihok, nga wala mahibal-an kung giunsa ang pagpasimple sa teksto.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pilia ang gitas-on sa hugpong sa mga pulong. Tinoa ang minimum ug maximum nga mga pulong nga basahon sa aplikasyon sa usa ka higayon. Sa pagsugod, mas maayo nga mopili og 2-5 ka pulong (o hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pagpili og mga pinulongan. Itudlo ang imong lumad nga pinulongan ug ang langyaw nga pinulongan nga imong gitun-an.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>I-set up ang mga kontrol. I-assign ang mga swipe o butones sa imong telepono ug headphone para sa duha ka aksyon: itingog ang kasamtangan nga hugpong sa mga pulong sa langyaw nga pinulongan; padayon sa sunod nga hugpong sa mga pulong ug itingog kini sa imong lumad nga pinulongan (kini ang pinakamaayong paagi sa pagpraktis).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Unsaon pagbansay</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Pag-klik bisan asa sa teksto sa usa ka website o sa usa ka libro. Ang app mobasa sa unang hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Sulayi nga isulti kini nga hugpong sa kusog sa pinulongan nga imong nakat-unan.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-klik ang buton aron madungog kini nga hugpong sa mga pulong sa langyaw nga pinulongan. Itandi ang imong kapilian sa kapilian sa AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-klik ang sunod nga buton. Ang app mobasa sa sunod nga hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Mga bahin sa aplikasyon</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Gibuksan ang mga site sa mga tab ug mga file gikan sa aparato (FB2, EPUB, DOCX, TXT ug mga archive).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Nagbasa sa teksto sa lumad ug langyaw nga mga sinultian sa lainlaing katulin. Mahimo nimong pahinayon ang pagsulti sa langyaw aron mas masabtan kini.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Naghubad sa teksto pinaagi sa mga built-in nga tighubad o pinaagi sa AI nga imong gusto.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Nagsuporta sa mga serbisyo nga nahiuyon sa OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Nagtrabaho sa background. Mahimo nimong i-off ang screen, ang pagbasa ug pagdumala sa teksto magpadayon.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Nagsuporta sa pagkontrol sa bisan unsang mga buton: sa telepono, Bluetooth mouse, hilit nga kontrol o keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ang extension sa Chrome alang sa pagbansay sa pagsabot sa pagpamati sa langyaw nga sinultihan.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Dugang pa bahin sa aplikasyon</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Ang nag-unang mga problema sa pagkat-on sa mga pinulongan</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Sa sinugdanan sa pagbansay, ang usa ka tawo kinahanglan nga makadungog lamang sa 100-300 nga labing komon nga mga pulong. Apan sa ordinaryong sinultihan ang tanang pulong sa langyaw nga pinulongan madungog. Tungod niini, hinay kaayo ang pagkat-on. Sa pagsugod, 70–80% sa mga pulong wala kinahanglana. Sila lamang makabalda sa paghinumdom sa mga nag-unang mga pulong. Busa, ang among aplikasyon nagtangtang sa dili kinahanglan nga mga pulong gikan sa sinultihan.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Adunay mga video nga pang-edukasyon diin yano ra nga mga pulong ang madungog. Apan sila makalaay kaayo, ug ang mga tawo miundang sa pagtuon. Makapangita ka gihapon nga makapaikag nga mga video nga pang-edukasyon alang sa lima ka labing inila nga mga sinultian sa kalibutan. Alang sa ubang mga pinulongan halos imposible kini. Apan gusto sa mga tawo nga makakat-on og mga pinulongan gikan sa bisan unsang matang sa video, sama sa ilang gitan-aw kada adlaw.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Pagpangandam</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pilia ang gidak-on sa diksyonaryo. Ipakita kung pila ka mga pulong ang gusto nimong bansayon. Pananglitan, gikan sa 100 ngadto sa 300 ka mga pulong.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>I-enable ang paghubad sa AI. Kinahanglan kini. Kung wala ang AI, ang regular nga paghubad ug paglihok sa tingog gikan sa Google o Bing molihok.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pagpili og mga pinulongan. Palihug ipakita ang imong lumad nga pinulongan ug ang pinulongan nga imong gitun-an.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ibutang ang lakang sa pag-rewind. Pilia ang rewind ug forward time. Alang sa mga nagsugod, ang labing kaayo nga kapilian mao ang 1 segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Unsaon pagbansay</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Pag-klik bisan asa sa teksto sa usa ka website o sa usa ka libro. Ang app mobasa sa unang hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Sulayi nga isulti kini nga hugpong sa kusog sa pinulongan nga imong nakat-unan.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-klik ang buton aron madungog kini nga hugpong sa mga pulong sa langyaw nga pinulongan. Itandi ang imong kapilian sa kapilian sa AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-klik ang sunod nga buton. Ang app mobasa sa sunod nga hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Suporta</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Libre ang libro ug website. Kon ang pamaagi nakatabang kanimo, sultihi ang uban mahitungod niini o pagsulat ngadto sa tagsulat.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Libro</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Unsaon nga mahimong lumad nga mamumulong sa langyaw nga mga pinulongan sa 4 ka bulan\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Mga kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Pinulongan sa site</h2>"
+    }
+  }
+}

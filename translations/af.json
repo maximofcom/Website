@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "af",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Gaan na boekhoofstukke</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Boek</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aansoeke</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Ondersteuning</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Hoe om 'n moedertaalspreker van vreemde tale in 4 maande te word</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Die vinnigste metode om vreemde tale te leer.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Die hoofgedagte van die metode is om vinnig 'n gehoorbegrip van televisiekanale te verkry, die algemene betekenis te verstaan, sonder om die besonderhede te ontleed. Die hele boek is hieronder: klik op 'n hoofstuk om dit uit te brei.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Lees 'n boek</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Skrywer se aansoeke</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Ondersteun die skrywer</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Boek</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Die vinnigste metode om vreemde tale te leer.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Die hoofgedagte van my metode is om vinnig 'n gehoorbegrip van televisiekanale te bereik, die algemene betekenis te verstaan, sonder om die besonderhede te verstaan. Jy leer nie 'n vreemde taal nie, jy word 'n moedertaalspreker van 'n vreemde taal. Televisiekanale het 'n hoë spoed en 'n hoë digtheid van gesproke taal, wat jou sal toelaat om maksimum grammatika en woordeskat te bereik. Op hierdie vlak word 'n vreemde taal moeiteloos in stand gehou en ontwikkel. En jou doel is om hierdie vlak te bereik, anders sal die aanleer van 'n vreemde taal vir ewig duur.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Die volgende stap is om elke dag soveel moontlik TV-reekse, films en TV-programme te kyk, en probeer om die besonderhede van buitelandse spraak te verstaan. Oor ses maande sal jy tot 80 persent van buitelandse spraak verstaan.  Oor nog 'n paar jaar sal jy tot 95 persent van buitelandse spraak verstaan. Nadat u buitelandse TV-kanale op die gehoor verstaan ​​het, sal dit maklik wees om 'n vreemde taal te leer lees, skryf en praat.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Moenie boeke of onderskrifte in 'n vreemde taal lees as jy nie die vreemde taal op die gehoor verstaan ​​nie.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Boeke, onderskrifte is gesproke taal wat van die ouditiewe sisteem na die visuele sisteem omgeskakel word. Dit is soos om reuk en smaak in teks om te skakel: \"Piesang is aartappels en suiker.\" Geskrewe taal is een van die maniere om gesproke taal saam te druk en oor te dra, so die aanleer van 'n vreemde taal op hierdie manier is onmoontlik. Vergelyk byvoorbeeld die groottes van 'n klein dialoog in 'n fliek wat jy as 'n videolêer, 'n oudiolêer en 'n tekslêer gestoor het. Die verskil tussen hierdie lêers is duisende kere - dink jy dit is onnodige inligting?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Byvoorbeeld, die frase \"Wat doen jy vandag?\" is die enigste manier waarop jy dit kan skryf. In gesproke taal het hierdie frase duisende uitsprake. Dit hang af van die eienskappe van die moedertaal spreker:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Moedertaal</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Woonplek</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sosiale status</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Spraakgebreke, siektes</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>'n Persoon word beperk deur die spektrum van sy moedertaal, dit wil sê hy praat en hoor by sekere klankfrekwensies. Gevolglik kan hy slegs op hierdie frekwensies vreemde tale hoor en vreemde tale praat.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistiek reduseer die eindelose gesproke taal tot 'n klein aantal woorde en grammatikale reëls. Terselfdertyd bemoeilik die linguistiek spesifiek die geskrewe taal, wat ons nog verder wegbeweeg van die oorspronklike spreektaal.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Wat is hiërogliewe skrif? Dit is wanneer die spelling van 'n woord en die transkripsie daarvan van mekaar verskil. En dit blyk dat Engels en Arabies ook deels hiërogliewe skrif is, soos die Chinese taal. Hoe is dit moontlik om 'n vreemde taal op hierdie manier te leer?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Jy kan vreemde letters lees soos jy wil, soos die letter \"A\" as die letter \"B\", die letter \"B\" as \"274\", die letter \"C\" as \"ABC\" ensovoorts! Maar dit sal jou nie verhoed om 'n geskrewe vreemde taal te verstaan ​​nie. Op hierdie manier skep jy jou eie weergawe van ’n vreemde taal, maar as jy met ’n moedertaalspreker van ’n vreemde taal wil kommunikeer, sal julle mekaar nie kan verstaan ​​nie. Dit gebeur byvoorbeeld as jy 'n vreemde taal aanleer met behulp van handboeke, tutoriale, waar die fonetiek van 'n vreemde taal ongeveer beskryf word deur die klanke van jou moedertaal.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Is dit moontlik om jou spiere net geestelik te oefen? Hoekom dink jy kan jy op hierdie manier leer om vreemde spraak op gehoor te verstaan ​​(beweging van die oordromme). Of leer om 'n vreemde taal te praat (beweging van die spiere van die lippe en tong)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>'n Regte \"vreemde taal\" beteken om 'n \"vreemde taal\" te hoor en noodwendig 'n \"vreemde taal\" te sien. As jy net na buitelandse spraak luister, maar nie die volle konteks sien nie, dan weet jy nie presies wat aangaan nie. Jy is veronderstel om alles uit die boek te raai, maar dit is onmoontlik om alles te beskryf. Dit laat die probleem ontstaan ​​oor hoe om die korrekte vertaling vir 'n vreemde woord uit verskeie opsies te kies.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>As jy 'n vreemde taal leer deur middel van televisiereekse met onderskrifte in 'n vreemde taal, dan leer jy in werklikheid twee verskillende vreemde tale op dieselfde tyd - 'n geskrewe taal en 'n gesproke taal. En omdat die menslike visuele sisteem tien keer kragtiger is as die ouditiewe sisteem, onthou jy 'n vreemde woord as 'n prentjie van verskeie vreemde letters, en die oudiowoord word deur hierdie prentjie onderdruk. Daarom is dit baie maklik om te leer lees in 'n vreemde taal, en dit is onmoontlik om te leer om na televisiereekse in 'n vreemde taal te luister.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Watter vreemde woorde moet jy nou memoriseer, watter woorde later, en watter woorde moet jy nooit memoriseer nie.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Die moeilikste ding wanneer jy 'n vreemde taal leer, is woordeskat. Byna al die vreemde woorde wat jy probeer onthou het, vergeet jy na 'n rukkie. Die rede hiervoor is baie eenvoudig, die belangrikste superkrag van die brein is om te vergeet. Jou moedertaal word ook voortdurend vergeet en herleef omdat jy voortdurend in jou moedertaal luister, praat en dink. Dit wil sê, hoe minder jy in jou moedertaal of vreemde taal luister, praat en dink, hoe kleiner is jou woordeskat.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Dit is onmoontlik om 'n vreemde woord die eerste keer te onthou! Elke poging wat jy aanwend om 'n vreemde woord te onthou (tyd spandeer ongeveer 5-30 sekondes per woord) of as jy hierdie vreemde woord in films of tekste hoor (minder as 'n sekonde per woord), verhoog die \"bergingstyd\" van die woord in jou geheue.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Die eerste poging om 'n vreemde woord te onthou - die \"bergingslewe\" van 'n vreemde woord in jou geheue is ongeveer 15 minute (kyk na Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Die tweede poging om 'n vreemde woord te onthou of die eerste herkenning van 'n vreemde woord in 'n film of teks.. 1 uur.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Derde poging om 'n vreemde woord te onthou of tweede herkenning van 'n vreemde woord in 'n film of teks.. 8 uur.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Die vierde poging om 'n vreemde woord te onthou of die derde herkenning van 'n vreemde woord in 'n film of teks.. 24 uur.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Gee aandag aan die verskil in hoe lank dit neem om een ​​vreemde woord te onthou en hoe lank dit neem om hierdie vreemde woord een keer te herhaal. Die verskil is 100 keer, maar die effek is dieselfde!!! Daarom, om nie tyd te mors om vreemde woorde te memoriseer nie, moet u voortdurend u woordeskat hersien. Wat kan beter wees as TV-nuuskanale wat 100-300 woorde per minuut vir jou herhaal?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Hoekom is kaarte met vreemde woorde nutteloos? Kom ons sê jy wil die vreemde woord \"papaja\" onthou. Elke dag lees en hoor jy duisend vreemde woorde. Die frekwensie van hierdie woord in die teks is een keer per 20 000 woorde, dit wil sê, jy sal hierdie woord een keer elke drie weke sien en sal hierdie woord na 15 minute vergeet. Hoeveel sulke woorde het jy? Byna alles...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Dit is hoekom, na baie jare se studie van 'n vreemde taal, jou woordeskat 'n paar dosyn woorde is. Maar as jy televisiekanale teen 'n spoed van 100-200 woorde per minuut vir 'n paar uur per dag kyk, kan jy sulke seldsame woorde soos \"papaja\" onthou.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Dit blyk dat elke woord sy eie spoed het wanneer jy hierdie woord kan memoriseer. As jou luisterbegrip spoed laer is, dan sal jy beslis hierdie woord vergeet.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Hoe om 'n vreemde woord korrek en vinnig te leer.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Byvoorbeeld, jy wil die vreemde woord \"voël\" onthou. In jou moedertaal klink hierdie vreemde woord rofweg soos “boom”, “rooi”, “wiel”. \"Voël\" en \"boom\" is nie goeie genoeg opsies om die woord te memoriseer nie. Nog een probeerslag. Dit lyk vir jou of hierdie vreemde woord ongeveer soos die woorde “werk”, “hoender” in jou moedertaal klink. \"Hoender\" is 'n goeie opsie om 'n vreemde woord te memoriseer.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Dit is asof jy nie 'n vreemde taal leer nie, maar jy brei jou moedertaal uit met sinonieme. En dan deur jou interne frekwensie te verander, skakel jy van jou moedertaal na 'n vreemde taal oor, net soos jy van jou moedertaal na 'n obsene taal oorskakel.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Hoe sal jy die vraag \"ha ha ha?\" (frekwensie van 'n sekere vreemde taal)? Ek dink jou antwoord sal \"la la la\" wees.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammatika verhinder jou om 'n vreemde taal te leer.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Jy moet onafhanklik vreemde spraak analiseer en elke \"grammatiese reël\" as een woord memoriseer. Baie belangrik, daar moet geen grammatika wees nie: byvoeglike naamwoorde, selfstandige naamwoorde, vyf-en-twintigste passiewe vorm van die toekomende tyd. Wanneer jy die woord “werk” as ’n werkwoord definieer, oorlaai jy jouself met onnodige inligting wat jou verhoed om ’n vreemde taal aan te leer. Jou doel is nie om 'n grammatikale reël te memoriseer nie, maar om te oefen totdat dit heeltemal outomaties word, soos in jou moedertaal.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammatika is 'n pseudowetenskap. Byvoorbeeld, as in omgangstaal die getal \"5\" dikwels na die getal \"26\" gevind word, dan is dit 'n grammatikale reël. As 'n ander getal na die getal \"26\" voorkom, dan is dit 'n uitsondering of 'n idioom. Daarom beskryf grammatika slegs 5-10% van gesproke taal. Dit wil sê, grammatika is wiskunde, wat bestaan ​​uit twintig tot dertig syfers (a, m, s...), maar hier is twee keer twee nie gelyk aan vier nie.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>As die ondenkbare gebeur en jy onthou al die grammatika, dan sal jy nie met moedertaalsprekers kan kommunikeer nie. Het jy gesien hoe stadig mense praat deur grammatikaboeke te gebruik? Dit is omdat hul breinverwerkers oorlaai is met grammatikale reëls. Hoekom praat hierdie mense later sonder pouse? Omdat hulle die grammatika van 'n vreemde taal geleidelik outomatiseer. \"Rap\" \"Rym\" \"MCing.\" “La-la-la.” Hoekom al die wiskunde van 'n vreemde taal memoriseer. Jy kan dadelik begin rym, wat die kompleksiteit van die grammatikareëls geleidelik verhoog.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Leer net een vreemde taal op 'n slag.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Moenie gulsig wees nie! Moenie twee of meer vreemde tale op dieselfde tyd leer nie, anders leer jy geen taal nie. Voorbeeld:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>As jy twee vreemde tale opeenvolgend leer, sal jy ses maande aan elke vreemde taal spandeer.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>As jy twee vreemde tale op dieselfde tyd studeer, sal jy 2 jaar daaraan spandeer. As jy twee vreemde tale terselfdertyd studeer, sal jy 2 jaar daaraan spandeer (die aantal vreemde tale wat gelyktydig bestudeer word tot die krag van twee).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Elke dag moet daar 5-10 lesse van 10-5 minute wees.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>In totaal behoort die duur van klasse elke dag 'n uur of meer te wees! Bereik minimum intervalle tussen lesse. Hoe langer die pouse tussen klasse, hoe meer vreemde woorde word vergeet (sien Wikipedia “Ebbinghaus Curve”). 10 lesse van 5 minute elk is beter as 5 lesse van 10 minute elk. Hoe langer die lesse, hoe swakker jou produktiwiteit... Beperk die duur van die les tot nie meer as 10-15 minute nie. As jy die tydsbeperkings oorskry het, maak seker dat jy die les stop en gaan eet, ontspan en speel. Die minimum duur van die les is nie beperk nie, gaan byvoorbeeld toilet toe en kyk terselfdertyd jou gunsteling TV-reeks daar. Voorbeeld:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Jy het een keer per week 'n les van twee uur in 'n vreemde taal. Kom ons sê jy het 100 woorde in een les gememoriseer. Die Ebbinghaus Curve skat dat jy na 'n week ongeveer 10-20 woorde sal kan onthou. Maar as gevolg van jou poging om te veel vreemde woorde op een slag te memoriseer en 'n baie lang les, sal jy net 0-5 woorde kan onthou.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Jy het vyf lesse van vyf minute elke dag. Jy memoriseer 15 nuwe vreemde woorde per dag en herhaal vreemde woorde van vorige lesse. So, binne 'n week sal jy 100 vreemde woorde onthou.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Alle vreemde tale het dieselfde probleme.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nog 'n fantastiese effek van my metode is dat alle vreemde tale dieselfde probleme het. Chinees = Engels = Russies = Turks en so aan. Kom ons probeer om te bereken:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Die aantal woorde in alle vreemde tale is amper dieselfde.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Die kompleksiteit van Europese en Asiatiese tale is amper dieselfde.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>In my ervaring leer onopgeleide mense vinniger vreemde tale.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Wat maak Oosterse tale moeiliker as ander tale? Skryf! In Europese tale het elke klank sy eie letter, en in Chinees het elke woord sy eie karakter, wat duisend keer meer kompleks is. Selfs wanneer jy \"maklike\" Europese tale bestudeer, onderdruk lees in 'n vreemde taal luisterbegrip heeltemal; wanneer jy Chinees leer, verander dit alles in 'n nagmerrie ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Hoe is dit moontlik om 'n vreemde taal te praat, maar nie die vreemde taal op gehoor te verstaan ​​nie?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Het jy al gehoor hoe ongewoon mense praat wat doof gebore is? Alhoewel hulle elke beweging van hul tong, lippe, asemhaling beheer vir die \"korrekte\" uitspraak van elke klank, letter, woord. Maar hulle het nooit die toespraak gehoor nie! Moet dus nie probeer om 'n vreemde taal te praat voordat jy hierdie vreemde taal op die gehoor kan verstaan ​​nie. Dom mense skep 'n paradoks met behulp van grammatikale formules, wanneer 'n persoon 'n vreemde taal kan \"praat\", maar nie vreemde spraak op die gehoor verstaan ​​nie.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Het jy regtig korrekte uitspraak in 'n vreemde taal nodig? Indien wel, luister en praat baie in 'n vreemde taal en jou brein sal jou uitspraak instel. Hoekom praat jy jou moedertaal sonder 'n aksent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Om boeke hardop te lees om jou uitspraak in 'n vreemde taal te verbeter, is vervelig.  En liedjies is die beste opsie! Ek het rap gekies om uitspraak te oefen. Hoe harder hoe beter. Jy hoef nie baie liedjies te memoriseer nie. Jy hoef net een of twee liedjies in 'n vreemde taal te memoriseer, want ons oefen ons tong en lippe om die foneme van 'n vreemde taal uit te spreek.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Hoekom moet jy iemand sien wat 'n vreemde taal praat?  Wanneer jy die spreker se bewegings sien, is dit makliker vir jou om sy toespraak te verstaan. Later, wanneer jy probeer om 'n vreemde taal te praat, sal jy onbewustelik hierdie bewegings van die spreker herhaal.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Kan u sommige foneme van 'n vreemde taal nie hoor of sukkel om dit te hoor nie?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Sukkel jy om sommige letters of woorde van 'n vreemde taal te hoor? Moenie bekommerd wees nie, dit sal jou nie keer om 'n vreemde taal te leer nie. Let byvoorbeeld op hoe jy self jou moedertaal verdraai. Moenie fonetiek van 'n vreemde taal bestudeer nie.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Het jy 'n interessante eksperiment met teks gesien waar al die letters in woorde ewekansig is, behalwe die eerste en laaste letters? Maar die teks bly steeds verstaanbaar! Dit gebeur ook wanneer 'n vreemde taal geleer word. Sommige briewe van 'n vreemde taal hoor jy dadelik, sommige briewe begin jy eers na 'n paar maande hoor.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Sommige tale het veelvuldige o's, soos Viëtnamees. Of verskeie letters \"s\", soos byvoorbeeld in Russies. Hoe om die verskil tussen hulle te verduidelik? Die enigste uitweg is om vir 'n lang tyd na 'n vreemde taal te kyk en te luister.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Wil jy leer hoe om jou motor te herstel? Jy hoef selde jou motor te herstel, en dit neem lank om te leer. Daarom verkies jy om 'n motorherstelwinkel te kontak. Wil jy leer skryf? Kan jy ten minste soos 'n kunsmatige intelligensie skryf? Nee..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Watter vlak van vreemde taal het 'n skoonmaker en vertaler nodig?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Watter vlak van vreemde taal het jy nodig? Wil jy as 'n gelyktydige tolk in China werk of deur Frankryk reis? Miskien wil jy almal verras met jou perfekte uitspraak, 'n woordeskat van 100 miljoen woorde? As jy 'n vreemde taal nodig het vir alledaagse kommunikasie, sal opleiding en ondersteuning jou nie veel tyd neem nie.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>As jy vir 'n kort tydperk in Saoedi-Arabië of China wil werk, hoekom het jy dan Arabies of Chinees nodig? Hoekom sal jy ses maande spandeer om 'n vreemde taal te leer as jy net 'n vreemde taal vir een jaar nodig het?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>As jy binnekort vir 'n lang tyd na die buiteland gaan, oefen dan jou luisterbegrip van buitelandse spraak so veel as moontlik. 'N Paar maande voor jy na 'n ander land vertrek, aktiveer jou buitelandse toespraak.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>As jy oor 1-2 jaar gaan vertrek, oefen dan ook jou luisterbegrip van buitelandse spraak soveel as moontlik. En wanneer u die verlangde vlak van 'n vreemde taal bereik, moet u die vreemde taal in die geheue handhaaf met behulp van TV-kanale (bystandmodus). En ook, 'n paar maande voor jy na 'n ander land vertrek, aktiveer jou toespraak.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Ouderdomsbeperking 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Die bewering dat kinders 'n vreemde taal vinniger as volwassenes leer, is onsin. Volwassenes ontleed grammatika vinniger en memoriseer vreemde woorde vinniger. Ek dink dit is hoekom kinders onder 14-15 jaar oud nie vreemde tale moet leer nie. Kinders spandeer 7-10 jaar in hul moedertaalomgewing om die vlak te bereik wat volwassenes binne ses maande bereik. As ouers of maats nie moedertaalsprekers is nie, sal kinders nie 'n vreemde taal ken nie. Moenie jou kinders met vreemde tale pynig nie! As jy nie seker is dat jou kinders in 'n ander land gaan studeer of werk nie, moet hulle dan nie dwing om 'n vreemde taal te leer nie.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmes vir die opleiding van woordeskat, grammatika, luister in 'n vreemde taal en praat in 'n vreemde taal.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>As jy 'n vreemde taal wil leer, moenie films, podcasts gebruik nie, gebruik net TV-reekse, anime. Omdat elke film, spotprent sy eie unieke woordeskat het. En jy moet lank na die mees algemene woorde van 'n vreemde taal luister om hierdie woorde te onthou. Jy het byvoorbeeld 'n film oor dokters gekyk en die woord \"stetoskoop\" in 'n vreemde taal gememoriseer. Dan kyk jy 'n fliek oor dinosourusse, en die woord \"stetoskoop\" is vergeet. As gevolg hiervan het jy 10-30 sekondes verloor.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nie alle TV-reekse is geskik om 'n vreemde taal aan te leer nie. As jy Amerikaanse Engels leer, ignoreer dan alle TV-programme met Britse en Italiaanse aksent. Dit is dieselfde as om 2-3-4 vreemde tale op dieselfde tyd te leer. Eerstens moet jy Amerikaanse Engels leer, dan kan jy maklik Britse en Indiese aksente leer.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>My metode gebruik slegs een ondertitel:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Die eerste onderskrifte is die oorspronklike onderskrifte, wat deur enige aanlynvertaler (byvoorbeeld outomatiese vertaling vanaf YouTube) in jou moedertaal vertaal word. Die Aanlyn Vertaler het soms probleme met grammatika. Maar Online Translator doen 'n goeie vertaling van woorde, met inagneming van die algemene konteks.  Dit spaar ons om die vertaling van woorde van 10-20 opsies in die woordeboek te raai. En veral jou nuttelose pogings om al die vertaalopsies vir 'n vreemde woord te onthou. Dit is baie belangrik dat die volgorde van die vertaalde woorde in die ondertitel amper dieselfde is as in die oorspronklike video. En die belangrikste, jy kan nie in 'n vreemde taal lees nie: woordeboeke, oorspronklike onderskrifte, boeke, as jy nie die vlak van luisterbegrip van buitelandse televisiekanale bereik het nie.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Die tweede onderskrifte is die oorspronklike onderskrifte. Gebruik dit byvoorbeeld vir internasionale toelatingseksamens.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Voordat jy 'n vreemde taal leer, kies televisiereekse met 'n hoë digtheid van dialoog. As dit 'n onbekende TV-reeks is, kyk dit dan 'n bietjie in jou moedertaal om die kwaliteit, kompleksiteit en digtheid van dialoog in die TV-reeks te evalueer.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Die tabel wys die TV-reeks wat ek gebruik het om Engels te leer. Probeer om die aantal oorgange van eenvoudige televisiereekse na komplekse televisiekanale te verminder. Maar verhoog die moeilikheidsgraad van TV-reekse geleidelik sodat daar nie te veel nuwe woorde en grammatikareëls is nie.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Woordeskat.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Toespraak.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Intreevlak.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV-reeks Alf, Vriende.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV-reeks Alf en Vriende.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Gemiddelde vlak.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV-reeks American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>reeks Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>reeks Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Hoë vlak.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV-reeks The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Vlot luisterbegrip van televisiekanale.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>As jy nie 'n reeks of anime in die verlangde vreemde taal gevind het nie, gebruik dan enige video met onderskrifte (Youtube, Netflix, kunsmatige intelligensie).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Dit is nie nodig om televisiereekse van die begin af tot die heel laaste seisoen te kyk nie, of om televisiereekse ten volle op die gehoor te verstaan. Kyk soms meer komplekse televisiereekse of buitelandse TV-kanale; as jy die algemene betekenis van die dialoë verstaan, spring dan na die volgende vlak van kompleksiteit van die televisiereeks. Byvoorbeeld, na vier seisoene van Friends begin jy die meeste van die dialoog in The Big Bang Theory verstaan, en spring dan na The Big Bang Theory te kyk. En as jy ná vyf seisoene van The Simpsons die politieke kommentators op CNN begin verstaan ​​het, beweeg dan aan na die hoogste vlak...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ek was verveeld om 'n vreemde taal met behulp van een televisiereeks te leer, so ek het gelyktydig 3-5 televisiereekse van ewe kompleksiteit gekyk en elke 2-5 minute tussen hulle gewissel. Byvoorbeeld, die televisiereeks \"Two and a Half Men\" is gelyk in kompleksiteit aan die televisiereeks \"Friends\", en \"American Dad\" is ongeveer gelyk aan \"Family Guy.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Vlak \"Chaos\". Om 'n vreemde taal te leer, is slegs die eerste 2-3 maande moeilik.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Jy moet die maklikste TV-reeks kies om vreemde tale te leer. Op hierdie vlak verstaan ​​ons nie waar die begin en einde van woorde in vreemde spraak is nie. As jy 'n bietjie dialoog in 'n televisiereeks verstaan, maak seker dat jy voortgaan om die televisiereeks te kyk, jy hoef nie al die woorde wat jy nie verstaan ​​nie in die woordeboek op te soek. As jy nie die dialoog verstaan ​​nie, spoel dan die video 1-2-3 keer terug. Verdeel lang dialoë in segmente van 1-2 sekondes, soos waar die akteur stilbly of asemhaal. Volgende is die volgende algoritme:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Het jy die dialoog na 1-2-3 herhalings verstaan?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ja. Ons gaan voort om die TV-reeks te kyk.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nee. Ons volg die algoritme.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Hoor jy dikwels 'n onverstaanbare woord in 'n vreemde toespraak wat 'n woord of 'n halwe woord of verskeie woorde in 'n vreemde toespraak vorm? Dit kan 'n standaardwoord wees (\"tafel\", \"ons\", \"vuil\", \"doen\") of 'n woord wat deur 'n grammatikale reël verander word (\"groener\", \"klaar\", \"myne\"). Memoriseer woorde as 'n woord wat in 'n spesifieke situasie gebruik word, en nie as 'n woord in die \"onreëlmatige verlede tyd werkwoord\"-vorm nie.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Dieselfde fout gebeur hier wanneer jy al die nommers op dieselfde tyd memoriseer. En wanneer jy die getal \"5\" probeer sê, word jy gedwing om van die getal \"1\" tot die getal \"5\" te tel.  Elke nommer moet afsonderlik gememoriseer word; jy sal die nommers \"0\" en \"1\" in die eerste maand van die aanleer van 'n vreemde taal as die mees algemene getalle teëkom, en die nommer \"9\" sal jou 'n paar maande later teëkom. Die woorde \"ek\", \"my\", \"stoel\", \"my\" is vier verskillende woorde, dit is nie nodig om hulle te groepeer nie.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Kies slegs die mees algemene woorde om in vreemde spraak te memoriseer. Na jou eerste poging om 'n woord in jou geheue te onthou, as jy binne 15 minute nie weer hierdie woord in 'n televisiereeks teëkom nie, dan sal jy hierdie woord vergeet. Na jou tweede poging om 'n woord te onthou, sal jy ongeveer 1 uur hê om hierdie woord in 'n TV-reeks teë te kom, die derde poging is 8 uur, die vierde poging is 24 uur. Dit wil sê, hierdie woord moet gereeld genoeg in televisiereekse verskyn dat jy nie hierdie woord sal vergeet nie. As die vliegtuig nie spoed bo 180 kilometer per uur optel nie, sal dit nooit opstyg nie.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ja. Jy het beslis verskeie kere die een of ander onbekende woord in vreemde spraak gehoor. Probeer om hierdie woord in die ondertitel in jou moedertaal te vind. As jy nie seker is dat jy die regte woord in 'n ondertitel in jou moedertaal gekry het nie, slaan dan daardie woord volgende keer oor. As jy seker is, luister dan 1-2-3 keer na die deel van die dialoog waar hierdie woord geleë is om hierdie woord goed te hoor en te onthou. As dit 'n baie algemene woord in vreemde spraak is, dan sal jy hierdie woord weer en weer sien. Na elke ontmoeting met hierdie woord sal die stoorperiode van hierdie woord in jou geheue toeneem. Moenie aandag gee aan seldsame woorde nie! Beveg die drang om al die woorde te memoriseer in 'n vreemde taal wat jy nie verstaan ​​nie! Dit is geen nut nie! As jy nie 'n sinoniem kan vind om 'n woord binne 10-20 sekondes te onthou nie, laat dan hierdie woord vir 'n volgende keer.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nee. Beweeg verder langs die algoritme.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Jy ken byna al die woorde in 'n vreemde taal, maar jy verstaan ​​nie die dialoë nie?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ja. Dit beteken dat die probleem met grammatika verband hou. Binne 20-30 sekondes moet jy die dialoog in die televisiereeks ontleed, watter vreemde woorde en hoe hierdie woorde 'n grammatikale reël vorm (“As.., dan..”, “Hulle moes ..”, “.. was gebou..”). As jy voel dat dit vir jou te moeilik is, slaan dan hierdie dialoog volgende keer oor.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>As jy verstaan ​​watter vreemde woorde die grammatikale struktuur van 'n dialoog vorm, evalueer hoe gereeld jy hierdie grammatikale reël teëkom (\"Ek sal,\" \"jy sal nie\"). As jy dink jy sien selde so 'n grammatikale konstruksie, moet dan nie hierdie dialoog in 'n televisiereeks herhaal nie. As dit vir jou lyk of jy dikwels sulke grammatikale uitdrukkings teëkom, luister dan nog ’n paar keer na hierdie dialoog in die televisiereeks. Luister veral aandagtig na die woorde in vreemde spraak wat 'n grammatikale reël vorm, en onthou dit as een woord, 'n rympie. Byvoorbeeld, soos die uitspraak van jou foonnommer. \"1, 2, 3, 4, 5\" klink beter as \"5, 6, 2, 2\" of \"56, 22.\" Jy moet lank na \"5, 6, 2, 2\" luister om hierdie grammatikareël te outomatiseer. “Hy moet”, “Jy het nodig omdat” is twee verskillende woorde.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nee. Lees die ondertitel en gaan voort om die TV-reeks te kyk.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Die moeilikste deel is verby! Ons probeer 'n vreemde taal praat.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>As jy dink dat jy genoeg vlak het om eenvoudige TV-reekse te kyk, kyk dan net TV-reekse vir 1-2 uur per dag om 'n vreemde taal in jou geheue te hou. Dus, binne 1-2 jaar, sal jy 'n vlak van begrip van televisiekanale bereik. Maar as jy vinnig die hoogste vlak wil bereik, laat ons die algoritme 'n bietjie verander.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Jy moet voortdurend luister na die woorde in vreemde spraak wat die grammatika van 'n vreemde taal uitmaak. Maar as gevolg hiervan neem die aantal episodes van televisiereekse wat gekyk word af, en daarom stop die groei van jou woordeskat. Hoe om hierdie probleem op te los?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Kyk uitdagende TV-reekse om jou woordeskat te vergroot; Moenie die grammatika in hierdie TV-reekse ontleed nie; Spandeer 70% van jou tyd aan hierdie TV-reekse.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Om grammatika te bestudeer, gebruik televisiereekse met 'n klein aantal onbekende woorde van 'n vreemde taal; moenie woorde memoriseer wanneer jy na hierdie televisiereekse kyk nie; Spandeer 30% van jou tyd aan hierdie TV-reekse.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Op hierdie vlak kan jy jou spraak oefen. As jy nie vreemde taal verstaan ​​op die vlak wat jy wil praat nie, sal jy moet voortgaan om woordeskat en grammatika te leer.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Aan die begin moet jy praat sonder eindes van selfstandige naamwoorde, werkwoordtye, idiome.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gebruik slegs woorde en grammatikareëls wat jy binne die eerste 2-3 sekondes onthou het!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Moenie handboeke en woordeboeke gebruik nie!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Moenie bekommerd wees oor die korrekte uitspraak nie!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Byvoorbeeld, jy wil die frase sê \"Jy moet winkel toe gaan en melk koop\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Jy. Daar. Baie\" is jou eerste poging om te sê. Vervolgens wys jy in die rigting van die winkel en na die leë bottels melk.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Melk. Jy moet\" - jou tweede poging in 'n week.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Jy. Verkoop. Winkel. Melk\" - oor drie weke.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>U hoef nie onbekende vreemde woorde en grammatikareëls hier te memoriseer nie!  Jy moet probeer om die frase verskeie kere te sê, dan sal jy dit outomaties sê.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Baie geluk! Jy is nou 'n moedertaalspreker. Om na vreemde spraak te luister en 'n vreemde taal te praat, word deur jou brein verwerk sonder die deelname van jou bewuste verstand.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Wanneer jy op die vlak van moeilike TV-reekse kom, skei jy nie TV-reekse vir grammatika en TV-reekse vir woordeskat nie. Kyk TV-reekse teen maksimum spoed, probeer minder breek om soveel moontlik TV-reekse te kyk. Maar jy moet die meeste van die dialoog in 'n TV-reeks verstaan ​​om belang te stel. Memoriseer slegs die mees algemene vreemde woorde in dialoë elke 2-5 minute en ontleed die grammatika van onverstaanbare sinne in 'n televisiereeks elke 3-10 minute. Bespoedig voortdurend, probeer om minder stop te maak ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Die grootste probleem met hierdie vlak is dat jy jouself voortdurend moet dwing om te leer. Jy wil ontspan en TV-reekse kyk, maar jy kan dit nie doen nie. Jy moet voortdurend aandagtig luister na buitelandse spraak wanneer jy televisiereekse kyk.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>As jy komplekse televisiereekse begin verstaan, skakel soms buitelandse nuuskanale aan. Is jy gereed om aan te beweeg na die moeilikste vlak - die vlak van TV-kanale? Jy behoort die meeste van die dialoog op buitelandse nuuskanale te verstaan.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Die eerste paar dae sal jy in 'n stupor wees as gevolg van die feit dat jy nie buitelandse spraak op buitelandse TV-kanale verstaan ​​nie. Wag 'n bietjie. Die meeste van die vreemde woorde wat jy nie verstaan ​​nie wat jy op TV hoor, is dié wat jy eintlik reeds ken. Na 'n rukkie sal jy voel dat jy begin verstaan ​​het. Die algoritme vir TV-kanale is dieselfde as die algoritme vir komplekse televisiereekse. Moet net nie stadige of moeilike TV-kanale kyk nie, soos \"Discovery Channel\", \"Sport\", \"News World India\" nie.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Vreemdetaalleer is voltooi.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Wiskundige bewys van my metode om vreemde tale aan te leer.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Leer net een vreemde taal op 'n slag.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Moenie 'n vreemde taal vir 'n lang tyd studeer nie.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Leer elke dag 'n vreemde taal.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Geel strepe is vergete woorde. Hoe minder jy 'n vreemde taal bestudeer, hoe groter is die helling van die kromme, hoe meer vreemde woorde vergeet jy (duur van 'n vreemde taalles is 2 uur, 1 uur en 30 minute).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Die rooi soliede lyn is jou doelwit om 1000 woorde in 100 dae te leer.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Groen stippellyn - lesduur 1 uur elke dag; memoriseer 1000 woorde in 150 dae (rooi soliede lyn + geel lyn 1 uur).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Blou stippellyn - lesduur is 0,5 uur elke dag; memorisering van 1000 woorde in 400 dae (rooi soliede lyn + geel lyn 30 minute).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aansoeke</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Skrywer se aansoeke vir die onderrig van luisterbegrip en praat in enige vreemde taal.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android-toepassing om te oefen om in 'n vreemde taal te praat.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Meer oor die aansoek</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Die hoofprobleme in leer</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Te veel onnodige woorde. Wanneer jy begin leer, hoef jy net die 100–300 mees algemene woorde te hoor en te gebruik. Maar in die gewone lewe hoor jy die hele vreemde taal op een slag. As gevolg hiervan leer jy stadig. 70–80% van woorde word nie aan die begin nodig nie – dit meng in met die onthou van belangrike woorde. Ons toepassing verwyder onnodige woorde uit vreemde spraak.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Dit is moeilik om interessante tekste te vind. Dit is moeilik om boeke en webwerwe te vind in die taal wat jy leer. In hierdie toepassing kan u na enige boeke en webwerwe luister. Hulle kan selfs in 'n derde taal geskryf word wat jy glad nie ken nie.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Gerieflik om op pad te oefen. Die beste manier om spraak te oefen, is terwyl jy loop of op pad werk toe. Om nie na die skerm te kyk nie, kan jy die toepassing beheer deur knoppies op jou oorfone, foon, Bluetooth-muis, afstandbeheer of joystick te gebruik.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Voorbereiding vir werk</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Kies die grootte van die woordeboek. Dui aan hoeveel woorde jy wil oplei. Byvoorbeeld, 100–300 woorde. Maak seker dat jy KI-vertaling aanskakel. Daarsonder sal 'n gewone vertaler (Google of Bing) werk, wat nie weet hoe om die teks te vereenvoudig nie.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Kies die frase lengte. Spesifiseer die minimum en maksimum woorde wat die toepassing op een slag sal lees. Om mee te begin, is dit beter om 2-5 woorde (of hiërogliewe) te kies.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Kies tale. Dui jou moedertaal en die vreemde taal wat jy studeer aan.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Stel kontroles op. Wys swipe of knoppies op jou foon en oorfone toe vir twee aksies: stem die huidige frase in 'n vreemde taal; gaan aan na die volgende frase en stem dit in jou moedertaal (dit is die beste manier om te oefen).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hoe om op te lei</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik enige plek in die teks op 'n webwerf of in 'n boek. Die toepassing sal die eerste frase in u moedertaal lees.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Probeer om hierdie frase hardop te sê in die taal wat jy leer.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik op die knoppie om hierdie frase in 'n vreemde taal te hoor. Vergelyk jou opsie met die KI se opsie.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik op die volgende knoppie. Die toepassing sal die volgende frase in u moedertaal lees.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Toepassing kenmerke</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Maak werwe in oortjies en lêers vanaf die toestel oop (FB2, EPUB, DOCX, TXT en argiewe).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Lees teks in inheemse en vreemde tale teen verskillende snelhede. Jy kan buitelandse spraak vertraag om dit beter te verstaan.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Vertaal teks deur ingeboude vertalers of deur KI van jou keuse.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Ondersteun dienste wat versoenbaar is met OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Werk in die agtergrond. Jy kan die skerm afskakel, lees en teksbestuur sal voortgaan.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Ondersteun beheer van enige knoppies: op die telefoon, Bluetooth-muis, afstandbeheer of sleutelbord.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome-uitbreiding om luisterbegrip van vreemde spraak te oefen.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Meer oor die aansoek</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Die belangrikste probleme in die aanleer van tale</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Aan die begin van opleiding moet 'n persoon slegs die 100–300 mees algemene woorde hoor. Maar in gewone spraak word al die woorde van 'n vreemde taal gehoor. As gevolg hiervan is leer baie stadig. Aan die begin is 70–80% van woorde nie nodig nie. Hulle meng net in met die onthou van die hoofwoorde. Daarom verwyder ons toepassing onnodige woorde uit spraak.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Daar is opvoedkundige video's waar slegs eenvoudige woorde gehoor word. Maar hulle is baie vervelig, en mense hou op studeer. Jy kan steeds interessante opvoedkundige video's vind vir die vyf gewildste tale ter wêreld. Vir ander tale is dit amper onmoontlik. Maar mense wil tale leer uit enige soort video, soos dié wat hulle elke dag kyk.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Voorbereiding</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Kies die grootte van die woordeboek. Dui aan hoeveel woorde jy wil oplei. Byvoorbeeld, van 100 tot 300 woorde.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktiveer KI-vertaling. Dit is 'n moet. Sonder KI sal gereelde vertaling en stemvertolking van Google of Bing werk.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Kies tale. Dui asseblief jou moedertaal en die taal wat jy studeer aan.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Stel die terugspoelstap. Kies die terugspoel- en vorentoetyd. Vir beginners is die beste opsie 1 sekonde.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hoe om op te lei</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik enige plek in die teks op 'n webwerf of in 'n boek. Die toepassing sal die eerste frase in u moedertaal lees.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Probeer om hierdie frase hardop te sê in die taal wat jy leer.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik op die knoppie om hierdie frase in 'n vreemde taal te hoor. Vergelyk jou opsie met die KI se opsie.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik op die volgende knoppie. Die toepassing sal die volgende frase in u moedertaal lees.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Ondersteuning</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Die boek en webwerf is gratis. As die metode jou gehelp het, vertel ander daarvan of skryf aan die skrywer.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Boek</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Hoe om 'n moedertaalspreker van vreemde tale in 4 maande te word\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontakte</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Taal van die webwerf</h2>"
+    }
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "pt",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Ir para os capítulos do livro</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Livro</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplicativos</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Apoiar</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Como se tornar um falante nativo de línguas estrangeiras em 4 meses</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">O método mais rápido de aprender línguas estrangeiras.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">A ideia principal do método é conseguir rapidamente uma compreensão auditiva dos canais de televisão, compreendendo o significado geral, sem analisar os detalhes. O livro inteiro está abaixo: clique em um capítulo para expandi-lo.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Leia um livro</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplicações do autor</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Apoie o autor</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Livro</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">O método mais rápido de aprender línguas estrangeiras.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>A ideia principal do meu método é conseguir rapidamente uma compreensão auditiva dos canais de televisão, compreendendo o significado geral, sem compreender os detalhes. Você não aprende uma língua estrangeira, você se torna um falante nativo de uma língua estrangeira. Os canais de televisão possuem alta velocidade e alta densidade de linguagem falada, o que permitirá atingir o máximo de gramática e vocabulário. Neste nível, uma língua estrangeira é mantida e desenvolvida sem esforço. E o seu objetivo é chegar a esse nível, caso contrário, aprender uma língua estrangeira demorará uma eternidade.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>O próximo passo é assistir ao maior número possível de séries, filmes e programas de TV todos os dias, tentando entender os detalhes da língua estrangeira. Em seis meses você compreenderá até 80% da língua estrangeira.  Em mais alguns anos, você compreenderá até 95% da língua estrangeira. Depois de entender de ouvido os canais de TV estrangeiros, será fácil aprender a ler, escrever e falar uma língua estrangeira.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Não leia livros ou legendas em língua estrangeira se você não entende a língua estrangeira de ouvido.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Livros, legendas são linguagem falada convertida do sistema auditivo para o sistema visual. É como converter cheiro e sabor em texto: “Banana é batata e açúcar”. A linguagem escrita é uma das formas de comprimir e transmitir a linguagem falada, portanto aprender uma língua estrangeira desta forma é impossível. Por exemplo, compare os tamanhos de um pequeno diálogo em um filme que você salvou como arquivo de vídeo, arquivo de áudio e arquivo de texto. A diferença entre esses arquivos é milhares de vezes - você acha que isso é informação desnecessária?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Por exemplo, a frase “O que você está fazendo hoje?” é a única maneira de escrevê-lo. Na linguagem falada, esta frase tem milhares de pronúncias. Depende das características do falante nativo:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Língua materna</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Local de residência</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Status social</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Defeitos de fala, doenças</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Uma pessoa é limitada pelo espectro de sua língua nativa, ou seja, fala e ouve em determinadas frequências sonoras. Conseqüentemente, somente nessas frequências ele pode ouvir línguas estrangeiras e falar línguas estrangeiras.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>A linguística reduz a interminável linguagem falada a um pequeno número de palavras e regras gramaticais. Ao mesmo tempo, a linguística complica especificamente a linguagem escrita, o que nos afasta ainda mais da língua falada original.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>O que é escrita hieroglífica? É quando a grafia de uma palavra e sua transcrição diferem entre si. E acontece que o inglês e o árabe também são escritas parcialmente hieroglíficas, como a língua chinesa. Como é possível aprender uma língua estrangeira desta forma?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Você pode ler letras estrangeiras como quiser, como a letra \"A\" como a letra \"B\", a letra \"B\" como \"274\", a letra \"C\" como \"ABC\" e assim por diante! Mas isso não impedirá que você compreenda uma língua estrangeira escrita. Dessa forma, você cria sua própria versão de uma língua estrangeira, mas se quiser se comunicar com um falante nativo de uma língua estrangeira, não conseguirão se entender. Isso acontece, por exemplo, se você aprender uma língua estrangeira com a ajuda de livros didáticos, tutoriais, onde a fonética de uma língua estrangeira é descrita aproximadamente pelos sons da sua língua nativa.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>É possível treinar os músculos apenas mentalmente? Por que você acha que desta forma você pode aprender a entender a fala estrangeira de ouvido (movimento dos tímpanos). Ou aprender a falar uma língua estrangeira (movimento dos músculos dos lábios e da língua)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Uma verdadeira “língua estrangeira” significa ouvir uma “língua estrangeira” e necessariamente ver uma “língua estrangeira”. Se você apenas ouve discurso estrangeiro, mas não vê o contexto completo, então não sabe exatamente o que está acontecendo. Você deveria adivinhar tudo no livro, mas é impossível descrever tudo. Isto levanta o problema de como escolher a tradução correta para uma palavra estrangeira entre várias opções.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Se você aprende uma língua estrangeira por meio de séries de televisão com legendas em uma língua estrangeira, então, na verdade, você está aprendendo duas línguas estrangeiras diferentes ao mesmo tempo - uma língua escrita e uma língua falada. E como o sistema visual humano é dez vezes mais poderoso que o sistema auditivo, você se lembra de uma palavra estrangeira como uma imagem de várias letras estrangeiras, e a palavra sonora é suprimida por essa imagem. Portanto, é muito fácil aprender a ler numa língua estrangeira e é impossível aprender a ouvir séries de televisão numa língua estrangeira.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Quais palavras estrangeiras você deve memorizar agora, quais palavras depois e quais palavras você nunca deve memorizar.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>A coisa mais difícil ao aprender uma língua estrangeira é o vocabulário. Quase todas as palavras estrangeiras que você tentou lembrar, você esquece depois de um tempo. A razão para isso é muito simples, o principal superpoder do cérebro é esquecer. A sua língua nativa também é constantemente esquecida e regenerada porque você ouve, fala e pensa constantemente na sua língua nativa. Ou seja, quanto menos você ouvir, falar e pensar em sua língua nativa ou estrangeira, menor será seu vocabulário.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>É impossível lembrar uma palavra estrangeira na primeira vez! Cada tentativa que você faz para lembrar uma palavra estrangeira (tempo gasto aproximadamente de 5 a 30 segundos por palavra) ou se você ouve essa palavra estrangeira em filmes ou textos (menos de um segundo por palavra) aumenta o “tempo de armazenamento” da palavra em sua memória.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>A primeira tentativa de lembrar uma palavra estrangeira - a “vida útil” de uma palavra estrangeira em sua memória é de cerca de 15 minutos (veja Wikipedia “Curva de Ebbinghaus”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>A segunda tentativa de lembrar uma palavra estrangeira ou o primeiro reconhecimento de uma palavra estrangeira em um filme ou texto.. 1 hora.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Terceira tentativa de lembrar uma palavra estrangeira ou segundo reconhecimento de uma palavra estrangeira em um filme ou texto.. 8 horas.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>A quarta tentativa de lembrar uma palavra estrangeira ou o terceiro reconhecimento de uma palavra estrangeira em um filme ou texto.. 24 horas.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Preste atenção na diferença entre quanto tempo leva para lembrar uma palavra estrangeira e quanto tempo leva para repetir essa palavra estrangeira uma vez. A diferença é de 100 vezes, mas o efeito é o mesmo!!! Portanto, para não perder tempo memorizando palavras estrangeiras, você deve revisar constantemente o seu vocabulário. O que poderia ser melhor do que canais de notícias de TV que repetem de 100 a 300 palavras por minuto para você?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Por que os cartões com palavras estrangeiras são inúteis? Digamos que você queira lembrar a palavra estrangeira \"mamão\". Todos os dias você lê e ouve mil palavras estrangeiras. A frequência dessa palavra no texto é de uma vez a cada 20.000 palavras, ou seja, você verá essa palavra uma vez a cada três semanas e a esquecerá após 15 minutos. Quantas dessas palavras você tem? Quase tudo...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>É por isso que, depois de muitos anos estudando uma língua estrangeira, seu vocabulário chega a várias dezenas de palavras. Mas se você assistir canais de televisão a uma velocidade de 100-200 palavras por minuto durante várias horas por dia, poderá se lembrar de palavras raras como “mamão”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Acontece que cada palavra tem sua própria velocidade quando você consegue memorizá-la. Se a sua velocidade de compreensão auditiva for menor, você definitivamente esquecerá essa palavra.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Como aprender uma palavra estrangeira de maneira correta e rápida.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Por exemplo, você deseja lembrar a palavra estrangeira \"pássaro\". Na sua língua nativa, esta palavra estrangeira soa aproximadamente como “árvore”, “vermelho”, “roda”. “Pássaro” e “árvore” não são opções boas o suficiente para memorizar a palavra. Mais uma tentativa. Parece-lhe que esta palavra estrangeira soa aproximadamente como as palavras “trabalho”, “frango” na sua língua nativa. “Frango” é uma ótima opção para memorizar uma palavra estrangeira.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>É como se você não estivesse aprendendo uma língua estrangeira, mas expandindo sua língua nativa com sinônimos. E então, ao mudar sua frequência interna, você muda da sua língua nativa para uma língua estrangeira, assim como muda da sua língua nativa para uma língua obscena.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Como você responderia à pergunta “ha ha ha?” (frequência de determinada língua estrangeira)? Acho que sua resposta seria “la la la”.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">A gramática impede que você aprenda uma língua estrangeira.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Você deve analisar de forma independente a fala estrangeira e memorizar cada “regra gramatical” como uma palavra. Muito importante, não deve haver gramática: adjetivos, substantivos, vigésima quinta forma passiva do futuro. Ao definir a palavra “trabalhar” como verbo, você se sobrecarrega com informações desnecessárias que o impedem de aprender uma língua estrangeira. Seu objetivo não é memorizar uma regra gramatical, mas praticá-la até que ela se torne completamente automática, como na sua língua nativa falada.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>A gramática é uma pseudociência. Por exemplo, se na fala coloquial o número “5” é frequentemente encontrado após o número “26”, então esta é uma regra gramatical. Se outro número ocorrer após o número \"26\", isso é uma exceção ou uma expressão idiomática. Portanto, a gramática descreve apenas 5 a 10% da linguagem falada. Ou seja, gramática é matemática, que consiste em vinte a trinta dígitos (a, m, s...), mas aqui dois vezes dois não é igual a quatro.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Se o impensável acontecer e você se lembrar de toda a gramática, não conseguirá se comunicar com falantes nativos. Você já viu como as pessoas falam devagar usando livros de gramática? Isso ocorre porque seus processadores cerebrais estão sobrecarregados com regras gramaticais. Por que essas pessoas depois falam sem pausa? Porque vão automatizando gradativamente a gramática de uma língua estrangeira. \"Rapping\" \"Rima\" “MCing”. “Lá-lá-lá.” Por que memorizar toda a matemática de uma língua estrangeira. Você pode começar a rimar imediatamente, aumentando gradativamente a complexidade das regras gramaticais.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Aprenda apenas uma língua estrangeira por vez.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Não seja ganancioso! Não aprenda duas ou mais línguas estrangeiras ao mesmo tempo, caso contrário não aprenderá nenhuma língua. Exemplo:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Se você aprender duas línguas estrangeiras sequencialmente, passará seis meses estudando cada língua estrangeira.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Se você estudar duas línguas estrangeiras ao mesmo tempo, passará 2 anos nisso. Se você estudar duas línguas estrangeiras ao mesmo tempo, passará 2 anos nisso (o número de línguas estrangeiras estudadas simultaneamente elevado a dois).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Todos os dias devem haver 5 a 10 aulas de 10 a 5 minutos.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>No total, a duração das aulas deve ser de uma hora ou mais por dia! Obtenha intervalos mínimos entre as aulas. Quanto maior a pausa entre as aulas, mais palavras estrangeiras são esquecidas (ver Wikipedia “Curva de Ebbinghaus”). 10 aulas de 5 minutos cada são melhores do que 5 aulas de 10 minutos cada. Quanto mais longas as aulas, pior será sua produtividade... Limite a duração da aula a não mais que 10-15 minutos. Se você excedeu o limite de tempo, pare a aula e vá comer, relaxar e brincar. A duração mínima da aula não é limitada, por exemplo, vá ao banheiro e assista lá sua série favorita ao mesmo tempo. Exemplo:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Você tem uma aula de duas horas em uma língua estrangeira uma vez por semana. Digamos que você memorizou 100 palavras em uma lição. A Curva de Ebbinghaus estima que depois de uma semana você será capaz de lembrar cerca de 10 a 20 palavras. Mas devido à sua tentativa de memorizar muitas palavras estrangeiras de uma vez e a uma lição muito longa, você só conseguirá lembrar de 0 a 5 palavras.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Você tem cinco aulas de cinco minutos por dia. Você memoriza 15 novas palavras estrangeiras por dia e repete palavras estrangeiras de lições anteriores. Assim, dentro de uma semana você se lembrará de 100 palavras estrangeiras.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Todas as línguas estrangeiras têm a mesma dificuldade.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Outro efeito fantástico do meu método é que todas as línguas estrangeiras têm a mesma dificuldade. Chinês = Inglês = Russo = Turco e assim por diante. Vamos tentar calcular:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>O número de palavras em todas as línguas estrangeiras é quase o mesmo.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>A complexidade das línguas europeias e asiáticas é quase a mesma.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Na minha experiência, pessoas sem instrução aprendem línguas estrangeiras mais rapidamente.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>O que torna as línguas orientais mais difíceis do que outras línguas? Escrita! Nas línguas europeias, cada som tem a sua letra e, no chinês, cada palavra tem o seu carácter, que é mil vezes mais complexo. Mesmo quando se estuda línguas europeias “fáceis”, a leitura numa língua estrangeira suprime completamente a compreensão auditiva; ao aprender chinês, tudo se transforma num pesadelo...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Como é possível falar uma língua estrangeira, mas não compreender a língua estrangeira de ouvido?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Você já ouviu falar como as pessoas que nasceram surdas falam de maneira incomum? Embora controlem cada movimento da língua, dos lábios, respirando para a pronúncia “correta” de cada som, letra, palavra. Mas eles nunca ouviram o discurso! Portanto, não tente falar uma língua estrangeira antes de entendê-la de ouvido. Pessoas estúpidas criam um paradoxo com a ajuda de fórmulas gramaticais, quando uma pessoa pode “falar” uma língua estrangeira, mas não entende de ouvido a língua estrangeira.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Você realmente precisa de uma pronúncia correta em uma língua estrangeira? Se sim, então ouça e fale bastante em uma língua estrangeira e seu cérebro ajustará sua pronúncia. Por que você fala sua língua nativa sem sotaque?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ler livros em voz alta para melhorar sua pronúncia em uma língua estrangeira é chato.  E as músicas são a melhor opção! Escolhi o rap para praticar a pronúncia. Quanto mais alto, melhor. Você não precisa memorizar muitas músicas. Basta memorizar uma ou duas músicas em língua estrangeira, pois treinamos a língua e os lábios para pronunciar os fonemas de uma língua estrangeira.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Por que você precisa ver alguém falando uma língua estrangeira?  Ao ver os movimentos do locutor, fica mais fácil entender sua fala. Mais tarde, ao tentar falar uma língua estrangeira, você repetirá inconscientemente esses movimentos do falante.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Não consegue ouvir ou tem dificuldade em ouvir alguns fonemas de uma língua estrangeira?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Você tem dificuldade em ouvir algumas letras ou palavras de uma língua estrangeira? Não se preocupe, isso não impedirá você de aprender uma língua estrangeira. Observe, por exemplo, como você mesmo distorce sua língua nativa. Não estude fonética de uma língua estrangeira.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Você já viu um experimento interessante com texto em que todas as letras das palavras são aleatórias, exceto a primeira e a última letras? Mas o texto ainda permanece compreensível! Isso também acontece quando se aprende uma língua estrangeira. Algumas letras de uma língua estrangeira você ouve imediatamente, algumas cartas você começa a ouvir somente depois de alguns meses.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Alguns idiomas possuem vários O's, como o vietnamita. Ou várias letras \"s\", como por exemplo em russo. Como explicar a diferença entre eles? A única saída é assistir e ouvir uma língua estrangeira por muito tempo.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Gostaria de aprender como consertar seu carro? Você raramente precisa consertar seu carro e leva muito tempo para aprender. Portanto, você prefere entrar em contato com uma oficina mecânica. Você quer aprender a escrever? Você consegue pelo menos escrever como uma inteligência artificial? Não..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">De que nível de língua estrangeira um faxineiro e tradutor precisa?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Qual nível de língua estrangeira você precisa? Quer trabalhar como intérprete simultâneo na China ou viajar pela França? Talvez você queira surpreender a todos com sua pronúncia perfeita, um vocabulário de 100 milhões de palavras? Se você precisa de um idioma estrangeiro para a comunicação diária, o treinamento e o suporte não levarão muito tempo.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Se você deseja trabalhar na Arábia Saudita ou na China por um curto período de tempo, por que precisa do árabe ou do chinês? Por que você passaria seis meses aprendendo uma língua estrangeira se só precisa de uma língua estrangeira por um ano?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Se em breve você for viajar para o exterior por um longo período, treine o máximo possível sua compreensão auditiva da língua estrangeira. Alguns meses antes de partir para outro país, ative seu discurso estrangeiro.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Se você for partir em 1 a 2 anos, treine também sua compreensão auditiva da língua estrangeira, tanto quanto possível. E quando você atingir o nível desejado de uma língua estrangeira, deverá manter a língua estrangeira na memória usando canais de TV (modo standby). E também, alguns meses antes de partir para outro país, ative seu discurso.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limite de idade 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>A afirmação de que as crianças aprendem uma língua estrangeira mais rapidamente do que os adultos não faz sentido. Os adultos analisam a gramática mais rapidamente e memorizam palavras estrangeiras mais rapidamente. Penso que é por isso que crianças com menos de 14-15 anos não deveriam aprender línguas estrangeiras. As crianças passam de 7 a 10 anos em seu ambiente de língua nativa para atingir o nível que os adultos atingem em seis meses. Se os pais ou colegas não forem falantes nativos, as crianças não conhecerão uma língua estrangeira. Não atormente seus filhos com línguas estrangeiras! Se você não tem certeza de que seus filhos vão estudar ou trabalhar em outro país, não os force a aprender uma língua estrangeira.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmos para treinar vocabulário, gramática, ouvir língua estrangeira e falar língua estrangeira.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Se você quer aprender uma língua estrangeira, não use filmes, podcasts, use apenas séries de TV, animes. Porque cada filme, desenho animado tem seu vocabulário único. E você tem que ouvir por muito tempo as palavras mais comuns de uma língua estrangeira para lembrar essas palavras. Por exemplo, você assistiu a um filme sobre médicos e memorizou a palavra “estetoscópio” em uma língua estrangeira. Aí você assiste a um filme sobre dinossauros e a palavra “estetoscópio” é esquecida. Como resultado, você perdeu de 10 a 30 segundos.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nem todas as séries de TV são adequadas para aprender uma língua estrangeira. Se você está aprendendo inglês americano, ignore todos os programas de TV com sotaque britânico e italiano. É o mesmo que aprender 2-3-4 línguas estrangeiras ao mesmo tempo. Primeiro você precisa aprender inglês americano, depois poderá aprender facilmente os sotaques britânico e indiano.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Meu método usa apenas uma legenda:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>As primeiras legendas são as legendas originais, que são traduzidas por qualquer tradutor online (por exemplo, tradução automática do YouTube) para o seu idioma nativo. O Tradutor Online às vezes tem problemas gramaticais. Mas o Online Translator faz uma boa tradução de palavras, levando em consideração o contexto geral.  Isso nos evita adivinhar a tradução de palavras de 10 a 20 opções no dicionário. E principalmente suas tentativas inúteis de lembrar todas as opções de tradução de uma palavra estrangeira. É muito importante que a ordem das palavras traduzidas na legenda seja quase a mesma do vídeo original. E o mais importante, você não pode ler em uma língua estrangeira: dicionários, legendas originais, livros, se não tiver atingido o nível de compreensão auditiva de canais de televisão estrangeiros.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>As segundas legendas são as legendas originais. Utilize-os, por exemplo, para vestibulares internacionais.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Antes de aprender uma língua estrangeira, escolha séries de televisão com alta densidade de diálogos. Se for uma série de TV desconhecida, assista um pouco em sua língua nativa para avaliar a qualidade, complexidade e densidade do diálogo da série de TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>A tabela mostra as séries de TV que usei para aprender inglês. Tente reduzir o número de transições de simples séries de televisão para canais de televisão complexos. Mas aumente gradativamente a dificuldade das séries de TV para que não haja muitas palavras e regras gramaticais novas.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vocabulário.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramática.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Discurso.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Nível de entrada.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Série de TV Alf, amigos.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Série de TV Alf e amigos.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Nível médio.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Série de TV American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>série Dois Homens e Meio.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>série Dois Homens e Meio.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Alto nível.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Série de TV Os Simpsons, A Teoria do Big Bang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Compreensão auditiva fluente de canais de televisão.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Se você não encontrou uma série ou anime no idioma estrangeiro desejado, use qualquer vídeo com legenda (Youtube, Netflix, inteligência artificial).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Não há necessidade de assistir séries de televisão desde o início até a última temporada, ou de entender completamente as séries de televisão de ouvido. Às vezes, assista a séries de televisão mais complexas ou canais de TV estrangeiros; se você entender o significado geral dos diálogos, pule para o próximo nível de complexidade da série de televisão. Por exemplo, depois de quatro temporadas de Friends, você começa a entender a maior parte do diálogo em The Big Bang Theory e depois passa a assistir The Big Bang Theory. E se, depois de cinco temporadas de Os Simpsons, você começou a entender os comentaristas políticos da CNN, então passe para o nível mais alto...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Eu estava entediado de aprender uma língua estrangeira com a ajuda de uma série de televisão, então assisti simultaneamente de 3 a 5 séries de televisão de igual complexidade, alternando entre elas a cada 2 a 5 minutos. Por exemplo, a série de televisão “Two and a Half Men” é igual em complexidade à série de televisão “Friends” e “American Dad” é aproximadamente igual a “Family Guy”.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nível \"Caos\". Ao aprender uma língua estrangeira, apenas os primeiros 2-3 meses são difíceis.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Você deve escolher as séries de TV mais fáceis para aprender línguas estrangeiras. Neste nível, não entendemos onde estão o início e o fim das palavras na língua estrangeira. Se você entende um pouco do diálogo de uma série de televisão, continue assistindo a série de televisão, não há necessidade de procurar no dicionário todas as palavras que você não entende. Se você não entender o diálogo, rebobine o vídeo 1-2-3 vezes. Divida diálogos longos em segmentos de 1 a 2 segundos, como quando o ator faz uma pausa ou respira. A seguir está o seguinte algoritmo:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Você entendeu o diálogo após 1-2-3 repetições?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Sim. Continuamos assistindo a série de TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Não. Seguimos o algoritmo.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Você costuma ouvir uma palavra incompreensível em uma língua estrangeira que forma uma palavra, meia palavra ou várias palavras em uma língua estrangeira? Pode ser uma palavra padrão (\"mesa\", \"nós\", \"sujo\", \"fazer\") ou uma palavra modificada por uma regra gramatical (\"mais verde\", \"feito\", \"meu\"). Memorize palavras como uma palavra usada em uma situação específica, e não como uma palavra na forma de “verbo no pretérito irregular”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>O mesmo erro acontece aqui quando você memoriza todos os números ao mesmo tempo. E quando você tenta dizer o número “5”, você é forçado a contar do número “1” até o número “5”.  Cada número deve ser memorizado separadamente; você encontrará os números “0” e “1” no primeiro mês de aprendizado de uma língua estrangeira como os números mais comuns, e o número “9” aparecerá em você alguns meses depois. As palavras “eu”, “meu”, “cadeira”, “eu” são quatro palavras diferentes, não há necessidade de agrupá-las.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Escolha apenas as palavras mais comuns para memorizar na língua estrangeira. Após sua primeira tentativa de lembrar uma palavra em sua memória, se dentro de 15 minutos você não encontrar essa palavra novamente em uma série de televisão, você a esquecerá. Após sua segunda tentativa de lembrar uma palavra, você terá cerca de 1 hora para encontrar essa palavra em uma série de TV, a terceira tentativa leva 8 horas, a quarta tentativa leva 24 horas. Ou seja, essa palavra deve aparecer em séries de televisão com freqüência suficiente para que você não a esqueça. Se o avião não ganhar velocidade acima de 180 quilômetros por hora, ele nunca decolará.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Sim. Você definitivamente já ouviu alguma palavra desconhecida na língua estrangeira várias vezes. Tente encontrar esta palavra na legenda em seu idioma nativo. Se você não tiver certeza de ter encontrado a palavra correta em uma legenda em seu idioma nativo, pule essa palavra na próxima vez. Se tiver certeza, ouça 1-2-3 vezes a parte do diálogo onde essa palavra está localizada para ouvir e lembrar bem essa palavra. Se for uma palavra realmente comum na língua estrangeira, você a verá repetidas vezes. Após cada encontro com esta palavra, o período de armazenamento desta palavra em sua memória aumentará. Não preste atenção a palavras raras! Lute contra a vontade de memorizar todas as palavras de uma língua estrangeira que você não entende! Não adianta! Se você não conseguir encontrar um sinônimo para lembrar uma palavra em 10 a 20 segundos, deixe essa palavra para a próxima vez.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Não. Avance mais no algoritmo.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Você conhece quase todas as palavras de uma língua estrangeira, mas não entende os diálogos?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Sim. Isso significa que o problema está relacionado à gramática. Dentro de 20-30 segundos você precisa analisar o diálogo da série de televisão, quais palavras estrangeiras e como essas palavras formam uma regra gramatical (“Se.., então..”, “Eles deveriam ter..”, “.. foi construído..”). Se você acha que isso é muito difícil para você, pule este diálogo na próxima vez.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Se você entende quais palavras estrangeiras formam a estrutura gramatical de um diálogo, avalie com que frequência você encontra essa regra gramatical (“eu vou”, “você não vai”). Se você acha que raramente vê tal construção gramatical, então não repita esse diálogo em uma série de televisão. Se você acha que costuma encontrar essas expressões gramaticais, ouça esse diálogo na série de televisão mais algumas vezes. Ouça com especial atenção as palavras da língua estrangeira que formam uma regra gramatical e lembre-se delas como uma palavra, uma rima. Por exemplo, como a pronúncia do seu número de telefone. “1, 2, 3, 4, 5” soa melhor que “5, 6, 2, 2” ou “56, 22”. Você tem que ouvir \"5, 6, 2, 2\" por muito tempo para automatizar essa regra gramatical. “Ele deve”, “Você precisa porque” são duas palavras diferentes.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Não. Leia a legenda e continue assistindo a série de TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">A parte mais difícil já passou! Estamos tentando falar uma língua estrangeira.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Se você acha que tem nível suficiente para assistir séries de TV simples, basta assistir séries de TV de 1 a 2 horas por dia para manter um idioma estrangeiro em sua memória. Assim, dentro de 1 a 2 anos, você alcançará um nível de compreensão dos canais de televisão. Mas se você quiser atingir rapidamente o nível mais alto, vamos mudar um pouco o algoritmo.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Você deve ouvir constantemente as palavras da língua estrangeira que constituem a gramática de uma língua estrangeira. Mas por causa disso, o número de episódios de séries de televisão assistidos diminui e, com isso, o crescimento do seu vocabulário é interrompido. Como resolver este problema?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Assista a séries de TV desafiadoras para aumentar seu vocabulário; Não analise a gramática dessas séries de TV; Gaste 70% do seu tempo nessas séries de TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Para estudar gramática, use séries de televisão com um pequeno número de palavras desconhecidas de uma língua estrangeira; não memorize palavras ao assistir essas séries de televisão; Gaste 30% do seu tempo nessas séries de TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Neste nível você pode treinar sua fala. Se você não entende uma língua estrangeira no nível que deseja falar, precisará continuar aprendendo vocabulário e gramática.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>No início você deve falar sem terminações de substantivos, tempos verbais, expressões idiomáticas.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Use apenas palavras e regras gramaticais que você lembrou nos primeiros 2 a 3 segundos!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Não use livros e dicionários!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Não se preocupe com a pronúncia correta!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Por exemplo, você quer dizer a frase “Você deveria ir à loja e comprar leite”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Você. Pronto. Muito\" é sua primeira tentativa de dizer. Em seguida, você aponta na direção da loja e nas garrafas de leite vazias.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Leite. Você deve\" - ​​sua segunda tentativa em uma semana.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Você. Vender. Comprar. Leite\" - em três semanas.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Não há necessidade de memorizar palavras estrangeiras desconhecidas e regras gramaticais aqui!  Você precisa tentar dizer a frase várias vezes, então você a dirá automaticamente.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Parabéns! Agora você é um falante nativo. Ouvir uma língua estrangeira e falar uma língua estrangeira é processado pelo seu cérebro sem a participação da sua mente consciente.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Quando você chega ao nível de séries de TV difíceis, você não separa as séries de TV pela gramática e as séries de TV pelo vocabulário. Assista séries de TV na velocidade máxima, tente pausar menos para assistir o maior número possível de séries de TV. Mas você precisa entender a maior parte do diálogo de uma série de TV para se interessar. Memorize apenas as palavras estrangeiras mais frequentes nos diálogos a cada 2 a 5 minutos e analise a gramática de frases incompreensíveis em uma série de televisão a cada 3 a 10 minutos. Acelere constantemente, tente fazer menos paradas...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>O principal problema deste nível é que você deve se forçar constantemente a aprender. Você quer relaxar e assistir séries de TV, mas não pode fazer isso. Você deve ouvir constantemente com atenção o discurso estrangeiro ao assistir séries de televisão.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Quando você começar a entender séries de televisão complexas, às vezes ligue canais de notícias estrangeiros. Você está pronto para passar para o nível mais difícil - o nível dos canais de TV? Você deve compreender a maior parte do diálogo nos canais de notícias estrangeiros.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Nos primeiros dias você ficará estupefato por não entender a fala estrangeira em canais de TV estrangeiros. Espere um pouco. A maioria das palavras estrangeiras que você não entende e ouve na TV são aquelas que você realmente já conhece. Depois de um tempo você sentirá que começou a entender. O algoritmo para canais de TV é igual ao algoritmo para séries de televisão complexas. Apenas não assista canais de TV lentos ou difíceis, como “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>A aprendizagem de línguas estrangeiras está concluída.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Prova matemática do meu método de aprendizagem de línguas estrangeiras.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Aprenda apenas uma língua estrangeira por vez.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Não estude uma língua estrangeira por muito tempo.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Aprenda uma língua estrangeira todos os dias.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>As linhas amarelas são palavras esquecidas. Quanto menos você estuda uma língua estrangeira, maior é a inclinação da curva e mais palavras estrangeiras você esquece (a duração de uma aula de língua estrangeira é de 2 horas, 1 hora e 30 minutos).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>A linha sólida vermelha é sua meta de aprender 1.000 palavras em 100 dias.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Linha pontilhada verde - duração da aula 1 hora por dia; memorizar 1000 palavras em 150 dias (linha sólida vermelha + linha amarela 1 hora).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Linha pontilhada azul - a duração da aula é de 0,5 horas por dia; memorizar 1000 palavras em 400 dias (linha sólida vermelha + linha amarela 30 minutos).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplicativos</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplicações do autor para o ensino de compreensão auditiva e fala em qualquer língua estrangeira.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplicativo Android para praticar a conversação em uma língua estrangeira.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mais sobre o aplicativo</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Os principais problemas na aprendizagem</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Muitas palavras desnecessárias. Ao começar a aprender, você só precisa ouvir e usar as 100–300 palavras mais comuns. Mas na vida cotidiana você ouve toda a língua estrangeira de uma só vez. Por causa disso, você aprende lentamente. 70–80% das palavras não são necessárias no início - elas interferem na lembrança de palavras importantes. Nosso aplicativo remove palavras desnecessárias da fala estrangeira.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>É difícil encontrar textos interessantes. É difícil encontrar livros e sites no idioma que você está aprendendo. Neste aplicativo você pode ouvir qualquer livro e site. Eles podem até ser escritos em um terceiro idioma que você não conhece.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Conveniente para treinar em qualquer lugar. A melhor maneira de praticar a fala é caminhando ou a caminho do trabalho. Para evitar olhar para a tela, você pode controlar o aplicativo usando botões em seus fones de ouvido, telefone, mouse Bluetooth, controle remoto ou joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Preparando-se para o trabalho</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Selecione o tamanho do dicionário. Indique quantas palavras você deseja treinar. Por exemplo, 100–300 palavras. Certifique-se de ativar a tradução de IA. Sem ele funcionará um tradutor comum (Google ou Bing), que não sabe simplificar o texto.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Selecione o comprimento da frase. Especifique o mínimo e o máximo de palavras que o aplicativo irá ler de uma vez. Para começar, é melhor escolher de 2 a 5 palavras (ou hieróglifos).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Selecione os idiomas. Indique sua língua nativa e a língua estrangeira que você está estudando.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Configure controles. Atribua deslizamentos ou botões em seu telefone e fones de ouvido para duas ações: expressar a frase atual em um idioma estrangeiro; passe para a próxima frase e diga-a em seu idioma nativo (esta é a melhor maneira de praticar).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Como treinar</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Clique em qualquer lugar do texto de um site ou livro. O aplicativo irá ler a primeira frase em seu idioma nativo.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Tente dizer esta frase em voz alta no idioma que você está aprendendo.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Clique no botão para ouvir esta frase em um idioma estrangeiro. Compare sua opção com a opção da IA.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Clique no próximo botão. O aplicativo irá ler a próxima frase em seu idioma nativo.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Recursos do aplicativo</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Abre sites em abas e arquivos do dispositivo (FB2, EPUB, DOCX, TXT e arquivos).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Lê textos em idiomas nativos e estrangeiros em velocidades diferentes. Você pode desacelerar a fala estrangeira para entendê-la melhor.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Traduz texto por meio de tradutores integrados ou por meio de IA de sua escolha.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Suporta serviços compatíveis com OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Funciona em segundo plano. Você pode desligar a tela, a leitura e o gerenciamento de texto continuarão.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Suporta controle de qualquer botão: no telefone, mouse Bluetooth, controle remoto ou teclado.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Extensão do Chrome para praticar a compreensão auditiva de fala estrangeira.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mais sobre o aplicativo</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Os principais problemas na aprendizagem de línguas</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>No início do treinamento, a pessoa deve ouvir apenas as 100 a 300 palavras mais comuns. Mas na linguagem comum todas as palavras de uma língua estrangeira são ouvidas. Por causa disso, o aprendizado é muito lento. No início, 70–80% das palavras não são necessárias. Eles apenas interferem na lembrança das palavras principais. Portanto, nosso aplicativo remove palavras desnecessárias da fala.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Existem vídeos educativos onde apenas palavras simples são ouvidas. Mas eles são muito chatos e as pessoas param de estudar. Você ainda pode encontrar vídeos educativos interessantes para os cinco idiomas mais populares do mundo. Para outros idiomas isso é quase impossível. Mas as pessoas querem aprender idiomas a partir de qualquer tipo de vídeo, como os que assistem todos os dias.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Preparação</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Selecione o tamanho do dicionário. Indique quantas palavras você deseja treinar. Por exemplo, de 100 a 300 palavras.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Ative a tradução de IA. Isto é obrigatório. Sem IA, a tradução regular e a dublagem do Google ou Bing funcionarão.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Selecione os idiomas. Por favor indique sua língua nativa e a língua que você está estudando.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Defina a etapa de retrocesso. Selecione o tempo de retrocesso e avanço. Para iniciantes, a melhor opção é 1 segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Como treinar</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Clique em qualquer lugar do texto de um site ou livro. O aplicativo irá ler a primeira frase em seu idioma nativo.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Tente dizer esta frase em voz alta no idioma que você está aprendendo.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Clique no botão para ouvir esta frase em um idioma estrangeiro. Compare sua opção com a opção da IA.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Clique no próximo botão. O aplicativo irá ler a próxima frase em seu idioma nativo.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Apoiar</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">O livro e o site são gratuitos. Se o método ajudou você, conte a outras pessoas sobre ele ou escreva para o autor.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Livro</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Como se tornar um falante nativo de línguas estrangeiras em 4 meses”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Contatos</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Idioma do site</h2>"
+    }
+  }
+}

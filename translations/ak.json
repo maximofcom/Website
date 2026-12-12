@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ak",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Kɔ nhoma ti ahorow so</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Nwomasua</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Nnwuma a Wɔde Di Dwuma</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Mmoa</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Sɛnea wobɛyɛ obi a ɔka amannɔne kasa wɔ asram 4 mu</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ɔkwan a ɛyɛ ntɛm sen biara a wɔfa so sua amannɔne kasa.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Adwene titiriw a ɛwɔ ɔkwan no so ne sɛ wobenya television dwumadibea ahorow ho ntease a wɔde te asɛm no ntɛm, ate ntease a ɛwɔ hɔ nyinaa ase, a wɔrenhwehwɛ nsɛm no mu kɔ akyiri. Nhoma no nyinaa wɔ ase ha: klik ti bi so na trɛw mu.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Kenkan nhoma bi</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Ɔkyerɛwfo no Nnwuma a Wɔde Di Dwuma</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Boa ɔkyerɛwfo no</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Nwomasua</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ɔkwan a ɛyɛ ntɛm sen biara a wɔfa so sua amannɔne kasa.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Adwene titiriw a ɛwɔ m’akwan no mu ne sɛ menya ntease a wɔde aso wɔ television dwumadibea ahorow ho ntɛmntɛm, ate ntease a ɛwɔ hɔ nyinaa ase, a mente nsɛm no ase. Wonsua ɔman foforo so kasa, wobɛyɛ obi a ɔka ɔman foforo so kasa. Television dwumadibea ahorow no wɔ kasa a wɔka no ntɛmntɛm na ɛyɛ den kɛse, na ɛno bɛma woanya kasa mmara ne nsɛmfua a ɛsen biara. Wɔ saa gyinabea yi mu no, wɔhwɛ ɔman foforo so kasa so na wɔma ɛyɛ kɛse a wɔmmɔ mmɔden biara. Na wo botae ne sɛ wubedu saa gyinabea yi, anyɛ saa a, amannɔne kasa a wubesua no begye daa.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Ade a edi hɔ a ɛsɛ sɛ woyɛ ne sɛ wobɛhwɛ TV so dwumadi ahorow, sini ahorow, ne TV so dwumadi ahorow pii da biara da, abɔ mmɔden sɛ wobɛte amannɔne kasa ho nsɛm ase. Wɔ asram asia mu no, wobɛte amannɔne kasa a ɛkɔ ɔha biara mu nkyem 80 ase.  Mfe kakraa bi bio mu no, wobɛte amannɔne kasa a ɛkɔ ɔha biara mu nkyem 95 ase. Sɛ yɛde aso te amannɔne TV dwumadibea ahorow ase wie a, ɛbɛyɛ mmerɛw sɛ wubesua akenkan, akyerɛw ne ɔman foforo so kasa.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Mma nnkenkan nwoma anaa nsɛm a wɔakyerɛw no ase wɔ ɔman foforo so kasa mu sɛ womfa aso nte ɔman foforo so kasa no ase a.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Nhoma, subtitles yɛ kasa a wɔka a wɔdan no fi aso nhyehyɛe mu kɔ aniwa nhyehyɛe mu. Ɛte sɛ nea wɔredan hua ne dɛ ayɛ no nkyerɛwee: \"Banana yɛ ɛmo ne asikre.\" Kasa a wɔkyerɛw yɛ akwan a wɔfa so mia kasa a wɔka na wɔde kɔ baabi foforo no mu biako, enti sɛ obi besua ɔman foforo so kasa wɔ saa kwan yi so a, ɛrentumi nyɛ yiye. Sɛ nhwɛso no, fa nkɔmmɔbɔ ketewaa bi a ɛwɔ sini mu a wode siee sɛ video fael, ɔdio fael, ne nsɛm fael kɛse toto ho. Nsonsonoeɛ a ɛda saa fael yi ntam no yɛ mpɛn mpempem - wosusu sɛ wei yɛ nsɛm a ɛho nhia?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Sɛ nhwɛso no, kasasin “Dɛn na woreyɛ nnɛ?” ne ɔkwan biako pɛ a wubetumi afa so akyerɛw. Wɔ kasa a wɔka mu no, kasasin yi wɔ nsɛmfua mpempem pii a wɔbɔ. Egyina nea ɔka kurom kasa no su so:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Kurom kasa</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Beae a wɔte</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Asetra mu gyinabea</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Ɔkasa mu sintɔ, nyarewa</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Obi anohyeto wɔ ne kurom kasa mu, kyerɛ sɛ, ɔkasa na ɔte wɔ nnyigyei ahorow bi mu. Nea ɛne eyi hyia no, mpɛn dodow yi nkutoo na obetumi ate amannɔne kasa na waka amannɔne kasa.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Kasa ho nimdeɛ ma kasa a wɔka a enni awiei no so tew ma ɛyɛ nsɛmfua ne kasa mmara kakraa bi. Bere koro no ara mu no, kasa ho nimdeɛ ma kasa a wɔkyerɛw no yɛ den pɔtee, na ɛma yɛtwe yɛn ho fi mfitiase kasa a wɔkae no ho kɛse mpo.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Dɛn ne nkyerɛwde a wɔde nkyerɛwde a ɛyɛ fɛ akyerɛw? Eyi ne bere a ɛsono sɛnea wɔkyerɛw asɛmfua bi ne sɛnea wɔkyerɛw no. Na ɛbɛdaa adi sɛ Borɔfo ne Arabic nso yɛ nkyerɛwee a wɔde hieroglyphic akyerɛw no fã bi, te sɛ China kasa no. Ɛbɛyɛ dɛn na atumi asua ɔman foforo so kasa wɔ saa kwan yi so?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Wubetumi akenkan amannɔne nkyerɛwde sɛnea wopɛ, te sɛ nkyerɛwde \"A\" sɛ nkyerɛwde \"B\", nkyerɛwde \"B\" sɛ \"274\", nkyerɛwde \"C\" sɛ \"ABC\" ne nea ɛkeka ho! Nanso eyi rensiw wo kwan sɛ wobɛte ɔman foforo so kasa a wɔakyerɛw ase. Saa kwan yi so no, woyɛ w’ankasa wo nkyerɛase wɔ ɔman foforo so kasa mu, nanso sɛ wopɛ sɛ wo ne obi a ɔka ɔman foforo so kasa di nkitaho a, worentumi nte mo ho mo ho ase. Eyi ba, sɛ nhwɛso no, sɛ wusua ɔman foforo so kasa denam adesua nhoma, nkyerɛkyerɛ mmoa so, baabi a ɛbɛyɛ sɛ wɔde wo kurom kasa mu nnyigyei kyerɛkyerɛ ɔman foforo so kasa mu nnyigyei mu a.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>So ebetumi aba sɛ wobɛtete wo ntini wɔ adwene mu ara kwa? Dɛn nti na wususuw sɛ saa kwan yi so no wubetumi asua sɛnea wobɛte amannɔne kasa ase denam aso so (aso mu ntini a ɛkanyan). Anaasɛ sua sɛnea wobɛka ɔman foforo so kasa (anofafa ne tɛkrɛma ntini a ɛkanyan)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Amannɔne kasa” ankasa kyerɛ sɛ wobɛte “ahɔho kasa” na ɛho hia sɛ wuhu “annanfo kasa” bi. Sɛ wutie amannɔne kasa nkutoo, nanso wunhu nsɛm a ɛfa ho no nyinaa a, ɛnde wunnim nea ɛrekɔ so no ankasa. Ɛsɛ sɛ wususuw biribiara ho fi nhoma no mu, nanso ɛrentumi nyɛ yiye sɛ wobɛkyerɛkyerɛ biribiara mu. Eyi ma ɔhaw a ɛfa sɛnea wɔbɛpaw nkyerɛase a ɛfata ama amannɔne asɛmfua bi afi akwan horow pii mu no sɔre.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sɛ wo nam television so dwumadi ahorow a wɔde nsɛm a wɔakyerɛw ase wɔ amannɔne kasa mu so sua ɔman foforo so kasa a, ɛnde nokwarem no, woresua amannɔne kasa ahorow abien bere koro mu - kasa a wɔakyerɛw ne kasa a wɔka. Na esiane sɛ onipa aniwa nhyehyɛe no wɔ tumi sen aso nhyehyɛe no mmɔho du nti, wokae ananafo asɛmfua bi sɛ amannɔne nkyerɛwde pii mfonini, na mfonini yi siw asɛmfua a wɔte no ano. Enti, ɛnyɛ den koraa sɛ yebesua akenkan wɔ ɔman foforo so kasa mu, na ɛrentumi nyɛ yiye sɛ yebesua sɛ yebetie television so dwumadi ahorow wɔ ɔman foforo so kasa mu.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ananafo nsɛmfua bɛn na ɛsɛ sɛ wokyere gu wo tirim mprempren, nsɛmfua bɛn na akyiri yi, ne nsɛmfua a ɛnsɛ sɛ wokyere gu wo tirim da.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ade a ɛyɛ den sen biara bere a woresua ɔman foforo so kasa ne nsɛmfua a wɔde di dwuma. Ɛkame ayɛ sɛ amannɔne nsɛmfua a wobɔɔ mmɔden sɛ wobɛkae no nyinaa, wo werɛ fi bere tiaa bi akyi. Nea enti a eyi te saa no yɛ mmerɛw yiye, amemene no tumi kɛse titiriw ne sɛ ne werɛ befi. Wo kurom kasa nso werɛ fi bere nyinaa na wɔsan yɛ no foforo efisɛ wutie, wokasa na wususuw nneɛma ho wɔ wo kurom kasa mu bere nyinaa. Ɛne sɛ, dodow a wuntie, nkasa na wunsusuw nneɛma pii wɔ wo kurom kasa anaa ɔman foforo so kasa mu no, dodow no ara na wo nsɛmfua a wode di dwuma no sua.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ɛrentumi nyɛ yiye sɛ wobɛkae ananafo asɛmfua bi bere a edi kan! Mmɔden biara a wobɛbɔ sɛ wobɛkae ananafo asɛmfua bi (bere a wode bɛyɛ sikɔne 5-30 wɔ asɛmfua biara mu) anaasɛ sɛ wote saa ananafo asɛmfua yi wɔ sini anaa nkyerɛwee mu (ennu sekan biako wɔ asɛmfua biara mu) a ɛma “bere a wode sie asɛmfua no wɔ wo nkae mu no yɛ kɛse.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Mmɔden a edi kan a wobɛbɔ sɛ wobɛkae ananafo asɛmfua bi - “nkwa nna” a ɛwɔ amannɔne asɛmfua bi mu wɔ wo nkae mu no bɛyɛ simma 15 (hwɛ Wikipedia “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Mmɔden a ɛtɔ so mmienu sɛ wɔbɛkae ananafoɔ asɛmfua anaa ahɔhoɔ asɛmfua a ɛdi kan a wɔhunu wɔ sini anaa nkyerɛwee mu.. dɔnhwereɛ 1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Mmɔden a ɛtɔ so mmiɛnsa sɛ wobɛkae ananafoɔ asɛmfua anaa amannɔne asɛmfua bi a wɔhunu wɔ sini anaa nkyerɛwee mu mprenu so.. Nnɔnhwereɛ 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Mmɔden a ɛto so anan a wɔbɔ sɛ wɔbɛkae ananafo asɛmfua bi anaasɛ nea ɛto so abiɛsa a wohu amannɔne asɛmfua bi wɔ sini anaa nkyerɛwee mu.. nnɔnhwerew 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Hwɛ nsonsonoe a ɛwɔ bere tenten a egye na woakae ananafo asɛmfua biako ne bere tenten a egye na woasan aka ananafo asɛmfua yi pɛnkoro no yiye. Nsonsonoe no yɛ mpɛn 100, nanso nkɛntɛnso no yɛ pɛ!!! Enti, sɛnea ɛbɛyɛ a worensɛe bere mfa antoto ananafo nsɛmfua guu wo tirim no, ɛsɛ sɛ wosan hwɛ wo nsɛmfua mu bere nyinaa. Dɛn na ebetumi ayɛ papa asen TV so nsɛm ho amanneɛbɔ dwumadibea ahorow a ɛsan ka nsɛmfua 100-300 simma biara ma wo?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Dɛn nti na mfaso nni nkrataa a wɔde ananafo nsɛm wɔ so? Momma yɛnka sɛ wopɛ sɛ wokae amannɔne asɛmfua \"papaya\". Da biara wokenkan na wote ananafo nsɛm apem. Mpɛn dodow a asɛmfua yi wɔ nkyerɛwee no mu no yɛ pɛnkoro wɔ nsɛmfua 20,000 biara mu, kyerɛ sɛ, wubehu saa asɛmfua yi pɛnkoro wɔ adapɛn abiɛsa biara mu na wo werɛ befi saa asɛmfua yi wɔ simma 15 akyi. Nsɛmfua a ɛte saa dodow ahe na wowɔ? Ɛkame ayɛ sɛ biribiara...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ɛno nti na, bere a woasua ɔman foforo so kasa mfe pii akyi no, wo nsɛmfua a wode di dwuma no yɛ nsɛmfua dumien pii no. Nanso sɛ wohwɛ television dwumadibea ahorow a ahoɔhare yɛ nsɛmfua 100-200 simma biara nnɔnhwerew pii da biara a, ɛnde wubetumi akae nsɛmfua a wɔntaa nhu te sɛ “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ɛbɛdaa adi sɛ asɛmfua biara wɔ n’ahoɔhare bere a wubetumi akyere asɛmfua yi agu wo tirim no. Sɛ wo tie ntease ahoɔhare sua a, ɛnde akyinnye biara nni ho sɛ wo werɛ befi asɛmfua yi.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Sɛnea wosua ananafo asɛmfua bi yiye na wosua no ntɛmntɛm.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Sɛ nhwɛso no, wopɛ sɛ wokae amannɔne asɛmfua \"nomaa\". Wɔ wo kurom kasa mu no, amannɔne asɛmfua yi te sɛ “dua”, “kɔkɔɔ”, “twɛre”. \"Anomaa\" ne \"dua\" nyɛ akwan pa a wɔfa so kyere asɛmfua no gu wɔn tirim. Bɔ mmɔden biako bio. Ɛte sɛ wo sɛ saa amannɔne asɛmfua yi te sɛ nsɛmfua “adwuma”, “akokɔ” wɔ wo kurom kasa mu. \"Akokɔ\" yɛ ɔkwan pa a wɔfa so kyere amannɔne asɛmfua bi gu wo tirim.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ɛte sɛ nea worensua ɔman foforo so kasa, nanso wode nsɛmfua a ɛne ne ho di nsɛ retrɛw wo kurom kasa mu. Na afei ɛdenam mpɛn dodow a wosakra wɔ wo mu so no, wodan fi wo kurom kasa mu kɔ ɔman foforo so kasa mu, sɛnea wosakra fi wo kurom kasa mu kɔ kasa a ɛyɛ abofono mu no.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Wobɛbua asɛmmisa a ɛne “ha ha ha?” (amannɔne kasa pɔtee bi a wɔtaa ka)? Misusuw sɛ wo mmuae bɛyɛ “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Kasa mmara mma wuntumi nsua ɔman foforo so kasa.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Ɛsɛ sɛ wode w’ankasa wo ho hwehwɛ amannɔne kasa mu na wokyere “kasa mmara” biara gu wo tirim sɛ asɛmfua biako. Nea ɛho hia yiye no, ɛnsɛ sɛ kasa mmara biara ba: adeyɛ asɛm, edin, daakye bere no mu adeyɛ a ɛto so aduonu anum. Sɛ wokyerɛ asɛmfua “adwuma” ase sɛ adeyɛ asɛm a, wode nsɛm a ɛho nhia a ɛmma wuntumi nsua ɔman foforo so kasa bɛhyɛ wo ho so dodo. Ɛnyɛ wo botae ne sɛ wobɛkyere kasa mmara bi agu wo tirim, na mmom wobɛtete wo ho kosi sɛ ɛbɛyɛ nea ɛba ara kwa koraa, sɛnea ɛte wɔ wo kurom kasa mu no.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Kasa mmara yɛ nyansahu a ɛnyɛ nokware. Sɛ nhwɛso no, sɛ wɔ kasa mu kasa mu no, wɔtaa hu akontaahyɛde “5” wɔ nɔma “26” akyi a, ɛnde eyi yɛ kasa mmara. Sɛ nɔma foforo ba wɔ nɔma \"26\" akyi a, ɛnde eyi yɛ nea ɛyɛ soronko anaasɛ kasakoa. Enti, kasa mmara kyerɛkyerɛ kasa a wɔka no mu 5-10% pɛ mu. Ɛne sɛ, kasa mmara yɛ akontabuo, a ɛwɔ nkyerɛwdeɛ aduonu kɔsi aduasa (a, m, s...), nanso ha mprenu mmienu nsɛ anan.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Sɛ nea wontumi nsusuw ho si na wokae kasa mmara no nyinaa a, ɛnde worentumi ne wɔn a wɔka kurom kasa no nni nkitaho. So woahu sɛnea nkurɔfo de kasa mmara nhoma ahorow kasa brɛoo? Nea enti a ɛte saa ne sɛ kasa mmara ho mmara ahyɛ wɔn amemene mu nneɛma a wɔde yɛ adwuma no mu ma dodo. Dɛn nti na akyiri yi saa nkurɔfo yi kasa a wonnyae? Efisɛ wɔde nkakrankakra reyɛ amannɔne kasa bi kasa mmara a wɔde di dwuma wɔ ɔkwan a ɛyɛ adwuma so. \"Rapping\" \"Rhyming\" \"MCing a wɔde bɔ nnwom.\" “La-la-la.” Dɛn nti na ɛsɛ sɛ wobɔ ɔman foforo so kasa mu akontaabu nyinaa gu wo tirim. Wubetumi afi ase ayɛ rhyming ntɛm ara, na nkakrankakra ama kasa mmara a ɛyɛ den no ayɛ kɛse.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Sua ɔman foforo so kasa biako pɛ bere koro mu.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Mma wo nni adifudepɛ! Nsua amannɔne kasa abien anaa nea ɛboro saa bere koro mu, anyɛ saa a worensua kasa biara. Nhwɛsoɔ:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Sɛ wusua amannɔne kasa abien nnidiso nnidiso a, wode asram asia bɛka amannɔne kasa biara.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Sɛ wosua amannɔne kasa mmienu bere koro mu a, wobɛdi mfeɛ 2 wɔ ho. Sɛ wosua amannɔne kasa mmienu bere koro mu a, ɛnde wobɛdi mfeɛ 2 wɔ so (amannɔne kasa dodoɔ a wosuaa no berɛ korɔ mu kɔsi tumi a ɛwɔ mmienu so).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Da biara ɛsɛ sɛ adesua 5-10 a ɛyɛ simma 10-5 ba.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Sɛ wɔka ne nyinaa bom a, ɛsɛ sɛ adesua ahorow no yɛ dɔnhwerew biako anaa nea ɛboro saa da biara! Nya bere a ɛba fam koraa wɔ adesua ahorow no ntam. Dodow a adesua ahorow ntam gyinabea kyɛ no, dodow no ara na wɔn werɛ fi amannɔne nsɛmfua (hwɛ Wikipedia “Ebbinghaus Curve”). Adesua 10 a emu biara gye simma 5 ye sen adesua 5 a emu biara gye simma 10. Dodow a adesua ahorow no kyɛ no, dodow no ara na w’adwumayɛ yɛ bɔne... To adesua no bere tenten ano hye ma ɛntra simma 10-15. Sɛ woaboro bere a wɔahyɛ no so a, hwɛ hu sɛ wubegyae adesua no na woakɔdidi, agye w’ahome, na woadi agoru. Ɛnyɛ bere tenten a ɛba fam koraa a adesua no bedi no anohyeto, sɛ nhwɛso no, kɔ tiafi na hwɛ TV so dwumadi ahorow a w’ani gye ho wɔ hɔ bere koro no ara mu. Nhwɛsoɔ:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Wode nnɔnhwerew abien adesua wɔ ɔman foforo so kasa mu pɛnkoro dapɛn biara. Momma yɛnka sɛ wokyeree nsɛmfua 100 wɔ wo tirim wɔ adesua biako mu. Ebbinghaus Curve bu akontaa sɛ dapɛn biako akyi no wubetumi akae nsɛmfua bɛyɛ 10-20. Nanso esiane mmɔden a wobɔ sɛ wobɛkyere amannɔne nsɛmfua pii agu wo tirim bere koro mu ne adesua a ɛware yiye nti, wubetumi akae nsɛmfua 0-5 pɛ.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Wowɔ adesua anum a egye simma anum da biara. Wokyere amannɔne nsɛmfua foforo 15 gu wo tirim da biara na wosan ka amannɔne nsɛmfua a efi adesua ahorow a atwam no mu. Enti, wɔ dapɛn biako mu no, wobɛkae ananafo nsɛmfua 100.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Amannɔne kasa nyinaa wɔ ɔhaw koro no ara.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nkɛntɛnso foforo a ɛyɛ nwonwa a efi ɔkwan a wɔfa so yɛ no so ne sɛ amannɔne kasa nyinaa wɔ ɔhaw koro. China = Borɔfo = Russia = Turkey ne nea ɛkeka ho. Momma yɛmmɔ mmɔden sɛ yebebu akontaa sɛ:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Ɛkame ayɛ sɛ nsɛmfua dodow a ɛwɔ amannɔne kasa nyinaa mu no yɛ pɛ.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ɛkame ayɛ sɛ Europa ne Asia kasa ahorow a ɛyɛ den no yɛ pɛ.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Wɔ me suahu mu no, nnipa a wonsuaa nhoma sua amannɔne kasa ntɛmntɛm.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Dɛn na ɛma Apuei Fam kasa yɛ den sen kasa afoforo? Retwerɛ! Wɔ Europa kasa ahorow mu no, nnyigyei biara wɔ n’ankasa nkyerɛwde, na wɔ China kasa mu no, asɛmfua biara wɔ ne nkyerɛwde, a ɛyɛ den sen saa mmɔho apem. Sɛ wosua Europa kasa ahorow a “ɛnyɛ den” mpo a, akenkan a ɛwɔ ɔman foforo so kasa mu no siw ntease a wotie no ano koraa; sɛ woresua China kasa a, ne nyinaa dan dae bɔne...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Ɛbɛyɛ dɛn na wɔatumi aka ɔman foforo so kasa, nanso womfa aso nte ɔman foforo so kasa no ase?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>So woate sɛnea nnipa a wɔwoo wɔn sɛ asotifo kasa wɔ ɔkwan soronko so no? Ɛwom sɛ wodi wɔn tɛkrɛma, wɔn anofafa, wɔn home biara a wɔde ka wɔn ho so ma nnyigyei, nkyerɛwde, asɛmfua biara a wɔbɔ “teɛ” de. Nanso wɔante ɔkasa no da! Enti, mmɔ mmɔden sɛ wobɛka ɔman foforo so kasa ansa na woatumi de aso ate ɔman foforo so kasa yi ase. Nkwaseafo de kasa mmara mu nsusuwii ahorow na ɛyɛ abirabɔsɛm, bere a obi tumi “ka” ɔman foforo so kasa, nanso ɔmfa aso nte amannɔne kasa ase.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>So wuhia sɛnea wɔbɔ din yiye wɔ ɔman foforo so kasa mu ankasa? Sɛ yiw a, ɛnde tie na kasa pii wɔ ɔman foforo so kasa mu na w’amemene no bɛsiesie wo din a wobɛbɔ no. Dɛn nti na woka wo kurom kasa a womfa kasa a wɔde kasa?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Nhoma a wobɛkenkan no den na ama woatumi abɔ din yiye wɔ ɔman foforo so kasa mu no yɛ mfonoe.  Na nnwom ne nea eye sen biara a wobetumi apaw! Mepaw rap sɛnea ɛbɛyɛ a mɛsua sɛnea wɔbɔ nsɛmfua din. Dodow a ɛyɛ den no, dodow no ara na eye. Ɛho nhia sɛ wokyere nnwom pii gu wo tirim. Nea ehia ara ne sɛ wobɛkyere dwom biako anaa abien a ɛwɔ ɔman foforo so kasa mu agu wo tirim, efisɛ yɛtete yɛn tɛkrɛma ne yɛn anofafa ma yɛbɔ ɔman foforo so kasa mu nnyigyei.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Dɛn nti na ehia sɛ wuhu obi a ɔka ɔman foforo so kasa?  Sɛ wuhu sɛnea ɔkasafo no keka ne ho a, ɛnyɛ den mma wo sɛ wobɛte ne kasa ase. Akyiri yi, sɛ wobɔ mmɔden sɛ wobɛka ɔman foforo so kasa a, wobɛsan ayɛ nea ɔkasafo no kankan yi bio a wunnim.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Wontumi nte anaasɛ ɛyɛ den ma wo sɛ wobɛte ɔman foforo so kasa bi mu nnyigyei bi?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>So ɛyɛ den ma wo sɛ wobɛte nkyerɛwde anaa nsɛmfua bi a ɛwɔ ɔman foforo so kasa mu? Mma ɛnhaw wo, eyi rensiw wo kwan sɛ wubesua ɔman foforo so kasa. Sɛ nhwɛso no, hyɛ sɛnea w’ankasa wokyinkyim wo kurom kasa no nsow. Nsua ɔman foforo so kasa mu nnyigyei ho ade.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>So woahu sɔhwɛ bi a ɛyɛ anigye a wɔde kyerɛw nsɛm a nkyerɛwde a ɛwɔ nsɛmfua mu nyinaa yɛ nea wɔanhyɛ da, gye nkyerɛwde a edi kan ne nea etwa to no nkutoo? Nanso kyerɛwsɛm no da so ara yɛ nea ntease wom! Eyi nso ba bere a wɔresua ɔman foforo so kasa no. Amannɔne kasa mu nkyerɛwde bi a wote no ntɛm ara, nkrataa bi a wufi ase te wɔ asram kakraa bi akyi nkutoo.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Kasa ahorow bi wɔ o pii te sɛ Vietnam kasa. Anaasɛ nkyerɛwde pii \"s\", sɛnea nhwɛso no wɔ Russia kasa mu. Ɔkwan bɛn so na yɛbɛkyerɛkyerɛ nsonsonoe a ɛda wɔn ntam no mu? Ɔkwan biako pɛ a wobɛfa so afi mu ne sɛ wobɛhwɛ ɔman foforo so kasa na woatie bere tenten.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>So wobɛpɛ sɛ wusua sɛnea wosiesie wo kar? Ɛntaa mma sɛ wubesiesie wo kar, na egye bere tenten ansa na woasua. Enti, wopɛ sɛ wo ne baabi a wosiesie kar di nkitaho. So wopɛ sɛ wusua akyerɛw? Anyɛ yiye koraa no, so wubetumi akyerɛw te sɛ nyansa a wɔde ayɛ nneɛma? Daabi..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Amannɔne kasa gyinabea bɛn na obi a ne ho tew na ɔkyerɛ ase hia?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Amannɔne kasa gyinabea bɛn na wuhia? So wopɛ sɛ woyɛ adwuma sɛ nsɛm asekyerɛfo bere koro mu wɔ China anaasɛ wutu kwan kyinkyin France? Ebia wopɛ sɛ wode wo nsɛmfua din a edi mũ, nsɛmfua a ɛwɔ nsɛmfua ɔpepem 100 mu no ma obiara ho dwiriw no? Sɛ wuhia ɔman foforo so kasa ma da biara da nkitahodi a, ɛnde ntetee ne mmoa rennye wo bere pii.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Sɛ wopɛ sɛ woyɛ adwuma wɔ Saudi Arabia anaa China bere tiaa bi a, ɛnde dɛn nti na wuhia Arabic anaa China kasa? Sɛ afe biako pɛ na wuhia ɔman foforo so kasa a, dɛn nti na wode asram asia sua ɔman foforo so kasa?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Sɛ ɛrenkyɛ wobɛkɔ amannɔne akyɛ a, ɛnde tete wo tie ntease a wowɔ wɔ amannɔne kasa ho no sɛnea wubetumi biara. Asram kakraa bi ansa na woakɔ ɔman foforo so no, ma wo kasa a woka wɔ amannɔne kasa no nyɛ adwuma.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Sɛ worekɔ wɔ mfeɛ 1-2 mu a, ɛnde tete wo tie nteaseɛ wɔ amannɔne kasa ho nso sɛdeɛ ɛbɛyɛ yie. Na sɛ wudu ɔman foforo so kasa bi gyinabea a wopɛ a, ɛnde ɛsɛ sɛ wode TV dwumadibea ahorow mmoa (standby mode) kɔ so kura ɔman foforo so kasa no mu wɔ wo nkae mu. Na nso, asram kakraa bi ansa na woakɔ ɔman foforo so no, ma wo kasa no nyɛ adwuma.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Mfe a wɔadi anohyeto 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Ka a wɔka sɛ mmofra sua ɔman foforo so kasa ntɛmntɛm sen mpanyimfo no yɛ nkwaseasɛm. Mpanyimfo hwehwɛ kasa mmara mu ntɛmntɛm na wɔkyere amannɔne nsɛmfua gu wɔn tirim ntɛmntɛm. Misusuw sɛ eyi nti na ɛnsɛ sɛ mmofra a wonnii mfe 14-15 sua amannɔne kasa no. Mmofra di mfe 7-10 wɔ wɔn kurom kasa tebea mu na ama wɔadu baabi a mpanyimfo du wɔ asram asia mu. Sɛ awofo anaa wɔn atipɛnfo nyɛ wɔn a wɔka kurom kasa a, ɛnde mmofra renhu ɔman foforo so kasa. Mfa ananafo kasa nnyɛ wo mma ayayade! Sɛ wunnye nni sɛ wo mma rekɔsua ade anaa wɔbɛyɛ adwuma wɔ ɔman foforo so a, ɛnde nhyɛ wɔn mma wonsua ɔman foforo so kasa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms a wɔde tete nsɛmfua, kasa mmara, tie wɔ ɔman foforo so kasa mu ne kasa a wɔka wɔ ɔman foforo so kasa mu.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sɛ wopɛ sɛ wosua ɔman foforo so kasa a, mfa sini, podcast nni dwuma, fa TV so dwumadi ahorow, anime nkutoo di dwuma. Efisɛ sini biara, cartoon wɔ n’ankasa nsɛmfua soronko. Na ɛsɛ sɛ wutie ananafo kasa mu nsɛmfua a wɔtaa ka no bere tenten na ama woakae saa nsɛmfua yi. Sɛ nhwɛso no, wohwɛɛ sini bi a ɛfa nnuruyɛfo ho na wokyeree asɛmfua “stethoscope” a ɛwɔ ɔman foforo so kasa mu no gu wo tirim. Afei wohwɛ sini bi a ɛfa dinosaur ho, na wo werɛ fi asɛmfua “stethoscope” no. Ne saa nti, wohweree sikani 10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ɛnyɛ TV so dwumadi ahorow nyinaa na ɛfata sɛ wosua ɔman foforo so kasa. Sɛ woresua Amerika Borɔfo kasa a, ɛnde bu w’ani gu TV so dwumadi ahorow a wɔde Britania ne Italia kasa di dwuma nyinaa so. Eyi te sɛ amannɔne kasa 2-3-4 a wubesua bere koro mu no yɛ pɛ. Nea edi kan no, ɛsɛ sɛ wusua Amerika Borɔfo kasa, afei ɛnyɛ den sɛ wubesua Britania ne Indiafo kasa a wɔde kasa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Ɔkwan a mefa so no de subtitle biako pɛ na edi dwuma:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Subtitles a edi kan no yɛ mfitiaseɛ subtitles, a Online Translator biara na ɔkyerɛ aseɛ (sɛ nhwɛsoɔ no, automatic translation from YouTube) kɔ wo kurom kasa mu. Ɛtɔ da bi a, Online Translator no nya kasa mmara ho haw. Nanso Online Translator yɛ nsɛmfua nkyerɛase pa, na wosusuw nsɛm a ɛfa ho nyinaa ho.  Eyi gye yɛn fi nsɛmfua nkyerɛase a yebesusuw afi 10-20 a yebetumi apaw wɔ nsɛm asekyerɛ nhoma no mu no ho. Na titiriw no mmɔden a mfaso nni so a wobɔ sɛ wobɛkae nkyerɛase a wubetumi apaw ama amannɔne asɛmfua bi nyinaa. Ɛho hia paa sɛ ɛkame ayɛ sɛ sɛnea wɔahyehyɛ nsɛmfua a wɔakyerɛ ase wɔ asɛmti ketewa no mu no te sɛ nea ɛwɔ video a edi kan no mu no. Na nea ɛho hia sen biara no, wuntumi nkenkan wɔ amannɔne kasa mu: nsɛm asekyerɛ nhoma, mfitiase nsɛm a wɔde kyerɛw nsɛm ase, nhoma ahorow, sɛ wunnya nduu amannɔne television dwumadibea ahorow a wotie ntease no ho a.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Nsɛmfua a ɛto so abien no yɛ nsɛm a wɔde kyerɛw nsɛm a edi kan no. Sɛ nhwɛso no, fa di dwuma wɔ amanaman ntam sɔhwɛ ahorow a wɔde kɔ sukuu mu.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ansa na wubesua ɔman foforo so kasa no, paw television so dwumadi ahorow a nkɔmmɔbɔ pii wom. Sɛ ɛyɛ TV so dwumadi a wonnim a, ɛnde hwɛ no kakra wɔ wo kurom kasa mu na hwɛ sɛnea nkɔmmɔbɔ a ɛwɔ TV so dwumadi no mu no ye, ɛyɛ den na ɛyɛ den.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Wɔkyerɛ TV so dwumadi ahorow a na mede sua Borɔfo kasa wɔ pon no so. Bɔ mmɔden sɛ wobɛtew nsakrae dodow a ɛba fi television so dwumadi ahorow a ɛnyɛ den so kɔ television dwumadibea ahorow a ɛyɛ den so. Nanso nkakrankakra ma TV so dwumadi ahorow a ɛyɛ den no nkɔ soro sɛnea ɛbɛyɛ a nsɛmfua foforo ne kasa mmara ho mmara rendɔɔso dodo.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Asɛmfua.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Kasa mmara.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Ɔkasa.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Entry level a wɔde hyɛn mu.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV so dwumadi ahorow Alf, Nnamfo.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV so dwumadi ahorow a wɔfrɛ no Alf ne Nnamfo.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Sɛ wɔkyekyem pɛpɛɛpɛ a, level.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV so dwumadi ahorow a ɛyɛ Amerikani Paapa, Abusua Guy, Sɛnea Mihyiaa Wo Maame.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Mmarima Abien ne Fa.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Mmarima Abien ne Fa.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Ɔsorosoroni a ɛkorɔn.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV so dwumadi ahorow a wɔfrɛ no The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Television dwumadibea ahorow ho ntease a ɛfata a wɔde tie asɛm.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Sɛ woannya series anaa anime wɔ amannɔne kasa a wopɛ mu a, ɛnde fa video biara a ɛwɔ subtitles (Youtube, Netflix, artificial intelligence) di dwuma.</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ɛho nhia sɛ wobɛhwɛ television so dwumadi ahorow fi mfiase kosi bere a etwa to koraa, anaasɛ wobɛte television so dwumadi ahorow ase yiye denam aso so. Ɛtɔ mmere bi a, hwɛ television so dwumadi ahorow a ɛyɛ den kɛse anaa amannɔne TV dwumadibea ahorow; sɛ wote nea nkɔmmɔbɔ ahorow no kyerɛ wɔ ɔkwan a ɛkɔ akyiri so ase a, ɛnde huruw kɔ television so dwumadi ahorow no mu nsɛm a ɛyɛ den a edi hɔ no so. Sɛ nhwɛso no, wɔ Friends bere anan akyi no, wufi ase te nkɔmmɔbɔ dodow no ara ase wɔ The Big Bang Theory mu, afei wuhuruw kɔ The Big Bang Theory hwɛ so. Na sɛ, wɔ The Simpsons bere anum akyi no, woafi ase rete amammuisɛm ho nkyerɛkyerɛmufo a wɔwɔ CNN no ase a, ɛnde kɔ soro sen biara...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Na ɛyɛ me mfonoe sɛ mɛsua ɔman foforo so kasa denam television so dwumadi biako mmoa so, enti bere koro no ara mu no na mehwɛ television so dwumadi ahorow 3-5 a emu yɛ den saa ara, na na mesesa wɔn ho simma 2-5 biara. Sɛ nhwɛso no, television so dwumadi “Mmarima Baanu ne Fa” no ne television so dwumadi “Nnamfo” no yɛ pɛ, na “Amerika Paapa” ne “Abusua Guy” bɛyɛ pɛ.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Level \"Basabasayɛ\". Wɔ amannɔne kasa sua mu no, asram 2-3 a edi kan no nkutoo na ɛyɛ den.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Ɛsɛ sɛ wopaw TV so dwumadi a ɛnyɛ den koraa sɛ wubesua amannɔne kasa. Wɔ saa gyinabea yi mu no, yɛnte baabi a nsɛmfua mfiase ne awiei wɔ amannɔne kasa mu no ase. Sɛ wote nkɔmmɔbɔ kakra ase wɔ television so dwumadi bi mu a, ɛnde hwɛ hu sɛ wobɛkɔ so ahwɛ television so dwumadi ahorow no, ɛho nhia sɛ wohwehwɛ nsɛmfua a wonte ase nyinaa wɔ nsɛm asekyerɛ nhoma no mu. Sɛ woante nkɔmmɔbɔ no ase a, ɛnde san kɔ video no mu mpɛn 1-2-3. Kyɛ nkɔmmɔbɔ atenten mu afã horow a ɛyɛ sekan 1-2, te sɛ baabi a odiyifo no gyina kakra anaasɛ ɔhome. Nea edi hɔ ne algorithm a edidi so yi:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. So wotee nkɔmmɔbɔ no ase wɔ 1-2-3 a wɔasan ayɛ no akyi?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Aane. Yɛkɔ so hwɛ TV so dwumadi ahorow no.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Dabi Yɛdi algorithm no akyi.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. So wotaa te asɛmfua bi a wontumi nte ase wɔ ɔman foforo so kasa mu a ɛyɛ asɛmfua anaa asɛmfua fã anaa nsɛmfua pii wɔ ɔman foforo so kasa mu? Eyi betumi ayɛ asɛmfua a wɔde di dwuma daa (\"table\", \"yɛn\", \"dirty\", \"do\") anaa asɛmfua a wɔde kasa mmara (\"greener\", \"done\", \"mine\") sesa no. Fa nsɛmfua gu wo tirim sɛ asɛmfua a wɔde di dwuma wɔ tebea pɔtee bi mu, na ɛnyɛ sɛ asɛmfua a ɛwɔ “arregular past tense verb” kwan so.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Mfomso koro no ara na ɛba wɔ ha bere a wokyere nɔma ahorow no nyinaa gu wo tirim bere koro mu no. Na sɛ wobɔ mmɔden sɛ wobɛka nɔma \"5\" a, wɔhyɛ wo sɛ kan fi nɔma \"1\" so kosi nɔma \"5\" so.  Ɛsɛ sɛ wɔkyere nɔma biara gu wɔn tirim wɔ ɔkwan soronko so; wobɛhyia nɔma “0” ne “1” wɔ ɔsram a edi kan a woresua ɔman foforo so kasa no mu sɛ akontaahyɛde a wɔtaa de di dwuma, na nɔma “9” no bɛba wo so wɔ asram abien akyi. Nsɛmfua “me”, “me”, “akongua”, “me” yɛ nsɛmfua ahorow anan, ɛho nhia sɛ wɔkyekyɛ mu.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Paw nsɛmfua a wɔtaa kyere gu wo tirim wɔ amannɔne kasa mu nkutoo. Bere a wobɔ mmɔden nea edi kan sɛ wobɛkae asɛmfua bi wɔ wo nkae mu akyi no, sɛ wɔ simma 15 ntam no, woanhyia asɛmfua yi wɔ television so dwumadi bi mu bio a, ɛnde wo werɛ befi saa asɛmfua yi. Sɛ wobɔ mmɔden mprenu so sɛ wobɛkae asɛmfua bi akyi a, wubenya bɛyɛ dɔnhwerew 1 de ahyia saa asɛmfua yi wɔ TV so dwumadi bi mu, mmɔden a ɛto so abiɛsa no yɛ nnɔnhwerew 8, mmɔden a ɛto so anan no yɛ nnɔnhwerew 24. Ɛne sɛ, ɛsɛ sɛ asɛmfua yi pue wɔ television so dwumadi ahorow mu mpɛn pii araa ma wo werɛ remfi asɛmfua yi. Sɛ wimhyɛn no antumi ankɔ soro nsen kilomita 180 dɔnhwerew biara a, ɛrentu da.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Aane. Akyinnye biara nni ho sɛ woate asɛmfua bi a wunnim wɔ amannɔne kasa mu mpɛn pii. Bɔ mmɔden sɛ wubehu asɛmfua yi wɔ asɛmti ketewa no mu wɔ wo kurom kasa mu. Sɛ wunnye nni sɛ woahu asɛmfua a ɛfata wɔ asɛmti ketewa bi mu wɔ wo kurom kasa mu a, ɛnde twa saa asɛmfua no so bere foforo. Sɛ wogye di a, ɛnde tie nkɔmmɔbɔ no fã a ɛwɔ baabi a asɛmfua yi wɔ no mpɛn 1-2-3 sɛnea ɛbɛyɛ a wobɛte na woakae asɛmfua yi yiye. Sɛ ɛyɛ asɛmfua a abu so ankasa wɔ amannɔne kasa mu a, ɛnde wubehu saa asɛmfua yi mpɛn pii. Bere biara a wubehyia asɛmfua yi akyi no, bere a wode sie asɛmfua yi wɔ wo nkae mu no bɛkɔ soro. Mfa w’adwene nsi nsɛmfua a wɔntaa nhu so! Ko tia ɔpɛ a ɛne sɛ wobɛkyere nsɛmfua a ɛwɔ ɔman foforo so kasa mu a wonte ase no nyinaa gu wo tirim! Mfaso biara nni so! Sɛ woantumi anhu asɛmfua a ɛne ne ho di nsɛ a wode bɛkae asɛmfua bi wɔ sikani 10-20 mu a, ɛnde gyaw asɛmfua yi ma bere foforo.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Dabi, kɔ akyiri fa algorithm no so.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Ɛkame ayɛ sɛ wunim nsɛmfua a ɛwɔ ɔman foforo so kasa mu nyinaa, nanso wonte nkɔmmɔbɔ ahorow no ase?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Aane. Wei kyerɛ sɛ ɔhaw no fa kasa mmara ho. Wɔ sikani 20-30 mu no ɛsɛ sɛ wohwehwɛ nkɔmmɔbɔ a ɛwɔ television so dwumadi ahorow mu, amannɔne nsɛmfua bɛn ne sɛnea saa nsɛmfua yi yɛ kasa mmara ho mmara (“Sɛ.., ɛnde..”, “Ɛsɛ sɛ wɔyɛ..”, “.. wɔkyekyee..”). Sɛ wote nka sɛ eyi yɛ den dodo ma wo a, ɛnde twa nkɔmmɔbɔ yi so bere foforo.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Sɛ wote amannɔne nsɛmfua a ɛyɛ kasamufa nhyehyɛe a ɛwɔ nkɔmmɔbɔ mu ase a, hwehwɛ mpɛn dodow a wuhyia saa kasamufa mmara yi (“Mɛyɛ,” “worennyɛ”). Sɛ wususuw sɛ ɛntaa mma sɛ wuhu kasa mmara mu nhyehyɛe a ɛte saa a, ɛnde ntĩ nkɔmmɔbɔ yi mu wɔ television so dwumadi ahorow mu. Sɛ ɛte sɛ nea wotaa hyia kasa mmara mu nsɛm a ɛtete saa a, ɛnde tie saa nkɔmmɔbɔ yi wɔ television so dwumadi ahorow mu mpɛn kakraa bi bio. Tie nsɛmfua a ɛwɔ amannɔne kasa mu a ɛyɛ kasa mmara yiye titiriw, na kae no sɛ asɛmfua biako, kasamufa. Sɛ nhwɛso no, te sɛ sɛnea wɔbɔ wo fon nɔma no. \"1, 2, 3, 4, 5\" nnyigyei ye sen \"5, 6, 2, 2\" anaa \"56, 22.\" Ɛsɛ sɛ wutie \"5, 6, 2, 2\" bere tenten na ama kasa mmara yi ayɛ adwuma wɔ ɔkwan a ɛyɛ adwuma so. “Ɛsɛ sɛ ɔyɛ”, “Wohia efisɛ” yɛ nsɛmfua abien a ɛsono emu biara.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Dabi Kenkan asɛmti ketewa no na kɔ so hwɛ TV so dwumadi ahorow no.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Ɔfã a ɛyɛ den sen biara no aba awiei! Yɛrebɔ mmɔden sɛ yɛbɛka ɔman foforo so kasa.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Sɛ wususuw sɛ wowɔ level a ɛdɔɔso a wode bɛhwɛ TV so dwumadi ahorow a ɛnyɛ den a, ɛnde hwɛ TV so dwumadi ahorow nnɔnhwerew 1-2 da biara kɛkɛ na ama woakura amannɔne kasa bi mu wɔ wo nkae mu. Enti, wɔ mfe 1-2 ntam no, wubenya ntease bi wɔ television dwumadibea ahorow ho. Nanso sɛ wopɛ sɛ wodu soro ntɛmntɛm a, ɛnde momma yɛnsesa algorithm no kakra.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Ɛsɛ sɛ wutie nsɛmfua a ɛwɔ ɔman foforo so kasa mu a ɛka bom yɛ kasa mmara a ɛwɔ ɔman foforo so kasa mu no bere nyinaa. Nanso esiane eyi nti, television so dwumadi ahorow a wɔhwɛ no so tew, na ɛno nti wo nsɛmfua a enyin no gyae. Ɔkwan bɛn so na wobetumi adi ɔhaw yi ho dwuma?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Hwɛ TV so dwumadi ahorow a emu yɛ den na ama wo nsɛmfua a wode di dwuma no akɔ soro; Mma nhwehwɛ kasa mmara a ɛwɔ TV so dwumadi ahorow yi mu no mu; Fa wo bere 70% yɛ TV so dwumadi ahorow yi.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Sɛ wopɛ sɛ wusua kasa mmara a, fa television so dwumadi ahorow a wɔde nsɛmfua kakraa bi a wonnim a ɛwɔ ɔman foforo so kasa mu di dwuma; nkyere nsɛm gu wo tirim bere a worehwɛ television so dwumadi ahorow yi; Fa wo bere 30% yɛ TV so dwumadi ahorow yi.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Wɔ saa gyinabea yi mu no wubetumi atete wo kasa. Sɛ wonte ɔman foforo so kasa ase wɔ ɔfã a wopɛ sɛ woka no mu a, ebehia sɛ wokɔ so sua nsɛmfua ne kasa mmara.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Mfiase no ɛsɛ sɛ wokasa a wonni edin, adeyɛ bere, kasakoa awiei.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Fa nsɛmfua ne kasa mmara a wokaee wɔ sikɔne 2-3 a edi kan no mu nkutoo di dwuma!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Mfa adesua nhoma ne nsɛm asekyerɛ nhoma nni dwuma!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Mma ɛnhaw wo wɔ sɛnea wɔbɔ din yiye no ho!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Sɛ nhwɛso no, wopɛ sɛ woka kasasin “Ɛsɛ sɛ wokɔ sotɔɔ mu kɔtɔ nufusu” no:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Wo. Ɛhɔ. Pii” ne mmɔden a edi kan a wobɔ sɛ wobɛka. Afei, wode wo nsa kyerɛ sotɔɔ no kwan so na wokyerɛ nufusu nkotoku a hwee nni mu no.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Nufusu. Ɛsɛ sɛ wo” - wo mmɔdenbɔ a ɛtɔ so mmienu wɔ dapɛn baako mu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Wo. Tɔn. Adetɔ. Nufusu\" - wɔ adapɛn abiɛsa mu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ɛho nhia sɛ wobɛkyere amannɔne nsɛmfua a wunnim ne kasa mmara ho mmara agu wo tirim wɔ ha!  Ɛsɛ sɛ wobɔ mmɔden sɛ wobɛka kasasin no mpɛn pii, afei wobɛka no ara kwa.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Yɛma wo akwaaba! Seesei woyɛ obi a ɔka kurom kasa. Amannɔne kasa a wubetie ne ɔman foforo so kasa a wobɛka no, w’amemene na ɛyɛ adwuma a w’adwene a ɛte ase no mfa ne ho nhyɛ mu.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Sɛ wudu TV so dwumadi ahorow a ɛyɛ den no gyinabea a, wontetew TV so dwumadi ahorow mu mma kasa mmara ne TV so dwumadi ahorow mu mma nsɛmfua. Hwɛ TV so dwumadi ahorow wɔ ahoɔhare a ɛsen biara mu, bɔ mmɔden sɛ wubegyina kakra na woahwɛ TV so dwumadi ahorow pii sɛnea wubetumi. Nanso ɛsɛ sɛ wote nkɔmmɔbɔ dodow no ara ase wɔ TV so dwumadi bi mu na ama w’ani agye ho. Fa amannɔne nsɛmfua a wɔtaa de di dwuma wɔ nkɔmmɔbɔ mu nkutoo gu wo tirim simma 2-5 biara na hwehwɛ kasamu a wontumi nte ase mu wɔ television so dwumadi mu simma 3-10 biara. Daa ahoɔhare, bɔ mmɔden sɛ wobɛyɛ kakraa bi gyinabea...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ɔhaw titiriw a ɛwɔ saa level yi ho ne sɛ ɛsɛ sɛ wohyɛ wo ho bere nyinaa sɛ wusua ade. Wopɛ sɛ wugye w’ahome na wohwɛ TV so dwumadi ahorow, nanso wuntumi nyɛ saa. Ɛsɛ sɛ wutie amannɔne kasa yiye bere nyinaa bere a worehwɛ television so dwumadi ahorow no.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Sɛ wufi ase te television so dwumadi ahorow a ɛyɛ den ase a, ɛtɔ mmere bi a bue amannɔne nsɛm ho amanneɛbɔ dwumadibea ahorow. So woasiesie wo ho sɛ wobɛkɔ ɔfa a ɛyɛ den sen biara - TV dwumadibea ahorow no gyinabea? Ɛsɛ sɛ wote nkɔmmɔbɔ dodow no ara ase wɔ amannɔne nsɛm ho amanneɛbɔ dwumadibea ahorow so.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Nna kakraa a edi kan no wobɛda ahodwiriw mu esiane nokwasɛm a ɛyɛ sɛ wonte amannɔne kasa ase wɔ amannɔne TV dwumadibea ahorow so nti. Twɛn kakra. Amannɔne nsɛmfua a wonte ase a wote wɔ TV so no mu dodow no ara yɛ nea wunim dedaw ankasa. Bere bi akyi no wobɛte nka sɛ woafi ase rete ase. Algorithm a wɔde yɛ TV dwumadibea ahorow no ne algorithm a wɔde yɛ television so dwumadi ahorow a ɛyɛ den no yɛ pɛ. Kɛkɛ nhwɛ TV dwumadibea ahorow a ɛyɛ brɛoo anaasɛ ɛyɛ den, te sɛ “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Wowie amannɔne kasa sua.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Nkontaabu mu adanse a ɛkyerɛ ɔkwan a mefa so sua amannɔne kasa.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Sua ɔman foforo so kasa biako pɛ bere koro mu.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Nsua ɔman foforo so kasa nkyɛ.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Sua ɔman foforo so kasa da biara.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Ntrɛwmu kɔkɔɔ yɛ nsɛmfua a wɔn werɛ afi. Dodow a wunsua amannɔne kasa pii no, dodow no ara na curve no kɔ fam no, dodow no ara na wo werɛ fi amannɔne nsɛmfua pii (bere tenten a wɔde sua amannɔne kasa yɛ nnɔnhwerew 2, dɔnhwerew 1 ne simma 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Ntrɛwmu kɔkɔɔ a ɛyɛ den no yɛ wo botae sɛ wubesua nsɛmfua 1000 wɔ nnafua 100 mu.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Green dotted line - adesua bere tenten dɔnhwerew 1 da biara; nsɛmfua 1000 a wɔbɛkyere agu wɔn tirim wɔ nnafua 150 mu (red solid line + yellow line dɔnhwerew 1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Blue dotted line - adesua bere tenten yɛ nnɔnhwerew 0.5 da biara; nsɛmfua 1000 a wɔbɛkyere agu wɔn tirim wɔ nnafua 400 mu (nkyerɛwde kɔkɔɔ a ɛyɛ den + nkyerɛwde kɔkɔɔ simma 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Nnwuma a Wɔde Di Dwuma</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Ɔkyerɛwfo no applications a wɔde kyerɛkyerɛ atie ntease ne kasa a wɔka wɔ amannɔne kasa biara mu.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android application a wode sua kasa wɔ ɔman foforo so kasa mu.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Nsɛm pii fa application no ho</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ɔhaw atitiriw a ɛwɔ adesua mu</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Nsɛmfua a ɛho nhia pii dodo. Sɛ wofi ase sua a, nea ehia ara ne sɛ wobɛte na wode nsɛmfua 100–300 a wɔtaa de di dwuma no di dwuma. Nanso wɔ asetra a ɛyɛ mpapahwekwa mu no, wote ɔman foforo so kasa no nyinaa prɛko pɛ. Esiane eyi nti, wusua ade nkakrankakra. Nsmfua 70–80% ho nhia w mfiase - esiw nsmfua a ehia a wkae no kwan. Yɛn application no yi nsɛmfua a ɛho nhia fi amannɔne kasa mu.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Ɛyɛ den sɛ wubenya kyerɛw nsɛm a ɛyɛ anigye. Ɛyɛ den sɛ wubenya nhoma ne wɛbsaet ahorow wɔ kasa a woresua no mu. Wɔ saa application yi mu no wobɛtumi atie nwoma ne site biara. Wobetumi mpo akyerɛw no wɔ kasa a ɛto so abiɛsa a wunnim koraa mu.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Ɛyɛ mmerɛw sɛ wobɛtete wo ho bere a worekɔ. Ɔkwan a eye sen biara a wobɛfa so asua kasa ne bere a wonam anaa worekɔ adwuma. Sɛnea ɛbɛyɛ a worenhwɛ screen no, wubetumi de buttons a ɛwɔ wo headphones, fon, Bluetooth mouse, remote control anaa joystick so adi application no so.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Adwuma a wosiesie wɔn ho</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Paw nsɛm asekyerɛ nhoma no kɛse. Kyerɛ nsɛmfua dodow a wopɛ sɛ wotete. Sɛ nhwɛso no, nsɛmfua 100–300. Hwɛ hu sɛ wobɛdan AI nkyerɛase. Sɛ enni hɔ a, nsɛm asekyerɛfo a ɔyɛ daa (Google anaa Bing) bɛyɛ adwuma, a onnim sɛnea ɔbɛma nkyerɛwee no ayɛ mmerɛw.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Paw kasasin no tenten. Kyerɛ nsɛmfua a ɛba fam ne nea ɛsen biara a application no bɛkenkan bere koro mu. Sɛ yɛbɛhyɛ aseɛ a, ɛyɛ papa sɛ wobɛpaw nsɛmfua 2-5 (anaasɛ hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Paw kasa ahorow. Kyerɛ wo kurom kasa ne ɔman foforo so kasa a woresua.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Fa nneɛma a wɔde di dwuma no si hɔ. Fa swipes anaa buttons ma wo fon ne headphones ma nneyɛe abien: fa kasasin a ɛwɔ hɔ mprempren no nne wɔ ɔman foforo so kasa mu; kɔ kasasin a edi hɔ no so na fa wo nne ka ho wɔ wo kurom kasa mu (eyi ne ɔkwan a eye sen biara a wobɛfa so de ayɛ adesua).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Sɛnea wɔtete wɔn ho</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik nkyerɛwee no mu baabiara wɔ wɛbsaet anaa nhoma bi mu. App no ​​bɛkenkan kasasin a edi kan wɔ wo kurom kasa mu.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bɔ mmɔden sɛ wobɛka saa kasasin yi den wɔ kasa a woresua no mu.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik bɔtn no so na te saa kasasin yi wɔ ɔman foforo so kasa mu. Fa wo option toto AI no option no ho.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik bɔtn a edi hɔ no so. App no ​​bɛkenkan kasasin a edi hɔ no wɔ wo kurom kasa mu.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Application no mu nneɛma</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Bue sait ahorow wɔ tabs ne fael ahorow mu fi afiri no so (FB2, EPUB, DOCX, TXT ne archives).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Ɔkenkan nsɛm a ɛwɔ kurom ne amannɔne kasa mu wɔ ahoɔhare ahorow mu. Wubetumi abrɛ amannɔne kasa ase na ama woate ase yiye.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Ɛkyerɛ nsɛm ase denam nsɛm asekyerɛfo a wɔde ahyɛ mu anaasɛ AI a wopɛ so.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Boa nnwuma a ɛne OpenAI hyia: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Adwuma wɔ akyi. Wubetumi adum screen no, akenkan ne nsɛm a wobɛhwɛ so no bɛkɔ so.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Boa buttons biara sohwɛ: wɔ fon so, Bluetooth mouse, remote control anaa keyboard so.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome ntrɛwmu a wɔde yɛ amannɔne kasa mu ntease a wɔde tie ho adesua.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Nsɛm pii fa application no ho</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Ɔhaw atitiriw a ɛwɔ kasa horow a wosua mu</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Wɔ ntetee mfiase no, ɛsɛ sɛ obi te nsɛmfua 100–300 a wɔtaa de di dwuma no nkutoo. Nanso wɔ kasa a wɔtaa ka mu no, wɔte ɔman foforo so kasa mu nsɛm nyinaa. Esiane eyi nti, adesua yɛ brɛoo paa. Mfiase no, nsɛmfua 70–80% ho nhia. Wɔde wɔn ho hyɛ nsɛmfua atitiriw no a wɔbɛkae mu nkutoo. Enti, yɛn application no yi nsɛmfua a ɛho nhia fi kasa mu.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Video ahorow a ɛkyerɛkyerɛ wɔ hɔ a nsɛm a ɛnyɛ den nkutoo na wɔte. Nanso wɔyɛ mfonoe paa, na nkurɔfo gyae adesua. Wubetumi akɔ so anya video ahorow a ɛkyerɛkyerɛ a ɛyɛ anigye a ɛfa kasa anum a agye din sen biara wɔ wiase no ho. Wɔ kasa afoforo fam no, ɛkame ayɛ sɛ eyi ntumi nyɛ yiye. Nanso nkurɔfo pɛ sɛ wosua kasa horow fi video biara mu, te sɛ nea wɔhwɛ da biara da no.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Ahoboa</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Paw nsɛm asekyerɛ nhoma no kɛse. Kyerɛ nsɛmfua dodow a wopɛ sɛ wotete. Sɛ nhwɛso no, efi nsɛmfua 100 kosi 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Ma AI nkyerɛase nyɛ adwuma. Eyi yɛ ade a ɛsɛ sɛ wɔyɛ. Sɛ AI nni hɔ a, nkyerɛase ne nne a wɔde di dwuma daa fi Google anaa Bing bɛyɛ adwuma.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Paw kasa ahorow. Yɛsrɛ sɛ kyerɛ wo kurom kasa ne kasa a woresua.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Set anammɔn a wobɛfa so akɔ akyi no. Paw bere a wode bɛsan akɔ akyi ne bere a wode bɛkɔ anim no. Wɔ wɔn a wɔrefi ase fam no, ɔkwan a eye sen biara ne sekan 1.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Sɛnea wɔtete wɔn ho</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik nkyerɛwee no mu baabiara wɔ wɛbsaet anaa nhoma bi mu. App no ​​bɛkenkan kasasin a edi kan wɔ wo kurom kasa mu.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bɔ mmɔden sɛ wobɛka saa kasasin yi den wɔ kasa a woresua no mu.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik bɔtn no so na te saa kasasin yi wɔ ɔman foforo so kasa mu. Fa wo option toto AI no option no ho.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik bɔtn a edi hɔ no so. App no ​​bɛkenkan kasasin a edi hɔ no wɔ wo kurom kasa mu.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Mmoa</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Nhoma ne wɛbsaet no yɛ nea wontua hwee. Sɛ ɔkwan no boaa wo a, ka ho asɛm kyerɛ afoforo anaa kyerɛw kɔma ɔkyerɛwfo no.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Nwomasua</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Sɛnea wobɛtumi abɛyɛ obi a ɔka amannɔne kasa wɔ asram 4 mu”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Nkitahodi ahorow</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Site kasa</h2>"
+    }
+  }
+}

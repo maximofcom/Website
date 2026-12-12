@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "zu",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Yiya ezahlukweni zencwadi</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Bhukha</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Izinhlelo zokusebenza</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Ukusekela</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Ungaba kanjani isikhulumi somdabu sezilimi zakwamanye amazwe ezinyangeni ezi-4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Indlela eshesha kakhulu yokufunda izilimi zakwamanye amazwe.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Umqondo oyinhloko wendlela ukufinyelela ngokushesha ukuqonda okuzwakalayo kweziteshi zethelevishini, ukuqonda incazelo evamile, ngaphandle kokuhlaziya imininingwane. Yonke incwadi ingezansi: chofoza isahluko ukuze uyinwebe.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Funda incwadi</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Izicelo Zombhali</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Sekela umbhali</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Bhukha</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Indlela eshesha kakhulu yokufunda izilimi zakwamanye amazwe.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Umqondo oyinhloko wendlela yami uwukufinyelela ngokushesha ukuqonda okuzwakalayo kweziteshi zethelevishini, ukuqonda incazelo evamile, ngaphandle kokuqonda imininingwane. Awufundi ulimi lwangaphandle, uba isikhulumi somdabu solunye ulimi. Iziteshi zikamabonakude zinesivinini esikhulu nokuminyana okuphezulu kolimi olukhulunywayo, okuzokuvumela ukuthi uzuze ubuningi bolimi nolwazimagama. Kuleli zinga, ulimi lwangaphandle luyagcinwa futhi luthuthukiswe kalula. Futhi umgomo wakho uwukufinyelela kuleli zinga, ngaphandle kwalokho ukufunda ulimi lwangaphandle kuzothatha unomphela.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Isinyathelo esilandelayo ukubuka uchungechunge lwe-TV, amafilimu, nezinhlelo ze-TV eziningi ngangokunokwenzeka nsuku zonke, uzama ukuqonda imininingwane yenkulumo yangaphandle. Ezinyangeni eziyisithupha uzoqonda amaphesenti angama-80 enkulumo yangaphandle.  Eminyakeni embalwa eyengeziwe, uzoqonda amaphesenti angama-95 enkulumo yangaphandle. Ngemva kokuqonda iziteshi ze-TV zakwamanye amazwe ngendlebe, kuyoba lula ukufunda ukufunda, ukubhala nokukhuluma olunye ulimi.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ungafundi izincwadi noma imibhalo engezansi ngolimi lwangaphandle uma ungaluqondi kahle ulimi lwakwelinye izwe.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Izincwadi, imibhalo engezansi kuwulimi olukhulunywayo oluguqulwa lusuka ohlelweni lokuzwa luyiswe ohlelweni lokubonwayo. Kufana nokuguqula iphunga nokunambitha kube umbhalo: \"Ubhanana ungamazambane noshukela.\" Ulimi olubhaliwe lungenye yezindlela zokucindezela nokudlulisa ulimi olukhulunywayo, ngakho ukufunda olunye ulimi ngale ndlela akunakwenzeka. Isibonelo, qhathanisa osayizi bengxoxo encane kumuvi owalondoloze njengefayela levidiyo, ifayela lomsindo, nefayela lombhalo. Umehluko phakathi kwalawa mafayela uyizinkulungwane zezikhathi - ucabanga ukuthi lolu ulwazi olungadingekile?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Ngokwesibonelo, inkulumo ethi “Wenzani namuhla?” iyona ndlela kuphela ongayibhala ngayo. Olimini olukhulunywayo, lo musho unezinkulungwane zokuphimisela. Kuya ezicini zesikhulumi somdabu:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Ulimi olukhulunywayo</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Indawo yokuhlala</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Isimo somphakathi</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Ukukhubazeka kwenkulumo, izifo</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Umuntu unqunywa ukuhlukahluka kolimi lwakhe lwendabuko, okungukuthi, akhulume futhi ezwe kumaza omsindo athile. Ngakho-ke, kulawa mafrikhwensi kuphela lapho ezwa khona izilimi zakwamanye amazwe futhi akhulume izilimi zakwamanye amazwe.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>I-Linguistics inciphisa ulimi olukhulunywayo olungapheli lube inani elincane lamagama nemithetho yohlelo lolimi. Ngesikhathi esifanayo, isayensi yezilimi yenza kube nzima ulimi olubhalwayo, okusisondeza kude nolimi lokuqala olukhulunywayo.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kuyini ukubhala kwe-hieroglyphic? Kulapho isipelingi segama nokulotshwa kwalo kwehluka khona. Futhi kuvele ukuthi isiNgisi nesi-Arabhu nazo ziyimibhalo ye-hieroglyphic ngokwengxenye, njengolimi lwesiShayina. Kungenzeka kanjani ukufunda olunye ulimi ngale ndlela?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Ungafunda izinhlamvu zakwamanye amazwe ngendlela othanda ngayo, njengohlamvu \"A\" njengohlamvu \"B\", uhlamvu \"B\" oluthi \"274\", uhlamvu \"C\" oluthi \"ABC\" nokunye! Kodwa lokhu ngeke kukuvimbele ekuqondeni ulimi lwakwelinye izwe olubhalwayo. Ngale ndlela, udala inguqulo yakho yolunye ulimi, kodwa uma ufuna ukuxhumana nesikhulumi somdabu solunye ulimi, ngeke ukwazi ukuqondana. Lokhu kwenzeka, isibonelo, uma ufunda ulimi lwangaphandle ngosizo lwezincwadi zokufunda, izifundo, lapho ifonetiki yolimi lwangaphandle cishe ichazwa ngemisindo yolimi lwakho lwendabuko.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Kungenzeka yini ukuqeqesha imisipha yakho ngengqondo nje? Kungani ucabanga ukuthi ngale ndlela ungafunda ukuqonda inkulumo yangaphandle ngendlebe (ukunyakaza kwezindlebe). Noma ufunde ukukhuluma olunye ulimi (ukunyakaza kwemisipha yezindebe nolimi)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Ulimi lwakwelinye izwe” lwangempela lusho ukuzwa “ulimi lwakwelinye izwe” nokubona “ulimi lwakwelinye izwe”. Uma ulalela kuphela inkulumo yangaphandle, kodwa ungawuboni umongo ogcwele, khona-ke awazi kahle ukuthi kwenzakalani. Kufanele uqagele konke okuvela encwadini, kodwa akunakwenzeka ukuchaza yonke into. Lokhu kuphakamisa inkinga yokuthi ungakhetha kanjani ukuhumusha okulungile kwegama langaphandle ezinkethweni ezimbalwa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Uma ufunda olunye ulimi ngochungechunge lwethelevishini olunemibhalo engezansi ngolimi lwangaphandle, empeleni, ufunda izilimi ezimbili ezihlukene zakwamanye amazwe ngesikhathi esisodwa - ulimi olulotshiwe nolimi olukhulunywayo. Futhi ngenxa yokuthi isimiso somuntu sokubona sinamandla ngokuphindwe kashumi kunesimiso sokuzwa, ukhumbula igama langaphandle njengesithombe sezinhlamvu eziningana zangaphandle, futhi igama elilalelwayo licindezelwa yilesi sithombe. Ngakho-ke, kulula kakhulu ukufunda ukufunda ngolunye ulimi, futhi akunakwenzeka ukufunda ukulalela uchungechunge lwethelevishini ngolunye ulimi.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Yimaphi amagama angaphandle okufanele uwabambe ngekhanda manje, yimaphi amagama kamuva, futhi yimaphi amagama okungafanele uwabambe ngekhanda.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Into enzima kakhulu lapho ufunda ulimi lwangaphandle isilulumagama. Cishe wonke amagama angaphandle owazama ukuwakhumbula, uyawakhohlwa ngemva kwesikhashana. Isizathu salokhu silula kakhulu, amandla amakhulu obuchopho ukukhohlwa. Ulimi lwakho lwendabuko nalo luhlala lukhohlakala futhi lwenziwa kabusha ngoba uhlala ulalela, ukhuluma futhi ucabanga ngolimi lwakho lwendabuko. Okusho ukuthi, uma ulalela kancane, ukhuluma futhi ucabange ngolimi lwakho lwendabuko noma lwangaphandle, sincane silulumagama sakho.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Akunakwenzeka ukukhumbula igama langaphandle okokuqala! Yonke imizamo oyenzayo yokukhumbula igama langaphandle (isikhathi esichithwe cishe imizuzwana emi-5-30 igama ngalinye) noma uma uzwa leli gama langaphandle kumafilimu noma imibhalo (ngaphansi kwesekhondi ngegama ngalinye) kwandisa “isikhathi sokugcina” segama enkumbulweni yakho.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Umzamo wokuqala wokukhumbula igama langaphandle - \"impilo yesitoreji\" yegama langaphandle enkumbulweni yakho cishe imizuzu eyi-15 (bheka i-Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Umzamo wesibili wokukhumbula igama langaphandle noma ukubonwa kokuqala kwegama langaphandle efilimini noma kumbhalo.. Ihora elingu-1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Umzamo wesithathu wokukhumbula igama langaphandle noma ukuqashelwa kwesibili kwegama langaphandle kufilimu noma umbhalo.. Amahora angu-8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Umzamo wesine wokukhumbula igama langaphandle noma ukuqashelwa kwesithathu kwegama langaphandle kwifilimu noma umbhalo. Amahora angama-24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Naka umehluko wokuthi kuthatha isikhathi esingakanani ukukhumbula igama elilodwa langaphandle nokuthi kuthatha isikhathi esingakanani ukuphinda leli gama langaphandle kanye. Umehluko izikhathi eziyi-100, kepha umphumela uyafana !!! Ngakho-ke, ukuze ungachithi isikhathi ngekhanda amagama angaphandle, kufanele ubuyekeze njalo ulwazimagama lwakho. Yini engaba ngcono kuneziteshi zezindaba ze-TV eziphinda amagama angu-100-300 ngomzuzu kuwe?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Kungani amakhadi anamagama angaphandle engenamsebenzi? Ake sithi ufuna ukukhumbula igama langaphandle elithi \"papaya\". Nsuku zonke ufunda futhi uzwe amagama angaphandle ayinkulungwane. Imvamisa yaleli gama embhalweni iba kanye ngamagama angu-20,000, okungukuthi, uzobona leli gama kanye ngemva kwamasonto amathathu futhi uzokhohlwa leli gama ngemva kwemizuzu engu-15. Mangaki amagama anjalo onawo? Cishe yonke into...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Kungakho, ngemva kweminyaka eminingi yokufunda ulimi lwakwelinye izwe, isilulumagama sakho singamagama ayishumi nambili. Kodwa uma ubuka iziteshi zethelevishini ngesivinini samagama angu-100-200 ngomzuzu amahora amaningana ngosuku, ungakhumbula amagama angavamile njenge \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Kuvele ukuthi igama ngalinye linejubane lalo uma ukwazi ukulibamba ngekhanda leli gama. Uma isivinini sakho sokuqonda sokulalela siphansi, khona-ke uzolikhohlwa nakanjani leli gama.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Indlela yokufunda igama langaphandle ngendlela efanele futhi ngokushesha.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Isibonelo, ufuna ukukhumbula igama langaphandle elithi \"inyoni\". Olimini lwakho lwendabuko, leli gama langaphandle cishe lizwakala njengokuthi “isihlahla”, “bomvu”, “isondo”. \"Inyoni\" kanye \"nomuthi\" akuzona izinketho ezanele zokubamba igama ngekhanda. Okunye ukuzama. Kubonakala kuwe ukuthi leli gama langaphandle lizwakala cishe njengamagama \"umsebenzi\", \"inkukhu\" ngolimi lwakho lwendabuko. \"Inkukhu\" iyindlela enhle yokubamba ngekhanda igama langaphandle.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kufana nokuthi awufundi ulimi lwangaphandle, kodwa wandisa ulimi lwakho lwendabuko ngamagama amqondofana. Bese ngokushintsha imvamisa yakho yangaphakathi, ushintsha usuka olimini lwakho lwendabuko uye kolunye ulimi, njengoba nje usuka olimini lwakho lwendabuko uye olimini oluyinhlamba.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Ungawuphendula kanjani umbuzo othi \"ha ha ha?\" (imvamisa yolimi oluthile lwangaphandle)? Ngicabanga ukuthi impendulo yakho izoba “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Uhlelo lolimi lukuvimbela ukuthi ufunde olunye ulimi.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Kufanele uhlaziye ngokuzimela inkulumo yangaphandle futhi ubambe ngekhanda \"umthetho wohlelo\" ngamunye njengegama elilodwa. Okubaluleke kakhulu, akumele kube khona uhlelo lolimi: izichasiso, amabizo, isimo sokwenziwa samashumi amabili nanhlanu senkathi ezayo. Lapho uchaza igama elithi “umsebenzi” njengesenzo, uzigcwalisa ngolwazi olungadingekile olukuvimbela ukuba ufunde olunye ulimi. Umgomo wakho awukona ukubamba ngekhanda umthetho wohlelo, kodwa ukuzijayeza kuze kube yilapho usuzenzakalela ngokuphelele, njengolimi lwakho lwendabuko olukhulunywayo.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>I-Grammar i-pseudoscience. Isibonelo, uma enkulumweni ye-colloquial inombolo \"5\" ivame ukutholakala ngemva kwenombolo \"26,\" lokhu kuwumthetho wohlelo lolimi. Uma enye inombolo ivela ngemva kwenombolo \"26\", lokhu kuhlukile noma isisho. Ngakho-ke, uhlelo lolimi luchaza kuphela u-5-10% wolimi olukhulunywayo. Okusho ukuthi, uhlelo lolimi luyizibalo, oluqukethe amadijithi angamashumi amabili kuya kwamashumi amathathu (a, m, s...), kodwa lapha kabili ukuphinda kabili kabili akulingani nane.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Uma kwenzeka okungacabangeki futhi ukhumbula lonke uhlelo lolimi, ngeke ukwazi ukuxhumana nezikhulumi zomdabu. Uke wayibona indlela abantu abakhuluma kancane ngayo besebenzisa izincwadi zohlelo lolimi? Lokhu kungenxa yokuthi abacubungula ubuchopho babo bagcwele imithetho yohlelo lolimi. Kungani laba bantu kamuva bekhuluma ngaphandle kokuma? Ngoba kancane kancane bashintsha uhlelo lolimi lolunye ulimi. \"Rapping\" \"Rhyming\" \"MCing.\" “La-la-la.” Kungani ubambe ngekhanda zonke izibalo zolunye ulimi. Ungaqala ukwenza imvumelwano ngokushesha, kancane kancane ukhulise ubunkimbinkimbi bemithetho yohlelo.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Funda ulimi olulodwa kuphela ngesikhathi.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ungabi nobugovu! Ungafundi izilimi ezimbili noma ngaphezulu zakwamanye amazwe ngesikhathi esisodwa, ngaphandle kwalokho ngeke ufunde noma yiluphi ulimi. Isibonelo:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Uma ufunda izilimi ezimbili zakwamanye amazwe ngokulandelana, uzochitha izinyanga eziyisithupha olimini ngalunye lwangaphandle.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Uma ufunda izilimi ezimbili zakwamanye amazwe ngesikhathi esisodwa, uzochitha iminyaka emi-2 kukho. Uma ufunda izilimi ezimbili zakwamanye amazwe ngasikhathi sinye, uzochitha iminyaka emi-2 kuyo (inani lezilimi zakwamanye amazwe ezifundwe ngasikhathi sinye ngamandla amabili).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Nsuku zonke kufanele kube nezifundo ezingu-5-10 zemizuzu engu-10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Sekukonke, isikhathi samakilasi kufanele sibe ihora noma ngaphezulu usuku ngalunye! Thola izikhawu ezincane phakathi kwezifundo. Uma kume kancane phakathi kwamakilasi, kulapho amagama angaphandle ayakhohlakala khona (bona iWikipedia “Ebbinghaus Curve”). Izifundo eziyi-10 zemizuzu emi-5 ngasinye zingcono kunezifundo ezi-5 zemizuzu eyi-10 sisinye. Uma izifundo ziba zinde, ukukhiqiza kwakho kuba kubi kakhulu... Nciphisa isikhathi sesifundo singabi ngaphezu kwemizuzu eyi-10-15. Uma weqe imikhawulo yesikhathi, qiniseka ukuthi uyasimisa isifundo futhi uyodla, uphumule, futhi udlale. Isikhathi esincane sesifundo asinqunyelwe, isibonelo, hamba uye endlini yangasese futhi ubuke uchungechunge lwakho lwe-TV oluthandayo lapho ngesikhathi esifanayo. Isibonelo:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Unesifundo samahora amabili ngolunye ulimi kanye ngesonto. Ake sithi ubambe ngekhanda amagama ayi-100 esifundweni esisodwa. Ijika le-Ebbinghaus lilinganisela ukuthi ngemva kwesonto uzokwazi ukukhumbula amagama angaba ngu-10-20. Kodwa ngenxa yomzamo wakho wokubamba ngekhanda amagama angaphandle amaningi kakhulu ngesikhathi esisodwa kanye nesifundo eside kakhulu, uzokwazi ukukhumbula amagama angu-0-5 kuphela.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Unezifundo ezinhlanu zemizuzu emihlanu usuku ngalunye. Ubamba ngekhanda amagama amasha ayi-15 ngosuku futhi uphinda amagama angaphandle avela ezifundweni ezedlule. Ngakho, phakathi nesonto uzokhumbula 100 amagama angaphandle.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Zonke izilimi zakwamanye amazwe zinobunzima obufanayo.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Omunye umphumela omuhle wendlela yami ukuthi zonke izilimi zakwamanye amazwe zinobunzima obufanayo. IsiShayina = IsiNgisi = IsiRashiya = IsiTurkey nokunye. Ake sizame ukubala:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Inani lamagama kuzo zonke izilimi zakwamanye amazwe licishe lifane.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ubunkimbinkimbi bezilimi zaseYurophu nase-Asia bucishe bufane.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Ngokuhlangenwe nakho kwami, abantu abangafundile bafunda izilimi zakwamanye amazwe ngokushesha.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Yini eyenza izilimi zaseMpumalanga zibe nzima kunezinye izilimi? Ukubhala! Ezilimini zaseYurophu, umsindo ngamunye unohlamvu lwawo, kanti ngesiShayina, igama ngalinye linezinhlamvu zalo, eziyinkimbinkimbi ngokuphindwe izikhathi eziyinkulungwane. Ngisho nalapho ufunda izilimi “ezilula” zaseYurophu, ukufunda ngolunye ulimi kucindezela ngokuphelele ukuqonda kokulalela; lapho ufunda isiShayina, konke kuphenduka iphupho elibi...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kungenzeka kanjani ukuthi ukhulume olunye ulimi, kodwa ungaluqondi ulimi lwangaphandle ngendlebe?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ingabe uke wezwa ukuthi abantu abazalwa beyizithulu bakhuluma ngendlela engavamile? Nakuba belawula konke ukunyakaza kolimi lwabo, izindebe, ukuphefumula ukuze baphimisele “okulungile” yonke imisindo, uhlamvu, igama. Kodwa abakaze bayizwe inkulumo! Ngakho-ke, ungazami ukukhuluma olunye ulimi ngaphambi kokuba uqonde lolu limi lwangaphandle ngendlebe. Abantu abayiziphukuphuku benza indida besebenzisa amafomula olimi, lapho umuntu ekwazi \"ukukhuluma\" ulimi lwangaphandle, kodwa engayiqondi inkulumo yangaphandle ngendlebe.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ingabe udinga ngempela ukuphimisela okulungile kolunye ulimi? Uma kunjalo, lalela futhi ukhulume kakhulu ngolunye ulimi futhi ubuchopho bakho buzoshuna ukuphimisela kwakho. Kungani ukhuluma ulimi lwakho lwendabuko ngaphandle kwe-accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ukufunda izincwadi ngokuzwakalayo ukuze uthuthukise indlela ophimisela ngayo ngolunye ulimi kuyisicefe.  Futhi izingoma ziyinketho engcono kakhulu! Ngikhethe i-rap ukuze ngizijwayeze ukuphimisela. Umsindo omkhulu uba ngcono. Awudingi ukubamba izingoma eziningi ngekhanda. Udinga kuphela ukubamba ngekhanda ingoma eyodwa noma ezimbili ngolimi lwangaphandle, ngoba siqeqesha ulimi nezindebe zethu ukubiza amafoni olimi lwangaphandle.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Kungani udinga ukubona umuntu ekhuluma olunye ulimi?  Lapho ubona ukunyakaza kwesikhulumi, kuba lula kuwe ukuqonda inkulumo yakhe. Kamuva, lapho uzama ukukhuluma olunye ulimi, uzophinda ngokuqulekile lokhu kunyakaza kwesikhulumi.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Awuzwa noma unenkinga yokuzwa amanye amafoni olimi lwangaphandle?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ingabe unobunzima bokuzwa ezinye izinhlamvu noma amagama olimi lwakwelinye izwe? Ungakhathazeki, lokhu ngeke kukuvimbele ukuthi ufunde olunye ulimi. Qaphela, isibonelo, ukuthi wena ngokwakho uluhlanekezela kanjani ulimi lwakho lwendabuko. Ungafundi ifonetiki yolimi lwangaphandle.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Uke wakubona ukuhlola okuthakazelisayo ngombhalo lapho zonke izinhlamvu zamagama zingahleliwe, ngaphandle kwezinhlamvu zokuqala nezokugcina? Kodwa umbhalo usaqondakala! Lokhu futhi kwenzeka lapho ufunda olunye ulimi. Ezinye izinhlamvu zolimi lwakwelinye izwe uzizwa ngokushesha, ezinye izinhlamvu uqala ukuzizwa ngemva kwezinyanga ezimbalwa.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Ezinye izilimi zinama-o amaningi, njengesi-Vietnamese. Noma izinhlamvu eziningana \"s\", njengesibonelo ngesiRashiya. Ungawuchaza kanjani umehluko phakathi kwabo? Okuwukuphela kwendlela yokuphuma ukubuka nokulalela ulimi lwakwelinye izwe isikhathi eside.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Ungathanda ukufunda ukulungisa imoto yakho? Akuvamile ukuthi udinge ukulungisa imoto yakho, futhi kuthatha isikhathi eside ukufunda. Ngakho-ke, ukhetha ukuxhumana nesitolo sokukhanda izimoto. Uyafuna ukufunda ukubhala? Ungakwazi yini ukubhala okungenani njengobuhlakani bokwenziwa? Cha..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Iliphi izinga lolimi lwangaphandle elidingwa umhlanzi nomhumushi?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Iliphi izinga lolimi lwangaphandle olidingayo? Ingabe uyafuna ukusebenza njengotolika kanyekanye e-China noma uzungeze i-France? Mhlawumbe ufuna ukumangaza wonke umuntu ngendlela yakho yokuphimisela ephelele, isilulumagama samagama ayizigidi eziyi-100? Uma udinga olunye ulimi lokuxhumana kwansuku zonke, ukuqeqeshwa nokusekelwa ngeke kukuthathe isikhathi esiningi.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Uma ufuna ukusebenza eSaudi Arabia noma eChina isikhathi esifushane, pho kungani udinga isi-Arabhu noma isiShayina? Kungani ungachitha izinyanga eziyisithupha ufunda olunye ulimi uma udinga olunye ulimi unyaka owodwa kuphela?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Uma maduze uzoya phesheya isikhathi eside, bese uqeqesha ukuqonda kwakho kokulalela kwenkulumo yangaphandle ngangokunokwenzeka. Ezinyangeni ezimbalwa ngaphambi kokuya kwelinye izwe, vula inkulumo yakho yangaphandle.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Uma uzohamba eminyakeni engu-1-2, bese uqeqesha ukuqonda kwakho kokulalela kwenkulumo yangaphandle ngangokunokwenzeka. Futhi lapho ufinyelela izinga olifunayo lolimi lwangaphandle, khona-ke kufanele ugcine ulimi lwangaphandle enkumbulweni ngosizo lweziteshi ze-TV (imodi yokulinda). Futhi, izinyanga ezimbalwa ngaphambi kokuya kwelinye izwe, vula inkulumo yakho.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Umkhawulo weminyaka engu-14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Inkulumo ethi izingane zifunda olunye ulimi ngokushesha kunabantu abadala iwumbhedo. Abantu abadala bahlaziya uhlelo lolimi ngokushesha futhi babambe ngekhanda amagama angaphandle ngokushesha. Ngicabanga ukuthi yingakho izingane ezineminyaka engaphansi kuka-14-15 kungafanele zifunde izilimi zakwamanye amazwe. Izingane zichitha iminyaka engu-7-10 endaweni yazo yolimi ukuze zifinyelele izinga abantu abadala abafinyelela kulo ngezinyanga eziyisithupha. Uma abazali noma ontanga bengezona izikhulumi zomdabu, izingane ngeke zilwazi olunye ulimi. Ungazihluphi izingane zakho ngezilimi zakwamanye amazwe! Uma ungaqiniseki ukuthi izingane zakho zizofunda noma ziyosebenza kwelinye izwe, ungaziphoqi ukuba zifunde olunye ulimi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Ama-algorithms okuqeqeshwa kwamagama, uhlelo lolimi, ukulalela ngolunye ulimi nokukhuluma ngolunye ulimi.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Uma ufuna ukufunda ulimi lwangaphandle, ungasebenzisi amafilimu, ama-podcasts, sebenzisa uchungechunge lwe-TV kuphela, i-anime. Ngoba yonke ifilimu, ikhathuni inesilulumagama sayo esiyingqayizivele. Futhi kufanele ulalele amagama avame kakhulu olunye ulimi isikhathi eside ukuze ukhumbule la mazwi. Isibonelo, ubukele ifilimu ekhuluma ngodokotela futhi wabamba ngekhanda igama elithi \"stethoscope\" ngolimi lwangaphandle. Bese ubuka ifilimu mayelana nama-dinosaurs, futhi igama elithi \"stethoscope\" likhohliwe. Ngenxa yalokho, ulahlekelwe imizuzwana engu-10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Akuwona wonke uchungechunge lwe-TV olufanele ukufunda olunye ulimi. Uma ufunda isiNgisi saseMelika, vele uzibe yonke imidlalo ye-TV enezimpawu zaseBrithani nesiNtaliyane. Lokhu kuyafana nokufunda izilimi zakwamanye amazwe ezi-2-3-4 ngasikhathi sinye. Okokuqala udinga ukufunda isiNgisi saseMelika, bese ungafunda kalula izisho zaseBrithani nezaseNdiya.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Indlela yami isebenzisa umbhalo ongezansi owodwa kuphela:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Imibhalo engezansi yokuqala imibhalo engezansi yokuqala, ehunyushwa yinoma yimuphi umhumushi waku-inthanethi (isibonelo, ukuhumusha okuzenzakalelayo okuvela ku-YouTube) ukuya olimini lwakho lwendabuko. Umhumushi We-inthanethi ngezinye izikhathi uba nezinkinga ngohlelo lolimi. Kodwa i-Online Translator ihumusha kahle amagama, icabangela umongo ojwayelekile.  Lokhu kusisindisa ekuqageleni ukuhunyushwa kwamagama kusuka kuzinketho eziyi-10-20 kusichazamazwi. Futhi ikakhulukazi imizamo yakho engenamsebenzi yokukhumbula zonke izinketho zokuhumusha zegama langaphandle. Kubaluleke kakhulu ukuthi ukuhleleka kwamagama ahunyushwe kusihlokwana kucishe kufane nokukuvidiyo yokuqala. Futhi okubaluleke kakhulu, awukwazi ukufunda ngolimi lwangaphandle: izichazamazwi, imibhalo engezansi yokuqala, izincwadi, uma ungakafinyeleli ezingeni lokulalela ukuqonda iziteshi zethelevishini zakwamanye amazwe.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Imibhalo engezansi yesibili iyimibhalo engezansi yokuqala. Zisebenzise, ​​isibonelo, ezivivinyweni zokungena kwamanye amazwe.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ngaphambi kokufunda ulimi lwakwelinye izwe, khetha uchungechunge lwethelevishini olunomthamo omkhulu wenkhulumomphendvulwano. Uma kuwuchungechunge lwe-TV olungaziwa, yibuke kancane ngolimi lwakho lwendabuko ukuze uhlole ikhwalithi, inkimbinkimbi kanye nokuminyana kwengxoxo ochungechungeni lwe-TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Ithebula libonisa uchungechunge lwe-TV engangivame ukufunda isiNgisi. Zama ukunciphisa inani lezinguquko ukusuka kuchungechunge lwethelevishini olulula ukuya eziteshini zethelevishini eziyinkimbinkimbi. Kodwa kancane kancane andisa ubunzima bochungechunge lwe-TV ukuze kungabikho amagama amaningi amasha nemithetho yohlelo lolimi.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Silulumagama.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Uhlelo lolimi.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Inkulumo.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Isigaba sokuqala.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Uchungechunge lwe-TV u-Alf, Abangane.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Uchungechunge lwe-TV i-Alf nabangane.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Izinga elimaphakathi.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Uchungechunge lweTV Ubaba WaseMelika, Insizwa Yomndeni, Indlela Engahlangana Ngayo Nonyoko.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>uchungechunge Two and Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>uchungechunge Two and Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Izinga eliphezulu.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Uchungechunge lwe-TV i-Simpsons, i-Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Ukuqonda ngokushelelayo kokulalela kwamashaneli kamabonakude.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Uma ungakatholi uchungechunge noma i-anime ngolimi lwangaphandle olufunayo, sebenzisa noma iyiphi ividiyo enemibhalo engezansi (YouTube, Netflix, intelligence yokwenziwa).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Asikho isidingo sokubuka uchungechunge lwethelevishini kusukela ekuqaleni kuze kube isizini yokugcina, noma ukuqonda ngokugcwele uchungechunge lwethelevishini ngendlebe. Ngezinye izikhathi bukela uchungechunge lwethelevishini oluyinkimbinkimbi noma iziteshi ze-TV zangaphandle; uma uqonda incazelo evamile yezingxoxo, bese weqela ezingeni elilandelayo lobunkimbinkimbi bochungechunge lwethelevishini. Ngokwesibonelo, ngemva kwamasizini amane Abangane, uqala ukuqonda ingxenye enkulu yengxoxo ethi The Big Bang Theory, bese ugxumela ekubukeleni i-Big Bang Theory. Futhi uma, ngemva kwamasizini amahlanu e-The Simpsons, usuqalile ukuqonda abahlaziyi bezepolitiki ku-CNN, bese udlulela ezingeni eliphezulu kakhulu...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Nganginesithukuthezi sokufunda olunye ulimi ngosizo lochungechunge olulodwa lwethelevishini, ngakho ngabuka ngesikhathi esifanayo uchungechunge lwethelevishini lwe-3-5 lobunzima obulinganayo, ngishintsha phakathi kwabo njalo ngemizuzu engu-2-5. Ngokwesibonelo, uchungechunge lwethelevishini oluthi “Amadoda Amabili Nesigamu” lulingana nochungechunge lwethelevishini oluthi “Abangane,” futhi elithi “Ubaba WaseMelika” cishe lilingana nelithi “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Izinga \"Izinxushunxushu\". Ekufundeni ulimi lwangaphandle, izinyanga zokuqala ezingu-2-3 kuphela ezinzima.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Kufanele ukhethe uchungechunge lwe-TV olulula ukuze ufunde izilimi zakwamanye amazwe. Kuleli zinga, asiqondi ukuthi kuphi isiqalo nesiphetho samagama enkulumweni yangaphandle. Uma uqonda inkhulumomphendvulwano encane ochungechungeni lwethelevishini, qiniseka ukuthi uqhubeka nokubuka uchungechunge lwethelevishini, asikho isidingo sokubheka wonke amagama ongawaqondi kusichazamazwi. Uma ungayiqondi inkhulumomphendvulwano, buyisela ividiyo emuva izikhathi ezingu-1-2-3. Hlukanisa izingxoxo ezinde zibe amasegimenti amasekhondi angu-1-2, njengalapho umlingisi ame isikhashana noma edonsa umoya. Okulandelayo yi-algorithm elandelayo:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ingabe uyizwisisile inkhulumomphendvulwano ngemuva kwezimpinda ezi-1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Yebo. Siyaqhubeka nokubuka uchungechunge lwe-TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Cha. Silandela i-algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Ingabe uvame ukuzwa igama elingaqondakali enkulumweni yangaphandle eyenza igama noma ingxenye yegama noma amagama amaningana enkulumweni yangaphandle? Leli kungaba igama elijwayelekile (\"ithebula\", \"thina\", \"singcolile\", \"yenza\") noma igama eliguqulwa ngomthetho wohlelo (\"greener\", \"done\", \"mine\"). Bamba ngekhanda amagama njengegama elisetshenziswe esimweni esithile, hhayi njengegama elisentweni “isenzo senkathi edlule esingavamile”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Iphutha elifanayo lenzeka lapha uma ubamba ngekhanda zonke izinombolo ngesikhathi esisodwa. Futhi uma uzama ukusho inombolo \"5\", uphoqeleka ukubala ukusuka kunombolo \"1\" ukuya kunombolo \"5\".  Inombolo ngayinye kufanele ibanjwe ngekhanda ngokuhlukana; uzohlangana nezinombolo \"0\" kanye \"1\" enyangeni yokuqala yokufunda ulimi lwangaphandle njengezinombolo ezivame kakhulu, futhi inombolo \"9\" izohlangana nawe ezinyangeni ezimbalwa kamuva. Amagama “mina”, “wami”, “isihlalo”, “mina” amagama amane ahlukene, asikho isidingo sokuwahlanganisa ngamaqoqo.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Khetha kuphela amagama ajwayelekile ozowabamba ngekhanda enkulumweni yangaphandle. Ngemva komzamo wakho wokuqala wokukhumbula igama enkumbulweni yakho, uma phakathi nemizuzu engu-15 ungaphinde uhlangane naleli gama ochungechungeni lwethelevishini, uzolikhohlwa leli gama. Ngemuva komzamo wakho wesibili wokukhumbula igama, uzoba nehora eli-1 lokuhlangana naleli gama ochungechungeni lwe-TV, umzamo wesithathu amahora angu-8, umzamo wesine amahora angu-24. Okungukuthi, leli gama kufanele livele ochungechungeni lwethelevishini njalo ngokwanele ukuthi ngeke ukhohlwe leli gama. Uma indiza ingathathi isivinini esingaphezu kwamakhilomitha angu-180 ngehora, ayisoze yasuka.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Yebo. Uzwile igama elithile elingaziwa enkulumweni yangaphandle izikhathi ezimbalwa. Zama ukuthola leli gama kusihlokwana ngolimi lwakho lwendabuko. Uma ungenaso isiqiniseko sokuthi uthole igama elilungile kumbhalo ongezansi olimini lwakho lwendabuko, bese weqa lelo gama ngokuzayo. Uma uqinisekile, lalela ingxenye yenkhulumomphendvulwano izikhathi ezingu-1-2-3 lapho leli gama litholakala khona ukuze uzwe futhi ukhumbule leli gama kahle. Uma kuyigama elivamile ngempela enkulumweni yangaphandle, khona-ke uzobona leli gama ngokuphindaphindiwe. Ngemuva kokuhlangana ngakunye naleli gama, isikhathi sokugcinwa kwaleli gama enkumbulweni yakho sizokhula. Unganaki amagama ayivelakancane! Yilwa nesifiso sokubamba ngekhanda wonke amagama ngolimi lwangaphandle ongaluqondi! Akusizi! Uma ungakwazi ukuthola igama elifanayo ukuze ukhumbule igama phakathi kwamasekhondi angu-10-20, shiya leli gama ngokuzayo.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Cha. Qhubeka ne-algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Uyazi cishe wonke amagama ngolimi lwangaphandle, kodwa awuziqondi izingxoxo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Yebo. Lokhu kusho ukuthi inkinga ihlobene nohlelo lolimi. Phakathi nemizuzwana engu-20-30 udinga ukuhlaziya inkhulumomphendvulwano ochungechungeni lwethelevishini, yimaphi amagama angaphandle nokuthi lawa magama akha kanjani umthetho wohlelo lolimi (“Uma.., ke..”, “Kufanele babe..”, “.. kwakhiwa..”). Uma uzwa sengathi lokhu kunzima kakhulu kuwe, bese weqa le ngxoxo ngokuzayo.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Uma uqonda ukuthi yimaphi amagama angaphandle akha ukwakheka kolimi lwengxoxo, hlola ukuthi uhlangana kangaki nalo mthetho wohlelo (“Ngizokwenza,” “ngeke”). Uma ucabanga ukuthi awuvamisile ukubona ukwakhiwa kohlelo lolimi, ungaphindi le ngxoxo ochungechungeni lwethelevishini. Uma kubonakala kuwe ukuthi uvame ukuhlangana namagama anjalo ohlelo, lalela le ngxoxo ochungechungeni lwethelevishini izikhathi ezimbalwa ezengeziwe. Lalela ngokucophelela amagama enkulumweni yangaphandle akha umthetho wohlelo lolimi, futhi uwakhumbule njengegama elilodwa, imvumelwano. Isibonelo, njengokuphinyiselwa kwenombolo yakho yocingo. \"1, 2, 3, 4, 5\" izwakala kangcono kuno-\"5, 6, 2, 2\" noma \"56, 22.\" Kufanele ulalele okuthi \"5, 6, 2, 2\" isikhathi eside ukuze wenze ngokuzenzakalelayo lo mthetho wohlelo. “Kufanele”, “Uyawadinga ngoba” amagama amabili ahlukene.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Cha. Funda isihlokwana bese uqhubeka nokubuka uchungechunge lwe-TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Ingxenye enzima kakhulu isiphelile! Sizama ukukhuluma olunye ulimi.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Uma ucabanga ukuthi unezinga elanele lokubuka uchungechunge olulula lwe-TV, vele ubuke uchungechunge lwe-TV amahora angu-1-2 ngosuku ukuze ugcine ulimi lwangaphandle enkumbulweni yakho. Ngakho, phakathi neminyaka engu-1-2, uzofinyelela izinga lokuqonda iziteshi zethelevishini. Kodwa uma ufuna ukufinyelela ngokushesha ezingeni eliphakeme kakhulu, ake siguqule i-algorithm kancane.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Kumelwe ulalele njalo amagama enkulumweni yangaphandle akha uhlelo lolimi lolunye ulimi. Kodwa ngenxa yalokhu, inani leziqephu zochungechunge lwethelevishini ezibukiwe liyehla, futhi ngenxa yalokho ukukhula kwesilulumagama sakho kuyama. Indlela yokuxazulula le nkinga?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Buka uchungechunge lwe-TV oluyinselele ukuze wandise ulwazimagama lwakho; Ungahlaziyi uhlelo lolimi kulolu chungechunge lwe-TV; Chitha u-70% wesikhathi sakho kulolu chungechunge lwe-TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Ukuze ufunde uhlelo lolimi, sebenzisa uchungechunge lwethelevishini olunenombolo encane yamagama angaziwa olimi lwangaphandle; ungawabambeli ngekhanda amagama uma ubuka lolu chungechunge lwethelevishini; Chitha u-30% wesikhathi sakho kulolu chungechunge lwe-TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Kuleli zinga ungakwazi ukuqeqesha inkulumo yakho. Uma ungaluqondi ulimi lwangaphandle ezingeni ofuna ukulukhuluma, uzodinga ukuqhubeka nokufunda ulwazimagama nohlelo lolimi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Ekuqaleni kufanele ukhulume ngaphandle kokuphela kwamabizo, inkathi yesenzo, izisho.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Sebenzisa kuphela amagama nemithetho yohlelo lolimi owakhumbula ngemizuzwana emi-2-3 yokuqala!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ungasebenzisi izincwadi zokufunda nezichazamazwi!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ungakhathazeki ngendlela efanele yokubiza amagama!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Isibonelo, ufuna ukusho inkulumo ethi \"Kufanele uye esitolo uyothenga ubisi\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Wena. Lapho. Kakhulu\" umzamo wakho wokuqala wokusho. Okulandelayo, ukhomba lapho esitolo futhi ubheke emabhodleleni angenalutho obisi.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Ubisi. Kufanele\" - umzamo wakho wesibili phakathi nesonto.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Wena. Thengisa. Thenga. Ubisi\" - emavikini amathathu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Asikho isidingo sokubamba ngekhanda amagama angaziwa angaphandle kanye nemithetho yohlelo lolimi lapha!  Udinga ukuzama ukusho umusho izikhathi eziningana, bese uzowusho ngokuzenzakalelayo.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Siyakuhalalisela! Manje usuyisikhulumi somdabu. Ukulalela inkulumo yangaphandle nokukhuluma ulimi lwakwelinye izwe kusetshenzwa ubuchopho bakho ngaphandle kokubamba iqhaza komqondo wakho owaziyo.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Uma ufika ezingeni lochungechunge olunzima lwe-TV, awuhlukanisi uchungechunge lwe-TV lohlelo lolimi nochungechunge lwe-TV ukuze uthole ulwazimagama. Buka uchungechunge lwe-TV ngesivinini esiphezulu, zama ukumisa kancane ukuze ubuke uchungechunge lwe-TV eminingi ngangokunokwenzeka. Kodwa kufanele uqonde iningi lenkhulumomphendvulwano ochungechungeni lwe-TV ukuze ube nentshisekelo. Bamba ngekhanda amagama angaphandle ajwayelekile kuphela ezingxoxweni njalo ngemizuzu emi-2-5 futhi uhlaziye uhlelo lolimi lwemisho engaqondakali ochungechungeni lwethelevishini njalo ngemizuzu emi-3-10. Sheshisa njalo, zama ukuma kancane...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Inkinga enkulu ngaleli zinga ukuthi kufanele uhlale uziphoqa ukuthi ufunde. Ufuna ukuphumula futhi ubukele uchungechunge lwe-TV, kodwa awukwazi ukwenza lokho. Kufanele uhlale ulalele ngokucophelela inkulumo yangaphandle lapho ubuka uchungechunge lwethelevishini.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Uma uqala ukuqonda uchungechunge lwethelevishini oluyinkimbinkimbi, ngezinye izikhathi vula iziteshi zezindaba zakwamanye amazwe. Ingabe usukulungele ukudlulela ezingeni elinzima kakhulu - izinga lamashaneli e-TV? Kufanele uqonde inkhulumomphendvulwano eminingi eziteshini zezindaba zakwamanye amazwe.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Ezinsukwini ezimbalwa zokuqala uzobe umile ngenxa yokuthi awuyiqondi inkulumo yangaphandle eziteshini ze-TV zangaphandle. Ima kancane. Iningi lamagama angaphandle ongawaqondi owawezwa kumabonakude yilawo osuwazi ngempela. Ngemva kwesikhashana uzozwa ukuthi usuqalile ukuqonda. I-algorithm yeziteshi ze-TV iyafana ne-algorithm yochungechunge lwethelevishini oluyinkimbinkimbi. Ungabuki iziteshi ze-TV ezihamba kancane noma ezinzima, njengokuthi \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Ukufunda ulimi lwangaphandle kuqediwe.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Ubufakazi bezibalo bendlela yami yokufunda izilimi zakwamanye amazwe.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Funda ulimi olulodwa kuphela ngesikhathi.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ungafundi ulimi lwakwelinye izwe isikhathi eside.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Funda ulimi lwangaphandle nsuku zonke.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Imigqa ephuzi ngamagama akhohliwe. Uma ufunda kancane ulimi lwakwelinye izwe, kuba mkhulu ukuthambeka kwejika, kulapho ukhohlwa khona amagama angaphandle (ubude besifundo solimi lwangaphandle amahora ama-2, ihora elingu-1 nemizuzu engama-30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Umugqa oqinile obomvu uwumgomo wakho wokufunda amagama ayi-1000 ezinsukwini eziyi-100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Umugqa wamachashazi aluhlaza - ubude besifundo ihora elingu-1 ngosuku; ukubamba ngekhanda amagama ayi-1000 ngezinsuku eziyi-150 (umugqa obomvu oqinile + ophuzi ihora eli-1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Umugqa wamachashazi aluhlaza - ubude besifundo amahora angu-0.5 ngosuku; ukubamba ngekhanda amagama ayi-1000 ngezinsuku ezingama-400 (umugqa obomvu oqinile + ophuzi imizuzu engama-30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Izinhlelo zokusebenza</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Izicelo zombhali zokufundisa ukuqonda kokulalela nokukhuluma nganoma yiluphi ulimi lwangaphandle.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Uhlelo lokusebenza lwe-Android lokuzijwayeza ukukhuluma ngolimi lwangaphandle.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Okuningi mayelana nohlelo lokusebenza</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Izinkinga eziyinhloko ekufundeni</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Amagama amaningi kakhulu angenasidingo. Uma uqala ukufunda, udinga kuphela ukuzwa nokusebenzisa amagama ayi-100–300 ajwayelekile. Kodwa empilweni evamile, uzwa lonke ulimi lwangaphandle ngesikhathi esisodwa. Ngenxa yalokhu, ufunda kancane kancane. Amagama angama-70–80% awadingeki ekuqaleni - aphazamisa ukukhumbula amagama abalulekile. Uhlelo lwethu lokusebenza lususa amagama angadingekile enkulumweni yangaphandle.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Kunzima ukuthola imibhalo ethokozisayo. Kunzima ukuthola izincwadi namawebhusayithi ngolimi olufundayo. Kulolu hlelo lokusebenza ungalalela noma yiziphi izincwadi namasayithi. Angabhalwa nangolimi lwesithathu ongalwazi nhlobo.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Elula ukuqeqesha ohambeni. Indlela engcono kakhulu yokuzijwayeza ukukhuluma ngenkathi uhamba noma usendleleni eya emsebenzini. Ukuze ugweme ukubuka isikrini, ungalawula uhlelo lokusebenza usebenzisa izinkinobho ezikumahedfoni akho, ifoni, igundane le-Bluetooth, isilawuli kude noma induku yokudlala.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Ukulungiselela umsebenzi</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Khetha usayizi wesichazamazwi. Khomba ukuthi mangaki amagama ofuna ukuwaqeqesha. Ngokwesibonelo, 100–300 amagama. Qiniseka ukuthi uvule ukuhumusha kwe-AI. Ngaphandle kwayo, umhumushi ovamile (i-Google noma i-Bing) uzosebenza, ongakwazi ukwenza umbhalo ube lula.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Khetha ubude bomusho. Cacisa ubuncane namagama aphezulu azofundwa uhlelo lokusebenza ngesikhathi esisodwa. Okokuqala, kungcono ukhethe amagama angu-2-5 (noma ama-hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Khetha izilimi. Khomba ulimi lwakho lwendabuko kanye nolimi lwangaphandle olufundayo.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Setha izilawuli. Yabela ukuswayipha noma izinkinobho kufoni yakho nama-headphone ngezenzo ezimbili: khuluma umusho wamanje ngolimi lwangaphandle; dlulela emushweni olandelayo bese uwuphimisa ngolimi lwakho lwendabuko (lena indlela engcono kakhulu yokuzijwayeza).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Indlela yokuqeqesha</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Chofoza noma yikuphi embhalweni kuwebhusayithi noma encwadini. Uhlelo lokusebenza luzofunda umushwana wokuqala ngolimi lwakho lwendabuko.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Zama ukusho lo musho uphimisele ngolimi olufundayo.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Chofoza inkinobho ukuze uzwe lo musho ngolimi lwangaphandle. Qhathanisa inketho yakho nenketho ye-AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Chofoza inkinobho elandelayo. Uhlelo lokusebenza luzofunda umushwana olandelayo ngolimi lwakho lwendabuko.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Izici zohlelo lokusebenza</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Ivula amasayithi kumathebhu nakumafayela asuka kudivayisi (FB2, EPUB, DOCX, TXT nezingobo zomlando).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Ufunda umbhalo ngezilimi zomdabu nezakwamanye amazwe ngesivinini esihlukile. Unganciphisa inkulumo yangaphandle ukuze uyiqonde kangcono.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Kuhunyushwa umbhalo ngabahumushi abakhelwe ngaphakathi noma nge-AI ozikhethele yona.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Isekela izinsizakalo ezihambisana ne-OpenAI: i-OpenAI, i-Claude, i-Gemini, i-Grok, i-Groq, i-OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Isebenza ngemuva. Ungavala isikrini, ukufunda nokuphatha umbhalo kuzoqhubeka.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Isekela ukulawula kwanoma yiziphi izinkinobho: ocingweni, igundane le-Bluetooth, isilawuli kude noma ikhibhodi.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Isandiso se-Chrome sokuzijwayeza ukulalela ukuqonda kwenkulumo yangaphandle.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Okuningi mayelana nohlelo lokusebenza</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Izinkinga ezinkulu ekufundeni izilimi</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Ekuqaleni kokuqeqeshwa, umuntu kufanele ezwe kuphela amagama ayi-100-300 ajwayelekile. Kodwa enkulumweni evamile kuzwakala wonke amagama olimi lwangaphandle. Ngenxa yalokhu, ukufunda kuhamba kancane. Ekuqaleni, amagama angama-70–80% awadingeki. Ziphazamisa kuphela ukukhumbula amagama asemqoka. Ngakho-ke, uhlelo lwethu lokusebenza lususa amagama angadingekile enkulumweni.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Kunamavidiyo afundisayo lapho kuzwakala khona amagama alula kuphela. Kodwa banesicefe kakhulu, futhi abantu bayayeka ukufunda. Usengathola amavidiyo ajabulisayo ezilimi ezinhlanu ezidume kakhulu emhlabeni. Kwezinye izilimi lokhu cishe akunakwenzeka. Kodwa abantu bafuna ukufunda izilimi kunoma yiluphi uhlobo lwevidiyo, njengalezo abazibuka nsuku zonke.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Ukulungiselela</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Khetha usayizi wesichazamazwi. Khomba ukuthi mangaki amagama ofuna ukuwaqeqesha. Ngokwesibonelo, kusukela 100 ukuze 300 amazwi.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Nika amandla ukuhumusha kwe-AI. Lokhu kuyadingeka. Ngaphandle kwe-AI, ukuhumusha okuvamile nokusebenza kwezwi okuvela ku-Google noma kwe-Bing kuzosebenza.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Khetha izilimi. Sicela ubonise ulimi lwakho lwendabuko kanye nolimi olufundayo.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Setha isinyathelo sokuhlehlisa. Khetha isikhathi sokuhlehlisa nokudlulisela phambili. Kwabaqalayo, inketho engcono kakhulu isekhondi elingu-1.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Indlela yokuqeqesha</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Chofoza noma yikuphi embhalweni kuwebhusayithi noma encwadini. Uhlelo lokusebenza luzofunda umushwana wokuqala ngolimi lwakho lwendabuko.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Zama ukusho lo musho uphimisele ngolimi olufundayo.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Chofoza inkinobho ukuze uzwe lo musho ngolimi lwangaphandle. Qhathanisa inketho yakho nenketho ye-AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Chofoza inkinobho elandelayo. Uhlelo lokusebenza luzofunda umushwana olandelayo ngolimi lwakho lwendabuko.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Ukusekela</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Incwadi kanye newebhusayithi kumahhala. Uma le ndlela ikusiza, tshela abanye ngayo noma ubhalele umbhali.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Bhukha</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Ungaba kanjani isikhulumi somdabu sezilimi zakwamanye amazwe ezinyangeni ezi-4\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Oxhumana nabo</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Ulimi lwesayithi</h2>"
+    }
+  }
+}

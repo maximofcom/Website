@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "hil",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"Timetable para sa pagsaulo kag pagkalipat sang mga tinaga\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"hil\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan – Maximov Alexander</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"Libro Maximov Alexander: isa ka madasig nga pamaagi sa pagtuon sang dumuluong nga mga lenguahe. Ang tanan nga mga kapitulo sa isa ka pahina.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"Isa ka madasig nga pamaagi sa pagtuon sang mga dumuluong nga lenguahe: una, ang paghangop sa pagpamati, nga wala naga-cramming sang gramatika. Kompleto nga libro online.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/hil/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"Hapin sang libro: Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"Isa ka madasig nga pamaagi sa pagtuon sang mga dumuluong nga lenguahe: una, ang paghangop sa pagpamati, nga wala naga-cramming sang gramatika. Kompleto nga libro online.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"Hapin sang libro: Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"hil\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/hil/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"Isa ka madasig nga pamaagi sa pagtuon sang mga dumuluong nga lenguahe: una, ang paghangop sa pagpamati, nga wala naga-cramming sang gramatika. Kompleto nga libro online.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"Mga seksyon sang site\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"Ibaylo ang masanag kag madulom nga tema\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">Lenguahe sang site</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Lenguahe sang site</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>HTML, CSS kag JavaScript nga wala sing mga librarya sa guwa</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"hil\",\"loadError\":\"Napaslawan sa pag-load sang teksto sang libro: tan-awa ang data file.\",\"themeToDark\":\"I-enable ang madulom nga tema\",\"themeToLight\":\"I-enable ang tema sang kasanag\"};</script>"
+    }
+  ]
+}

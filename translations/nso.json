@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "nso",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Eya dikgaolong tša puku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Puku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ditirišo</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Thekga</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Tsela ya go ba seboledi sa setlogo sa maleme a šele ka dikgwedi tše 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Mokgwa wa ka pela wa go ithuta maleme a šele.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Kgopolo e kgolo ya mokgwa ke go fihlelela ka pela kwešišo ya go theeletša ya dikanale tša thelebišene, go kwešiša tlhalošo ya kakaretšo, ntle le go sekaseka dintlha. Puku ka moka e ka fase: kgotla kgaolo go e katološa.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Bala puku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Ditirišo tša Mongwadi</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Thekga mongwadi</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Puku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Mokgwa wa ka pela wa go ithuta maleme a šele.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Kgopolo e kgolo ya mokgwa wa ka ke go fihlelela ka pela kwešišo ya go theeletša ya dikanale tša thelebišene, go kwešiša tlhalošo ya kakaretšo, ntle le go kwešiša dintlha. Ga o ithute leleme le šele, o fetoga seboledi sa setlogo sa leleme le šele. Dikanale tša thelebišene di na le lebelo le legolo le go ba le segokanyipalo se segolo sa polelo ye e bolelwago, yeo e tlago go dumelela go fihlelela popopolelo le tlotlontšu ye kgolo. Boemong bjo, leleme le šele le a hlokomelwa le go hlabollwa ntle le maiteko. Gomme pakane ya gago ke go fihlelela maemo a, go sego bjalo go ithuta leleme le šele go tla tšea go ya go ile.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Mogato o latelago ke go bogela lelokelelo le legolo la TV, difilimi le mananeo a TV ka mo go kgonegago letšatši le lengwe le le lengwe, o leka go kwešiša dintlha ka botlalo tša polelo e šele. Ka dikgwedi tše tshela o tla kwešiša go fihla go 80 lekgolong ya polelo e šele.  Nywageng e mengwe e sego kae, o tla kwešiša go fihla go 95 lekgolong ya polelo e šele. Ka morago ga go kwešiša dikanale tša TV tša dinaga dišele ka tsebe, go tla ba bonolo go ithuta go bala, go ngwala le go bolela leleme le šele.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">O se ke wa bala dipuku goba ditlhalošo tša ka fasana tša leleme le šele ge o sa kwešiše leleme le šele ka tsebe.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Dipuku, ditlhalošo tša ka fasana ke polelo ye e bolelwago yeo e fetotšwego go tšwa go tshepedišo ya go kwa go ya go tshepedišo ya pono. Go swana le go fetolela monkgo le tatso go ba sengwalwa: \"Panana ke ditapola le swikiri.\" Polelo ya go ngwalwa ke ye nngwe ya ditsela tša go gatelela le go fetišetša polelo ye e bolelwago, ka fao go ithuta leleme le šele ka tsela ye ga go kgonege. Go fa mohlala, bapetša bogolo bja poledišano ye nnyane mo filiming yeo o e bolokilego bjalo ka faele ya bidio, faele ya modumo le faele ya sengwalwa. Phapano magareng ga difaele tše ke ka makga a dikete - na o nagana gore ye ke tshedimošo ye e sa nyakegego?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Ka mohlala, polelwana e rego “O dira’ng lehono?” ke tsela e nnoši yeo o ka e ngwalago ka yona. Lelemeng leo le bolelwago, polelwana ye e na le mmiletšo wa dikete. Go ithekgile ka dimelo tša seboledi sa setlogo:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Polelo ya setlogo</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Lefelo la bodulo</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Boemo bja leago</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Diphošo tša polelo, malwetši</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Motho o lekanyeditšwe ke sepektheramo sa leleme la gabo, ke gore o bolela le go kwa ka maqhubu a itšego a modumo. Ka go realo, ke fela ka maqhubu a moo a ka kwago maleme a šele le go bolela maleme a šele.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Thutamaleme e fokotša polelo ye e bolelwago yeo e sa felego go fihla go palo ye nnyane ya mantšu le melao ya popopolelo. Ka nako ye e swanago, thutamaleme e raraganya polelo ye e ngwadilwego ka go lebanya, e lego seo se re tlošago le go feta lelemeng la mathomo leo le bolelwago.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Mongwalo wa hieroglyphic ke eng? Ke mo mopeleto wa lentšu le mongwalo wa lona di fapanago. Gomme go hwetšagala gore Seisemane le Searabia le tšona ke mongwalo wa hieroglyphic ka karolo, go swana le leleme la Setšhaena. Go kgonega bjang go ithuta leleme le šele ka tsela ye?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>O ka bala ditlhaka tša dinaga dišele ka moo o ratago, go swana le tlhaka ya \"A\" bjalo ka tlhaka ya \"B\", tlhaka ya \"B\" bjalo ka \"274\", tlhaka ya \"C\" bjalo ka \"ABC\" bjalobjalo! Eupša se se ka se go thibele go kwešiša leleme le šele leo le ngwadilwego. Ka tsela ye, o hlama phetolelo ya gago ya leleme le šele, eupša ge o nyaka go boledišana le seboledi sa setlogo sa leleme le šele, le ka se kgone go kwešišana. Se se direga, mohlala, ge o ithuta polelo ye šele ka thušo ya dipuku tša go ithuta, dithuto, moo medumo ya polelo ye šele e hlalošwago mo e ka bago ka medumo ya leleme la geno.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Na go a kgonega go tlwaetša mešifa ya gago feela monaganong? Ke ka lebaka la eng o nagana gore ka tsela ye o ka ithuta go kwešiša polelo ya sešele ka tsebe (movement of the eardrums). Goba ithute go bolela leleme le šele (go šikinyega ga mešifa ya melomo le leleme)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Leleme le šele” la nnete le ra go kwa “polelo ye šele” gomme ka tshwanelo go bona “polelo ye šele”. Ge o theeletša fela polelo ya dinaga dišele, eupša o sa bone seemo ka botlalo, gona ga o tsebe gabotse gore go direga eng. O swanetše go phopholetša se sengwe le se sengwe go tšwa pukung, eupša ga go kgonege go hlaloša se sengwe le se sengwe. Se se rotoša bothata bja gore o ka kgetha bjang phetolelo ye e nepagetšego ya lentšu le šele go tšwa dikgethong tše mmalwa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ge o ithuta leleme le šele ka lelokelelo la thelebišene ka ditlhalošo tša ka fasana ka leleme le šele, gona ge e le gabotse, o ithuta maleme a mabedi a go fapana a šele ka nako e tee - leleme le le ngwadilwego le leleme leo le bolelwago. Le gona ka ge tshepedišo ya go bona ya motho e na le matla a fetago a go kwa ka makga a lesome, o gopola lentšu le šele e le seswantšho sa ditlhaka tše mmalwa tše dišele, gomme lentšu la go theeletšwa le gatelelwa ke seswantšho se. Ka fao, go bonolo kudu go ithuta go bala ka leleme le šele, gomme ga go kgonege go ithuta go theeletša lelokelelo la thelebišene ka leleme le šele.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ke mantšu afe a šele ao o swanetšego go a swara ka hlogo gona bjale, ke mantšu afe ka morago le gore ke mantšu afe ao o sa swanelago go a swara ka hlogo.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Selo se thata kudu ge o ithuta leleme le šele ke tlotlontšu. Mo e nyakilego go ba mantšu ka moka a dinaga dišele ao o lekilego go a gopola, o a lebala ka morago ga lebakanyana. Lebaka la se le bonolo kudu, matla a magolo a bjoko ke go lebala. Leleme la geno le lona le dula le lebalwa le go tsošološwa ka gobane o dula o theeletša, o bolela le go nagana ka leleme la geno. Ke gore ge o theeletša, o bolela le go nagana gannyane ka leleme la geno la setlogo goba le šele, ke moo tlotlontšu ya gago e lego ye nnyane.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ga go kgonege go gopola lentšu le šele la mathomo! Boiteko bjo bongwe le bjo bongwe bjo o bo dirago go gopola lentšu le šele (nako yeo e dirišitšwego mo e ka bago metsotswana ye 5-30 ka lentšu) goba ge o ekwa lentšu le le šele difiliming goba dingwalweng (ka fase ga motsotswana ka lentšu) e oketša “nako ya polokelo” ya lentšu ka kgopolong ya gago.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Boiteko bja mathomo bja go gopola lentšu le šele - “bophelo bja polokelo” bja lentšu le šele ka kgopolong ya gago bo ka ba metsotso ye 15 (lebelela Wikipedia “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Boiteko bja bobedi bja go gopola lentšu le šele goba temogo ya mathomo ya lentšu le šele mo filiming goba sengwalong.. iri ye 1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Boiteko bja boraro bja go gopola lentšu le šele goba temogo ya bobedi ya lentšu le šele mo filiming goba sengwalong.. Diiri tše 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Boiteko bja bone bja go gopola lentšu le šele goba temogo ya boraro ya lentšu le šele mo filiming goba sengwalong.. Diiri tše 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Ela hloko phapano ya gore go tšea nako ye kaakang go gopola lentšu le tee le šele le gore go tšea nako ye kaakang go boeletša lentšu le le šele gatee. Phapano ke makga a 100, eupša mafelelo a a swana!!! Ka gona, e le gore o se ke wa senya nako o swara mantšu a šele ka hlogo, o swanetše go hlahloba tlotlontšu ya gago ka mehla. Ke eng seo se ka bago kaone go feta dikanale tša ditaba tša TV tšeo di go boeletšago mantšu a 100-300 ka motsotso?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Ke ka baka la’ng dikarata tšeo di nago le mantšu a šele di se na mohola? A re re o nyaka go gopola lentšu la sešele \"papaya\". Letšatši le lengwe le le lengwe o bala le go kwa mantšu a sekete a šele. Kgafetšakgafetša ya lentšu le mo sengwalong ke gatee go mantšu a 20,000, ke gore, o tla bona lentšu le gatee dibeke tše dingwe le tše dingwe tše tharo gomme o tla lebala lentšu le ka morago ga metsotso ye 15. O na le mantšu a makae a bjalo? Mo e nyakilego go ba se sengwe le se sengwe...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ke ka baka leo, ka morago ga nywaga e mentši ya go ithuta leleme le šele, tlotlontšu ya gago e lego mantšu a mmalwa a masomepedi. Eupša ge o bogela dikanale tša thelebišene ka lebelo la mantšu a 100-200 ka motsotso ka diiri tše mmalwa ka letšatši, gona o ka gopola mantšu a sewelo a bjalo ka “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Go hwetšwa gore lentšu le lengwe le le lengwe le na le lebelo la lona ge o kgona go swara lentšu le ka hlogo. Ge e ba lebelo la gago la kwešišo ya go theeletša le le tlase, gona ruri o tla lebala lentšu le.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Tsela ya go ithuta lentšu le šele ka nepagalo le ka pela.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Mohlala, o nyaka go gopola lentšu la sešele \"nonyana\". Ka leleme la geno la setlogo, lentšu le la sešele ka go se nene le kwagala bjalo ka “sehlare”, “sehwibidu”, “leotwana”. \"Nonyana\" le \"sehlare\" ga se dikgetho tše botse ka mo go lekanego bakeng sa go swara lentšu ka hlogo. Leka gape le tee. Go bonala go wena gore lentšu le la sešele le kwagala go lekana le mantšu a “mošomo”, “kgogo” ka leleme la geno la setlogo. \"Kgogo\" ke kgetho e kgolo ya go swara lentšu le šele ka hlogo.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Go swana le ge o sa ithute leleme le šele, eupša o katološa leleme la gago la setlogo ka mahlalosetšagotee. Gomme ka morago ka go fetoša kgafetšakgafetša ya gago ya ka gare, o fetoga go tšwa lelemeng la gago la setlogo go ya lelemeng le šele, go fo swana le ge o fetoga go tšwa lelemeng la gago la setlogo go ya lelemeng le le gobogilego.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>O ka araba bjang potšišo e rego “ha ha ha?” (kgafetšakgafetša ya polelo ye e itšego ye šele)? Ke nagana gore karabo ya gago e be e tla ba “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Thutapolelo e go thibela go ithuta leleme le šele.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>O swanetše go sekaseka polelo ya sešele ka go ikemela gomme o sware ka hlogo “molao wo mongwe le wo mongwe wa popopolelo” bjalo ka lentšu le tee. Bohlokwa kudu, ga se gwa swanela go ba le popopolelo: mahlaodi, maina, sebopego sa go se dire selo sa masomepedi-hlano sa lebaka la ka moso. Ge o hlaloša lentšu “mošomo” bjalo ka lediri, o imela ka mo go feteletšego ka tsebišo yeo e sa nyakegego yeo e go thibelago go ithuta leleme le šele. Maikemišetšo a gago ga se go swara molao wa thutapolelo ka hlogo, eupša ke go itlwaetša go fihlela o itiragalela ka mo go feletšego, go etša lelemeng la gago la setlogo leo le bolelwago.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Thutapolelo ke thutamahlale ya maaka. Ka mohlala, ge e ba polelong ya poledišano gantši palo ya “5” e hwetšwa ka morago ga palo ya “26,” gona wo ke molao wa thutapolelo. Ge palo ye nngwe e direga ka morago ga nomoro ya \"26\", gona ye ke mokgekolo goba polelo ya go hlaboša. Ka fao, popopolelo e hlaloša fela 5-10% ya polelo ye e bolelwago. Ke gore popopolelo ke dipalo, tšeo di bopilwego ka dinomoro tše masomepedi go ya go tše masometharo (a, m, s...), eupša mo makga a mabedi a mabedi ga a lekane le tše nne.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ge seo se sa naganegego se direga gomme o gopola popopolelo ka moka, gona o ka se kgone go boledišana le baboledi ba setlogo. Na o bone kamoo batho ba bolelago ka go nanya ka gona ba diriša dipuku tša popopolelo? Se ke ka gobane diprosesa tša bona tša bjoko di imelwa kudu ke melao ya thutapolelo. Ke ka baka la’ng batho ba ka morago ba bolela ka ntle le go khutša? Ka gobane ganyenyane-ganyenyane ba dira gore popopolelo ya leleme le šele e itiragalela. \"Go reta\" \"Go dira mothalotheto\" “Go MC.” “La-la-la.” Ke ka baka la’ng o swara dipalo ka moka tša leleme le šele ka hlogo. O ka thoma mothalotheto ka yona nako yeo, ganyenyane-ganyenyane wa oketša go raragana ga melao ya popopolelo.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Ithute leleme le tee feela le šele ka nako e tee.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>O se ke wa ba le megabaru! O se ke wa ithuta maleme a mabedi goba go feta moo a šele ka nako e tee, go sego bjalo o ka se ithute leleme le ge e le lefe. Mohlala:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ge e ba o ithuta maleme a mabedi a šele ka go latelana, o tla fetša dikgwedi tše tshela o diriša leleme le lengwe le le lengwe le šele.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ge o ka ithuta maleme a mabedi a šele ka nako e tee, o tla fetša mengwaga ye 2 go yona. Ge o ithuta maleme a mabedi a šele ka nako e tee, gona o tla fetša mengwaga ye 2 go yona (palo ya maleme a šele ao a ithutilwego ka nako e tee go fihla maatla a a mabedi).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Letšatši le lengwe le le lengwe go swanetše go ba le dithuto tše 5-10 tša metsotso ye 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Ka kakaretšo, nako ya diklase e swanetše go ba iri goba go feta moo letšatši le lengwe le le lengwe! Fihlelela dikgao tša fasefase magareng ga dithuto. Ge go khutša magareng ga diklase go le telele, ke moo mantšu a šele a lebalwago (bona Wikipedia “Ebbinghaus Curve”). Dithuto tše 10 tša metsotso ye 5 ye nngwe le ye nngwe di kaone go feta dithuto tše 5 tša metsotso ye 10 ye nngwe le ye nngwe. Ge dithuto di le telele, ke moo tšweletšo ya gago e bago mpe... Lekanyetša nako ya thuto go se fete metsotso ye 10-15. Ge e ba o fetile nako yeo e beilwego, kgonthišetša gore o emiša thuto gomme o ye go ja, o iketle le go bapala. Nako ya fasefase ya thuto ga e lekanyetšwe, mohlala, eya ntlwaneng ya boithomelo gomme o bogele lelokelelo la dipapadi tša TV tšeo o di ratago moo ka nako e tee. Mohlala:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>O na le thuto ya diiri tše pedi ka leleme le šele gatee ka beke. A re re o swere mantšu a 100 ka hlogo thutong e tee. Ebbinghaus Curve e akanyetša gore ka morago ga beke o tla kgona go gopola mantšu a ka bago 10-20. Eupša ka lebaka la maitekelo a gago a go swara mantšu a mantši kudu a dinaga dišele ka hlogo ka nako e tee le thuto ye telele kudu, o tla kgona go gopola mantšu a 0-5 fela.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>O na le dithuto tše hlano tša metsotso e mehlano letšatši le lengwe le le lengwe. O swara ka hlogo mantšu a mafsa a 15 a šele ka letšatši gomme o boeletša mantšu a šele go tšwa dithutong tša nakong e fetilego. Ka go rialo, mo bekeng o tla gopola mantšu a 100 a šele.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Maleme ka moka a šele a na le bothata bjo bo swanago.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Mafelelo a mangwe a makatšago a mokgwa wa ka ke gore maleme ka moka a šele a na le bothata bjo bo swanago. Setšhaena = Seisemane = Serussia = Seturkey bjalobjalo. A re leke go bala:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Palo ya mantšu malemeng ka moka a šele e nyakile e swana.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Go raragana ga maleme a Yuropa le a Asia go nyakile go swana.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Go ya ka phihlelo ya-ka, batho bao ba sa rutegago ba ithuta maleme a šele ka lebelo.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ke eng seo se dirago gore maleme a ka Bohlabela a be thata go feta maleme a mangwe? Go ngwala! Malemeng a Yuropa, modumo o mongwe le o mongwe o na le tlhaka ya wona, gomme ka Setšhaena, lentšu le lengwe le le lengwe le na le semelo sa lona, ​​seo se raraganego ka makga a sekete. Gaešita le ge o ithuta maleme a “bonolo” a Yuropa, go bala ka leleme le šele go gatelela ka mo go feletšego kwešišo ya go theetša; ge o ithuta Setšhaena, ka moka go fetoga toro e bohloko...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Go kgonega bjang go bolela leleme le šele, eupša o sa kwešiše leleme le šele ka tsebe?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Na o kwele kamoo batho bao ba belegwego e le difoa ba bolelago ka mo go sa tlwaelegago? Le ge ba laola motšhene o mongwe le o mongwe wa leleme la bona, melomo, go hema bakeng sa mmiletšo o “nepagetšego” wa modumo o mongwe le o mongwe, tlhaka, lentšu. Eupša ga se ba ka ba kwa polelo yeo! Ka fao, o se ke wa leka go bolela leleme le šele pele o ka kwešiša leleme le le šele ka tsebe. Batho ba ditlaela ba hlola thulano ka go šomiša difomula tša thutapolelo, mola motho a kgona go “bolela” polelo ye šele, eupša a sa kwešiše polelo ye šele ka tsebe.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Na ruri o nyaka mmiletšo o nepagetšego ka leleme le šele? Ge e ba ee, gona theetša le go bolela kudu ka leleme le šele gomme bjoko bja gago bo tla tune mmiletšo wa gago. Ke ka lebaka la eng o bolela leleme la gabo o se na accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Go bala dipuku ka go hlaboša lentšu bakeng sa go kaonefatša mmiletšo wa gago ka leleme le šele go a tena.  Gomme dikoša ke kgetho ye kaone! Ke ile ka kgetha rap gore ke itlwaetše mmiletšo wa mantšu. Ge o le lešata go kaone. Ga go nyakege gore o sware dikoša tše dintši ka hlogo. O swanetše go swara koša e tee goba tše pedi ka hlogo fela ka leleme le šele, ka gobane re tlwaetša leleme le melomo ya rena go bitša medumo ya polelo ye šele.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Ke ka baka la’ng o swanetše go bona motho a bolela leleme le šele?  Ge o bona metšhene ya seboledi, go bonolo gore o kwešiše polelo ya sona. Ka morago, ge o leka go bolela leleme le šele, o tla boeletša metšhene ye ya seboledi ka go se lemoge.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ga o kgone go kwa goba go ba le bothata bja go kwa medumo ye mengwe ya polelo ye šele?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Na o thatafalelwa ke go kwa ditlhaka tše dingwe goba mantšu a leleme le šele? O se tshwenyege, se se ka se go thibele go ithuta leleme le šele. Ka mohlala, ela hloko kamoo wena ka noši o kgopamišago leleme la gabo. O se ke wa ithuta fonetiki ya leleme le šele.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Na o bone teko ye e kgahlišago ya mongwalo moo ditlhaka ka moka mantšung di lego ka go se kgethe, ka ntle le ditlhaka tša mathomo le tša mafelelo? Eupša mongwalo o sa dutše o kwešišega! Se se direga gape ge o ithuta leleme le šele. Ditlhaka tše dingwe tša leleme le šele o di kwa gateetee, ditlhaka tše dingwe o thoma go di kwa fela ka morago ga dikgwedi tše mmalwa.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Maleme a mangwe a na le di-o tše dintši, tše bjalo ka Sevietnam. Goba ditlhaka tše mmalwa \"s\", bjalo ka mohlala ka Serussia. Tsela ya go hlalosa phapano magareng ga bona? Tsela e nnoši ya go tšwa ke go bogela le go theetša leleme le šele ka nako e telele.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Na o ka rata go ithuta kamoo o ka lokišago koloi ya gago? Ke ka sewelo o swanetšego go lokiša koloi ya gago, gomme go tšea nako e telele go ithuta. Ka fao, o rata go ikgokaganya le lebenkele la go lokiša dikoloi. Na o nyaka go ithuta go ngwala? Na bonyenyane o ka ngwala bjalo ka bohlale bja maitirelo? Aowa..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Ke tekanyo efe ya polelo e šele yeo mohlweki le mofetoledi a e nyakago?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Ke maemo afe a polelo e šele yeo o e hlokago? Na o nyaka go šoma bjalo ka mofetoledi wa nako e tee kua China goba go sepela go dikologa Fora? Mohlomongwe o nyaka go makatša bohle ka mmiletšo wa gago wo o phethagetšego, tlotlontšu ya mantšu a dimilione tše 100? Ge e ba o nyaka leleme le šele bakeng sa poledišano ya letšatši le letšatši, gona tlwaetšo le thekgo di ka se go tšee nako e ntši.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ge e ba o nyaka go šoma Saudi Arabia goba China ka nako e kopana, gona ke ka baka la’ng o nyaka Searabia goba Setšhaena? Ke ka baka la’ng o ka fetša dikgwedi tše tshela o ithuta leleme le šele ge e ba o nyaka leleme le šele feela ngwaga o tee?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ge e ba go se go ye kae o tla ya dinageng dišele ka nako e telele, gona tlwaetša kwešišo ya gago ya go theetša polelo e šele ka mo go kgonegago. Dikgwedi tše sego kae pele o tloga o ya nageng e nngwe, dira gore polelo ya gago e šele e šome.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ge o ya go tloga ka morago ga mengwaga ye 1-2, gona gape tlwaetša kwešišo ya gago ya go theeletša ya polelo ya dinaga dišele ka mo go kgonegago. Gomme ge o fihla boemong bjo bo nyakegago bja leleme le šele, gona o swanetše go boloka leleme le šele ka memoring ka thušo ya dikanale tša TV (mokgwa wa go ema). Gomme gape, dikgwedi tše mmalwa pele o tloga o ya nageng ye nngwe, dira gore polelo ya gago e šome.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Moedi wa mengwaga 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Polelo ya gore bana ba ithuta leleme le šele ka lebelo go feta batho ba bagolo ke bošilo. Batho ba bagolo ba sekaseka popopolelo ka lebelo gomme ba swara mantšu a šele ka hlogo ka lebelo. Ke nagana gore ke ka fao bana ba mengwaga ya ka fase ga ye 14-15 ba sa swanelago go ithuta maleme a šele. Bana ba fetša mengwaga ye 7-10 tikologong ya polelo ya gabo bona go fihlelela maemo ao batho ba bagolo ba a fihlelelago ka dikgwedi tše tshela. Ge batswadi goba dithaka e se baboledi ba setlogo, gona bana ba ka se tsebe leleme le šele. O se ke wa tlaiša bana ba gago ka maleme a šele! Ge e ba o sa kgonthišege gore bana ba gago ba ya go ithuta goba ba šoma nageng e nngwe, gona o se ke wa ba gapeletša go ithuta leleme le šele.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Dialgorithm tša go tlwaetša tlotlontšu, popopolelo, go theeletša ka leleme le šele le go bolela ka leleme le šele.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ge o nyaka go ithuta leleme le šele, o se ke wa šomiša difilimi, dipodcast, šomiša fela lelokelelo la TV, anime. Ka gobane filimi e nngwe le e nngwe, khathune e na le tlotlontšu ya yona ya moswananoši. Gomme o swanetše go theeletša mantšu a tlwaelegilego kudu a leleme le šele nako ye telele gore o kgone go gopola mantšu a. Ka mohlala, o ile wa bogela filimi yeo e bolelago ka dingaka gomme wa swara lentšu “stethoscope” ka leleme le šele ka hlogo. Ke moka o bogela filimi yeo e bolelago ka di- dinosaur, gomme lentšu “stethoscope” le a lebalwa. Ka lebaka leo, o ile wa lahlegelwa ke metsotswana ye 10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ga se lelokelelo ka moka la dipapadi tša TV tšeo di swanetšego bakeng sa go ithuta leleme le šele. Ge e ba o ithuta Seisemane sa Amerika, gona hlokomologa mananeo ka moka a TV ao a nago le ditlhaka tša Brithania le tša Setaliana. Se se swana le go ithuta maleme a 2-3-4 a šele ka nako e tee. Sa pele o swanetše go ithuta Seisemane sa Amerika, ke moka o ka ithuta gabonolo ditlhaka tša go hlaboša tša Brithania le tša Maindia.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Mokgwa wa ka o šomiša sehlogo se tee fela sa ka fasana:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ditlhalošo tša mathomo ke ditlhalošo tša ka fasana tša mathomo, tšeo di fetoletšwego ke Mofetoledi ofe goba ofe wa Inthaneteng (mohlala, phetolelo ya go itiriša go tšwa go YouTube) ka lelemeng la gago la setlogo. Mofetoledi wa Inthaneteng ka dinako tše dingwe o na le mathata a popopolelo. Eupša Online Translator e dira phetolelo ye botse ya mantšu, e ela hloko seemo sa kakaretšo.  Se se re phološa go phopholetša phetolelo ya mantšu go tšwa go dikgetho tše 10-20 ka pukuntšung. Gomme kudukudu maiteko a gago ao a se nago mohola a go gopola dikgetho ka moka tša phetolelo ya lentšu le šele. Go bohlokwa kudu gore tatelano ya mantšu ao a fetoletšwego ka gare ga sehlogo se senyenyane e nyakile e swana le yeo e lego bidiong ya mathomo. Gomme sa bohlokwa kudu, o ka se kgone go bala ka polelo ye šele: dipukuntšu, ditlhalošo tša ka fasana tša mathomo, dipuku, ge o se wa fihlelela maemo a go theeletša kwešišo ya dikanale tša thelebišene tša dinaga dišele.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ditlhalošo tša bobedi ke ditlhalošo tša ka fasana tša mathomo. Di šomiše, ka mohlala, bakeng sa ditlhahlobo tša go tsena tša boditšhabatšhaba.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Pele o ithuta leleme le šele, kgetha lelokelelo la thelebišene leo le nago le poledišano e ntši kudu. Ge e le gore ke lelokelelo la TV leo le sa tsebjego, gona le bogele go se nene ka leleme la gago la setlogo go sekaseka boleng, go raragana le go pitlagana ga poledišano mo lelokelelong la TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tafola e bontšha lelokelelo la dipapadi tša TV tšeo ke bego ke di diriša go ithuta Seisemane. Leka go fokotša palo ya diphetogo go tloga go lelokelelo le bonolo la thelebišene go ya go dikanale tše di raraganego tša thelebišene. Eupša ganyenyane-ganyenyane oketša bothata bja lelokelelo la dipapadi tša TV e le gore go se be le mantšu a mantši kudu a mafsa le melao ya popopolelo.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Tlotlontšu.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Thutapolelo.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Polelo.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Boemo bja go tsena.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Letoto la dipapadi tša TV Alf, Metswalle.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Letoto la dipapadi tša TV Alf le Metswalle.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Boemo bja karolelano.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Letoto la dipapadi tša TV Tate wa Amerika, Mošemane wa Lapa, Kamoo ke Kopanego le Mmago.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>letoto la Banna ba Babedi le Seripa.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>letoto la Banna ba Babedi le Seripa.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Boemo bjo bo phagamego.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Letoto la dipapadi la TV The Simpsons, Teori ya Big Bang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Kwešišo ya go theeletša ka thelelo ya dikanale tša thelebišene.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ge e ba o se wa hwetša lelokelelo goba anime ka leleme le šele leo o le nyakago, gona diriša bidio efe goba efe yeo e nago le ditlhalošo tša ka tlase (Youtube, Netflix, bohlale bja maitirelo).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ga go nyakege gore o bogele lelokelelo la thelebišene go tloga mathomong go fihla sehleng sa mafelelo kudu, goba o kwešiše ka botlalo lelokelelo la dipapadi tša thelebišene ka tsebe. Ka dinako tše dingwe bogela lelokelelo le le raraganego kudu la thelebišene goba dikanale tša TV tša dinageng dišele; ge o kwešiša tlhalošo ya kakaretšo ya dipoledišano, gona tlolela maemong a latelago a go raragana ga lelokelelo la thelebišene. Ka mohlala, ka morago ga dihla tše nne tša Metswalle, o thoma go kwešiša bontši bja poledišano ka go The Big Bang Theory, ke moka o tlolela go bogela The Big Bang Theory. Gomme ge, ka morago ga dihla tše hlano tša The Simpsons, o thomile go kwešiša bahlaloši ba dipolotiki go CNN, gona tšwela pele go ya maemong a godimodimo...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ke be ke tšwafa ke go ithuta leleme le šele ka thušo ya lelokelelo le tee la thelebišene, ka gona ka nako e tee ke ile ka bogela lelokelelo la thelebišene la 3-5 la go raragana ka mo go lekanago, ke feto-fetoga magareng ga tšona metsotso e mengwe le e mengwe e 2-5. Ka mohlala, lelokelelo la thelebišene la “Banna ba Babedi le Seripa” le lekana ka go raragana le lelokelelo la thelebišene la “Bagwera,” gomme “Tate wa Amerika” e ka ba e lekana le “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Boemo bja \"Moferefere\". Ka go ithuta leleme le šele, ke dikgwedi tše 2-3 tša mathomo fela tšeo di lego thata.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>O swanetše go kgetha lelokelelo la dipapadi tša TV tše bonolo kudu go ithuta maleme a šele. Boemong bjo, ga re kwešiše gore mathomo le mafelelo a mantšu polelong ye šele di kae. Ge o kwešiša poledišano ye nnyane mo lelokelelong la thelebišene, gona kgonthišetša gore o tšwela pele go bogela lelokelelo la thelebišene, ga go nyakege gore o lebelele mantšu ka moka ao o sa a kwešišego ka pukuntšung. Ge e ba o sa kwešiše poledišano, gona bušetša morago bidio ka makga a 1-2-3. Aroganya dipoledišano tše telele ka dikarolo tša metsotswana ye 1-2, go swana le moo modiragatši a emago go se nene goba a hemago gona. Se se latelago ke algorithm ye e latelago:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Na o kwešišitše poledišano morago ga poeletšo ya 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ee. Re tšwela pele go bogela lelokelelo la dipapadi tša TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Aowa Re latela algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Na gantši o kwa lentšu leo ​​le sa kwešišegego polelong ya sešele leo le bopago lentšu goba seripa sa lentšu goba mantšu a mmalwa polelong ya sešele? Se e ka ba lentšu la maemo (\"tafola\", \"rena\", \"ditšhila\", \"dira\") goba lentšu leo ​​le fetotšwego ke molao wa popopolelo (\"botala\", \"go dirilwe\", \"ka\"). Swara mantšu ka hlogo bjalo ka lentšu leo ​​le šomišwago maemong a itšego, e sego bjalo ka lentšu ka sebopego sa “lediri la nako ye e fetilego leo le sa laolegego”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Phošo ye e swanago e direga mo ge o swara dinomoro ka moka ka hlogo ka nako e tee. Gomme ge o leka go bolela nomoro ya \"5\", o gapeletšega go bala go tloga go nomoro ya \"1\" go ya go nomoro ya \"5\".  Nomoro ye nngwe le ye nngwe e swanetše go swara ka hlogo ka thoko; o tla kopana le dinomoro tša “0” le “1” kgweding ya mathomo ya go ithuta leleme le šele bjalo ka dinomoro tše di tlwaelegilego kudu, gomme palo ya “9” e tla kopana le wena dikgwedi tše mmalwa ka morago. Mantšu a “nna”, “ka”, “setulo”, “nna” ke mantšu a mane a go fapana, ga go nyakege gore o a hlophe.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Kgetha feela mantšu a tlwaelegilego kudu ao o ka a swarago ka hlogo polelong e šele. Ka morago ga maiteko a gago a mathomo a go gopola lentšu ka kgopolong ya gago, ge e ba ka metsotso e 15 o sa kopane le lentšu le lelokelelong la thelebišene gape, gona o tla lebala lentšu le. Ka morago ga maiteko a gago a bobedi a go gopola lentšu, o tla ba le iri ye e ka bago e tee ya go kopana le lentšu le mo lelokelelong la TV, maiteko a boraro ke diiri tše 8, maiteko a bone ke diiri tše 24. Ke gore lentšu le le swanetše go tšwelela lelokelelong la thelebišene gantši ka mo go lekanego moo o ka se lebalego lentšu le. Ge e ba sefofane se sa tšee lebelo la go feta dikhilomithara tše 180 ka iri, se ka se tsoge se fologile.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ee. Ruri o kwele lentšu le lengwe leo le sa tsebjego polelong e šele ka makga a mmalwa. Leka go hwetša lentšu le ka gare ga thaetlele ya ka fasana ka leleme la gabo. Ge e ba o sa kgonthišege gore o hweditše lentšu le le nepagetšego ka gare ga sehlogo se senyenyane ka leleme la geno, gona tlola lentšu leo ​​nakong e tlago. Ge o na le bonnete, gona theeletša karolo ya poledišano ka makga a 1-2-3 moo lentšu le le lego gona gore o kgone go kwa le go gopola lentšu le gabotse. Ge e ba e le lentšu leo ​​le tlwaelegilego e le ka kgonthe polelong e šele, gona o tla bona lentšu le gape le gape. Ka morago ga go kopana le lentšu le le lengwe le le lengwe, nako ya polokelo ya lentšu le ka kgopolong ya gago e tla oketšega. O se ke wa ela hloko mantšu a sa tlwaelegago! Lwantšha kganyogo ya go swara mantšu ka moka ka hlogo ka leleme le šele ao o sa a kwešišego! Ga go na mohola! Ge o sa kgone go hwetša synonym ya go gopola lentšu mo metsotswana ye 10-20, gona tlogela lentšu le bakeng sa nako ye e tlago.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Aowa Tšwela pele go bapa le algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. O tseba mo e nyakilego go ba mantšu ka moka a leleme le šele, eupša ga o kwešiše dipoledišano?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ee. Se se ra gore bothata bo amana le popopolelo. Mo metsotswana ye 20-30 o swanetše go sekaseka poledišano yeo e lego mo lelokelelong la thelebišene, gore ke mantšu afe a šele le gore mantšu a a bopa molao wa popopolelo bjang (“Ge.., gona..”, “Ba swanetše go ba..”, “.. e agilwe..”). Ge o bona gore se se go thata kudu, gona tlola poledišano ye nakong ye e tlago.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ge o kwešiša gore ke mantšu afe a šele ao a bopago sebopego sa thutapolelo sa poledišano, sekaseka gore ke gakae o kopanago le molao wo wa thutapolelo (“Ke tla,” “you won’t”). Ge o nagana gore ke ka sewelo o bonago kago ye bjalo ya thutapolelo, gona o se ke wa boeletša poledišano ye lelokelelong la thelebišene. Ge e ba go bonagala go wena gore gantši o kopana le dipolelo tše bjalo tša thutapolelo, gona theetša poledišano ye lelokelelong la thelebišene ka makga a mangwe a sego kae. Theeletša ka kelohloko kudu mantšu a polelong ye šele ao a bopago molao wa thutapolelo, gomme o a gopole bjalo ka lentšu le tee, mothalotheto. Ka mohlala, go swana le mmiletšo wa nomoro ya gago ya mogala. \"1, 2, 3, 4, 5\" e kwagala gabotse go feta \"5, 6, 2, 2\" goba \"56, 22.\" O swanetše go theeletša \"5, 6, 2, 2\" nako ye telele go itiriša molao wo wa popopolelo. “O swanetše”, “O hloka ka gobane” ke mantšu a mabedi a go fapana.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Aowa Bala sehlogo se senyenyane gomme o tšwele pele o bogela lelokelelo la dipapadi tša TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Karolo e thata kudu e fedile! Re leka go bolela leleme le šele.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ge o nagana gore o na le maemo a lekanego go bogela lelokelelo la dipapadi tše bonolo tša TV, gona lebelela fela lelokelelo la dipapadi tša TV diiri tše 1-2 ka letšatši go boloka leleme le šele kgopolong ya gago. Ka go realo, ka gare ga mengwaga ye 1-2, o tla fihlelela maemo a kwešišo ya dikanale tša thelebišene. Eupša ge e ba o nyaka go fihlelela boemo bjo bo phagamego ka pela, gona a re fetošeng algorithm ganyenyane.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>O swanetše go theeletša ka mehla mantšu a polelong ye šele ao a bopago popopolelo ya polelo ye šele. Eupša ka baka la se, palo ya ditiragalo tša lelokelelo la thelebišene tšeo di bogelwago e a fokotšega, gomme ka baka leo kgolo ya tlotlontšu ya gago e a ema. Tsela ya go rarolla bothata bjo?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Bogela lelokelelo la dipapadi tša TV tšeo di hlohlago go oketša tlotlontšu ya gago; O se ke wa sekaseka popopolelo mo lelokelelong le la TV; Fetša 70% ya nako ya gago mo lelokelelong le la dipapadi tša TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Go ithuta popopolelo, šomiša lelokelelo la thelebišene leo le nago le palo ye nnyane ya mantšu ao a sa tsebjego a leleme le šele; o se ke wa swara mantšu ka hlogo ge o bogetše lelokelelo le la thelebišene; Fetša 30% ya nako ya gago mo lelokelelong le la dipapadi tša TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Boemong bjo o ka tlwaetša polelo ya gago. Ge o sa kwešiše polelo ye šele maemong ao o nyakago go a bolela, o tla swanelwa ke go tšwela pele go ithuta tlotlontšu le popopolelo.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Mathomong o swanetše go bolela ntle le mafelelo a maina, mabaka a madiri, dikapolelo.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Diriša fela mantšu le melao ya popopolelo yeo o e gopotilego mo metsotswaneng ye 2-3 ya mathomo!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>O se ke wa diriša dipuku tša go ithuta le dipukuntšu!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>O se ke wa tshwenyega ka mmiletšo o nepagetšego!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Ka mohlala, o nyaka go bolela polelwana ye e rego “O swanetše go ya lebenkeleng gomme o reke maswi”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Wena. Moo. Kudu” ke maiteko a gago a mathomo a go bolela. Se se latelago, o šupa ka lehlakoreng la lebenkele le go leba mapotlelong a se nago selo a maswi.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Maswi. O swanetše” - maiteko a gago a bobedi mo bekeng.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Wena. Rekiša. Lebenkele. Maswi\" - ka dibeke tše tharo.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ga go nyakege gore o sware mantšu a šele ao a sa tsebjego le melao ya popopolelo ka hlogo mo!  O swanetše go leka go bolela polelwana yeo ka makga a mmalwa, ke moka o tla e bolela ka go itiragalela.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Re a lebogiša! Ga bjale o seboledi sa setlogo. Go theeletša polelo e šele le go bolela leleme le šele go šongwa ke bjoko bja gago ntle le go tšea karolo ga monagano wa gago wo o lemogago.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Ge o fihla maemong a lelokelelo la dipapadi tša TV tše thata, ga o arole lelokelelo la dipapadi tša TV bakeng sa popopolelo le lelokelelo la dipapadi tša TV bakeng sa tlotlontšu. Lebelela lelokelelo la dipapadi tša TV ka lebelo le legolo, leka go khutša ka tlase go bogela lelokelelo la dipapadi tše dintši tša TV ka mo go kgonegago. Eupša o swanetše go kwešiša bontši bja poledišano lelokelelong la TV gore o be le kgahlego. Swara ka hlogo fela mantšu a dinaga dišele gantši kudu dipoledišanong metsotso ye mengwe le ye mengwe ye 2-5 gomme o sekaseke popopolelo ya dipolelo tše di sa kwešišegego mo lelokelelong la thelebišene metsotso ye mengwe le ye mengwe ye 3-10. Ka mehla akgofiša, leka go dira diema tše mmalwa...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Bothata bjo bogolo bja maemo a ke gore o swanetše go ikgapeletša ka mehla go ithuta. O nyaka go iketla le go bogela lelokelelo la dipapadi tša TV, eupša o ka se kgone go dira seo. O swanetše go theetša ka kelohloko ka mehla polelo e šele ge o bogetše lelokelelo la dipapadi tša thelebišene.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Ge o thoma go kwešiša lelokelelo la ditaba tša thelebišene tše di raraganego, ka dinako tše dingwe bulela dikanale tša ditaba tša dinaga dišele. Na o ikemišeditše go tšwela pele go ya maemong a thata kudu - maemo a dikanale tša TV? O swanetše go kwešiša bontši bja poledišano dikanale tša ditaba tša dinaga dišele.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Matšatši a mmalwa a mathomo o tla ba ka gare ga stupor ka lebaka la gore ga o kwešiše polelo ya dinaga dišele dikanale tša TV tša dinaga dišele. Ema go se nene. Bontši bja mantšu a dinaga dišele ao o sa a kwešišego ao o a kwago thelebišeneng ke ao ge e le gabotse o šetšego o a tseba. Ka morago ga lebakanyana o tla ikwa o thomile go kwešiša. The algorithm bakeng sa dikanale TV e tšoana le algorithm bakeng sa rarahaneng thelevishene letoto la lihlooho tse. E no se bogele dikanale tša TV tše di nanyago goba tše thata, go swana le “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Go ithuta maleme a šele go phethilwe.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Bohlatse bja dipalo bja mokgwa wa ka wa go ithuta maleme a šele.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Ithute leleme le tee feela le šele ka nako e tee.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>O se ke wa ithuta leleme le šele nako ye telele.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Ithute leleme le šele letšatši le lengwe le le lengwe.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Methaladi ye serolane ke mantšu a lebetšwego. Ge o ithuta polelo ye šele ka fase, ke moo setshekamelo sa koba se lego se segolo, ke moo o lebalago mantšu a mantši a sešele (nako ya thuto ya polelo ye šele ke diiri tše 2, iri e tee le metsotso ye 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Mothaladi wo mohwibidu wo o tiilego ke pakane ya gago ya go ithuta mantšu a 1000 ka matšatši a 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Mola o motala wa marontho - nako ya thuto iri e tee letšatši le lengwe le le lengwe; go swara mantšu a 1000 ka hlogo ka matšatši a 150 (mola wo mohwibidu wo o tiilego + mola wo mosehla iri ye 1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mola wa marontho a matala - nako ya thuto ke diiri tše 0.5 letšatši le lengwe le le lengwe; go swara mantšu a 1000 ka hlogo ka matšatši a 400 (mola wo mohwibidu wo o tiilego + mola wo mosehla metsotso ye 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ditirišo</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Ditirišo tša mongwadi tša go ruta kwešišo ya go theeletša le go bolela ka polelo efe goba efe ye šele.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android tirišo ya go itlwaetša go bolela ka leleme le šele.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Tse dingwe ka ga tirišo</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Mathata a magolo a go ithuta</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Mantšu a mantši kudu ao a sa nyakegego. Ge o thoma go ithuta, o swanetše go kwa le go šomiša fela mantšu a 100–300 ao a tlwaelegilego kudu. Eupša bophelong bjo bo tlwaelegilego, o kwa leleme le šele ka moka ka nako e tee. Ka baka la se, o ithuta ka go nanya. 70–80% ya mantšu ga a nyakege mathomong - a šitišana le go gopola mantšu a bohlokwa. Tirišo ya rena e tloša mantšu ao a sa nyakegego polelong ya dinaga dišele.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Go thata go hwetša dingwalwa tše di kgahlišago. Go thata go hwetša dipuku le diwepesaete ka leleme leo o ithutago lona. Mo tirišong ye o ka theeletša dipuku le mafelo afe goba afe. Di ka ba tša ngwalwa ka leleme la boraro leo o sa le tsebego le gatee.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Loketseng go itlwaetša ge o le leetong. Tsela e kaone ya go itlwaetša polelo ke ge o sepela goba o le tseleng ya go ya mošomong. Go efoga go lebelela skrine, o ka laola tirišo o diriša dikonope go di-headphone tša gago, mogala, toeba ya Bluetooth, taolo ya kgole goba joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Go itokišeletša mošomo</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Kgetha bogolo bja pukuntšu. Bontšha gore o nyaka go tlwaetša mantšu a makae. Mohlala, mantšu a 100-300. Kgonthišetša gore o bulela phetolelo ya AI. Ka ntle le yona, mofetoledi wa ka mehla (Google goba Bing) o tla šoma, yo a sa tsebego go nolofatša sengwalwa.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Kgetha bolelele bja polelwana. Laetša mantšu a bonnyane le bjo bogolo ao tirišo e tlago go a bala ka nako e tee. Go thoma, go kaone go kgetha mantšu a 2-5 (goba di-hieroglyph).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Kgetha maleme. Bontšha leleme la geno le leleme le šele leo o ithutago lona.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Beha ditaolo. Abela di-swipe goba dikonope mo founong ya gago le di-headphone bakeng sa ditiro tše pedi: hlagiša lentšu la polelwana ya bjale ka leleme le šele; tšwela pele go polelwana ye e latelago gomme o e hlagiše ka leleme la gabo (ye ke tsela ye kaone ya go itlwaetša).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Tsela ya go tlwaetša</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klika kae goba kae mo sengwalong mo wepsaeteng goba ka pukung. Sedirišwa se tla bala polelwana ya mathomo ka leleme la gago la setlogo.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Leka go bolela polelwana ye ka go hlaboša leleme leo o ithutago lona.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klika konope go kwa polelwana ye ka leleme le šele. Bapetša kgetho ya gago le kgetho ya AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klika konope ye e latelago. Sedirišwa se tla bala polelwana ye e latelago ka leleme la gago la setlogo.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Dikarolo tša tirišo</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Bula libaka ka dithepo le difaele ho tloha sesebediswa (FB2, EPUB, DOCX, TXT le dipolokelo).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Bala sengwalwa ka maleme a setlogo le a šele ka lebelo le le fapanego. O ka diegiša polelo ya dinaga dišele gore o e kwešiše gakaone.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>E fetolela sengwalwa ka bafetoledi bao ba agetšwego ka gare goba ka AI yeo o e kgethilego.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>E thekga ditirelo tšeo di sepelelanago le OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>E šoma ka morago. O ka tima skrine, go bala le taolo ya sengwalwa go tla tšwela pele.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Supports taolo ya dikonopo leha e le efe: ka fono, Bluetooth toeba, taolo ya remoutu kapa khiboto.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome katoloso bakeng sa go itlwaetša go theeletša kwešišo ya polelo e šele.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Tse dingwe ka ga tirišo</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Mathata a magolo a go ithuta maleme</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Mathomong a tlwaetšo, motho o swanetše go kwa fela mantšu a 100–300 ao a tlwaelegilego kudu. Eupša polelong e tlwaelegilego mantšu ka moka a leleme le šele a a kwewa. Ka lebaka la se, go ithuta go nanya kudu. Mathomong, 70–80% ya mantšu ga a nyakege. Di šitišana fela go gopola mantšu a magolo. Ka fao, tirišo ya rena e tloša mantšu ao a sa nyakegego polelong.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Go na le dibidio tše di rutago moo go kwewago mantšu a bonolo feela. Eupša di a tena kudu, gomme batho ba tlogela go ithuta. O sa dutše o ka hwetša dibidio tše di kgahlišago tše di rutago bakeng sa maleme a mahlano ao a tumilego kudu lefaseng. Go maleme a mangwe se se nyakile se sa kgonege. Eupša batho ba nyaka go ithuta maleme go tšwa go mohuta le ge e le ofe wa bidio, go swana le ao ba a bogelago letšatši le letšatši.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Boitokišo</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Kgetha bogolo bja pukuntšu. Bontšha gore o nyaka go tlwaetša mantšu a makae. Ka mohlala, go tloga go mantšu a 100 go ya go a 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Kgontšha phetolelo ya AI. Se ke selo seo se swanetšego. Ka ntle le AI, phetolelo ya ka mehla le go bapala ka lentšu go tšwa go Google goba Bing di tla šoma.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Kgetha maleme. Hle bontšha leleme la gabo le leleme leo o ithutago lona.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Beakanya kgato ya go boela morago. Kgetha nako ya go boela morago le ya go ya pele. Bakeng sa ba qalang, kgetho e molemo ka ho fetisisa ke 1 motsotsoana.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Tsela ya go tlwaetša</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klika kae goba kae mo sengwalong mo wepsaeteng goba ka pukung. Sedirišwa se tla bala polelwana ya mathomo ka leleme la gago la setlogo.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Leka go bolela polelwana ye ka go hlaboša leleme leo o ithutago lona.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klika konope go kwa polelwana ye ka leleme le šele. Bapetša kgetho ya gago le kgetho ya AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klika konope ye e latelago. Sedirišwa se tla bala polelwana ye e latelago ka leleme la gago la setlogo.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Thekga</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Puku le weposaete ke tša mahala. Ge e le gore mokgwa wo o go thušitše, botša ba bangwe ka wona goba o ngwalele mongwadi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Puku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Tsela ya go ba seboledi sa setlogo sa maleme a šele ka dikgwedi tše 4”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Dikgokagano</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Polelo ya sebaka</h2>"
+    }
+  }
+}

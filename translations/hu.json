@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "hu",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Ugrás a könyv fejezeteihez</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Könyv</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Alkalmazások</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Támogatás</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Hogyan lehetsz 4 hónap alatt anyanyelvi beszélővé</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Az idegennyelv-tanulás leggyorsabb módja.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">A módszer fő gondolata a televíziós csatornák hangzásbeli megértésének gyors elérése, az általános jelentés megértése, a részletek elemzése nélkül. A teljes könyv alább található: kattintson egy fejezetre a kibontásához.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Olvass egy könyvet</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Szerzői pályázatok</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Támogassa a szerzőt</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Könyv</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Az idegennyelv-tanulás leggyorsabb módja.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Módszerem fő gondolata az, hogy gyorsan elérjem a televíziós csatornák hangzásbeli megértését, megértve az általános jelentést, anélkül, hogy megértenék a részleteket. Nem tanulsz idegen nyelvet, hanem egy idegen nyelv anyanyelvi beszélője leszel. A televíziós csatornák nagy sebességgel és nagy sűrűségű beszélt nyelvvel rendelkeznek, ami lehetővé teszi a maximális nyelvtan és szókincs elérését. Ezen a szinten az idegen nyelvet erőfeszítés nélkül karbantartják és fejlesztik. A cél pedig az, hogy elérd ezt a szintet, különben egy idegen nyelv tanulása örökké tart.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>A következő lépés az, hogy minden nap minél több tévésorozatot, filmet és tévéműsort nézzünk, próbáljuk megérteni az idegen beszéd részleteit. Hat hónap alatt az idegen beszéd akár 80 százalékát is megérti.  Néhány év múlva az idegen beszéd akár 95 százalékát is érteni fogja. A külföldi tévécsatornák fülből való megértése után könnyű lesz megtanulni olvasni, írni és beszélni egy idegen nyelvet.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ne olvasson idegen nyelvű könyveket vagy feliratokat, ha nem érti az idegen nyelvet fülből.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>A könyvek, a feliratok beszélt nyelv, amelyet a hallórendszerből a vizuális rendszerré alakítanak át. Ez olyan, mintha a szagot és az ízt szöveggé alakítaná: \"A banán burgonya és cukor.\" Az írott nyelv a beszélt nyelv tömörítésének és továbbításának egyik módja, így az idegen nyelv ily módon történő elsajátítása lehetetlen. Hasonlítsa össze például egy kis párbeszéd méretét egy filmben, amelyet videofájlként, hangfájlként és szövegfájlként mentett. Ezerszeres a különbség ezek között a fájlok között – Ön szerint ez felesleges információ?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Például: „Mit csinálsz ma?” csak így tudsz írni. A beszélt nyelvben ennek a kifejezésnek több ezer kiejtése van. Ez az anyanyelvi beszélő tulajdonságaitól függ:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Anyanyelv</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Lakóhely</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Társadalmi helyzet</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Beszédhibák, betegségek</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Az embert anyanyelvének spektruma korlátozza, vagyis bizonyos hangfrekvenciákon beszél és hall. Ennek megfelelően csak ezeken a frekvenciákon tud idegen nyelveket hallani és idegen nyelveket beszélni.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>A nyelvészet a végtelen beszélt nyelvet kevés szóra és nyelvtani szabályra redukálja. Ugyanakkor a nyelvészet kifejezetten bonyolítja az írott nyelvet, ami még jobban eltávolodik az eredeti beszélt nyelvtől.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Mi az a hieroglifa írás? Ilyenkor a szó írásmódja és átírása eltér egymástól. És kiderül, hogy az angol és az arab is részben hieroglif írás, mint a kínai nyelv. Hogyan lehet így idegen nyelvet tanulni?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Az idegen betűket tetszés szerint olvashatja, például az \"A\" betűt \"B\" betűként, a \"B\" betűt \"274\"-ként, a \"C\" betűt \"ABC\"-ként és így tovább! De ez nem akadályozza meg az írott idegen nyelv megértését. Ily módon létrehozza egy idegen nyelv saját változatát, de ha egy idegen nyelvet anyanyelvi beszélővel szeretne kommunikálni, akkor nem fogja tudni megérteni egymást. Ez történik például, ha tankönyvek, oktatóanyagok segítségével tanul egy idegen nyelvet, ahol egy idegen nyelv fonetikáját hozzávetőlegesen az anyanyelvének hangjai írják le.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Lehetséges csak mentálisan edzeni az izmait? Miért gondolod, hogy így meg lehet tanulni az idegen beszédet fülből megérteni (a dobhártya mozgása). Vagy tanuljon meg idegen nyelven beszélni (az ajak és a nyelv izmainak mozgása)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Az igazi „idegen nyelv” azt jelenti, hogy „idegen nyelvet” hall, és szükségszerűen „idegen nyelvet” lát. Ha csak az idegen beszédet hallgatod, de nem látod a teljes szövegkörnyezetet, akkor nem tudod pontosan, mi történik. A könyvből állítólag mindent kitalálsz, de lehetetlen mindent leírni. Ez felveti azt a problémát, hogy hogyan válasszuk ki a megfelelő fordítást egy idegen szóhoz több lehetőség közül.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ha idegen nyelvet tanul az idegen nyelvű feliratokkal ellátott televíziós sorozatokon keresztül, akkor valójában két különböző idegen nyelvet tanul egyszerre - egy írott és egy beszélt nyelvet. És mivel az emberi vizuális rendszer tízszer erősebb, mint a hallórendszer, egy idegen szóra több idegen betűből álló képként emlékszik, és ez a kép elnyomja a hangszót. Ezért nagyon könnyű megtanulni idegen nyelven olvasni, és lehetetlen megtanulni idegen nyelvű televíziós sorozatokat hallgatni.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Mely idegen szavakat érdemes megjegyezni most, melyeket később, és mely szavakat soha nem szabad megjegyezni.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>A legnehezebb dolog egy idegen nyelv tanulása során a szókincs. Szinte az összes idegen szót, amelyet megpróbáltál emlékezni, egy idő után elfelejted. Ennek nagyon egyszerű az oka, az agy legfőbb szuperereje a felejtés. Az anyanyelved is folyamatosan feledésbe merül és újratermelődik, mert állandóan anyanyelveden hallgatsz, beszélsz és gondolkodsz. Vagyis minél kevesebbet hallgatsz, beszélsz és gondolkodsz anyanyelveden vagy idegen nyelven, annál kisebb a szókincsed.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Lehetetlen elsőre emlékezni egy idegen szóra! Minden próbálkozás, amellyel egy idegen szóra emlékezni (szónként kb. 5-30 másodperc eltelt idő), vagy ha ezt az idegen szót filmekben vagy szövegekben hallja (szónként kevesebb mint egy másodperc), megnöveli a szó „tárolási idejét” a memóriában.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Az első kísérlet arra, hogy megjegyezzen egy idegen szót - egy idegen szó „tárolási ideje” a memóriájában körülbelül 15 perc (nézze meg a Wikipedia „Ebbinghaus-görbét”).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Második próbálkozás egy idegen szóra emlékezni vagy egy idegen szó első felismerése filmben vagy szövegben.. 1 óra.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Harmadik kísérlet idegen szóra emlékezni vagy idegen szó második felismerése filmben vagy szövegben.. 8 óra.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>A negyedik próbálkozás egy idegen szóra emlékezni vagy a harmadik idegen szó felismerése filmben vagy szövegben.. 24 óra.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Ügyeljen arra, hogy mennyi ideig tart megjegyezni egy idegen szót, és mennyi ideig tart az idegen szó egyszeri megismétlése. 100-szoros a különbség, de a hatás ugyanaz!!! Ezért, hogy ne pazarolja az időt az idegen szavak memorizálására, folyamatosan felül kell vizsgálnia a szókincsét. Mi lehet jobb, mint a TV hírcsatornák, amelyek 100-300 szót ismételnek percenként?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Miért használhatatlanok az idegen szavakat tartalmazó kártyák? Tegyük fel, hogy emlékezni szeretne a „papaya” idegen szóra. Minden nap ezer idegen szót olvasol és hallasz. Ennek a szónak a gyakorisága a szövegben 20 000 szónként egyszer fordul elő, vagyis ezt a szót háromhetente egyszer látja, és 15 perc múlva elfelejti. Hány ilyen szavad van? Szinte minden...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ezért sok évnyi idegen nyelv tanulása után több tucat szóból áll a szókincs. De ha naponta több órán keresztül 100-200 szó/perc sebességgel néz televíziós csatornákat, akkor emlékezhet olyan ritka szavakra, mint a „papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Kiderül, hogy minden szónak megvan a maga sebessége, amikor meg tudod jegyezni ezt a szót. Ha a hallás utáni szövegértés sebessége alacsonyabb, akkor ezt a szót biztosan elfelejti.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Hogyan tanuljunk meg helyesen és gyorsan egy idegen szót.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Például emlékezni szeretne a „madár” idegen szóra. Anyanyelvén ez az idegen szó nagyjából úgy hangzik, mint „fa”, „piros”, „kerék”. A „madár” és a „fa” nem elég jó lehetőség a szó memorizálására. Még egy próbálkozás. Úgy tűnik Önnek, hogy ez az idegen szó megközelítőleg úgy hangzik, mint a „munka”, „csirke” szavak az anyanyelvében. A \"csirke\" nagyszerű lehetőség egy idegen szó memorizálására.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Mintha nem idegen nyelvet tanulnál, hanem szinonimákkal bővítenéd az anyanyelvedet. És akkor a belső frekvencia megváltoztatásával anyanyelvéről idegen nyelvre vált, mint ahogy anyanyelvéről trágár nyelvre.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Hogyan válaszolna a „ha ha ha” kérdésre? (egy bizonyos idegen nyelv gyakorisága)? Azt hiszem, a válaszod az lenne, hogy \"la la la\".</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">A nyelvtan megakadályozza, hogy idegen nyelvet tanuljon.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Önállóan kell elemeznie az idegen beszédet, és minden „nyelvtani szabályt” egy szóként kell megjegyeznie. Nagyon fontos, hogy ne legyen nyelvtan: melléknevek, főnevek, a jövő idő huszonötödik passzív formája. Amikor a „munka” szót igeként határozza meg, túlterheli magát felesleges információval, ami megakadályozza, hogy idegen nyelvet tanuljon. Nem az a célod, hogy megjegyezz egy nyelvtani szabályt, hanem addig gyakorolj, amíg teljesen automatikussá nem válik, mint az anyanyelveden.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>A nyelvtan egy áltudomány. Például, ha a köznyelvben az „5” szám gyakran megtalálható a „26” szám után, akkor ez egy nyelvtani szabály. Ha a 26-os szám után egy másik szám fordul elő, akkor ez kivétel vagy idióma. Ezért a nyelvtan a beszélt nyelvnek csak 5-10%-át írja le. Vagyis a nyelvtan matematika, ami húsz-harminc számjegyből áll (a, m, s...), de itt kétszer kettő nem egyenlő négy.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ha megtörténik az elképzelhetetlen, és emlékszel az összes nyelvtant, akkor nem fog tudni kommunikálni anyanyelvi beszélőkkel. Láttad, milyen lassan beszélnek az emberek a nyelvtankönyvek segítségével? Ennek az az oka, hogy agyi processzoraik túlterheltek nyelvtani szabályokkal. Miért beszélnek ezek az emberek később szünet nélkül? Mert fokozatosan automatizálják egy idegen nyelv nyelvtanát. „Rapping” „Rímelés” „MCing”. – La-la-la. Minek memorizálni egy idegen nyelv összes matematikáját? Azonnal elkezdhet rímelni, fokozatosan növelve a nyelvtani szabályok összetettségét.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Egyszerre csak egy idegen nyelvet tanulj.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ne légy kapzsi! Ne tanulj egyszerre két vagy több idegen nyelvet, különben egyetlen nyelvet sem fogsz megtanulni. Példa:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ha két idegen nyelvet tanul meg egymás után, akkor hat hónapot fog szánni mindegyik idegen nyelvre.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ha egyszerre két idegen nyelvet tanul, 2 évet fog rászánni. Ha két idegen nyelvet tanul egyszerre, akkor 2 évet fog rá fordítani (az egyidejűleg tanult idegen nyelvek száma kettő erejéig).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Minden nap legyen 5-10 10-5 perces tanóra.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Összességében az órák időtartama minden nap egy óra vagy több legyen! Minimális intervallumok elérése az órák között. Minél hosszabb szünet van az órák között, annál több idegen szót felejtenek el (lásd a Wikipédia „Ebbinghaus-görbe”). 10, egyenként 5 perces lecke jobb, mint 5, egyenként 10 perces óra. Minél hosszabbak az órák, annál rosszabb a termelékenység... Korlátozza az óra időtartamát 10-15 percnél nem hosszabbra. Ha túllépte az időkorlátot, feltétlenül hagyja abba a leckét, és menjen enni, pihenni és játszani. Az óra minimális időtartama nincs korlátozva, például menjen ki a WC-re, és nézze meg ott a kedvenc tévésorozatát egyszerre. Példa:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Hetente egyszer van egy kétórás idegen nyelvi órád. Tegyük fel, hogy 100 szót memorizáltál egy leckében. Az Ebbinghaus-görbe becslése szerint egy hét múlva körülbelül 10-20 szót tudsz felidézni. De mivel túl sok idegen szót próbál egyszerre megjegyezni, és egy nagyon hosszú lecke miatt, csak 0-5 szót fog tudni megjegyezni.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Minden nap öt, öt perces órája van. Naponta 15 új idegen szót memorizálsz, és megismételsz az előző leckékből származó idegen szavakat. Így egy héten belül 100 idegen szóra fog emlékezni.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Minden idegen nyelvnek ugyanolyan nehézségei vannak.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Módszerem másik fantasztikus hatása, hogy minden idegen nyelv azonos nehézségű. kínai = angol = orosz = török ​​és így tovább. Próbáljuk kiszámolni:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>A szavak száma az összes idegen nyelvben közel azonos.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Az európai és az ázsiai nyelvek összetettsége szinte azonos.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Tapasztalatom szerint az iskolázatlanok gyorsabban tanulnak idegen nyelveket.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Mi teszi a keleti nyelveket nehezebbé, mint a többi nyelvet? Írás! Az európai nyelvekben minden hangnak saját betűje van, a kínaiban pedig minden szónak megvan a maga karaktere, ami ezerszer bonyolultabb. Az idegen nyelvű olvasás még „könnyű” európai nyelvek tanulmányozása során is teljesen elnyomja a hallás utáni szövegértést; amikor kínaiul tanulsz, az egész rémálommá válik...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Hogyan lehet beszélni egy idegen nyelvet, de nem érteni az idegen nyelvet fülből?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Hallottad, milyen szokatlanul beszélnek azok, akik süketen születtek? Bár nyelvük, ajkuk minden mozdulatát, légzésüket irányítják minden hang, betű, szó „helyes” kiejtéséért. De soha nem hallották a beszédet! Ezért ne próbáljon meg idegen nyelven beszélni, mielőtt ezt az idegen nyelvet fülből meg nem értené. A buták nyelvtani képletek segítségével olyan paradoxont ​​kreálnak, amikor az ember tud „beszélni” egy idegen nyelvet, de fülből nem érti az idegen beszédet.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Valóban szüksége van a helyes kiejtésre egy idegen nyelven? Ha igen, akkor hallgass és beszélj sokat idegen nyelven, és az agyad beállítja a kiejtését. Miért beszéli az anyanyelvét akcentus nélkül?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Unalmas a könyvek hangos olvasása, hogy javítsa a kiejtését idegen nyelven.  És a dalok a legjobb választás! A rapet választottam a kiejtés gyakorlására. Minél hangosabb, annál jobb. Nem kell sok dalt megjegyezni. Csak egy-két idegen nyelvű dalt kell megjegyezni, mert nyelvünket és ajkainkat edzzük az idegen nyelv fonémáinak kiejtésére.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Miért kell látnia valakit, aki idegen nyelven beszél?  Ha látja a beszélő mozdulatait, könnyebben megérti a beszédét. Később, amikor megpróbál beszélni egy idegen nyelvet, öntudatlanul ismételni fogja a beszélő mozdulatait.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Nem hall vagy nehezen hall egy idegen nyelv fonémáját?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Nehezen hall néhány idegen nyelvű betűt vagy szót? Ne aggódjon, ez nem akadályozza meg az idegen nyelv tanulását. Figyeld meg például, hogyan torzítod el az anyanyelvedet. Ne tanulj idegen nyelv fonetikáját.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Látott-e olyan érdekes kísérletet szöveggel, amelyben a szavak összes betűje véletlenszerű, kivéve az első és az utolsó betűt? De a szöveg továbbra is érthető! Ez akkor is előfordul, ha idegen nyelvet tanulunk. Egyes idegen nyelvű betűket azonnal hallani, néhány betűt csak néhány hónap múlva kezd hallani.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Egyes nyelvek több o-val is rendelkeznek, például a vietnami. Vagy több \"s\" betű, mint például oroszul. Hogyan magyarázható el a köztük lévő különbség? Az egyetlen kiút az, ha sokáig nézel és hallgatsz egy idegen nyelvet.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Szeretné megtanulni javítani autóját? Ritkán kell megjavítania az autót, és sok időbe telik a tanulás. Ezért inkább egy autószervizhez forduljon. Szeretnél megtanulni írni? Tudsz legalább mesterséges intelligencia módjára írni? Nem..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Milyen szintű idegen nyelv kell egy takarítónak és fordítónak?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Milyen szintű idegen nyelvtudásra van szüksége? Szinkrontolmácsként szeretne dolgozni Kínában, vagy körbeutazni Franciaországot? Talán mindenkit meg akar lepni tökéletes kiejtésével, 100 millió szóból álló szókincsével? Ha szüksége van egy idegen nyelvre a mindennapi kommunikációhoz, akkor a képzés és a támogatás nem sok időt vesz igénybe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ha Szaúd-Arábiában vagy Kínában szeretne dolgozni rövid ideig, akkor miért van szüksége arab vagy kínai nyelvre? Miért töltene hat hónapot idegen nyelv tanulásával, ha csak egy évre van szüksége idegen nyelvre?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ha hamarosan hosszabb időre külföldre készül, akkor amennyire csak lehetséges, képezze az idegen beszéd hallásértését. Néhány hónappal azelőtt, hogy egy másik országba utazna, aktiválja idegen beszédét.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ha 1-2 éven belül távozni készül, akkor lehetőség szerint edzeni az idegen beszéd hallásértését is. És amikor eléri az idegen nyelv kívánt szintjét, akkor az idegen nyelvet a memóriában kell tartania a TV-csatornák segítségével (készenléti mód). És néhány hónappal azelőtt, hogy egy másik országba utazna, aktiválja a beszédét.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Korhatár 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Az az állítás, hogy a gyerekek gyorsabban tanulnak meg egy idegen nyelvet, mint a felnőttek, ostobaság. A felnőttek gyorsabban elemzik a nyelvtant, és gyorsabban memorizálják az idegen szavakat. Szerintem ezért ne tanuljanak idegen nyelvet a 14-15 év alatti gyerekek. A gyerekek 7-10 évet töltenek anyanyelvi környezetükben, hogy elérjék azt a szintet, amit a felnőttek hat hónap alatt elérnek. Ha a szülők vagy a társak nem anyanyelvűek, akkor a gyerekek nem tudnak idegen nyelvet. Ne gyötörje gyermekeit idegen nyelvekkel! Ha nem biztos abban, hogy gyermekei egy másik országban fognak tanulni vagy dolgozni, akkor ne kényszerítsék őket idegen nyelv tanulására.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmusok a szókincs, a nyelvtan, az idegen nyelvű hallgatás és az idegen nyelvű beszéd képzéséhez.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ha idegen nyelvet szeretne tanulni, ne használjon filmeket, podcastokat, csak tévésorozatokat, animéket használjon. Mert minden filmnek, rajzfilmnek megvan a maga egyedi szókincse. És sokáig kell hallgatnia egy idegen nyelv leggyakoribb szavait, hogy emlékezzen ezekre a szavakra. Például megnézett egy filmet az orvosokról, és megjegyezte a „sztetoszkóp” szót idegen nyelven. Aztán megnézel egy filmet a dinoszauruszokról, és a „sztetoszkóp” szó elfelejtődik. Ennek eredményeként 10-30 másodpercet veszített.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nem minden tévésorozat alkalmas idegen nyelv tanulására. Ha amerikai angolt tanul, akkor hagyja figyelmen kívül az összes brit és olasz akcentusú tévéműsort. Ez ugyanaz, mintha 2-3-4 idegen nyelvet tanulnánk egyszerre. Először meg kell tanulnod az amerikai angolt, aztán könnyen megtanulhatod a brit és az indiai akcentusokat.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Az én módszerem csak egy feliratot használ:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Az első feliratok az eredeti feliratok, amelyeket bármely online fordító lefordít (például automatikus fordítás a YouTube-ról) az Ön anyanyelvére. Az online fordítónak néha nyelvtani problémái vannak. Az Online Translator azonban jól lefordítja a szavakat, figyelembe véve az általános kontextust.  Ez megkímél minket attól, hogy a szótár 10-20 lehetőségéből kitaláljuk a szavak fordítását. És főleg az ön haszontalan próbálkozásai, hogy emlékezzenek egy idegen szó összes fordítási lehetőségére. Nagyon fontos, hogy a lefordított szavak sorrendje a feliratban közel azonos legyen az eredeti videóval. És ami a legfontosabb, nem olvashatsz idegen nyelven: szótárakat, eredeti feliratokat, könyveket, ha nem érted el a külföldi televíziós csatornák hallás utáni szövegértési szintjét.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>A második feliratok az eredeti feliratok. Használja őket például nemzetközi felvételi vizsgákhoz.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Mielőtt megtanulna egy idegen nyelvet, válasszon olyan televíziós sorozatokat, amelyekben nagy a párbeszéd. Ha egy ismeretlen tévésorozatról van szó, nézze meg egy kicsit anyanyelvén, hogy értékelje a TV-sorozat párbeszédeinek minőségét, összetettségét és sűrűségét.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>A táblázat azokat a tévésorozatokat mutatja, amelyekben angolul tanultam. Próbálja meg csökkenteni az egyszerű televíziós sorozatokról az összetett televíziós csatornákra való átállások számát. De fokozatosan növelje a TV-sorozatok nehézségét, hogy ne legyen túl sok új szó és nyelvtani szabály.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Szójegyzék.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Nyelvtan.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Beszéd.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Belépő szint.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Tévésorozat Alf, Friends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Alf és barátai tévésorozat.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Átlagos szint.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV-sorozat American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sorozat Két és fél férfi.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sorozat Két és fél férfi.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Magas szintű.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV-sorozat A Simpson család, Az ősrobbanás elmélete.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>A televíziós csatornák folyékony hallás utáni megértése.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ha nem találtál sorozatot vagy animét a kívánt idegen nyelven, akkor használj bármilyen feliratos videót (Youtube, Netflix, mesterséges intelligencia).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Nincs szükség televíziós sorozatokat a kezdetektől az utolsó évadig nézni, vagy a televíziós sorozatokat fülből megérteni. Néha bonyolultabb televíziós sorozatokat vagy külföldi tévécsatornákat néz; ha megérted a párbeszédek általános jelentését, akkor ugorj a televíziós sorozatok következő összetettségi szintjére. Például a Barátok közt négy évada után kezdi megérteni a legtöbb párbeszédet Az ősrobbanás elméletében, majd ugorjon az Ősrobbanás elméletének megnézésére. És ha a Simpson család öt évada után kezdi megérteni a CNN politikai kommentátorait, akkor lépjen a legmagasabb szintre...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Meguntam, hogy egy televíziós sorozat segítségével idegen nyelvet tanultam, így egyszerre 3-5 azonos összetettségű tévésorozatot néztem meg, 2-5 percenként váltogatva. Például a „Két és fél férfi” című televíziós sorozat összetettsége megegyezik a „Barátok” sorozattal, az „amerikai apa” pedig megközelítőleg a „Family Guy”-val.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">\"Káosz\" szint. Az idegen nyelv tanulásában csak az első 2-3 hónap nehéz.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Az idegen nyelvek elsajátítására a legkönnyebb tévésorozatot kell választania. Ezen a szinten nem értjük, hol van az idegen beszédben a szavak eleje és vége. Ha megért egy kis párbeszédet egy televíziós sorozatban, akkor mindenképpen nézze tovább a televíziós sorozatot, és nem kell minden szót megkeresnie a szótárban, amit nem ért. Ha nem érti a párbeszédet, akkor tekerje vissza a videót 1-2-3 alkalommal. Ossza fel a hosszú párbeszédeket 1-2 másodperces részekre, például ahol a színész szünetet tart vagy levegőt vesz. Következő a következő algoritmus:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Megértetted a párbeszédet 1-2-3 ismétlés után?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Igen. Továbbra is nézzük a tévésorozatot.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nem. Követjük az algoritmust.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Gyakran hall egy olyan érthetetlen szót idegen beszédben, amely egy szót vagy fél szót vagy több szót alkot idegen beszédben? Ez lehet egy szabványos szó (\"tábla\", \"mi\", \"piszkos\", \"csinálom\") vagy egy nyelvtani szabály által módosított szó (\"zöldebb\", \"kész\", \"enyém\"). A szavakat egy adott helyzetben használt szóként jegyezze meg, és ne „szabálytalan múlt idejű ige” formában.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ugyanez a hiba történik itt is, ha az összes számot egyszerre memorizálja. És amikor megpróbálja kimondani az \"5\" számot, kénytelen az \"1\" számtól az \"5\" számig számolni.  Minden számot külön kell megjegyezni; az idegennyelv-tanulás első hónapjában a „0” és az „1” számokkal fog találkozni, mint a leggyakoribb számokkal, pár hónappal később pedig a „9” számmal. Az „én”, „én”, „szék”, „én” szavak négy különböző szó, nem kell csoportosítani őket.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Csak a leggyakrabban megjegyezhető szavakat válassza ki az idegen beszédben. Az első próbálkozás után, hogy emlékezzen egy szóra az emlékezetében, ha 15 percen belül nem találkozik újra ezzel a szóval egy televíziós sorozatban, akkor elfelejti ezt a szót. A második kísérlet után, hogy megjegyezzen egy szót, körülbelül 1 órája lesz, hogy találkozzon ezzel a szóval egy tévésorozatban, a harmadik kísérlet 8 óra, a negyedik kísérlet 24 óra. Vagyis ennek a szónak elég gyakran kell megjelennie a televíziós sorozatokban, hogy ne felejtse el ezt a szót. Ha a gép nem vesz fel 180 kilométer/óra feletti sebességet, soha nem fog felszállni.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Igen. Bizonyára többször hallott már valamilyen ismeretlen szót idegen beszédben. Próbálja meg megtalálni ezt a szót az anyanyelvi feliratban. Ha nem biztos abban, hogy megtalálta a megfelelő szót az anyanyelvi feliratban, akkor legközelebb hagyja ki ezt a szót. Ha biztos benne, hallgassa meg 1-2-3 alkalommal a párbeszédnek azt a részét, ahol ez a szó található, hogy jól hallja és emlékezzen rá. Ha valóban gyakori szó az idegen beszédben, akkor újra és újra látni fogja ezt a szót. Minden egyes találkozás után ezzel a szóval megnő a szó tárolási ideje a memóriájában. Ne figyelj a ritka szavakra! Küzdj a késztetés ellen, hogy megjegyezz minden olyan szót idegen nyelven, amelyet nem értesz! Semmi haszna! Ha 10-20 másodpercen belül nem talál egy szó szinonimáját, akkor hagyja ezt a szót a következő alkalommal.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nem. Lépjen tovább az algoritmus mentén.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Szinte minden szót ismersz egy idegen nyelven, de nem érted a párbeszédeket?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Igen. Ez azt jelenti, hogy a probléma a nyelvtanhoz kapcsolódik. 20-30 másodpercen belül elemezni kell a televíziós sorozatban zajló párbeszédet, milyen idegen szavakat és hogyan alkotnak ezek a szavak nyelvtani szabályt (\"Ha..., akkor...\", \"Kell volna...\", \".. épült..\"). Ha úgy érzed, hogy ez túl nehéz számodra, akkor legközelebb hagyd ki ezt a párbeszédet.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ha megérti, hogy mely idegen szavak alkotják a párbeszéd nyelvtani szerkezetét, értékelje ki, milyen gyakran találkozik ezzel a nyelvtani szabállyal („én fogok”, „nem fog”). Ha úgy gondolja, hogy ritkán lát ilyen nyelvtani konstrukciót, akkor ne ismételje meg ezt a párbeszédet egy televíziós sorozatban. Ha úgy tűnik, hogy gyakran találkozik ilyen nyelvtani kifejezésekkel, akkor hallgassa meg még néhányszor ezt a párbeszédet a televíziós sorozatban. Különösen figyelmesen hallgassa meg az idegen beszédben a nyelvtani szabályt alkotó szavakat, és emlékezzen rájuk egyetlen szóként, rímként. Például a telefonszámod kiejtése. Az \"1, 2, 3, 4, 5\" jobban hangzik, mint az \"5, 6, 2, 2\" vagy az \"56, 22\". Hosszú ideig kell hallgatnia az \"5, 6, 2, 2\"-t, hogy automatizálja ezt a nyelvtani szabályt. „Muszáj”, „Szükséged van, mert” két különböző szó.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nem. Olvassa el a feliratot, és nézze tovább a tévésorozatot.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">A legnehezebb része véget ért! Igyekszünk idegen nyelven beszélni.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ha úgy gondolja, hogy van elég szintje egyszerű tévésorozatok nézéséhez, akkor csak nézzen sorozatokat napi 1-2 órát, hogy megőrizze emlékezetében az idegen nyelvet. Így 1-2 éven belül eléri a televíziós csatornák megértésének szintjét. De ha gyorsan el akarod érni a legmagasabb szintet, akkor változtassunk egy kicsit az algoritmuson.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Folyamatosan hallgatnia kell az idegen beszédben azokra a szavakra, amelyek egy idegen nyelv nyelvtanát alkotják. Emiatt azonban a televíziós sorozatok megtekintett epizódjainak száma csökken, és ezért szókincsének növekedése leáll. Hogyan lehet megoldani ezt a problémát?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Nézz kihívásokkal teli TV-sorozatokat szókincsed bővítéséhez; Ne elemezze a nyelvtant ezekben a tévésorozatokban; Töltsd az időd 70%-át ezekkel a tévésorozatokkal.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Nyelvtan tanulmányozásához használjon televíziós sorozatokat kevés idegen nyelvű ismeretlen szóval; ne jegyezze meg a szavakat, amikor ezeket a televíziós sorozatokat nézi; Töltsön idejének 30%-át ezekkel a tévésorozatokkal.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ezen a szinten edzheti beszédét. Ha nem érted az idegen nyelvet olyan szinten, ahogy beszélni szeretnél, akkor folytatnod kell a szókincs és a nyelvtan tanulását.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Kezdetben a főnevek, igeidők, idiómák végződése nélkül kell beszélnie.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Csak olyan szavakat és nyelvtani szabályokat használjon, amelyekre az első 2-3 másodpercben emlékezett!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ne használjon tankönyveket és szótárakat!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ne aggódjon a helyes kiejtés miatt!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Például ki szeretné mondani a következőt: „Menj el a boltba és vegyél tejet”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>„Te. Ott. Nagyon” – ez az első próbálkozásod kimondani. Ezután a bolt irányába mutat, és az üres tejesüvegek felé.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>„Tej. Muszáj” – a második próbálkozás egy héten belül.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Te. Elad. Vásárol. Tej\" - három hét múlva.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Itt nem kell ismeretlen idegen szavakat és nyelvtani szabályokat megjegyezni!  Meg kell próbálnia többször elmondani a kifejezést, akkor automatikusan kimondja.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Gratulálok! Ön most anyanyelvi beszélő. Az idegen beszéd hallgatását és az idegen nyelv beszédét az agyad dolgozza fel tudatos elméd részvétele nélkül.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Amikor eléri a nehéz tévésorozatok szintjét, nem választja szét a sorozatokat a nyelvtan és a szókincs szempontjából. Nézz TV-sorozatokat maximális sebességgel, próbálj meg kevesebb szünetet tartani, hogy minél több tévésorozatot nézhess. De meg kell értened a legtöbb párbeszédet egy tévésorozatban, hogy érdekeljen. A párbeszédekben 2-5 percenként csak a leggyakrabban előforduló idegen szavakat jegyezze meg, és 3-10 percenként elemezze a televíziós sorozat érthetetlen mondatainak nyelvtanát. Folyamatosan gyorsíts, próbálj meg kevesebbet megállni...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>A fő probléma ezzel a szinttel az, hogy folyamatosan kényszerítened kell magad a tanulásra. Szeretnél pihenni és tévésorozatokat nézni, de ezt nem tudod megtenni. Televíziós sorozatok nézésekor folyamatosan figyelnie kell az idegen beszédet.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Amikor elkezdi megérteni az összetett televíziós sorozatokat, néha kapcsolja be a külföldi hírcsatornákat. Készen állsz, hogy továbblépj a legnehezebb szintre - a TV-csatornák szintjére? Meg kell értenie a legtöbb párbeszédet a külföldi hírcsatornákon.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Az első napokban kábult leszel, amiatt, hogy nem érted az idegen beszédet a külföldi tévécsatornákon. Várj egy kicsit. A legtöbb idegen szót, amit nem ért, és amit a tévében hall, valójában már ismer. Egy idő után úgy érzed, hogy elkezdted megérteni. A TV-csatornák algoritmusa megegyezik az összetett televíziós sorozatok algoritmusával. Csak ne nézzen lassú vagy nehéz tévécsatornákat, például „Discovery Channel”, „Sport”, „News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Az idegennyelv-tanulás befejeződött.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Az idegennyelv-tanulási módszerem matematikai bizonyítéka.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Egyszerre csak egy idegen nyelvet tanulj.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ne tanulj sokáig idegen nyelvet.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Tanulj minden nap egy idegen nyelvet.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>A sárga vonalak elfelejtett szavak. Minél kevesebbet tanul egy idegen nyelvet, annál nagyobb a görbe meredeksége, annál több idegen szót felejt el (egy idegen nyelv óra időtartama 2 óra 1 óra 30 perc).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>A piros folytonos vonal a célja, hogy 1000 szót tanuljon meg 100 nap alatt.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Zöld pontozott vonal - az óra időtartama naponta 1 óra; 1000 szó memorizálása 150 nap alatt (piros folyamatos vonal + sárga vonal 1 óra).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Kék szaggatott vonal – az óra időtartama naponta 0,5 óra; 1000 szó memorizálása 400 nap alatt (piros folyamatos vonal + sárga vonal 30 perc).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Alkalmazások</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Szerzői alkalmazások hallás értése és bármilyen idegen nyelvű beszéd tanítására.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android-alkalmazás idegen nyelvű beszéd gyakorlására.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Bővebben az alkalmazásról</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>A tanulás fő problémái</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Túl sok felesleges szó. Amikor elkezdi a tanulást, csak a 100–300 leggyakoribb szót kell hallania és használnia. De a hétköznapi életben az egész idegen nyelvet egyszerre hallja. Emiatt lassan tanulsz. A szavak 70-80%-ára nincs szükség az elején - zavarják a fontos szavak emlékezését. Alkalmazásunk eltávolítja a felesleges szavakat az idegen beszédből.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Nehéz érdekes szövegeket találni. Nehéz könyveket és webhelyeket találni azon a nyelven, amelyet tanul. Ebben az alkalmazásban bármilyen könyvet és webhelyet hallgathat. Akár egy harmadik nyelven is megírhatók, amit egyáltalán nem ismersz.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Kényelmes edzeni útközben. A beszéd gyakorlásának legjobb módja séta vagy munkába menet. A képernyő nézésének elkerülése érdekében az alkalmazást a fejhallgató, a telefon, a Bluetooth-egér, a távirányító vagy a joystick gombjaival vezérelheti.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Felkészülés a munkára</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Válassza ki a szótár méretét. Jelölje meg, hány szót szeretne betanítani. Például 100-300 szó. Feltétlenül kapcsolja be az AI fordítást. Enélkül egy normál fordító (Google vagy Bing) működik, amely nem tudja, hogyan kell leegyszerűsíteni a szöveget.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Válassza ki a kifejezés hosszát. Adja meg az alkalmazás által egyszerre felolvasandó minimális és maximális szavakat. Kezdetben jobb 2-5 szót (vagy hieroglifát) választani.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Válasszon nyelveket. Adja meg anyanyelvét és azt az idegen nyelvet, amelyet tanul.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Állítsa be a vezérlőket. Csúsztatásokat vagy gombokat rendelhet telefonjához és fejhallgatójához két művelethez: az aktuális kifejezés hangosítása idegen nyelven; lépjen tovább a következő kifejezésre, és hangoztassa azt anyanyelvén (ez a gyakorlás legjobb módja).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hogyan kell edzeni</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kattintson bárhová a szövegben egy webhelyen vagy egy könyvben. Az alkalmazás felolvassa az első kifejezést az Ön anyanyelvén.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Próbáld meg hangosan kimondani ezt a kifejezést azon a nyelven, amelyet tanulsz.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kattintson a gombra, ha ezt a kifejezést idegen nyelven szeretné hallani. Hasonlítsa össze az opciót az AI lehetőségével.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kattintson a következő gombra. Az alkalmazás a következő kifejezést az Ön anyanyelvén olvassa fel.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Alkalmazás jellemzői</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Megnyitja a webhelyeket lapokon és fájlokban az eszközről (FB2, EPUB, DOCX, TXT és archívum).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Különböző sebességgel olvassa be a szöveget anyanyelven és idegen nyelven. Lelassíthatja az idegen beszédet, hogy jobban megértse.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Lefordítja a szöveget beépített fordítókkal vagy az Ön által választott mesterséges intelligencia segítségével.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Támogatja az OpenAI-val kompatibilis szolgáltatásokat: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>A háttérben működik. Kikapcsolhatja a képernyőt, az olvasás és a szövegkezelés folytatódik.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Bármilyen gomb vezérlését támogatja: a telefonon, a Bluetooth egéren, a távirányítón vagy a billentyűzeten.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome bővítmény az idegen beszéd hallás utáni megértésének gyakorlására.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Bővebben az alkalmazásról</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>A nyelvtanulás fő problémái</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>A képzés elején az embernek csak a 100-300 leggyakoribb szót kell hallania. De a hétköznapi beszédben minden idegen nyelv szava hallatszik. Emiatt a tanulás nagyon lassú. Kezdetben a szavak 70-80%-ára nincs szükség. Csak a fő szavak emlékezésében zavarják. Ezért alkalmazásunk eltávolítja a felesleges szavakat a beszédből.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Vannak oktatóvideók, ahol csak egyszerű szavak hallhatók. De nagyon unalmasak, és az emberek abbahagyják a tanulást. Továbbra is találhat érdekes oktatóvideókat a világ öt legnépszerűbb nyelvéhez. Más nyelveknél ez szinte lehetetlen. De az emberek nyelveket akarnak tanulni bármilyen videóból, például abból, amit naponta néznek.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Készítmény</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Válassza ki a szótár méretét. Jelölje meg, hány szót szeretne betanítani. Például 100-300 szó.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>AI fordítás engedélyezése. Ez kötelező. AI nélkül a Google vagy a Bing rendszeres fordítása és hangvezérlése működni fog.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Válasszon nyelveket. Kérjük, adja meg anyanyelvét és azt a nyelvet, amelyet tanul.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Állítsa be a visszatekerés lépését. Válassza ki a vissza- és előretekerési időt. Kezdők számára a legjobb lehetőség 1 másodperc.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hogyan kell edzeni</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kattintson bárhová a szövegben egy webhelyen vagy egy könyvben. Az alkalmazás felolvassa az első kifejezést az Ön anyanyelvén.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Próbáld meg hangosan kimondani ezt a kifejezést azon a nyelven, amelyet tanulsz.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kattintson a gombra, ha ezt a kifejezést idegen nyelven szeretné hallani. Hasonlítsa össze az opciót az AI lehetőségével.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kattintson a következő gombra. Az alkalmazás a következő kifejezést az Ön anyanyelvén olvassa fel.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Támogatás</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">A könyv és a weboldal ingyenes. Ha a módszer segített, mesélj róla másoknak, vagy írj a szerzőnek.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Könyv</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">„Hogyan leszünk 4 hónap alatt anyanyelvi beszélővé”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kapcsolatok</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Webhely nyelve</h2>"
+    }
+  }
+}

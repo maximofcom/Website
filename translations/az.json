@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "az",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Kitab fəsillərinə keçin</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">kitab</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Proqramlar</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Dəstək</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">4 aya necə xarici dillərdə doğma danışan olmaq olar</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Xarici dilləri öyrənməyin ən sürətli üsulu.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Metodun əsas ideyası təfərrüatları təhlil etmədən televiziya kanallarının aural anlayışına tez nail olmaq, ümumi mənasını başa düşməkdir. Bütün kitab aşağıdadır: onu genişləndirmək üçün bir fəslin üzərinə klikləyin.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Kitab oxu</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Müəllif Müraciətləri</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Müəllifi dəstəkləyin</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">kitab</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Xarici dilləri öyrənməyin ən sürətli üsulu.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Mənim metodumun əsas ideyası təfərrüatları dərk etmədən televiziya kanallarının aural anlayışına tez nail olmaq, ümumi mənasını başa düşməkdir. Xarici dil öyrənmirsən, xarici dildə doğma danışan olursan. Televiziya kanalları yüksək sürətə və yüksək danışıq dili sıxlığına malikdir, bu da maksimum qrammatika və lüğətə nail olmağa imkan verəcəkdir. Bu səviyyədə xarici dil çətinlik çəkmədən qorunur və inkişaf etdirilir. Məqsədiniz isə bu səviyyəyə çatmaqdır, əks halda xarici dil öyrənmək sonsuza qədər davam edəcək.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Növbəti addım hər gün mümkün qədər çox serial, film və televiziya şousu izləmək, xarici nitqin təfərrüatlarını anlamağa çalışmaqdır. Altı ay ərzində xarici nitqin 80 faizini başa düşəcəksiniz.  Bir neçə ildən sonra siz xarici nitqin 95 faizini başa düşəcəksiniz. Xarici telekanalları qulağı ilə başa düşdükdən sonra xarici dildə oxumağı, yazmağı və danışmağı öyrənmək asan olacaq.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Xarici dili qulaqdan başa düşmürsünüzsə, xarici dildə kitab və ya altyazı oxumayın.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Kitablar, subtitrlər eşitmə sistemindən vizual sistemə çevrilmiş danışıq dilidir. Bu, qoxu və dadı mətnə ​​çevirmək kimidir: “Banan kartof və şəkərdir”. Yazılı dil danışıq dilini sıxışdırmaq və ötürmək yollarından biridir, ona görə də xarici dili bu yolla öyrənmək mümkün deyil. Məsələn, video fayl, audio fayl və mətn faylı kimi saxladığınız filmdəki kiçik dialoqun ölçülərini müqayisə edin. Bu fayllar arasındakı fərq minlərlə dəfədir - sizcə bu lazımsız məlumatdır?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Məsələn, “Bu gün nə edirsən?” ifadəsi. yaza biləcəyiniz yeganə yoldur. Danışıq dilində bu ifadənin minlərlə tələffüzü var. Bu, ana dilinin xüsusiyyətlərindən asılıdır:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Doğma dil</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Yaşayış yeri</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sosial status</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Nitq qüsurları, xəstəliklər</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>İnsan öz ana dilinin spektri ilə məhdudlaşır, yəni müəyyən səs tezliklərində danışır və eşidir. Müvafiq olaraq, yalnız bu tezliklərdə xarici dilləri eşidə və xarici dillərdə danışa bilər.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Dilçilik sonsuz danışıq dilini az sayda söz və qrammatik qaydalara endirir. Eyni zamanda, dilçilik xüsusi olaraq yazı dilini çətinləşdirir ki, bu da bizi ilkin danışıq dilindən daha da uzaqlaşdırır.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Heroqlif yazı nədir? Bu, sözün yazılışı ilə onun transkripsiyasının bir-birindən fərqləndiyi zamandır. Və belə çıxır ki, ingilis və ərəb dilləri də Çin dili kimi qismən heroqlif yazıdır. Xarici dili bu yolla necə öyrənmək olar?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Xarici hərfləri istədiyiniz kimi oxuya bilərsiniz, məsələn \"A\" hərfi \"B\", \"B\" hərfi \"274\", \"C\" hərfi \"ABC\" və s.! Ancaq bu, yazılı xarici dili başa düşməyinizə mane olmayacaq. Bu yolla siz öz xarici dil versiyanızı yaradırsınız, ancaq xarici dildə danışan biri ilə ünsiyyət qurmaq istəyirsinizsə, bir-birinizi başa düşə bilməyəcəksiniz. Bu, məsələn, xarici dilin fonetikasının təxminən ana dilinizin səsləri ilə təsvir olunduğu dərsliklərin, dərsliklərin köməyi ilə öyrəndiyiniz zaman baş verir.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Əzələləri yalnız zehni olaraq məşq etmək mümkündürmü? Niyə sizcə, bu yolla siz xarici nitqi qulaqdan başa düşməyi öyrənə bilərsiniz (qulaq pərdələrinin hərəkəti). Yoxsa xarici dildə danışmağı öyrənin (dodaqların və dilin əzələlərinin hərəkəti)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Əsl “xarici dil” “xarici dil” eşitmək və mütləq “xarici dil” görmək deməkdir. Əgər siz yalnız xarici nitq dinləyirsinizsə, lakin konteksti tam görmürsünüzsə, deməli, nə baş verdiyini dəqiq bilmirsiniz. Kitabdan hər şeyi təxmin etməlisən, amma hər şeyi təsvir etmək mümkün deyil. Bu, bir neçə variant arasından xarici sözün düzgün tərcüməsini necə seçmək problemini ortaya qoyur.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Əgər siz xarici dildə altyazılı televiziya serialları vasitəsilə xarici dil öyrənirsinizsə, deməli, siz eyni anda iki fərqli xarici dili - yazılı və danışıq dilini öyrənirsiniz. Və insanın görmə sistemi eşitmə sistemindən on dəfə güclü olduğu üçün yad sözü bir neçə əcnəbi hərfin şəkli kimi xatırlayırsan və səs sözü bu şəkillə sıxılır. Ona görə də xarici dildə oxumağı öyrənmək çox asandır, xarici dildə televiziya seriallarına qulaq asmağı öyrənmək isə mümkün deyil.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Hansı əcnəbi sözləri indi, hansı sözləri sonra, hansı sözləri isə heç vaxt əzbərləməməlisən.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Xarici dil öyrənərkən ən çətin şey lüğətdir. Demək olar ki, xatırlamağa çalışdığınız bütün əcnəbi sözləri bir müddət sonra unudursunuz. Bunun səbəbi çox sadədir, beynin əsas super gücü unutmaqdır. Doğma diliniz də daim unudulur və yenilənir, çünki siz daim öz ana dilinizi dinləyir, danışır və düşünürsünüz. Yəni doğma və ya xarici dildə nə qədər az dinləsən, danışsan və düşünsən, söz ehtiyatın da bir o qədər az olur.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Yad sözü ilk dəfə xatırlamaq mümkün deyil! Xarici sözü xatırlamaq üçün etdiyiniz hər cəhd (bir sözə təxminən 5-30 saniyə sərf olunan vaxt) və ya bu əcnəbi sözü filmlərdə və ya mətnlərdə eşitdiyiniz zaman (hər sözə bir saniyədən az) yaddaşınızda sözün “saxlanma müddətini” artırır.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Xarici sözü xatırlamaq üçün ilk cəhd - xarici sözün yaddaşınızdakı “saxlama müddəti” təxminən 15 dəqiqədir (Vikipediya “Ebbinghaus Curve”ə baxın).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Xarici sözü xatırlamaq üçün ikinci cəhd və ya film və ya mətndə əcnəbi sözün ilk dəfə tanınması.. 1 saat.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Xarici sözü xatırlamaq üçün üçüncü cəhd və ya filmdə və ya mətndə xarici sözün ikinci dəfə tanınması.. 8 saat.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Xarici sözü xatırlamaq üçün dördüncü cəhd və ya filmdə və ya mətndə xarici sözün üçüncü dəfə tanınması.. 24 saat.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Bir əcnəbi sözü xatırlamaq üçün nə qədər vaxt lazım olduğu ilə bu əcnəbi sözü bir dəfə təkrarlamaq üçün nə qədər vaxt lazım olduğu fərqinə diqqət yetirin. Fərq 100 dəfədir amma effekt eynidir!!! Ona görə də əcnəbi sözləri əzbərləməyə vaxt itirməmək üçün daim lüğətinizi nəzərdən keçirməlisiniz. Sizin üçün dəqiqədə 100-300 sözü təkrarlayan televiziya xəbər kanallarından gözəl nə ola bilər?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Xarici sözlər olan kartlar niyə yararsızdır? Tutaq ki, siz əcnəbi “papaya” sözünü xatırlamaq istəyirsiniz. Hər gün min əcnəbi söz oxuyursan və eşidirsən. Mətndə bu sözün tezliyi 20.000 sözə bir dəfədir, yəni siz bu sözü üç həftədə bir görəcək və 15 dəqiqədən sonra bu sözü unudacaqsınız. Neçə belə sözləriniz var? Demək olar ki, hər şey...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Buna görə uzun illər xarici dil öyrəndikdən sonra lüğətiniz bir neçə onlarla sözdür. Ancaq gündə bir neçə saat dəqiqədə 100-200 söz sürətlə televiziya kanallarına baxsanız, \"papaya\" kimi nadir sözləri xatırlaya bilərsiniz.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Belə çıxır ki, bu sözü əzbərləmək mümkün olanda hər sözün öz sürəti olur. Əgər dinləyib-anlama sürətiniz aşağıdırsa, o zaman bu sözü mütləq unudacaqsınız.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Xarici sözü necə düzgün və tez öyrənmək olar.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Məsələn, xarici \"quş\" sözünü xatırlamaq istəyirsən. Sizin ana dilinizdə bu əcnəbi söz təxminən “ağac”, “qırmızı”, “təkər” kimi səslənir. \"Quş\" və \"ağac\" sözü əzbərləmək üçün kifayət qədər yaxşı seçim deyil. Daha bir cəhd. Sizə elə gəlir ki, bu əcnəbi söz ana dilinizdə təxminən “iş”, “toyuq” sözləri kimi səslənir. \"Toyuq\" xarici sözü əzbərləmək üçün əla seçimdir.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sanki xarici dil öyrənmirsən, amma sinonimlərlə ana dilini genişləndirirsən. Və sonra daxili tezliyi dəyişdirməklə, öz ana dilinizdən ədəbsiz bir dilə keçdiyiniz kimi, öz ana dilinizdən xarici dilə keçirsiniz.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>“Ha ha ha?” sualına necə cavab verərdiniz? (müəyyən xarici dilin tezliyi)? Düşünürəm ki, cavabınız “la la la” olacaq.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Qrammatika xarici dil öyrənməyə mane olur.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Xarici nitqi müstəqil təhlil etməli və hər bir “qrammatik qaydanı” bir söz kimi yadda saxlamalısınız. Çox vacibdir, qrammatika olmamalıdır: sifətlər, isimlər, gələcək zamanın iyirmi beşinci passiv forması. “İş” sözünü fel kimi təyin edərkən, xarici dil öyrənməyinizə mane olan lazımsız məlumatlarla özünüzü həddən artıq yükləyirsiniz. Məqsədiniz qrammatik qaydanı əzbərləmək deyil, ana danışıq dilinizdə olduğu kimi tamamilə avtomatik hala gələnə qədər məşq etməkdir.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Qrammatika yalançı elmdir. Məsələn, danışıq nitqində çox vaxt “26” rəqəmindən sonra “5” rəqəminə rast gəlinirsə, bu, qrammatik qaydadır. Əgər “26” rəqəmindən sonra başqa bir rəqəm gəlirsə, bu, istisna və ya idiomdur. Buna görə də qrammatika danışıq dilinin yalnız 5-10%-ni təsvir edir. Yəni qrammatika iyirmi-otuz rəqəmdən (a, m, s...) ibarət olan riyaziyyatdır, lakin burada iki dəfə iki dördə bərabər deyil.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Əgər ağlasığmaz bir şey baş verərsə və bütün qrammatikanı xatırlayırsınızsa, o zaman doğma danışanlarla ünsiyyət qura bilməyəcəksiniz. İnsanların qrammatika kitablarından istifadə edərək necə yavaş danışdıqlarını görmüsünüzmü? Bunun səbəbi onların beyin prosessorlarının qrammatik qaydalarla həddən artıq yüklənməsidir. Niyə bu insanlar sonradan fasiləsiz danışırlar? Çünki onlar tədricən xarici dilin qrammatikasını avtomatlaşdırırlar. \"Rep\" \"Qafiyələmə\" \"MCing.\" \"La-la-la.\" Niyə bir xarici dilin bütün riyaziyyatını əzbərləyin. Qrammatik qaydaların mürəkkəbliyini tədricən artıraraq, dərhal qafiyələrə başlaya bilərsiniz.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Eyni anda yalnız bir xarici dil öyrənin.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Acgözlük etməyin! Eyni anda iki və ya daha çox xarici dil öyrənməyin, əks halda heç bir dil öyrənməyəcəksiniz. Misal:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ardıcıl olaraq iki xarici dil öyrənsəniz, hər bir xarici dilə altı ay vaxt sərf edəcəksiniz.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Eyni anda iki xarici dil öyrənirsinizsə, ona 2 il vaxt sərf edəcəksiniz. Əgər siz eyni vaxtda iki xarici dil öyrənirsinizsə, ona 2 il vaxt sərf edəcəksiniz (eyni vaxtda öyrənilən xarici dillərin sayı ikinin gücünə bərabərdir).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Hər gün 10-5 dəqiqəlik 5-10 dərs olmalıdır.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Ümumilikdə dərslərin müddəti hər gün bir saat və ya daha çox olmalıdır! Dərslər arasında minimum fasilələrə nail olun. Dərslər arasında fasilə nə qədər uzun olarsa, bir o qədər çox xarici sözlər unudulur (bax: Vikipediya “Ebbinghaus Curve”). Hər biri 5 dəqiqəlik 10 dərs, hər biri 10 dəqiqəlik 5 dərsdən daha yaxşıdır. Dərslər nə qədər uzun olsa, məhsuldarlığınız bir o qədər pisləşir... Dərsin müddətini 10-15 dəqiqədən çox olmamaqla məhdudlaşdırın. Əgər vaxt həddini keçmisinizsə, dərsi dayandırdığınızdan əmin olun və yemək yeyin, istirahət edin və oynayın. Dərsin minimum müddəti məhdud deyil, məsələn, tualetə gedin və eyni zamanda orada sevdiyiniz seriala baxın. Misal:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Həftədə bir dəfə xarici dildən iki saatlıq dərsiniz var. Tutaq ki, siz bir dərsdə 100 söz əzbərlədiniz. Ebbinghaus Curve hesab edir ki, bir həftədən sonra siz təxminən 10-20 sözü xatırlaya biləcəksiniz. Ancaq bir anda çoxlu xarici sözləri əzbərləmək cəhdiniz və çox uzun bir dərs sayəsində siz yalnız 0-5 sözü yadda saxlaya biləcəksiniz.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Hər gün beş dəqiqəlik beş dərsiniz var. Siz hər gün 15 yeni xarici söz əzbərləyirsiniz və əvvəlki dərslərdən əcnəbi sözləri təkrarlayırsınız. Beləliklə, bir həftə ərzində 100 xarici sözü xatırlayacaqsınız.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Bütün xarici dillərdə eyni çətinlik var.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Mənim metodumun başqa bir fantastik təsiri odur ki, bütün xarici dillər eyni çətinlik çəkir. Çin = İngilis = Rus = Türk və s. Hesablamağa çalışaq:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Bütün xarici dillərdə sözlərin sayı demək olar ki, eynidir.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Avropa və Asiya dillərinin mürəkkəbliyi demək olar ki, eynidir.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Mənim təcrübəmə görə, təhsilsiz insanlar xarici dilləri daha tez öyrənirlər.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Şərq dillərini digər dillərdən daha çətin edən nədir? Yazı! Avropa dillərində hər bir səsin öz hərfi, çin dilində isə hər sözün özünəməxsus xarakteri var ki, bu da min dəfə mürəkkəbdir. Hətta “asan” Avropa dillərini öyrənərkən belə, xarici dildə oxumaq dinləyib-anlama qabiliyyətini tamamilə sıxışdırır; Çin dilini öyrənəndə hər şey kabusa çevrilir...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Necə olur ki, xarici dildə danışmaq olar, amma xarici dili qulağı ilə başa düşməmək olar?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Anadangəlmə kar olan insanların necə qeyri-adi danışdığını eşitmisinizmi? Hər səsin, hərfin, sözün “düzgün” tələffüzü üçün dillərinin, dodaqlarının, nəfəslərinin hər hərəkətinə nəzarət etsələr də. Ancaq nitqi heç eşitmədilər! Odur ki, bu əcnəbi dili qulağınızla başa düşmədən əvvəl xarici dildə danışmağa çalışmayın. Axmaq insanlar qrammatik düsturlardan istifadə edərək paradoks yaradırlar, o zaman insan xarici dildə “danışa” bilir, lakin xarici nitqi qulaqdan başa düşmür.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Xarici dildə düzgün tələffüzə ehtiyacınız varmı? Əgər belədirsə, o zaman xarici dildə çox qulaq asın və danışın və beyniniz tələffüzünüzü kökləyəcək. Niyə öz ana dilində aksentsiz danışırsan?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Xarici dildə tələffüzü yaxşılaşdırmaq üçün ucadan kitab oxumaq darıxdırıcıdır.  Və mahnılar ən yaxşı seçimdir! Tələffüz etmək üçün repi seçdim. Nə qədər yüksək səs o qədər yaxşıdır. Çox mahnı əzbərləmək lazım deyil. Xarici dildə yalnız bir və ya iki mahnı əzbərləmək lazımdır, çünki biz dilimizi və dodaqlarımızı xarici dilin fonemlərini tələffüz etməyə öyrədirik.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Xarici dildə danışan birini görməyə niyə ehtiyacınız var?  Natiqin hərəkətlərini görəndə onun nitqini başa düşmək daha asan olur. Daha sonra xarici dildə danışmağa çalışdığınız zaman natiqin bu hərəkətlərini şüursuzca təkrarlayacaqsınız.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Xarici dilin bəzi fonemlərini eşitmirsiniz və ya eşitməkdə çətinlik çəkirsiniz?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Xarici dildə bəzi hərf və ya sözləri eşitməkdə çətinlik çəkirsiniz? Narahat olmayın, bu sizin xarici dil öyrənməyə mane olmayacaq. Məsələn, ana dilinizi necə təhrif etdiyinizə diqqət yetirin. Xarici dilin fonetikasını öyrənməyin.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>İlk və son hərflərdən başqa sözlərdəki bütün hərflərin təsadüfi olduğu mətnlə maraqlı təcrübə görmüsünüzmü? Ancaq mətn hələ də başa düşülən olaraq qalır! Xarici dil öyrənərkən də belə olur. Xarici dildə olan bəzi hərfləri dərhal eşidirsən, bəzi hərfləri isə yalnız bir neçə aydan sonra eşitməyə başlayırsan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Bəzi dillərdə Vyetnam dili kimi çoxlu o hərfləri var. Və ya bir neçə \"s\" hərfi, məsələn, rus dilində. Onların arasındakı fərqi necə izah etmək olar? Yeganə çıxış yolu uzun müddət xarici dilə baxmaq və dinləməkdir.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Avtomobilinizi təmir etməyi öyrənmək istərdinizmi? Avtomobilinizi nadir hallarda təmir etməli olursunuz və bunu öyrənmək üçün çox vaxt lazımdır. Buna görə də avtomobil təmiri sexinə müraciət etməyi üstün tutursunuz. Yazmağı öyrənmək istəyirsən? Heç olmasa süni intellekt kimi yaza bilirsinizmi? yox..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Təmizləyici və tərcüməçiyə hansı səviyyədə xarici dil lazımdır?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Hansı səviyyədə xarici dilə ehtiyacınız var? Çində sinxron tərcüməçi kimi işləmək və ya Fransaya səyahət etmək istəyirsiniz? Bəlkə mükəmməl tələffüzün, 100 milyon sözdən ibarət lüğətinizlə hamını təəccübləndirmək istəyirsiniz? Əgər gündəlik ünsiyyət üçün xarici dilə ehtiyacınız varsa, o zaman təlim və dəstək sizə çox vaxt aparmayacaq.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Əgər siz Səudiyyə Ərəbistanında və ya Çində qısa müddətə işləmək istəyirsinizsə, onda ərəb və ya çin dili niyə lazımdır? Əgər yalnız bir il üçün xarici dilə ehtiyacınız varsa, niyə altı ayı xarici dil öyrənməyə sərf edirsiniz?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Əgər siz tezliklə xaricə uzun müddətə getməyə hazırlaşırsınızsa, o zaman mümkün qədər xarici nitqi dinləyib-anlama qabiliyyətinizi məşq edin. Başqa ölkəyə getməzdən bir neçə ay əvvəl xarici nitqinizi aktivləşdirin.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Əgər 1-2 ildən sonra gedəcəksinizsə, o zaman mümkün qədər xarici nitqi dinləyib-anlama bacarığınızı da öyrədin. İstədiyiniz xarici dil səviyyəsinə çatdıqda isə televiziya kanallarının (gözləmə rejimi) köməyi ilə xarici dili yaddaşda saxlamalısınız. Həm də başqa ölkəyə getməzdən bir neçə ay əvvəl nitqinizi aktivləşdirin.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Yaş həddi 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Uşaqların xarici dili böyüklərdən daha tez öyrənməsi iddiası cəfəngiyyatdır. Böyüklər qrammatikanı daha tez təhlil edir və xarici sözləri daha tez yadda saxlayırlar. Düşünürəm ki, bu səbəbdən 14-15 yaşa qədər uşaqlar xarici dilləri öyrənməməlidir. Uşaqlar böyüklərin altı ayda çatdığı səviyyəyə çatmaq üçün ana dil mühitində 7-10 il vaxt keçirirlər. Valideynlər və ya həmyaşıdlar ana dili deyilsə, uşaqlar xarici dil bilməyəcəklər. Uşaqlarınızı əcnəbi dillərlə incitməyin! Əgər övladlarınızın başqa ölkədə oxuyacağına və ya işləməsinə əmin deyilsinizsə, o zaman onları xarici dil öyrənməyə məcbur etməyin.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Lüğət, qrammatika, xarici dildə dinləmə və xarici dildə danışıq təlimi üçün alqoritmlər.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Xarici dil öyrənmək istəyirsinizsə, filmlərdən, podkastlardan istifadə etməyin, yalnız seriallardan, animelərdən istifadə edin. Çünki hər filmin, cizgi filminin özünəməxsus lüğəti var. Və bu sözləri yadda saxlamaq üçün uzun müddət xarici dilin ən çox yayılmış sözlərini dinləməlisiniz. Məsələn, siz həkimlər haqqında filmə baxdınız və xarici dildə “stetoskop” sözünü əzbərlədiniz. Sonra dinozavrlar haqqında filmə baxırsan və “stetoskop” sözü unudulur. Nəticədə 10-30 saniyə itirdiniz.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Bütün seriallar xarici dil öyrənmək üçün uyğun deyil. Əgər Amerika İngilis dilini öyrənirsinizsə, o zaman İngilis və İtalyan aksenti olan bütün televiziya şoularına məhəl qoymayın. Bu eyni zamanda 2-3-4 xarici dil öyrənməklə eynidir. Əvvəlcə Amerika İngilis dilini öyrənməlisiniz, sonra İngilis və Hind aksentlərini asanlıqla öyrənə bilərsiniz.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Mənim metodum yalnız bir altyazıdan istifadə edir:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>İlk subtitrlər istənilən Onlayn Tərcüməçi (məsələn, YouTube-dan avtomatik tərcümə) tərəfindən ana dilinizə tərcümə olunan orijinal altyazılardır. Onlayn Tərcüməçi bəzən qrammatika ilə bağlı problemlər yaşayır. Lakin Onlayn Tərcüməçi ümumi konteksti nəzərə alaraq sözləri yaxşı tərcümə edir.  Bu bizi lüğətdəki 10-20 variantdan sözlərin tərcüməsini təxmin etməkdən xilas edir. Xüsusən də əcnəbi sözün bütün tərcümə variantlarını yadda saxlamaq üçün faydasız cəhdləriniz. Altyazıda tərcümə olunan sözlərin sırasının orijinal videodakı ilə demək olar ki, eyni olması çox vacibdir. Ən əsası isə xarici dildə oxuya bilməzsiniz: lüğətlər, orijinal subtitrlər, kitablar, əgər xarici televiziya kanallarını dinləyib-anlama səviyyəsinə çatmamısınızsa.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>İkinci subtitrlər orijinal subtitrlərdir. Onlardan, məsələn, beynəlxalq qəbul imtahanları üçün istifadə edin.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Xarici dil öyrənməzdən əvvəl dialoqun yüksək sıxlığı olan televiziya seriallarını seçin. Əgər naməlum serialdırsa, o zaman serialdakı dialoqun keyfiyyətini, mürəkkəbliyini və sıxlığını qiymətləndirmək üçün ona bir az öz ana dilinizdə baxın.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Cədvəldə ingilis dilini öyrəndiyim seriallar göstərilir. Sadə televiziya seriallarından mürəkkəb televiziya kanallarına keçidlərin sayını azaltmağa çalışın. Amma serialların çətinliyini tədricən artırın ki, çox yeni sözlər, qrammatik qaydalar olmasın.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Lüğət.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Qrammatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Nitq.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Giriş səviyyəsi.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Alf, dostlar serialı.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Alf və dostları serialı.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Orta səviyyə.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Teleserial Amerikalı Baba, Ailə Oğlu, Ananla Necə Tanışdım.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>iki yarım kişi seriyası.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>iki yarım kişi seriyası.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Yüksək səviyyə.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Simpsonlar serialı, Böyük Partlayış Nəzəriyyəsi.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Televiziya kanallarını səlis dinləyib-anlama.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>İstədiyiniz xarici dildə serial və ya anime tapmamısınızsa, o zaman altyazılı istənilən videodan istifadə edin (Youtube, Netflix, süni intellekt).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Televiziya seriallarını əvvəldən axırıncı mövsümə kimi izləməyə, televiziya seriallarını qulaqdan tam başa düşməyə ehtiyac yoxdur. Bəzən daha mürəkkəb televiziya seriallarına və ya xarici telekanallara baxın; dialoqların ümumi mənasını başa düşsəniz, televiziya seriyasının növbəti mürəkkəblik səviyyəsinə keçin. Məsələn, Dostlar filminin dörd mövsümündən sonra siz The Big Bang Theory-dəki dialoqun çoxunu anlamağa başlayırsınız, daha sonra The Big Bang Theory-ə baxmağa başlayırsınız. Əgər “Simpsonlar”ın beş mövsümündən sonra siz CNN-də siyasi şərhçiləri anlamağa başlamısınızsa, o zaman ən yüksək səviyyəyə keçin...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Bir teleserialın köməyi ilə xarici dil öyrənməkdən bezmişdim, ona görə də eyni vaxtda 2-5 dəqiqədən bir onların arasında keçid edərək eyni mürəkkəblikdə 3-5 seriala baxırdım. Məsələn, \"İki yarım kişi\" televiziya serialı mürəkkəbliyinə görə \"Dostlar\" serialına, \"Amerikalı ata\" isə təxminən \"Ailə oğlanı\"na bərabərdir.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Səviyyə \"Xaos\". Xarici dil öyrənməkdə yalnız ilk 2-3 ay çətin olur.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Xarici dilləri öyrənmək üçün ən asan serialı seçməlisiniz. Bu səviyyədə biz xarici nitqdə sözlərin əvvəli və sonunun harada olduğunu başa düşə bilmirik. Əgər siz serialda bir az dialoq başa düşürsünüzsə, o zaman televiziya serialına baxmağa davam etdiyinizə əmin olun, anlamadığınız bütün sözləri lüğətdə axtarmağa ehtiyac yoxdur. Əgər dialoqu başa düşmürsənsə, videonu 1-2-3 dəfə geri çəkin. Uzun dialoqları aktyorun fasilə verdiyi və ya nəfəs aldığı yerlər kimi 1-2 saniyəlik seqmentlərə bölün. Sonrakı aşağıdakı alqoritmdir:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. 1-2-3 təkrardan sonra dialoqu başa düşdün?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Bəli. Seriala baxmağa davam edirik.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Xeyr. Biz alqoritmə əməl edirik.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Xarici nitqdə bir söz və ya yarım söz və ya bir neçə söz əmələ gətirən anlaşılmaz sözü tez-tez eşidirsiniz? Bu, standart söz (\"masa\", \"biz\", \"çirkli\", \"do\") və ya qrammatik qayda ilə dəyişdirilmiş söz (\"yaşıl\", \"bitdi\", \"mənim\") ola bilər. Sözləri “qaydasız keçmiş zaman feli” şəklində deyil, konkret vəziyyətdə istifadə olunan söz kimi yadda saxlayın.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Eyni səhv bütün rəqəmləri eyni anda yadda saxladığınız zaman burada da olur. Və “5” rəqəmini söyləmək istəyəndə “1” rəqəmindən “5” rəqəminə qədər saymaq məcburiyyətində qalırsan.  Hər bir nömrə ayrıca yadda saxlanılmalıdır; Xarici dil öyrəndiyiniz ilk ayda ən çox rast gəlinən rəqəmlər kimi “0” və “1” rəqəmləri ilə qarşılaşacaqsınız, bir neçə ay sonra isə “9” rəqəmi qarşınıza çıxacaq. “Mən”, “mənim”, “stul”, “mən” sözləri dörd fərqli sözdür, onları qruplaşdırmağa ehtiyac yoxdur.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Xarici nitqdə yadda saxlamaq üçün yalnız ən çox yayılmış sözləri seçin. Yaddaşınızda bir sözü xatırlamağa ilk cəhdinizdən sonra 15 dəqiqə ərzində bir daha televiziya serialında bu sözə rast gəlməsəniz, bu sözü unudacaqsınız. Bir sözü xatırlamaq üçün ikinci cəhdinizdən sonra bir serialda bu sözlə qarşılaşmaq üçün təxminən 1 saat vaxtınız olacaq, üçüncü cəhd 8 saat, dördüncü cəhd 24 saatdır. Yəni bu söz televiziya seriallarında kifayət qədər tez-tez görünməlidir ki, bu sözü unutmayasan. Təyyarə saatda 180 kilometrdən yuxarı sürət yığmasa, heç vaxt havaya qalxmayacaq.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Bəli. Xarici nitqdə bir neçə dəfə naməlum söz eşitmisiniz. Bu sözü ana dilinizdə altyazıda tapmağa çalışın. Ana dilinizdə altyazıda düzgün sözü tapdığınızdan əmin deyilsinizsə, növbəti dəfə həmin sözü keçin. Əgər əminsinizsə, bu sözü yaxşı eşitmək və yadda saxlamaq üçün dialoqun bu sözün yerləşdiyi hissəyə 1-2-3 dəfə qulaq asın. Əgər həqiqətən xarici nitqdə çox yayılmış sözdürsə, bu sözü təkrar-təkrar görəcəksiniz. Bu sözlə hər qarşılaşmadan sonra bu sözün yaddaşınızda saxlanma müddəti artacaq. Nadir sözlərə fikir verməyin! Xarici dildə başa düşmədiyiniz bütün sözləri əzbərləmək istəyi ilə mübarizə aparın! Heç bir faydası yoxdur! Əgər 10-20 saniyə ərzində sözü yadda saxlamaq üçün sinonim tapa bilmirsinizsə, bu sözü növbəti dəfə üçün tərk edin.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Xeyr. Alqoritm boyu irəliləyin.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Xarici dildə demək olar ki, bütün sözləri bilirsiniz, lakin dialoqları başa düşmürsünüz?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Bəli. Bu o deməkdir ki, problem qrammatika ilə bağlıdır. 20-30 saniyə ərzində teleserialdakı dialoqu, hansı əcnəbi sözlərin və bu sözlərin qrammatik qaydanı necə təşkil etdiyini təhlil etmək lazımdır (“Əgər.., onda..”, “Onlar olmalıdır..”, “.. tikilib..”). Bunun sizin üçün çox çətin olduğunu hiss edirsinizsə, növbəti dəfə bu dialoqu keçin.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Hansı əcnəbi sözlərin dialoqun qrammatik quruluşunu təşkil etdiyini başa düşürsünüzsə, bu qrammatik qayda ilə nə qədər tez-tez qarşılaşdığınızı qiymətləndirin (“mən edəcəm”, “sən etməyəcəksən”). Əgər belə bir qrammatik konstruksiyaya nadir hallarda rast gəldiyinizi düşünürsünüzsə, o zaman bu dialoqu televiziya serialında təkrarlamayın. Sizə elə gəlir ki, belə qrammatik ifadələrə tez-tez rast gəlirsiniz, o zaman televiziya serialındakı bu dialoqa bir neçə dəfə daha qulaq asın. Xarici nitqdə qrammatik qayda təşkil edən sözləri xüsusilə diqqətlə dinləyin və onları bir söz, qafiyə kimi yadda saxlayın. Məsələn, telefon nömrənizin tələffüzü kimi. \"1, 2, 3, 4, 5\" \"5, 6, 2, 2\" və ya \"56, 22\"dən daha yaxşı səslənir. Bu qrammatik qaydanı avtomatlaşdırmaq üçün uzun müddət “5, 6, 2, 2”yə ​​qulaq asmalısan. \"O lazımdır\", \"Sənə lazımdır, çünki\" iki fərqli sözdür.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Xeyr. Altyazı oxuyun və seriala baxmağa davam edin.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Ən çətin hissə bitdi! Xarici dildə danışmağa çalışırıq.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Sadə seriallara baxmaq üçün kifayət qədər səviyyəniz olduğunu düşünürsünüzsə, o zaman yaddaşınızda xarici dil saxlamaq üçün gündə 1-2 saat seriala baxmaq kifayətdir. Beləliklə, 1-2 il ərzində televiziya kanallarını dərk edəcək səviyyəyə çatacaqsınız. Amma tez bir zamanda ən yüksək səviyyəyə çatmaq istəyirsinizsə, o zaman alqoritmi bir az dəyişdirək.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Xarici nitqdə xarici dilin qrammatikasını təşkil edən sözləri daim dinləməlisiniz. Amma buna görə də baxılan serialların seriyalarının sayı azalır və buna görə də lüğətinizin böyüməsi dayanır. Bu problemi necə həll etmək olar?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Söz ehtiyatınızı artırmaq üçün çətin TV seriallarına baxın; Bu seriallarda qrammatikanı təhlil etməyin; Vaxtınızın 70%-ni bu seriallara sərf edin.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Qrammatikanı öyrənmək üçün az sayda xarici dilin naməlum sözləri olan televiziya seriallarından istifadə edin; bu televiziya seriallarına baxarkən sözləri əzbərləməyin; Vaxtınızın 30%-ni bu seriallara sərf edin.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Bu səviyyədə nitqinizi məşq edə bilərsiniz. Əgər danışmaq istədiyiniz səviyyədə xarici dili başa düşmürsünüzsə, lüğət və qrammatikanı öyrənməyə davam etməli olacaqsınız.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Başlanğıcda isimlərin, felin zamanlarının, deyimlərin sonluğu olmadan danışmalısınız.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Yalnız ilk 2-3 saniyə ərzində xatırladığınız sözlər və qrammatik qaydalardan istifadə edin!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Dərsliklərdən və lüğətlərdən istifadə etməyin!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Düzgün tələffüzdən narahat olmayın!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Məsələn, \"Mağazaya gedib süd almalısan\" ifadəsini demək istəyirsən:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Sən. Orada. Çox\" demək üçün ilk cəhdinizdir. Sonra mağazanın istiqamətini və boş süd şüşələrinə doğru işarə edirsən.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Süd. Mütləq\" - bir həftədə ikinci cəhdiniz.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Sən. Sat. Dükan. Süd\" - üç həftədən sonra.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Burada naməlum əcnəbi sözləri və qrammatik qaydaları əzbərləməyə ehtiyac yoxdur!  Bu ifadəni bir neçə dəfə söyləməyə çalışmaq lazımdır, sonra avtomatik olaraq deyəcəksiniz.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Təbrik edirik! Siz indi doğma danışansınız. Xarici nitq dinləmək və xarici dildə danışmaq şüurlu zehninizin iştirakı olmadan beyniniz tərəfindən işlənir.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Çətin serial səviyyəsinə çatanda serialı qrammatikaya, serialı söz ehtiyatına görə ayırmırsınız. Televiziya seriallarına maksimum sürətlə baxın, mümkün qədər çox seriala baxmaq üçün daha az fasilə verməyə çalışın. Amma maraqlı olmaq üçün serialdakı dialoqun çoxunu başa düşməlisən. Hər 2-5 dəqiqədən bir dialoqlarda yalnız ən çox rast gəlinən xarici sözləri əzbərləyin və hər 3-10 dəqiqədən bir televiziya serialındakı anlaşılmaz cümlələrin qrammatikasını təhlil edin. Daim sürətləndirin, daha az dayanmağa çalışın...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Bu səviyyənin əsas problemi odur ki, özünüzü daim öyrənməyə məcbur etməlisiniz. Dincəlmək, seriallara baxmaq istəyirsən, amma bunu bacarmırsan. Televiziya seriallarına baxarkən daima xarici nitqlərə diqqətlə qulaq asmalısınız.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Mürəkkəb televiziya seriallarını anlamağa başlayanda bəzən xarici xəbər kanallarını açın. Ən çətin səviyyəyə - telekanalların səviyyəsinə keçməyə hazırsınızmı? Xarici xəbər kanallarında gedən dialoqların çoxunu başa düşməlisiniz.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Xarici telekanallarda əcnəbi nitqi başa düşmədiyiniz üçün ilk bir neçə gün stupor olacaqsınız. Bir az gözləyin. Televiziyada eşitdiyiniz anlamadığınız əcnəbi sözlərin əksəriyyəti əslində artıq bildiyiniz sözlərdir. Bir müddət sonra başa düşməyə başladığınızı hiss edəcəksiniz. Telekanalların alqoritmi mürəkkəb televiziya seriallarının alqoritmi ilə eynidir. Sadəcə “Discovery Channel”, “Sport”, “News World India” kimi yavaş və ya çətin telekanallara baxmayın.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Xarici dillərin öyrənilməsi tamamlandı.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Xarici dilləri öyrənmək metodumun riyazi sübutu.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Eyni anda yalnız bir xarici dil öyrənin.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Uzun müddət xarici dil öyrənməyin.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Hər gün xarici dil öyrənin.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Sarı xətlər unudulmuş sözlərdir. Xarici dili nə qədər az öyrənsəniz, əyrinin mailliyi bir o qədər çox olarsa, bir o qədər çox xarici sözləri unudursunuz (xarici dil dərsinin müddəti 2 saat 1 saat 30 dəqiqədir).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Qırmızı düz xətt 100 gündə 1000 söz öyrənmək məqsədinizdir.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Yaşıl nöqtəli xətt - dərs müddəti hər gün 1 saat; 150 günə 1000 söz əzbərləmək (qırmızı bərk xətt + sarı xətt 1 saat).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mavi nöqtəli xətt - dərsin müddəti hər gün 0,5 saatdır; 400 gündə 1000 söz əzbərləmək (qırmızı düz xətt + sarı xətt 30 dəqiqə).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Proqramlar</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">İstənilən xarici dildə dinləyib-anlama və danışmağı öyrətmək üçün müəllif ərizələri.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Xarici dildə danışıq təcrübəsi üçün Android proqramı.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Tətbiq haqqında ətraflı</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Öyrənmədə əsas problemlər</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Həddindən artıq lazımsız sözlər. Öyrənməyə başlayanda yalnız 100-300 ən ümumi sözü eşitmək və istifadə etmək lazımdır. Ancaq adi həyatda bütün xarici dili bir anda eşidirsən. Buna görə yavaş-yavaş öyrənirsiniz. Sözlərin 70-80% -i başlanğıcda lazım deyil - onlar vacib sözləri xatırlamağa mane olur. Tətbiqimiz xarici nitqdən lazımsız sözləri silir.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Maraqlı mətnlər tapmaq çətindir. Öyrəndiyiniz dildə kitab və internet saytları tapmaq çətindir. Bu proqramda siz istənilən kitabları və saytları dinləyə bilərsiniz. Onlar hətta sizin heç bilmədiyiniz üçüncü dildə də yazıla bilər.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Yolda məşq etmək üçün əlverişlidir. Nitqlə məşğul olmağın ən yaxşı yolu gəzinti zamanı və ya işə gedən zamandır. Ekrana baxmamaq üçün siz qulaqlıq, telefon, Bluetooth siçan, pult və ya joystikdəki düymələrdən istifadə edərək proqramı idarə edə bilərsiniz.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>İşə hazırlıq</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Lüğət ölçüsünü seçin. Neçə söz öyrətmək istədiyinizi göstərin. Məsələn, 100-300 söz. AI tərcüməsini yandırdığınızdan əmin olun. Onsuz, mətni necə sadələşdirməyi bilməyən adi bir tərcüməçi (Google və ya Bing) işləyəcək.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>İfadə uzunluğunu seçin. Tətbiqin bir anda oxuyacağı minimum və maksimum sözləri göstərin. Başlamaq üçün 2-5 söz (və ya heroqlif) seçmək daha yaxşıdır.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Dilləri seçin. Ana dilinizi və öyrəndiyiniz xarici dili göstərin.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Nəzarətləri quraşdırın. Telefonunuzda və qulaqlıqda iki hərəkət üçün sürüşdürmə və ya düymələri təyin edin: cari ifadəni xarici dildə səsləndirin; növbəti ifadəyə keçin və onu ana dilinizdə səsləndirin (məşq etməyin ən yaxşı yolu budur).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Necə məşq etmək</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Veb saytında və ya kitabda mətnin istənilən yerinə klikləyin. Proqram ilk ifadəni ana dilinizdə oxuyacaq.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bu ifadəni öyrəndiyiniz dildə yüksək səslə deməyə çalışın.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bu ifadəni xarici dildə eşitmək üçün düyməni basın. Seçiminizi AI seçimi ilə müqayisə edin.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Növbəti düyməni basın. Proqram növbəti ifadəni ana dilinizdə oxuyacaq.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Tətbiq xüsusiyyətləri</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Cihazdan tab və fayllarda saytları açır (FB2, EPUB, DOCX, TXT və arxivlər).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Ana və xarici dillərdə mətni müxtəlif sürətlə oxuyur. Xarici nitqi daha yaxşı başa düşmək üçün yavaşlaya bilərsiniz.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Mətni daxili tərcüməçilər və ya seçdiyiniz süni intellekt vasitəsilə tərcümə edir.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>OpenAI ilə uyğun olan xidmətləri dəstəkləyir: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Arxa fonda işləyir. Ekranı söndürə bilərsiniz, oxuma və mətn idarəsi davam edəcək.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>İstənilən düymələrə nəzarəti dəstəkləyir: telefonda, Bluetooth siçanında, pultda və ya klaviaturada.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Xarici nitqin dinləyib başa düşməsini məşq etmək üçün Chrome genişləndirilməsi.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Tətbiq haqqında ətraflı</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Dil öyrənməkdə əsas problemlər</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Təlimin əvvəlində bir insan yalnız 100-300 ən ümumi sözü eşitməlidir. Amma adi nitqdə xarici dildə olan bütün sözlər eşidilir. Bu səbəbdən öyrənmə çox ləng gedir. Başlanğıcda sözlərin 70-80%-i lazım deyil. Onlar yalnız əsas sözləri xatırlamağa mane olurlar. Buna görə də tətbiqimiz nitqdən lazımsız sözləri silir.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Sadəcə sadə sözlərin eşidildiyi maarifləndirici videolar var. Amma onlar çox darıxdırıcıdırlar və insanlar oxumağı dayandırırlar. Siz hələ də dünyanın ən populyar beş dili üçün maraqlı maarifləndirici videolar tapa bilərsiniz. Digər dillər üçün bu, demək olar ki, mümkün deyil. Ancaq insanlar hər cür videodan, məsələn, hər gün baxdıqları videolardan dil öyrənmək istəyirlər.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Hazırlıq</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Lüğət ölçüsünü seçin. Neçə söz öyrətmək istədiyinizi göstərin. Məsələn, 100-dən 300-ə qədər söz.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>AI tərcüməsini aktivləşdirin. Bu mütləqdir. Süni intellekt olmadan, Google və ya Bing-dən müntəzəm tərcümə və səsli fəaliyyət işləyəcək.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Dilləri seçin. Zəhmət olmasa ana dilinizi və oxuduğunuz dili göstərin.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Geri sarma addımını təyin edin. Geri və irəli çəkmə vaxtını seçin. Yeni başlayanlar üçün ən yaxşı seçim 1 saniyədir.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Necə məşq etmək</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Veb saytında və ya kitabda mətnin istənilən yerinə klikləyin. Proqram ilk ifadəni ana dilinizdə oxuyacaq.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bu ifadəni öyrəndiyiniz dildə yüksək səslə deməyə çalışın.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bu ifadəni xarici dildə eşitmək üçün düyməni basın. Seçiminizi AI seçimi ilə müqayisə edin.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Növbəti düyməni basın. Proqram növbəti ifadəni ana dilinizdə oxuyacaq.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Dəstək</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Kitab və sayt pulsuzdur. Metod sizə kömək etdisə, bu barədə başqalarına danışın və ya müəllifə yazın.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">kitab</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“4 aya necə xarici dillərdə danışan olmaq olar”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Əlaqələr</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Sayt dili</h2>"
+    }
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ig",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Gaa na isi akwụkwọ</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Akwụkwọ</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ngwa</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Nkwado</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Otu esi aghọ onye na-asụ asụsụ mba ọzọ n'ime ọnwa 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ụzọ kachasị ọsọ nke ịmụ asụsụ mba ọzọ.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Isi echiche nke usoro a bụ ngwa ngwa nweta nghọta aural nke ọwa telivishọn, ịghọta ihe ọ pụtara n'ozuzu, na-enweghị nyocha nkọwa. Akwụkwọ ahụ dum dị n'okpuru: pịa isiakwụkwọ iji gbasaa ya.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Gụọ akwụkwọ</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Ngwa odee</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Kwado onye edemede</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Akwụkwọ</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ụzọ kachasị ọsọ nke ịmụ asụsụ mba ọzọ.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Isi echiche nke usoro m bụ ngwa ngwa nweta nghọta aural nke ọwa telivishọn, ịghọta ihe ọ pụtara n'ozuzu, na-aghọtaghị nkọwa. Ị naghị amụ asụsụ mba ọzọ, ị ga-abụ onye na-asụ asụsụ mba ọzọ. Ọwa telivishọn nwere oke ọsọ na njupụta dị elu nke asụsụ a na-asụ, nke ga-enye gị ohere iru ụtọ ụtọ asụsụ na okwu. N'ọkwa a, a na-edobe asụsụ mba ọzọ ma zụlite ya n'enweghị mgbalị ọ bụla. Na ebumnuche gị bụ iru ọkwa a, ma ọ bụghị ịmụ asụsụ mba ọzọ ga-ewe ruo mgbe ebighị ebi.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Nzọụkwụ ọzọ bụ ikiri ọtụtụ usoro ihe omume TV, ihe nkiri, na ihe omume TV dị ka o kwere mee kwa ụbọchị, na-agbalị ịghọta nkọwa nke okwu mba ọzọ. N'ime ọnwa isii ị ga-aghọta ruo pasent 80 nke okwu mba ọzọ.  N'ime afọ ole na ole ọzọ, ị ga-aghọta ihe ruru pasentị 95 nke okwu mba ọzọ. Mgbe ị ghọtara ọwa TV nke mba ọzọ site na ntị, ọ ga-adị mfe ịmụta ịgụ, ide na ịsụ asụsụ mba ọzọ.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Agụla akwụkwọ ma ọ bụ ndepụta okwu n'asụsụ mba ọzọ ma ọ bụrụ na ị ghọtaghị asụsụ mba ọzọ site na ntị.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Akwụkwọ, ndepụta okwu ka a na-asụ asụsụ tụgharịrị site na sistemu anụ ahụ gaa n'usoro a na-ahụ anya. Ọ dị ka ịtụgharị isi na ụtọ n'ime ederede: \"Banana bụ poteto na shuga.\" Asụsụ ederede bụ otu n'ime ụzọ nke mkpakọ na ibunye asụsụ a na-asụ, yabụ ịmụ asụsụ mba ọzọ n'ụzọ dị otu a agaghị ekwe omume. Dịka ọmụmaatụ, tụlee nha nke obere mkparịta ụka dị na fim nke ị debere dị ka faịlụ vidiyo, faịlụ ọdịyo, na faịlụ ederede. Ihe dị iche n'etiti faịlụ ndị a bụ ọtụtụ puku ugboro - ị chere na nke a bụ ozi na-enweghị isi?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Dịka ọmụmaatụ, nkebi ahịrịokwu ahụ \"Gịnị ka ị na-eme taa?\" bụ naanị ụzọ ị ga-esi dee ya. N'asụsụ asụ, akpaokwu a nwere puku kwuru puku okwu. Ọ dabere na njirimara onye na-asụ obodo:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Asụsụ obodo</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Ebe obibi</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Ọkwa ọha</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Mmejọ okwu, ọrịa</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>A na-eji ụdịdị dị iche iche nke asụsụ obodo mmadụ kpachie ya, ya bụ, ọ na-asụ ma na-anụ n’ụfọdụ ụda olu. N'ihi ya, ọ bụ naanị na ndị a frequencies ọ pụrụ ịnụ asụsụ mba ọzọ na-asụ asụsụ mba ọzọ.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Nkà mmụta asụsụ na-ebelata asụsụ a na-asụ na-adịghị agwụ agwụ gaa na ọnụ ọgụgụ dị nta nke okwu na iwu ụtọasụsụ. N'otu oge ahụ, nkà mmụta asụsụ na-agbagwoju anya kpọmkwem asụsụ e dere ede, nke na-akpali anyị ọbụna pụọ ​​n'asụsụ mbụ a na-asụ.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kedu ihe bụ hieroglyphic ide? Nke a bụ mgbe nsụpe okwu na ederede ya dị iche na ibe ya. Ọ tụgharịrị na bekee na Arabic bụkwa akụkụ nke ederede hieroglyphic, dịka asụsụ China. Kedu ka ọ ga-esi kwe omume ịmụta asụsụ mba ọzọ otú a?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Ị nwere ike ịgụ mkpụrụedemede mba ọzọ dịka ịchọrọ, dịka mkpụrụedemede \"A\" dịka mkpụrụedemede \"B\", mkpụrụedemede \"B\" dịka \"274\", mkpụrụedemede \"C\" dịka \"ABC\" na ndị ọzọ! Mana nke a agaghị egbochi gị ịghọta asụsụ mba ọzọ edere ede. N'ụzọ dị otú a, ị na-emepụta ụdị nke gị nke asụsụ mba ọzọ, ma ọ bụrụ na ịchọrọ ịkparịta ụka na onye na-asụ asụsụ ala ọzọ, ị gaghị enwe ike ịghọta ibe gị. Nke a na-eme, dịka ọmụmaatụ, ọ bụrụ na ị na-amụta asụsụ mba ọzọ site n'enyemaka nke akwụkwọ ọgụgụ, nkuzi, ebe a na-akọwa ụda asụsụ nke asụsụ mba ọzọ site na ụda asụsụ obodo gị.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Ọ ga-ekwe omume ịzụ akwara gị naanị n'uche? Kedu ihe mere i ji chee na n'ụzọ dị otú a ị nwere ike ịmụta ịghọta okwu mba ọzọ site na ntị (mmegharị nke eardrums). Ma ọ bụ mụta ịsụ asụsụ mba ọzọ (mmegharị nke mọzụlụ egbugbere ọnụ na ire)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ezigbo \"asụsụ mba ọzọ\" pụtara ịnụ \"asụsụ mba ọzọ\" na ịhụ \"asụsụ mba ọzọ\". Ọ bụrụ na ị na-ege ntị naanị okwu mba ọzọ, ma ị hụghị ihe gbara ya gburugburu, yabụ na ị maghị kpọmkwem ihe na-eme. Ị kwesịrị ịkọ ihe niile site na akwụkwọ ahụ, mana ọ gaghị ekwe omume ịkọwa ihe niile. Nke a na-ewelite nsogbu otu esi ahọrọ ntụgharị asụsụ ziri ezi maka okwu mba ofesi n'ọtụtụ nhọrọ.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ọ bụrụ na ị na-amụta asụsụ mba ọzọ site na telivishọn usoro na ndepụta okwu na asụsụ mba ọzọ, mgbe ahụ n'ezie, ị na-amụta abụọ dị iche iche asụsụ mba ọzọ n'otu oge - a ederede asụsụ na a na-asụ asụsụ. Na n'ihi na usoro ihe ngosi nke mmadụ dị okpukpu iri dị ike karịa usoro anụ ahụ, ị ​​na-echeta okwu mba ọzọ dị ka foto nke ọtụtụ mkpụrụedemede mba ọzọ, na okwu a na-ebelata site na foto a. Ya mere, ọ dị nnọọ mfe ịmụta ịgụ ihe n’asụsụ mba ọzọ, ọ gaghịkwa ekwe omume ịmụta ige ihe nkiri telivishọn n’asụsụ mba ọzọ.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kedu okwu mba ọzọ nke ị ga-eburu n'isi ugbu a, okwu ndị e mesịrị, na okwu ndị ị na-ekwesịghị iburu n'isi.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ihe kacha sie ike mgbe ị na-amụ asụsụ mba ọzọ bụ okwu. Ihe fọrọ nke nta ka ọ bụrụ okwu mba ọzọ niile ị gbalịrị icheta, ị na-echefu mgbe obere oge gasịrị. Ihe kpatara nke a dị nnọọ mfe, isi ike nke ụbụrụ bụ ichefu. A na-echefukwa asụsụ obodo gị mgbe niile n'ihi na ị na-ege ntị, na-asụ ma na-eche echiche mgbe niile n'asụsụ obodo gị. Ya bụ, ka ị na-ege ntị, na-asụ ma na-eche echiche n'asụsụ obodo gị ma ọ bụ nke mba ọzọ, ka okwu gị na-adị ntakịrị.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ọ gaghị ekwe omume icheta okwu mba ọzọ na nke mbụ! Mgbalị ọ bụla ị na-eme icheta okwu mba ọzọ (oge ejiri ihe dị ka 5-30 sekọnd kwa okwu) ma ọ bụ ọ bụrụ na ị na-anụ okwu mba ọzọ a na fim ma ọ bụ ederede (ihe na-erughị otu nkeji kwa okwu) na-abawanye \"oge nchekwa\" nke okwu ahụ na ebe nchekwa gị.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Mgbalị mbụ icheta okwu mba ọzọ - \"ndụ nchekwa\" nke okwu mba ọzọ na ebe nchekwa gị bụ ihe dịka nkeji iri na ise (lee Wikipedia \"Ebbinghaus Curve\").</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Mgbalị nke abụọ icheta okwu mba ọzọ ma ọ bụ nkwenye mbụ nke okwu mba ọzọ na fim ma ọ bụ ederede .. 1 hour.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Mgbalị nke atọ icheta okwu mba ọzọ ma ọ bụ nnabata nke abụọ nke okwu mba ọzọ na fim ma ọ bụ ederede.. 8 awa.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Mgbalị nke anọ icheta okwu mba ọzọ ma ọ bụ nnabata nke atọ nke okwu mba ọzọ na fim ma ọ bụ ederede .. 24 awa.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Lezienụ anya na ọdịiche dị n'ogologo oge ọ na-ewe iji cheta otu okwu mba ọzọ na ogologo oge ọ na-ewe iji kwughachi okwu mba ọzọ a otu ugboro. Ihe dị iche bụ 100 ugboro, ma mmetụta bụ otu!!! Ya mere, ka ị ghara igbu oge n'isi okwu mba ọzọ, ị kwesịrị ị na-enyocha okwu gị mgbe niile. Kedu ihe nwere ike ịka mma karịa ọwa akụkọ TV na-ekwughachi okwu 100-300 kwa nkeji maka gị?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Kedu ihe kpatara kaadị nwere okwu mba ọzọ abaghị uru? Ka anyị kwuo na ịchọrọ icheta okwu mba ọzọ \"papaya\". Kwa ụbọchị ị na-agụ ma na-anụ otu puku okwu mba ọzọ. Ugboro okwu a na ederede bụ otu ugboro n'ime okwu 20,000, ya bụ, ị ga-ahụ okwu a otu ugboro n'izu atọ ma chefuo okwu a mgbe nkeji iri na ise gachara. Kedu okwu ole ka ị nwere? Ọ fọrọ nke nta ka ọ bụrụ ihe niile...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ya mere, mgbe ọtụtụ afọ nke ịmụ asụsụ mba ọzọ gasịrị, okwu gị bụ okwu iri na abụọ. Mana ọ bụrụ na ị na-ekiri ọwa telivishọn na ọsọ 100-200 okwu kwa nkeji ruo ọtụtụ awa kwa ụbọchị, ị nwere ike icheta okwu ndị dị ụkọ dị ka \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ọ na-apụta na okwu ọ bụla nwere ọsọ nke ya mgbe ị nwere ike iburu okwu a n'isi. Ọ bụrụ na ọsọ nghọta gị dị ala, mgbe ahụ ị ga-echefu okwu a.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Otu esi amụta okwu mba ọzọ n'ụzọ ziri ezi na ngwa ngwa.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Dịka ọmụmaatụ, ịchọrọ icheta okwu mba ọzọ \"nnụnụ\". N'asụsụ obodo gị, okwu mba ofesi a na-ada ụda dị ka \"osisi\", \"red\", \"wheel\". \"Nnụnụ\" na \"osisi\" abụghị ezigbo nhọrọ maka iburu okwu ahụ n'isi. Otu nwaa ọzọ. Ọ dị gị ka okwu mba ọzọ a na-ada ka okwu “ọrụ”, “ọkụkọ” n'asụsụ obodo gị. \"Ọkụkọ\" bụ nnukwu nhọrọ maka iburu okwu mba ọzọ n'isi.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ọ dị ka ị naghị amụ asụsụ mba ọzọ, mana ị na-eji ntuokwu na-agbasa asụsụ obodo gị. Mgbe ahụ site n'ịgbanwe ugboro ole ime gị, ị ga-esi n'asụsụ obodo gị gaa n'asụsụ mba ọzọ, dịka ị na-esi n'asụsụ obodo gị gbanwee gaa n'asụsụ rụrụ arụ.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kedu ka ị ga-esi zaa ajụjụ a \"ha ha ha?\" (ugboro nke ụfọdụ asụsụ mba ọzọ)? Echere m na azịza gị ga-abụ \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ụtọ asụsụ na-egbochi gị ịmụ asụsụ mba ọzọ.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Ị ga-enyocharịrị okwu mba ọzọ n'onwe gị wee buru “iwu ụtọasụsụ” nke ọ bụla n'isi dị ka otu okwu. Dị oke mkpa, e kwesịghị inwe ụtọ asụsụ: adjectives, nouns, iri abụọ na ise na-agafe agafe ụdị n'ọdịnihu. Mgbe ị kọwara okwu ahụ bụ “ọrụ” dị ka ngwaa, ị na-ebufe onwe gị ozi na-adịghị mkpa nke na-egbochi gị ịmụ asụsụ mba ọzọ. Ebumnobi gị abụghị iburu usoro grammatical n'isi, kama ime ya ruo mgbe ọ ga-aghọ kpamkpam, dị ka n'asụsụ obodo gị.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar bụ pseudoscience. Dịka ọmụmaatụ, ọ bụrụ na n'okwu mkparịta ụka, a na-ahụkarị nọmba \"5\" mgbe ọnụọgụgụ \"26\" gasịrị, nke a bụ usoro iwu grammati. Ọ bụrụ na nọmba ọzọ emee ka ọnụọgụ \"26\" gasịrị, nke a bụ ihe wezuga ma ọ bụ akpaalaokwu. Ya mere, ụtọ asụsụ na-akọwa naanị 5-10% nke asụsụ a na-asụ. Ya bụ, ụtọ asụsụ bụ mgbakọ na mwepụ, nke nwere ọnụọgụ iri abụọ ruo iri atọ (a, m, s...), mana ebe a ugboro abụọ abụọ anaghị ha nhata anọ.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ọ bụrụ na ihe a na-apụghị ichetụ n'echiche mere na ị na-echeta ụtọ asụsụ niile, mgbe ahụ ị gaghị enwe ike ịkparịta ụka na ndị na-asụ obodo. Ị hụla ka ndị mmadụ si eji akwụkwọ ụtọ na-asụ nwayọ? Nke a bụ n'ihi na ndị na-arụ ọrụ ụbụrụ ha na-ejupụta na iwu ụtọ asụsụ. Gịnị mere ndị a ji emechaa na-ekwu okwu n’akwụsịghị akwụsị? N'ihi na ha na-eji nwayọọ nwayọọ na-emegharị ụtọ asụsụ nke asụsụ mba ọzọ. \"Rapping\" \"Ịgba ụda\" \"MCing.\" \"La-la-la.\" Gịnị mere ị ga-eji buru mgbakọ na mwepụ niile nke asụsụ mba ọzọ n'isi. Ị nwere ike ịmalite ịkpọ ụda ozugbo, jiri nwayọọ nwayọọ na-abawanye mgbagwoju anya nke iwu ụtọ asụsụ.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Mụta naanị otu asụsụ mba ọzọ n'otu oge.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Adịla anyaukwu! Amụtala asụsụ mba ọzọ abụọ ma ọ bụ karịa n'otu oge, ma ọ bụghị ya, ị gaghị amụta asụsụ ọ bụla. Ọmụmaatụ:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ọ bụrụ na ị mụta asụsụ mba ọzọ abụọ n'usoro, ị ga-anọ ọnwa isii na asụsụ mba ọzọ ọ bụla.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ọ bụrụ na ị na-amụ asụsụ mba ọzọ abụọ n'otu oge, ị ga-eji 2 afọ na ya. Ọ bụrụ na ị na-amụ asụsụ mba ọzọ abụọ n'otu oge, mgbe ahụ, ị ​​ga-eji 2 afọ na ya (ọnụ ọgụgụ nke asụsụ mba ọzọ na-amụ n'out oge na ike nke abụọ).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Kwa ụbọchị kwesịrị inwe nkuzi 5-10 nke nkeji 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Na mkpokọta, oge klaasị kwesịrị ịbụ otu awa ma ọ bụ karịa kwa ụbọchị! Nweta oge kacha nta n'etiti nkuzi. Ka a na-akwụsịtụ n'etiti klaasị, ka a na-echefu okwu mba ọzọ (lee Wikipedia \"Ebbinghaus Curve\"). Ihe ọmụmụ 10 nke nkeji ise nke ọ bụla dị mma karịa nkuzi 5 nke nkeji iri nke ọ bụla. Ogologo nkuzi ahụ, ka nrụpụta gị na-akawanye njọ ... Kpee ogologo oge nke nkuzi na ọ bụghị ihe karịrị 10-15 nkeji. Ọ bụrụ na ị gafeela oke oge, jide n'aka na ị kwụsịrị nkuzi wee gaa rie nri, zuru ike, ma gwuo egwu. Ogologo oge kacha nta nke nkuzi anaghị ejedebe, dịka ọmụmaatụ, gaa ụlọ mposi wee lelee usoro TV kachasị amasị gị n'ebe ahụ n'otu oge. Ọmụmaatụ:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Ị na-enwe nkuzi nke awa abụọ n'asụsụ mba ọzọ otu ugboro n'izu. Ka anyị kwuo na ị bu n'isi 100 okwu n'otu nkuzi. Ebbinghaus Curve na-eme atụmatụ na mgbe otu izu gachara, ị ga-enwe ike icheta ihe dị ka okwu 10-20. Mana n'ihi mbọ ị na-ebu n'isi ọtụtụ okwu mba ofesi n'otu oge yana nkuzi dị ogologo, ị ga-enwe ike icheta naanị okwu 0-5.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Ị na-enwe nkuzi ise nke nkeji ise kwa ụbọchị. Ị na-eburu mkpụrụ okwu mba ọzọ iri na ise n'isi kwa ụbọchị ma kwugharịa okwu mba ọzọ site na nkuzi gara aga. Ya mere, n'ime otu izu ị ga-echeta 100 okwu mba ọzọ.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Asụsụ mba ọzọ niile nwere otu ihe isi ike.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Mmetụta ọzọ dị egwu nke usoro m bụ na asụsụ mba ọzọ niile nwere otu ihe isi ike. Chinese = Bekee = Russian = Turkish na ndị ọzọ. Ka anyị gbalịa ịgbakọ:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Ọnụ ọgụgụ okwu n'asụsụ mba ọzọ niile fọrọ nke nta ka ọ bụrụ otu.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Mgbagwoju anya nke asụsụ Europe na Asia fọrọ nke nta ka ọ bụrụ otu.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Na ahụmahụ m, ndị na-agụghị akwụkwọ na-amụ asụsụ mba ọzọ ngwa ngwa.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Kedu ihe na-eme ka asụsụ ndị ọwụwa anyanwụ sie ike karịa asụsụ ndị ọzọ? Na-ede! N'asụsụ ndị Europe, ụda nke ọ bụla nwere mkpụrụedemede nke ya, na Chinese, okwu ọ bụla nwere àgwà nke ya, nke bụ otu puku ugboro karịa mgbagwoju anya. Ọbụna mgbe ị na-amụ asụsụ ndị Europe \"dị mfe\", ịgụ ihe n'asụsụ mba ọzọ na-egbochi nghọta ige ntị kpamkpam; Mgbe ị na-amụ Chinese, ọ na-aghọ ihe nro ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kedu ka ọ ga-esi kwe omume ịsụ asụsụ mba ọzọ, mana aghọtaghị asụsụ mba ọzọ site na ntị?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ị nụtụla otú ndị ntị chiri a mụrụ na-asụkarị? Ọ bụ ezie na ha na-achịkwa mmegharị ọ bụla nke ire ha, egbugbere ọnụ, iku ume maka “ezigbo” ịkpọ okwu nke ụda ọ bụla, mkpụrụedemede, okwu. Ma ha anụghị okwu ahụ! Ya mere, anwala ịsụ asụsụ mba ọzọ tupu ị ghọta asụsụ mba ọzọ a site na ntị. Ndị nzuzu na-emepụta paradox na-eji usoro grammatical, mgbe mmadụ nwere ike \"na-asụ\" asụsụ mba ọzọ, ma ọ naghị aghọta okwu mba ọzọ site na ntị.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ị chọrọ n'ezie ịkpọ okwu ziri ezi n'asụsụ mba ọzọ? Ọ bụrụ ee, gee ntị ma kwuo ọtụtụ ihe n'asụsụ mba ọzọ, ụbụrụ gị ga-edozikwa ịkpọ okwu gị. Kedu ihe kpatara ị na-asụ asụsụ obodo gị na-enweghị ụda olu?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ịgụ akwụkwọ n'olu dara ụda iji meziwanye ịkpọ okwu gị n'asụsụ mba ọzọ bụ ihe na-agwụ ike.  Na egwu bụ nhọrọ kacha mma! M họọrọ rap ka m na-akpọ okwu. Ka olu ka mma. Ịkwesighi iburu ọtụtụ egwu n'isi. Naanị otu egwu ma ọ bụ abụọ ka ị ga-eburu n'isi n'asụsụ mba ọzọ, n'ihi na anyị na-azụ ire na egbugbere ọnụ anyị ịkpọ fọnịm nke asụsụ mba ọzọ.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Gịnị mere i ji kwesị ịhụ onye na-asụ asụsụ mba ọzọ?  Mgbe ị na-ahụ mmegharị nke ọkà okwu, ọ na-adịrị gị mfe ịghọta okwu ya. E mesịa, mgbe ị na-agbalị ịsụ asụsụ mba ọzọ, ị ga-emeghachi mmegharị nke ọkà okwu n'amaghị ama.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Enweghị ike ịnụ ma ọ bụ nwee ike ịnụ ụfọdụ fọnịm nke asụsụ mba ọzọ?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ọ na-esiri gị ike ịnụ ụfọdụ mkpụrụedemede ma ọ bụ okwu nke asụsụ mba ọzọ? Echegbula onwe gị, nke a agaghị egbochi gị ịmụ asụsụ mba ọzọ. Dị ka ihe atụ, rịba ama ka gị onwe gị si agbagọ asụsụ ala gị. Amụla ụda olu asụsụ mba ọzọ.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Ị hụla nnwale na-adọrọ mmasị na ederede ebe mkpụrụedemede niile dị na okwu enweghị usoro, ma e wezụga mkpụrụedemede mbụ na nke ikpeazụ? Ma ederede ka na-anọgide na-aghọta! Nke a na-emekwa mgbe ị na-amụ asụsụ mba ọzọ. Ụfọdụ akwụkwọ ozi nke asụsụ mba ọzọ ị na-anụ ozugbo, ụfọdụ akwụkwọ ozi ị na-amalite ịnụ nanị mgbe ọnwa ole na ole.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Ụfọdụ asụsụ nwere ọtụtụ o's, dị ka Vietnamese. Ma ọ bụ ọtụtụ mkpụrụedemede \"s\", dịka ọmụmaatụ na Russian. Kedu ka esi akọwa ọdịiche dị n'etiti ha? Nanị ụzọ ị ga-esi pụọ bụ ikiri na ige ntị n'asụsụ mba ọzọ ogologo oge.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Ọ ga-amasị gị ịmụta ka esi arụkwa ụgbọ ala gị? Ọ na-esiri gị ike ịrụkwa ụgbọ ala gị, ọ na-ewekwa ogologo oge ịmụta ihe. Ya mere, ịchọrọ ịkpọtụrụ ụlọ ahịa ndozi ụgbọ ala. Ị chọrọ ịmụta ide? Ị nwere ike dee opekata mpe dị ka ọgụgụ isi mmadụ? Mba..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Kedu ọkwa asụsụ mba ọzọ ka onye nchacha na onye ntụgharị asụsụ chọrọ?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Kedu ọkwa asụsụ mba ọzọ ị chọrọ? Ịchọrọ ịrụ ọrụ dị ka onye ntụgharị okwu n'otu oge na China ma ọ bụ gaa gburugburu France? Ma eleghị anya, ịchọrọ iju onye ọ bụla anya site na ịkpọ okwu gị zuru oke, okwu nke okwu nde 100? Ọ bụrụ na ịchọrọ asụsụ mba ọzọ maka nkwurịta okwu kwa ụbọchị, mgbe ahụ ọzụzụ na nkwado agaghị ewe gị ogologo oge.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ọ bụrụ na ịchọrọ ịrụ ọrụ na Saudi Arabia ma ọ bụ China maka obere oge, gịnị kpatara ị ga-eji chọọ Arabic ma ọ bụ Chinese? Kedu ihe kpatara ị ga-eji nọrọ ọnwa isii na-amụ asụsụ mba ọzọ ma ọ bụrụ na ị chọrọ naanị asụsụ mba ọzọ otu afọ?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ọ bụrụ n’oge na-adịghị anya ị ga-aga mba ọzọ ogologo oge, wee zụọ nghọta ige ntị nke okwu mba ọzọ dị ka o kwere mee. Ọnwa ole na ole tupu ị gawa obodo ọzọ, mee ka okwu mba ofesi gị rụọ ọrụ.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ọ bụrụ na ị ga-ahapụ na 1-2 afọ, na-azụkwa gị ige nghọta nke mba ọzọ okwu dị ukwuu dị ka o kwere. Ma mgbe ị ruru ọkwa a chọrọ nke asụsụ mba ọzọ, mgbe ahụ, ị ​​​​ga-edobe asụsụ mba ọzọ na ebe nchekwa site na enyemaka nke ọwa TV (ọnọdụ njikere). Ọzọkwa, ọnwa ole na ole tupu ị gawa obodo ọzọ, mee ka okwu gị rụọ ọrụ.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Oke afọ 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Nzọrọ na ụmụaka na-amụ asụsụ mba ọzọ ngwa ngwa karịa ndị okenye bụ ihe efu. Ndị okenye na-enyocha ụtọ asụsụ ngwa ngwa ma buru okwu mba ọzọ n'isi ngwa ngwa. Echere m na nke a mere ụmụaka na-erubeghị afọ 14-15 ekwesịghị ịmụ asụsụ mba ọzọ. Ụmụaka na-anọ afọ 7-10 na gburugburu asụsụ obodo ha iji ruo ọkwa ndị okenye ruru n'ime ọnwa isii. Ọ bụrụ na ndị nne na nna ma ọ bụ ndị ọgbọ abụghị ndị na-asụ obodo, mgbe ahụ ụmụaka agaghị ama asụsụ mba ọzọ. Ejila asụsụ mba ọzọ emegbu ụmụ gị! Ọ bụrụ na ị maghị na ụmụ gị ga-aga akwụkwọ ma ọ bụ rụọ ọrụ ná mba ọzọ, amanyela ha ịmụ asụsụ mba ọzọ.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms maka ọzụzụ okwu, ụtọ asụsụ, ige ntị n'asụsụ mba ọzọ na ikwu okwu n'asụsụ mba ọzọ.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ọ bụrụ na ịchọrọ ịmụ asụsụ mba ọzọ, ejila fim, pọdkastị, jiri naanị usoro TV, anime. N'ihi na ihe nkiri ọ bụla, katuun nwere okwu pụrụ iche nke ya. Ma ị ga-ege ntị n'okwu ndị a na-ahụkarị nke asụsụ mba ọzọ ruo ogologo oge iji cheta okwu ndị a. Dị ka ihe atụ, i lere ihe nkiri banyere ndị dọkịta ma buru okwu bụ́ “stethoscope” n’isi n’asụsụ mba ọzọ. Mgbe ahụ ị na-ekiri ihe nkiri banyere dinosaurs, na okwu ahụ bụ \"stethoscope\" echefuru. N'ihi ya, ị tụfuru 10-30 sekọnd.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ọ bụghị usoro ihe nkiri TV niile dabara maka ịmụ asụsụ mba ọzọ. Ọ bụrụ na ị na-amụ American English, wee leghara ihe ngosi TV niile nwere ụda olu Britain na Italian. Nke a bụ otu ihe ahụ dị ka ịmụta 2-3-4 asụsụ mba ọzọ n'otu oge. Mbụ ị ga-amụta American English, mgbe ahụ ị nwere ike mfe ịmụta British na Indian accents.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Usoro m na-eji naanị otu ndepụta okwu:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ndepụta okwu mbụ bụ ndepụta okwu izizi, nke ndị ntụgharị n'ịntanetị ọ bụla na-atụgharị (dịka ọmụmaatụ, ntụgharị akpaka sitere na YouTube) n'asụsụ ala nna gị. Onye ntụgharị asụsụ n'ịntanetị na-enwe nsogbu mgbe ụfọdụ na ụtọ asụsụ. Mana Ntụgharị Ọnlaịnụ na-eme ntụgharị okwu dị mma, na-eburu n'uche ihe ndị gbara ya gburugburu.  Nke a na-azọpụta anyị n'ịtụgharị asụsụ okwu site na nhọrọ 10-20 na akwụkwọ ọkọwa okwu. Ma karịsịa mgbalị gị na-abaghị uru icheta nhọrọ ntụgharị asụsụ niile maka okwu mba ọzọ. Ọ dị ezigbo mkpa na usoro nke okwu ndị a sụgharịrị na ndepụta okwu fọrọ nke nta ka ọ bụrụ otu na vidiyo mbụ. Na nke kachasị mkpa, ị nweghị ike ịgụ na asụsụ mba ọzọ: akwụkwọ ọkọwa okwu, ndepụta okwu mbụ, akwụkwọ, ma ọ bụrụ na ị erubeghị ọkwa ige ntị nke ọwa telivishọn mba ọzọ.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ndepụta Okwu nke abụọ bụ ndepụta okwu izizi. Jiri ha dịka ọmụmaatụ, maka ule mbata mba ụwa.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Tupu ịmụ asụsụ mba ọzọ, họrọ usoro onyonyo nwere nnukwu mkparịta ụka. Ọ bụrụ na ọ bụ usoro ihe onyonyo a na-amaghị, wee lelee ya ntakịrị n'asụsụ obodo gị iji nyochaa ogo, mgbagwoju anya na njupụta nke mkparịta ụka na usoro TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tebụl na-egosi usoro ihe nkiri TV nke m na-eji amụ Bekee. Gbalịa ibelata ọnụ ọgụgụ nke mgbanwe site na usoro telivishọn dị mfe gaa na ọwa telivishọn dị mgbagwoju anya. Ma jiri nwayọọ nwayọọ na-amụba ihe isi ike nke usoro ihe omume TV ka e wee ghara inwe ọtụtụ okwu ọhụrụ na iwu ụtọ asụsụ.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Okwu okwu.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Ụtọ asụsụ.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Okwu.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Ntinye ọkwa.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Usoro TV Alf, Enyi.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Ihe nkiri TV Alf na ndị enyi.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Nkezi ọkwa.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Ihe nkiri TV American Papa, Ezinụlọ nwoke, Otu m siri zute nne gị.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>usoro Ụmụ nwoke abụọ na ọkara.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>usoro Ụmụ nwoke abụọ na ọkara.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Ọkwa dị elu.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Usoro ihe onyonyo onyonyo The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Nghọta ọwa telivishọn na-ege ntị nke ọma.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ọ bụrụ na ịhụbeghị usoro ma ọ bụ anime n'asụsụ mba ọzọ ịchọrọ, wee jiri vidiyo ọ bụla nwere ndepụta okwu (Youtube, Netflix, ọgụgụ isi mmadụ).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ọ dịghị mkpa ikiri usoro ihe onyonyo site na mmalite ruo n'oge ikpeazụ, ma ọ bụ iji ntị ghọta usoro telivishọn nke ọma. Mgbe ụfọdụ na-ekiri ihe nkiri telivishọn dị mgbagwoju anya ma ọ bụ ọwa TV nke mba ọzọ; ọ bụrụ na ị ghọtara ihe mkparịta ụka ahụ pụtara n'ozuzu, wee wụba na ọkwa ọzọ nke mgbagwoju anya nke usoro telivishọn. Dịka ọmụmaatụ, mgbe oge anọ nke ndị enyi gachara, ị ga-amalite ịghọta ọtụtụ mkparịta ụka na The Big Bang Theory, wee wulie elu na-ekiri The Big Bang Theory. Ma ọ bụrụ na, mgbe oge ise nke Simpsons gasịrị, ị malitela ịghọta ndị na-akọwa ndọrọ ndọrọ ọchịchị na CNN, wee gaa n'ihu na ọkwa kachasị elu ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ịmụ asụsụ mba ọzọ ike gwụrụ m site n'enyemaka nke otu usoro ihe nkiri telivishọn, n'ihi ya, m na-ekiri usoro telivishọn 3-5 n'otu oge, na-agbanwe n'etiti ha kwa nkeji 2-5 ọ bụla. Dị ka ihe atụ, usoro ihe omume telivishọn bụ́ “Ndị ikom Abụọ na Ọkara” hà nhata n’usoro ihe omume telivishọn bụ́ “Ndị Enyi,” na “Papa America” hà nhata n’ihe dị ka “Onye Ezinụlọ.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Ọkwa \"Ọgbaaghara\". N'ịmụ asụsụ mba ọzọ, naanị ọnwa 2-3 mbụ siri ike.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Ị kwesịrị ịhọrọ usoro ihe nkiri TV kachasị mfe iji mụta asụsụ mba ọzọ. N'ọkwa a, anyị aghọtaghị ebe mmalite na njedebe nke okwu na okwu mba ọzọ dị. Ọ bụrụ na ị ghọtara ntakịrị mkparịta ụka na usoro telivishọn, mgbe ahụ jide n'aka na ị ga-aga n'ihu na-ekiri usoro telivishọn, ọ dịghị mkpa ka ịchọta okwu niile ị na-aghọtaghị na akwụkwọ ọkọwa okwu. Ọ bụrụ na ị ghọtaghị mkparịta ụka ahụ, weghachi vidiyo ahụ ugboro 1-2-3. Kewaa ogologo mkparịta ụka n'ime nkeji 1-2 nke abụọ, dị ka ebe onye na-eme ihe nkiri kwụsịrị ma ọ bụ na-eku ume. Ihe na-esote bụ algọridim:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ị ghọtara mkparịta ụka ahụ ka 1-2-3 kwuchara?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ee. Anyị na-aga n'ihu na-ekiri ihe nkiri TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Mba. Anyị na-agbaso algọridim.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Ị na-anụkarị okwu a na-apụghị ịghọta aghọta na okwu mba ọzọ nke na-emepụta otu okwu ma ọ bụ ọkara okwu ma ọ bụ ọtụtụ okwu na okwu mba ọzọ? Nke a nwere ike ịbụ okwu ọkọlọtọ (\"tebụl\", \"anyị\", \"unyi\", \"mee\") ma ọ bụ okwu ejiri usoro nhazi asụsụ gbanwee (\"greener\", \"mere\", \"m\"). Buru okwu n'isi dị ka okwu ejiri mee ihe n'otu ọnọdụ, ọ bụghịkwa dị ka okwu n'ụdị ngwaa \"oge gara aga gara aga\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Otu ndudue ahụ na-eme ebe a mgbe ị na-eburu ọnụọgụ niile n'isi n'otu oge. Ma mgbe ị na-agbalị ịsị nọmba \"5\", a na-amanye gị ịgụ site na nọmba \"1\" gaa na nọmba \"5\".  A ghaghị iburu nọmba ọ bụla n'isi iche iche; ị ga-ezute nọmba \"0\" na \"1\" n'ọnwa mbụ nke ịmụ asụsụ mba ọzọ dị ka ọnụọgụ kachasị ọnụ, na nọmba \"9\" ga-ahụ gị n'ime ọnwa ole na ole ka e mesịrị. Okwu ndị a \"M\", \"m\", \"oche\", \"m\" bụ okwu anọ dị iche iche, ọ dịghị mkpa ịchịkọta ha.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Họrọ naanị okwu ndị a na-ahụkarị ka iburu n'isi na okwu mba ọzọ. Mgbe mbọ mbụ gị gachara icheta otu okwu na ebe nchekwa gị, ọ bụrụ n'ime nkeji iri na ise ị hụghị okwu a na usoro onyonyo ọzọ, ị ga-echefu okwu a. Mgbe mgbalị nke abụọ gị gachara icheta otu okwu, ị ga-enwe ihe dị ka elekere 1 iji zute okwu a na usoro TV, mgbalị nke atọ bụ awa 8, mgbalị nke anọ bụ awa 24. Ya bụ, okwu a kwesịrị ịpụta n'usoro ihe onyonyo mgbe mgbe nke na ị gaghị echefu okwu a. Ọ bụrụ na ụgbọ elu anaghị ebuli ọsọ karịrị 180 kilomita kwa elekere, ọ gaghị efeli elu.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ee. Ị nụrịrị ụfọdụ okwu amaghi ama na okwu mba ofesi ọtụtụ oge. Gbalịa ịchọta okwu a na ndepụta okwu n'asụsụ obodo gị. Ọ bụrụ na ịmaghị n'aka na ịchọtala okwu ziri ezi na ndepụta okwu n'asụsụ obodo gị, mafee okwu ahụ oge ọzọ. Ọ bụrụ n'aka, gee ntị na akụkụ nke mkparịta ụka 1-2-3 ugboro ebe okwu a dị ka ịnụrụ ma cheta okwu a nke ọma. Ọ bụrụ na ọ bụ okwu a na-ahụkarị na okwu mba ọzọ, mgbe ahụ ị ga-ahụ okwu a ugboro ugboro. Mgbe ọ bụla zutere okwu a, oge nchekwa nke okwu a na ebe nchekwa gị ga-abawanye. Etinyela uche n'okwu ndị na-adịghị ahụkebe! Lụọ ọgụ n'isi nke iburu okwu niile n'asụsụ mba ọzọ ị na-aghọtaghị! Ọ baghị uru! Ọ bụrụ na ịnweghị ike ịchọta otu okwu iji cheta okwu n'ime 10-20 sekọnd, hapụzie okwu a maka oge ọzọ.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Mba. Gaa n'ihu na algọridim.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Ị maara ihe fọrọ nke nta ka ọ bụrụ okwu niile dị n'asụsụ mba ọzọ, mana ị naghị aghọta mkparịta ụka?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ee. Nke a pụtara na nsogbu ahụ metụtara ụtọ asụsụ. N'ime 20-30 sekọnd ị kwesịrị iji nyochaa mkparịta ụka na telivishọn usoro, ihe mba ọzọ okwu na otú okwu ndị a si etolite a grammatical usoro (\"Ọ bụrụ .., mgbe ahụ ...\", \"Ha kwesịrị inwe ...\", \"... e wuru ...\"). Ọ bụrụ na ị chere na nke a siri gị ike, hapụ mkparịta ụka a oge ọzọ.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ọ bụrụ na ị ghọtara mkpụrụ okwu mba ọzọ na-etolite usoro ụtọ asụsụ nke mkparịta ụka, nyochaa ugboro ole ị na-ezute iwu ụtọasụsụ a (\"Aga m eme,\" \"ị gaghị\"). Ọ bụrụ na ị na-eche na ị na-adịghị ahụkebe dị otú ahụ a grammatical ewu, mgbe ahụ, emeghachila mkparịta ụka a na telivishọn usoro. Ọ bụrụ na ọ dị gị ka ị na-ahụkarị okwu ụtọ asụsụ dị otú ahụ, gee ntị na mkparịta ụka a na usoro telivishọn ugboro ole na ole ọzọ. Gee ntị nke ọma n'okwu ndị dị n'okwu mba ọzọ na-etolite ụkpụrụ ụtọ asụsụ, ma cheta ha dịka otu okwu, uda. Dịka ọmụmaatụ, dịka ịkpọpụta nọmba ekwentị gị. \"1, 2, 3, 4, 5\" dị mma karịa \"5, 6, 2, 2\" ma ọ bụ \"56, 22.\" Ị ga-ege ntị \"5, 6, 2, 2\" ogologo oge iji megharịa iwu ụtọ asụsụ a. \"Ọ ghaghị\", \"Ị chọrọ n'ihi na\" bụ okwu abụọ dị iche iche.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Mba. Gụọ sobtaitel ma nọgide na-ekiri ihe nkiri TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Ihe kacha sie ike agwụla! Anyị na-agbalị ịsụ asụsụ mba ọzọ.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ọ bụrụ na ị chere na ị nwere ọkwa zuru oke iji lelee usoro TV dị mfe, yabụ na-ekiri usoro TV maka awa 1-2 kwa ụbọchị iji debe asụsụ mba ọzọ na ebe nchekwa gị. Ya mere, n'ime afọ 1-2, ị ga-eru ọkwa nke nghọta nke ọwa telivishọn. Ma ọ bụrụ na ịchọrọ ngwa ngwa iru ọkwa kachasị elu, mgbe ahụ ka anyị gbanwee algọridim ntakịrị.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Ị ga-anọgide na-ege ntị okwu na mba ọzọ nke mejupụtara ụtọ asụsụ nke mba ọzọ. Ma n'ihi nke a, ọnụ ọgụgụ nke ngosipụta nke usoro ihe nkiri telivishọn na-ebelata, ya mere uto nke okwu gị na-akwụsị. Kedu ka esi edozi nsogbu a?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Lelee usoro onyonyo siri ike ka iwelie okwu gị; Atụlela ụtọ asụsụ n'usoro ihe onyonyo a; Wepụta 70% nke oge gị na usoro ihe onyonyo a.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Iji mụọ ụtọ asụsụ, jiri usoro telivishọn nwere ọnụ ọgụgụ dị nta nke okwu a na-amaghị ama nke asụsụ mba ọzọ; ebula okwu n'isi mgbe ị na-ekiri usoro ihe onyonyo a; Wepụta 30% nke oge gị na usoro ihe onyonyo a.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>N'ọkwa a ị nwere ike ịzụ okwu gị. Ọ bụrụ na ị naghị aghọta asụsụ mba ọzọ na ọkwa ịchọrọ ịsụ, ị ga-aga n'ihu na-amụ okwu na ụtọ asụsụ.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Na mbido i kwesịrị ikwu okwu na-enweghị ngwụcha nke aha, ngwa ngwa, akpaalaokwu.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Jiri naanị okwu na iwu ụtọ asụsụ ị chetara n'ime nkeji 2-3 mbụ!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ejila akwụkwọ ọgụgụ na akwụkwọ ọkọwa okwu!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Echegbula onwe gị maka ịkpọ okwu ziri ezi!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Dịka ọmụmaatụ, ịchọrọ ikwu okwu a \"Ị ga-aga ụlọ ahịa zụta mmiri ara ehi\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ị. N'ebe ahụ\" bụ mbọ mbụ gị ikwu. Na-esote, ị na-atụ aka na ntụziaka nke ụlọ ahịa na kwupụta karama mmiri ara ehi efu.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Milk. Ị ghaghị\" - mgbalị nke abụọ gị n'ime otu izu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ị. Na-ere. Ụlọ ahịa. Mmiri ara ehi\" - n'ime izu atọ.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ọ dịghị mkpa iburu okwu mba ọzọ na-amaghị ama na iwu ụtọ asụsụ ebe a!  Ịkwesịrị ịgbalị ikwu nkebiokwu ahụ ọtụtụ oge, mgbe ahụ ị ga-ekwu ya na-akpaghị aka.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Ekele! Ị bụzi onye na-asụ obodo. Ịge ntị n'okwu mba ọzọ na ịsụ asụsụ mba ọzọ bụ ụbụrụ gị na-edozi ya na-enweghị ntinye uche nke uche gị.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Mgbe ị rutere n'ọkwa nke usoro ihe nkiri TV siri ike, ị naghị ekewa usoro TV maka ụtọ asụsụ na usoro TV maka okwu. Lelee usoro ihe onyonyo onyonyo n'ọsọ kachasị, gbalịa kwụsịtụ obere ka ikiri usoro ihe onyonyo onyonyo ka o kwere mee. Mana ị ga-aghọta ọtụtụ n'ime mkparịta ụka na usoro TV ka ị nwee mmasị. Na-eburu naanị okwu mba ọzọ a na-ahụkarị na mkparịta ụka kwa nkeji 2-5 wee nyochaa ụtọ asụsụ nke ahịrịokwu enweghị nghọta na usoro onyonyo kwa nkeji 3-10 ọ bụla. Na-agba ọsọ ọsọ mgbe niile, gbalịa mee nkwụsịtụ ole na ole...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Isi nsogbu na ọkwa a bụ na ị ga-amanye onwe gị mgbe niile ịmụta. Ịchọrọ izu ike ma lelee usoro ihe nkiri TV, mana ị gaghị eme nke ahụ. Ị ga na-ege ntị nke ọma mgbe niile n'okwu mba ofesi mgbe ị na-ekiri ihe nkiri telivishọn.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Mgbe ị malitere ịghọta usoro telivishọn dị mgbagwoju anya, mgbe ụfọdụ gbanye ọwa ozi ọma nke mba ọzọ. Ị dịla njikere ịga n'ihu na ọkwa kachasị ike - ọkwa nke ọwa TV? Ị kwesịrị ịghọta ọtụtụ mkparịta ụka na ọwa ozi ọma nke mba ọzọ.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Ụbọchị ole na ole mbụ ị ga-anọ n'ụjọ n'ihi na ị naghị aghọta okwu mba ọzọ na ọwa TV nke mba ọzọ. Chere ntakịrị. Ọtụtụ n'ime okwu mba ofesi ị na-aghọtaghị nke ị na-anụ na TV bụ nke ị maralarị. Mgbe obere oge gasịrị, ị ga-eche na ị malitela ịghọta. Algọridim maka ọwa TV bụ otu algọridim maka usoro telivishọn dị mgbagwoju anya. Naanị elela ọwa TV dị nwayọ ma ọ bụ nke siri ike, dị ka \"Ọwa Nchọpụta\", \"Egwuregwu\", \"Akụkọ Ụwa India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Agụchaa mmụta asụsụ mba ofesi.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Ihe akaebe mgbakọ na mwepụ nke usoro m si amụ asụsụ mba ọzọ.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Mụta naanị otu asụsụ mba ọzọ n'otu oge.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Amụla asụsụ mba ọzọ ogologo oge.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Mụta asụsụ mba ọzọ kwa ụbọchị.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Ahịrị odo na-echefu okwu. Obere ka ị na-amụ asụsụ mba ọzọ, ka mkpọda nke mkpọda, ka okwu mba ọzọ ka ị na-echefu (oge nkuzi asụsụ mba ọzọ bụ awa 2, elekere 1 na nkeji iri atọ).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Ahịrị siri ike na-acha uhie uhie bụ ebumnuche gị ịmụta okwu 1000 n'ime 100 ụbọchị.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Ahịrị nwere ntụpọ akwụkwọ ndụ akwụkwọ ndụ - oge nkuzi 1 elekere kwa ụbọchị; na-eburu okwu 1000 n'isi n'ime ụbọchị 150 (ahịrị siri ike na-acha uhie uhie + ahịrị edo edo 1 elekere).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Ahịrị nwere ntụpọ na-acha anụnụ anụnụ - oge nkuzi bụ awa 0,5 kwa ụbọchị; na-eburu okwu 1000 n'isi n'ime ụbọchị 400 (akara siri ike na-acha uhie uhie + ahịrị odo 30 nkeji).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ngwa</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Ngwa odee maka nkuzi nghota ịge ntị na ikwu okwu n'asụsụ mba ofesi ọ bụla.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Ngwa Android maka ịmụ asụsụ mba ọzọ.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ihe ndị ọzọ gbasara ngwa ahụ</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Isi nsogbu na mmụta</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Ọtụtụ okwu na-adịghị mkpa. Mgbe ịmalitere mmụta, naanị ị ga-anụ ma jiri okwu 100–300 na-ahụkarị. Ma na ndụ nkịtị, ị na-anụ dum asụsụ mba ọzọ ozugbo. N'ihi nke a, ị na-amụta nwayọọ nwayọọ. 70-80% nke okwu adịghị mkpa na mmalite - ha na-egbochi icheta okwu ndị dị mkpa. Ngwa anyị na-ewepụ okwu ndị na-adịghị mkpa na okwu mba ọzọ.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>O siri ike ịchọta akụkụ Akwụkwọ Nsọ ndị na-adọrọ mmasị. O siri ike ịchọta akwụkwọ na webụsaịtị n'asụsụ ị na-amụ. N'ime ngwa a ị nwere ike ige akwụkwọ na saịtị ọ bụla. Enwere ike dee ha n'asụsụ nke atọ ị na-amaghị ma ọlị.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Ọ dị mma ịzụ ọzụzụ na-aga. Ụzọ kacha mma isi na-ekwu okwu bụ mgbe ị na-eje ije ma ọ bụ na-aga ọrụ. Iji zere ikiri ihuenyo, ịnwere ike iji bọtịnụ na ekweisi gị, ekwentị gị, òké Bluetooth, remote control ma ọ bụ joystick gị.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Na-akwado maka ọrụ</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Họrọ nha ọkọwa okwu. Gosipụta okwu ole ịchọrọ ịzụ. Dịka ọmụmaatụ, okwu 100–300. Jide n'aka na ịgbanwuo ntụgharị asụsụ AI. Na-enweghị ya, onye ntụgharị mgbe niile (Google ma ọ bụ Bing) ga-arụ ọrụ, nke na-amaghị ka esi eme ka ederede dị mfe.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Họrọ ogologo akpaokwu ahụ. Ezipụta okwu kacha nta na kacha nke ngwa a ga-agụ n'otu oge. Iji malite, ọ ka mma ịhọrọ okwu 2-5 (ma ọ bụ hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Họrọ asụsụ. Gosipụta asụsụ obodo gị na asụsụ mba ọzọ ị na-amụ.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Tọọ njikwa. Kenye swipes ma ọ bụ bọtịnụ na ekwentị gị na ekweisi maka omume abụọ: kwuo okwu ugbu a n'asụsụ mba ọzọ; gaa n'ihu na nkebi ahịrịokwu na-esote wee kwuo ya n'asụsụ obodo gị (nke a bụ ụzọ kacha mma isi mee ya).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Otu esi azụ ọzụzụ</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Pịa ebe ọ bụla na ederede na weebụsaịtị ma ọ bụ n'akwụkwọ. Ngwa ahụ ga-agụ akpaokwu nke mbụ n'asụsụ obodo gị.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gbalịa kwuo nkebiokwu a n'olu dara ụda n'asụsụ ị na-amụ.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Pịa bọtịnụ ka ịnụ akpaokwu a n'asụsụ mba ofesi. Tụlee nhọrọ gị na nhọrọ AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Pịa bọtịnụ na-esote. Ngwa ahụ ga-agụ nkebi ahịrịokwu na-esote n'asụsụ obodo gị.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Atụmatụ ngwa</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Mepee saịtị na taabụ na faịlụ sitere na ngwaọrụ (FB2, EPUB, DOCX, TXT na ebe nchekwa).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Na-agụ ederede n'asụsụ obodo na asụsụ mba ọzọ n'ọsọ ọsọ dị iche iche. Ị nwere ike belata okwu mba ọzọ iji ghọta ya nke ọma.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Na-atụgharị ederede site na ndị ntụgharị arụnyere arụnyere ma ọ bụ site na AI nke nhọrọ gị.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Na-akwado ọrụ dakọtara na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Na-arụ ọrụ na ndabere. Ị nwere ike gbanyụọ ihuenyo, ọgụgụ na njikwa ederede ga-aga n'ihu.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Na-akwado njikwa bọtịnụ ọ bụla: na ekwentị, òké Bluetooth, njikwa anya ma ọ bụ ahụigodo.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ihe ndọtị Chrome maka ịme nghọta ige ntị nke okwu mba ofesi.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ihe ndị ọzọ gbasara ngwa ahụ</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Isi nsogbu na ịmụ asụsụ</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Ná mmalite nke ọzụzụ, mmadụ kwesịrị ịnụ naanị 100-300 okwu nkịtị. Ma n'okwu nkịtị, a na-anụ okwu niile nke asụsụ mba ọzọ. N'ihi nke a, mmụta na-adị ngwa ngwa. Na mmalite, 70-80% nke okwu adịghị mkpa. Ha na-egbochi naanị icheta isi okwu. Ya mere, ngwa anyị na-ewepụ okwu ndị na-adịghị mkpa na okwu.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Enwere vidiyo nkuzi ebe a na-anụ naanị okwu dị mfe. Ma ha na-agwụ ike nke ukwuu, ndị mmadụ kwụsịrị ịmụ ihe. Ị ka nwere ike ịhụ vidiyo nkuzi na-atọ ụtọ maka asụsụ ise kachasị ewu ewu n'ụwa. Maka asụsụ ndị ọzọ nke a fọrọ nke nta ka ọ gaghị ekwe omume. Mana ndị mmadụ chọrọ ịmụta asụsụ site na ụdị vidiyo ọ bụla, dị ka nke ha na-ekiri kwa ụbọchị.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Nkwadebe</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Họrọ nha ọkọwa okwu. Gosipụta okwu ole ịchọrọ ịzụ. Dịka ọmụmaatụ, site na 100 ruo 300 okwu.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Kwado ntụgharị asụsụ AI. Nke a bụ iwu. Enweghị AI, ntụgharị oge na ime olu sitere na Google ma ọ bụ Bing ga-arụ ọrụ.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Họrọ asụsụ. Biko gosi asụsụ obodo gị na asụsụ ị na-amụ.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Tọọ nzọụkwụ nlọghachi azụ. Họrọ oge mbugharị na mbugharị. Maka ndị mbido, nhọrọ kacha mma bụ 1 sekọnd.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Otu esi azụ ọzụzụ</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Pịa ebe ọ bụla na ederede na weebụsaịtị ma ọ bụ n'akwụkwọ. Ngwa ahụ ga-agụ akpaokwu nke mbụ n'asụsụ obodo gị.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gbalịa kwuo nkebiokwu a n'olu dara ụda n'asụsụ ị na-amụ.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Pịa bọtịnụ ka ịnụ akpaokwu a n'asụsụ mba ofesi. Tụlee nhọrọ gị na nhọrọ AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Pịa bọtịnụ na-esote. Ngwa ahụ ga-agụ nkebi ahịrịokwu na-esote n'asụsụ obodo gị.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Nkwado</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Akwụkwọ na weebụsaịtị bụ n'efu. Ọ bụrụ na usoro ahụ nyeere gị aka, gwa ndị ọzọ gbasara ya ma ọ bụ degara onye edemede akwụkwọ ozi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Akwụkwọ</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Otu esi aghọ onye na-asụ asụsụ mba ọzọ n'ime ọnwa 4\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Ndi ana-akpo</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Asụsụ saịtị</h2>"
+    }
+  }
+}

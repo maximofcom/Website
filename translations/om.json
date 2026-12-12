@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "om",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Boqonnaawwan kitaabaa dhaqi</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Kitaaba</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Iyyannoowwan</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Deeggarsa</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Akkamitti ji'a 4 keessatti afaan dhalootaa afaan alagaa ta'uu dandeenyu</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Mala afaan alagaa barachuu saffisaa.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Yaadni inni guddaan mala kanaa, hiika waliigalaa hubachuudhaan, bal’inaan osoo hin xiinxalin, hubannoo dhageettii chaanaalii televijiinii dafanii argachuudha. Kitaabichi guutuun armaan gaditti argama: boqonnaa tokko cuqaasuun bal’isuuf.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Kitaaba dubbisi</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Iyyannoo Barreessaa</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Barreessaa kana deeggaraa</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Kitaaba</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Mala afaan alagaa barachuu saffisaa.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Yaadni inni guddaan mala kootii, hiika waliigalaa hubachuudhaan, bal’inaan osoo hin hubatin, hubannoo dhageettii chaanaalii televijiinii saffisaan argachuudha. Afaan alagaa hin barattu, nama afaan alagaa dubbatu taata. Chaanaalonni televijiinii saffisa olaanaa fi density afaan dubbatamu olaanaa kan qaban yoo ta’u, kunis caaslugaa fi jechoota ol’aanaa galmaan ga’uuf isin dandeessisa. Sadarkaa kanatti afaan alagaa tokko dadhabbii tokko malee kunuunfama, guddifama. Kaayyoon kee immoo sadarkaa kanarra gahuudha, yoo kana hin taane afaan alagaa barachuun bara baraan fudhata.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Tarkaanfiin itti aanu guyyaa guyyaan hamma danda’ametti TV, fiilmii fi sagantaa TV baay’ee ilaaluudha, bal’ina haasaa alagaa hubachuuf yaaluun. Ji'a jaha booda haasawa alagaa hanga dhibbeentaa 80 ni hubatta.  Waggoota muraasa dabalataa booda haasawa alagaa hanga dhibbeentaa 95 ni hubatta. Chaanaalii TV biyya alaa gurraan erga hubatanii booda afaan alagaa dubbisuu, barreessuu fi dubbachuu barachuun salphaa ta’a.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Afaan alagaa gurradhaan yoo hin hubanne kitaabota ykn mata duree xiqqaa afaan alagaatiin hin dubbisinaa.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Kitaabonni, mata duree xiqqaan afaan dubbatamu sirna dhageettii irraa gara sirna mul’ataatti jijjiiramuudha. Urgaa fi dhandhamaa gara barreeffamaatti jijjiiruuti: \"Muuzaan boqqolloo fi sukkaara ti.\" Afaan barreeffamaa karaalee afaan dubbatamu dhiibuu fi dabarsuu keessaa isa tokko waan ta’eef afaan alagaa haala kanaan barachuun hin danda’amu. Fakkeenyaaf, guddina qaaqa xiqqaa fiilmii keessatti akka faayilii viidiyoo, faayilii sagalee fi faayilii barruutti saagde wal bira qabi. Garaagarummaan faayiloota kanaa dachaa kumaatamaan lakkaa'ama - kun odeeffannoo hin barbaachifne jettanii yaaddu?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Fakkeenyaaf, gaaleen “Har’a maal hojjechaa jirta?” jechuun karaa itti barreessitu qofa. Afaan dubbatamu keessatti gaaleen kun sagaleewwan kumaatamaan lakkaa’aman qaba. Amala nama afaan dhalootaa dubbatu irratti hundaa’a:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Afaan dhalootaa</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Bakka jireenyaa</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sadarkaa hawaasummaa</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Mudaa dubbii, dhukkuba</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Namni tokko ispeektarmii afaan dhaloota isaatiin kan daangeffame yoo ta’u, jechuunis firikuweensii sagalee murtaa’een dubbata fi dhaga’a. Haaluma kanaan, frequency kana qofa irratti afaanota alagaa dhaga’uu fi afaan alagaa dubbachuu danda’a.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistics afaan dubbatamu dhuma hin qabne gara jechoota xiqqaa fi seera caaslugaatti gadi buusa. Kanuma waliin, ogummaan afaanii addatti afaan barreeffamaa walxaxaa kan taasisu yoo ta’u, kunis afaan dubbatame isa jalqabaa irraa daran nu fageessa.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Barreeffamni hieroglyphic maali? Kunis yeroo qubeen jecha tokkoo fi barreeffamni isaa walirraa adda ta’eedha. Akkasumas Afaan Ingiliffaa fi Afaan Arabaa illee gartokkoon barreeffama hieroglyphic ta'uun isaa ni mul'ata, akkuma afaan Chaayinaa. Akkamitti afaan alagaa haala kanaan barachuun danda’ama?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Qubee alagaa akka barbaaddetti dubbisuu dandeessa, kan akka qubee \"A\" akka qubee \"B\", qubee \"B\" akka \"274\", qubee \"C\" akka \"ABC\" fi kkf! Kun garuu afaan alagaa barreeffame hubachuu irraa si hin dhowwu. Haala kanaan afaan alagaa mataa keetii uumta, garuu nama afaan dhalootaa afaan alagaa dubbatu waliin wal qunnamsiisuu yoo barbaadde wal hubachuu hin dandeessu. Kun kan ta’u, fakkeenyaaf, gargaarsa kitaaba barataa, barnoota, bakka sagaleen afaan alagaa tilmaamaan sagalee afaan dhaloota keetiin ibsamutti afaan alagaa yoo baratte.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Maashaalee kee sammuu qofaan leenjisuun ni dandaʼamaa? Maaliif haala kanaan dubbii alagaa gurradhaan (sochii qoochoo gurraa) hubachuu barachuu dandeessa jettee yaadda. Moo afaan alagaa (sochii maashaalee funyaanii fi arrabaa) dubbachuu barachuu?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Afaan alagaa” dhugaa jechuun “afaan alagaa” dhaga’uu fi dirqamatti “afaan alagaa” arguu jechuudha. Yoo dubbii alagaa qofa dhaggeeffatte, garuu haala dubbii guutuu hin argine ta'e, maaltu akka ta'e sirriitti hin beektu jechuudha. Kitaabicha irraa waan hunda tilmaamuun sirra jira, garuu waan hunda ibsuun hin danda'amu. Kunis filannoowwan hedduu keessaa jecha alagaa tokkoof hiika sirrii akkamitti filachuu akka dandeenyu rakkoo kaasa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Afaan alagaa karaa televijiinii mata duree xiqqaa afaan alagaatiin yoo baratte, dhugaa dubbachuuf, yeroo tokkotti afaanota alagaa adda addaa lama barachaa jirta - afaan barreeffamaa fi afaan dubbatamu. Akkasumas sirni ija namaa sirna dhageettii caalaa dachaa kudhan humna waan qabuuf jecha alagaa tokko akka fakkii qubee alagaa hedduutti yaadatta, jechi sagalee immoo fakkii kanaan ukkaamfama. Kanaaf afaan alagaatiin dubbisuu barachuun baay’ee salphaadha, akkasumas televijiinii afaan alagaatiin dhaggeeffachuu barachuun hin danda’amu.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Jechoota alagaa kam amma sammuutti qabachuu qabda, booda jechoota kam, jechoota kam gonkumaa sammuutti qabachuu akka hin qabne.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Afaan alagaa yeroo barannu wanti baay’ee ulfaataa ta’e jechoota (vocabulary) dha. Jechoota alagaa yaadachuuf yaalte hunda jechuun ni danda'ama, yeroo muraasa booda ni dagatta. Sababni kanaa baayyee salphaadha, humni guddaan sammuu inni guddaan dagachuudha. Afaan dhaloota keetiis yeroo hunda afaan dhaloota keetiin waan dhaggeeffattu, dubbattee fi yaaddee waan jirtuuf yeroo hunda dagatamaa fi haaromfamaa jira. Kunis, hamma afaan dhaloota keetiin ykn afaan alagaatiin dhaggeeffachuu, dubbattuu fi yaaduu kee xiqqaa ta’een, jechoota kee xiqqaa ta’a.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Yeroo jalqabaaf jecha alagaa yaadachuun hin danda'amu! Jecha alagaa yaadachuuf yaaliin gootu hundi (yeroo jecha tokkoof tilmaamaan sekondii 5-30 dabarsu) ykn jecha alagaa kana fiilmii ykn barreeffama keessatti yoo dhageessan (jecha tokkoof sekondii tokkoo gadi) “yeroo kuusaa” jechichaa yaadannoo keessan keessatti dabala.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Jecha alagaa yaadachuuf yaaliin jalqabaa - “umriin kuusaa” jecha alagaa yaadannoo kee keessa jiru gara daqiiqaa 15 (Wiikiipiidiyaa “Ebbinghaus Curve” ilaali”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Yaaliin lammaffaan jecha alagaa yaadachuuf ykn yeroo jalqabaaf jecha alagaa fiilmii ykn barreeffama keessatti adda baasuu.. Sa'aatii 1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Yaaliin sadaffaan jecha alagaa yaadachuuf ykn yeroo lammaffaaf jecha alagaa fiilmii ykn barreeffama keessatti adda baasuu.. Sa'aatii 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Jecha alagaa yaadachuuf yaaliin afraffaan ykn fiilmii ykn barreeffama keessatti jecha alagaa adda baasuun sadaffaa.. Sa'aatii 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Jecha alagaa tokko yaadachuuf yeroo hammamii akka fudhatuu fi jecha alagaa kana al tokko irra deebi’uuf yeroo hammamii akka fudhatu irratti garaagarummaa jiru xiyyeeffannoo kenni. Garaagarummaan isaa dachaa 100, garuu bu'aan isaa tokko!!! Kanaaf, jechoota alagaa sammuutti qabachuun yeroo akka hin gubneef, yeroo hunda jechoota kee irra deebitee ilaaluu qabda. Chaanaalii oduu TV daqiiqaa tokkotti jechoota 100-300 irra deddeebi'an caalaa maaltu siif ta'a?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Kaardii jechoota alagaa qaban maaliif faayidaa hin qaban? Jecha alagaa \"papaya\" jedhu yaadachuu barbaadda haa jennu. Guyyaa guyyaan jechoota alagaa kuma tokko dubbistee dhageessa. Irra deddeebiin jecha kanaa barreeffamicha keessatti jechoota 20,000 keessaa al tokko, jechuunis torban sadiitti al tokko jecha kana ni argita, daqiiqaa 15 booda jecha kana ni dagatta. Jechoota akkasii meeqa qabda? Waan hunda jechuun ni danda'ama...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Kanaafidha, waggoota dheeraaf afaan alagaa erga barattee booda, jechoonni kee jechoota kudhan hedduu ta’an. Garuu guyyaatti sa’aatii hedduudhaaf daqiiqaa tokkotti saffisa jechoota 100-200n chaanaalii televijiinii yoo ilaaltan, sana booda jechoota baay’ee hin argamne kanneen akka “papaayaa” yaadachuu dandeessu.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Jecha kana sammuutti qabachuu yeroo dandeessu tokkoon tokkoon jechi saffisa mataa isaa akka qabu ni mul’ata. Yoo saffisi hubannoo dhaggeeffachuu kee gadi aanaa ta'e, jecha kana dagachuun kee hin oolu.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Akkamitti jecha alagaa sirritti fi saffisaan barachuu dandeenyu.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Fakkeenyaaf jecha alagaa \"simbirroo\" jedhu yaadachuu barbaadda. Afaan dhaloota keetiin jechi alagaa kun tilmaamaan “muka”, “diimaa”, “wiilii” fakkaata. \"Simbirroo\" fi \"muka\" jecha sana sammuutti qabachuuf filannoo gaarii gahaa miti. Yaali tokko dabalataan. Jechi alagaa kun tilmaamaan jechoota afaan dhaloota keetiin “hojii”, “chicken” jedhan fakkaata. \"Chicken\" jecha alagaa sammuutti qabachuuf filannoo guddaadha.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Akka waan afaan alagaa hin baranneetti, garuu afaan dhalootaa kee jechoota walfakkaataatiin babal'isaa jirta. Achiis frequency keessoo kee jijjiiruudhaan akkuma afaan dhalootaa kee irraa gara afaan xuraa’aa ta’etti jijjiirtu, afaan dhaloota kee irraa gara afaan alagaatti jijjiirta.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Gaaffii “ha ha ha?” (frequency afaan alagaa murtaa’e)? Deebiin kee “la la la” ta’a jedheen yaada.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Seerluga afaan alagaa akka hin baranne si dhorka.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Haasaa alagaa of danda’ee xiinxaluu fi tokkoon tokkoon “seera caaslugaa” akka jecha tokkootti sammuutti qabachuu qabda. Baayyee barbaachisaa, caaslugni jiraachuu hin qabu: maqaa, maqaa, bifa dabarsoo digdamii shanaffaa yeroo gara fuula duraa. Jecha “hojii” jedhu akka gochaatti yommuu ibsitu, odeeffannoo hin barbaachifne kan afaan alagaa akka hin baranne si dhorku ofitti fe’atta. Galmi kee seera caaslugaa tokko sammuutti qabachuu osoo hin taane, hamma guutummaatti ofumaan ta’utti shaakaluudha, akkuma afaan dhaloota keetii dubbattutti.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Caaslugni saayinsii sobaa ti. Fakkeenyaaf, dubbii afaanii keessatti yeroo baay’ee lakkoofsi “5” lakkoofsa “26” booda yoo argame, kun seera caaslugaati. Yoo lakkoofsi biraa lakkoofsa \"26\" booda uumame, kana booda kun ala ykn jecha jechaati. Kanaafuu, seerluga afaan dubbatamu keessaa %5-10 qofa ibsa. Kunis, caaslugni herrega yoo ta’u, kunis dijiitota digdamaa hanga soddoma (a, m, s...) kan of keessaa qabu yoo ta’u, asitti garuu lama lama lama afuriin wal hin gitu.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Yoo wanti hin yaadamne ta’ee fi caasluga hunda yaadatte, sana booda namoota afaan dhalootaa dubbatan waliin wal qunnamuu hin dandeessu. Namoonni kitaabota caaslugaa fayyadamuun hammam suuta jedhanii akka dubbatan argiteettaa? Kunis kan ta’eef, piroosesaroonni sammuu isaanii seera caaslugaatiin garmalee waan fe’amaniifidha. Namoonni kun yeroo booda maaliif osoo hin dhaabatin kan dubbatan? Sababni isaas, caasluga afaan alagaa suuta suutaan ofumaan hojjechaa waan jiraniif. \"Raappii\" \"Raayimii\" “MCing.” “La-la-la.” Herrega afaan alagaa hunda maaliif sammuutti qabata. Suuta suutaan walxaxiinsa seera caaslugaa dabaluudhaan, battaluma sanatti faaruu jalqabuu dandeessa.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Yeroo tokkotti afaan alagaa tokko qofa baradhu.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Araada hin qabaatin! Yeroo tokkotti afaan alagaa lamaa fi isaa ol hin baratin, yoo kana hin taane afaan tokkollee hin barattu. Fakkeenya:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Afaanota alagaa lama wal duraa duubaan yoo baratte, tokkoon tokkoon afaan alagaa irratti ji’a jaha dabarsita.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Yeroo tokkotti afaan alagaa lama yoo baratte waggaa 2 itti dabarsita. Yoo yeroo tokkotti afaanota alagaa lama baratte, sana booda waggaa 2 itti dabarsita (lakkoofsi afaanota alagaa yeroo tokkotti barataman hanga humna lamaatti).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Guyyaa guyyaan barnoonni 5-10 daqiiqaa 10-5 ta’uu qaba.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Walumaagalatti yeroon barnootaa guyyaa guyyaan sa'aatii tokkoo fi isaa ol ta'uu qaba! Barnoota gidduutti yeroo xiqqaa galmaan gahuu. Kutaawwan gidduutti yeroo dheeraaf dhaabbachuun jechootni alagaa baay’ee dagatamu (Wiikiipiidiyaa “Ebbinghaus Curve” ilaali). Barnoota 10 tokkoon tokkoon isaanii daqiiqaa 5 qaban barnoota 5 tokkoon tokkoon isaanii daqiiqaa 10 qaban caalaa gaarii dha. Barumsi hamma dheeratu oomishtummaan kee hammaataa deema... Turtiin barumsichaa daqiiqaa 10-15 akka hin caalle daangeessaa. Yeroo daangeffame yoo darbite, barumsa dhaabdee nyaachuu, boqochuu fi taphachuu deemtee mirkaneeffadhu. Yeroon barumsi xiqqaan daangeffama miti, fakkeenyaaf mana fincaanii dhaqaatii yeroo walfakkaatutti TV jaallattan achitti ilaalaa. Fakkeenya:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Torbanitti al tokko barnoota afaan alagaatiin sa'aatii lamaa qabda. Mee barumsa tokko keessatti jechoota 100 haffaze haa jennu. Ebbinghaus Curve torban tokko booda gara jechoota 10-20 yaadachuu akka dandeessu tilmaama. Garuu yeroo tokkotti jechoota alagaa baay'ee sammuutti qabachuuf yaaluu fi barumsa baay'ee dheeraa ta'e irraa kan ka'e jechoota 0-5 qofa yaadachuu dandeessa.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Guyyaa guyyaan daqiiqaa shan kan fudhatu barnoota shan qabda. Guyyaatti jechoota alagaa haaraa 15 sammuutti qabattee jechoota alagaa barnoota kanaan duraa irra deebitee dubbatta. Haala kanaan torban tokko keessatti jechoota alagaa 100 ni yaadatta.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Afaanonni alagaa hundi rakkina wal fakkaatu qabu.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Bu’aan ajaa’ibaa kan biraan mala kootii afaanonni alagaa hundi rakkina wal fakkaatu qabaachuu isaaniiti. Chaayinaa = Ingiliffaa = Raashiyaa = Turkii fi kkf. Mee shallaguuf haa yaalluu:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Lakkoofsi jechoota afaanota alagaa hunda keessatti argaman wal fakkaata jechuun ni danda’ama.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Walxaxiinsi afaanota Awurooppaa fi Eeshiyaa wal fakkaata jechuun ni danda’ama.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Muuxannoo koo keessatti namoonni hin baranne afaanota alagaa dafanii baratu.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Afaanota Bahaa afaanota biroo caalaa maaltu akka ulfaatu godha? Barreessuu! Afaanota Awurooppaa keessatti sagalee tokkoon tokkoon isaa qubee mataa isaa kan qabu yoo ta’u, Chaayinaa keessatti jechi tokkoon tokkoon isaa amala mataa isaa kan qabu yoo ta’u, kunis dachaa kumaan walxaxaa dha. Afaanota Awurooppaa “salphaa” ta’an yeroo baratan illee, afaan alagaatiin dubbisuun hubannoo dhaggeeffachuu guutummaatti ukkaamsa; yeroo Chaayinaa baratan hundi gara abjuu halkaniitti jijjiirama...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Afaan alagaa dubbachuun, garuu afaan alagaa gurradhaan hubachuu dhabuun akkamitti danda’ama?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Namoonni gurri isaanii duʼanii dhalatan haala adda taʼeen akkamitti akka dubbatan dhageessaniittu? Sagalee, qubee, jecha hundumaa “sirritti” akka dubbatamuuf sochii arraba isaanii, funyaan isaanii, hafuura baafachuu isaanii hunda to’atanis. Garuu haasaa sana dhaga'anii hin beekan! Kanaaf afaan alagaa kana gurradhaan osoo hin hubatin dura afaan alagaa dubbachuuf hin yaalin. Namoonni gowwoonni foormulaa caaslugaa fayyadamuun wal-faallaa uumu, yeroo namni tokko afaan alagaa “dubbachuu” danda’u, garuu dubbii alagaa gurradhaan hin hubanne.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Dhuguma afaan alagaatiin sagalee sirrii taʼe si barbaachisa? Yoo eeyyee ta'e, ergasii dhaggeeffadhuu fi afaan alagaatiin baay'ee dubbadhu sammuun kee sagalee kee ni qindeessa. Maaliif afaan dhaloota kee accent malee dubbatta?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Afaan alagaatiin sagalee kee fooyyessuuf kitaabota sagalee ol kaastee dubbisuun nama nuffisiisa.  Akkasumas sirboonni filannoo hundarra gaarii dha! Sagalee dubbachuu shaakaluudhaaf raappii filadhe. Hamma sagalee guddaa dhageessise gaarii dha. Sirboota baay'ee sammuutti qabachuun si hin barbaachisu. Afaan alagaatiin sirba tokko ykn lama qofa sammuutti qabachuu qabda, sababni isaas arrabaa fi funyaan keenya sagalee afaan alagaa akka sagaleessuuf leenjifna.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Nama afaan alagaa dubbatu arguun maaliif si barbaachisa?  Sochii dubbataa yommuu argitu, dubbii isaa hubachuun siif salphata. Booda yeroo afaan alagaa dubbachuuf yaaltu osoo hin beekin sochiiwwan nama dubbatu kana irra deebitee ni dubbatta.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Sagaleewwan afaan alagaa tokko tokko dhaga'uu hin dandeessu ykn dhaga'uuf rakkachuu?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Qubee ykn jechoota afaan alagaa tokko tokko dhaga’uuf rakkataa? Hin yaadda'inaa, kun afaan alagaa barachuu irraa isin hin dhowwu. Fakkeenyaaf, ofii keetii akkamitti afaan dhalootaa kee akkamitti akka jallistu hubadhu. Sagalee afaan alagaa hin baratinaa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Yaalii hawwataa barreeffama irratti qubeewwan jechoota keessa jiran hundinuu akka tasaa ta’an, qubee jalqabaa fi isa dhumaa irraa kan hafe argiteettaa? Garuu barreeffamichi ammallee hubatamaa ta'ee hafeera! Kunis yeroo afaan alagaa baratan ni ta’a. Qubee afaan alagaa tokko tokko battalumatti dhageessa, xalayaa tokko tokko ji'oota muraasa booda qofa dhaga'uu jalqabda.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Afaanonni tokko tokko o dachaa qabu, kan akka Veetnaam. Yookaan qubee hedduu \"s\", akka fakkeenyaaf afaan Raashiyaa. Garaagarummaa isaan gidduu jiru akkamitti ibsuu dandeenya? Karaan ittiin bahan afaan alagaa yeroo dheeraaf ilaaluu fi dhaggeeffachuu qofa.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Akkaataa konkolaataa keessan itti suphan barachuu barbaadduu? Konkolaataa kee suphuun yeroo muraasa kan si barbaachisu siʼa taʼu, barachuuf yeroo dheeraa fudhata. Kanaaf, mana suphaa konkolaataa qunnamuu filattu. Barreessuu barachuu barbaaddaa? Yoo xiqqaate akka sammuu namtolchee barreessuu dandeessaa? Lakki..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Qulqulleessituu fi hiikuun afaan alagaa sadarkaa akkamii barbaachisa?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Afaan alagaa sadarkaa akkamii si barbaachisa? Chaayinaa keessatti yeroo tokkotti afaan hiikaa taatee hojjechuu barbaaddaa moo Faransaay keessa naanna'uu barbaadduu? Tarii sagalee kee isa mudaa hin qabne, jechoota jechoota miliyoona 100 ta’aniin nama hunda ajaa’ibsiisuu barbaaddaa? Walqunnamtii guyyaa guyyaadhaaf afaan alagaa yoo si barbaachise, leenjii fi deggersi yeroo baay’ee si hin fudhatu.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Saudi Arabia ykn Chaayinaa keessatti yeroo gabaabaaf hojjechuu yoo barbaadde, egaa maaliif afaan Arabaa ykn Chaayinaa si barbaachisa? Afaan alagaa waggaa tokko qofa yoo si barbaachise maaliif ji'a jaha afaan alagaa barattee dabarsita?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Yoo yeroo dhiyootti yeroo dheeraaf biyya alaa deemuuf deemte, sana booda hamma danda’ametti hubannoo dhaggeeffachuu kee haasawa alagaa leenjisi. Gara biyya biraatti osoo hin deemin ji'oota muraasa dura haasaa alagaa keessan activate godhaa.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Yoo waggaa 1-2 booda deemuuf deemte, sana booda hubannoo dhaggeeffachuu kee haasawa alagaa hamma danda’ametti leenjii. Akkasumas yeroo sadarkaa afaan alagaa barbaadamu irra geessan, sana booda afaan alagaa sana gargaarsa chaanaalii TV (standby mode) tiin yaadannoo keessatti eeguu qabda. Akkasumas, gara biyya biraatti osoo hin deemin ji'oota muraasa dura, haasaa kee activate godhi.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Daangaan umurii 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Ijoolleen ga’eessota caalaa afaan alagaa dafanii baratu jechuun waanuma hin jirredha. Ga’eessonni caasluga saffisaan xiinxalu, jechoota alagaa saffisaan sammuutti qabatu. Ijoolleen waggaa 14-15 gadii afaan alagaa barachuu kan hin qabneef kanaafi jedheen yaada. Ijoolleen sadarkaa ga’eessonni ji’a jaha keessatti irra ga’an ga’uuf naannoo afaan dhalootaa isaanii keessatti waggaa 7-10 dabarsu. Warri ykn hiriyyoonni isaanii afaan dhalootaa yoo hin taane, ijoolleen afaan alagaa hin beekan. Ijoollee keessan afaan alagaatiin hin dararaanaa! Yoo ijoolleen keessan biyya biraatti barachuuf ykn hojjechuuf akka jiran mirkanaa’aa hin taane, sana booda afaan alagaa akka baratan dirqisiinaa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms jechoota, caaslugaa, afaan alagaatiin dhaggeeffachuu fi afaan alagaatiin dubbachuu leenjisuuf gargaaran.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Afaan alagaa barachuu yoo barbaaddan fiilmii, podcast hin fayyadaminaa, TV series, anime qofa fayyadamaa. Sababni isaas fiilmiin, kaartooniin hundi jechoota adda ta'an qaba. Jechoota kana yaadachuufis jechoota afaan alagaa baay’inaan dubbataman yeroo dheeraaf dhaggeeffachuu qabda. Fakkeenyaaf, fiilmii waaʼee hakiimotaa ilaaltee jecha “isteetoskooppii” jedhu afaan alagaatiin sammuutti qabatteetta. Sana booda fiilmii waa’ee daayinoosaroota ilaalta, jechi “isteetoskooppii” jedhu dagatama. Sababa kanaan sekondii 10-30 dhabde.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Tapha TV hunduu afaan alagaa barachuuf kan mijatu miti. Yoo Ingiliffa Ameerikaa barachaa jirta ta'e, sagantaalee TV afaan Biriteen fi Xaaliyaanii qaban hunda bira darbi. Kunis yeroo tokkotti afaanota alagaa 2-3-4 barachuu wajjin tokko. Jalqaba Ingiliffa Ameerikaa barachuu qabda, sana booda salphaatti afaan Biriteen fi Hindii barachuu dandeessa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Malli koo mata duree xiqqaa tokko qofa fayyadama:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Mata dureewwan xiqqaa jalqabaa mata dureewwan xiqqaa jalqabaa yoo ta’an, isaanis Hiikaa Toora Interneetii kamiinuu (fakkeenyaaf, hiikkaa ofumaan YouTube irraa) gara afaan dhalootaa keessaniitti hiikamu. Hiiktuu Toora Interneetii yeroo tokko tokko caasluga irratti rakkoo qaba. Garuu Online Translator jechoota haala waliigalaa tilmaama keessa galchuun hiika gaarii hojjeta.  Kunis hiikkaa jechootaa filannoo 10-20 irraa galmee jechootaa keessatti tilmaamu irraa nu oolcha. Keessattuu immoo jecha alagaa tokkoof filannoowwan hiikkaa hunda yaadachuuf yaaliiwwan faayidaa hin qabne. Tartiiba jechoota hiikaman mata duree xiqqaa keessatti argaman akkuma viidiyoo jalqabaa wajjin wal fakkaata jechuun ni danda’ama jechuun baay’ee barbaachisaadha. Akkasumas hunda caalaa, afaan alagaatiin dubbisuu hin dandeessu: galmee jechootaa, mata duree xiqqaa jalqabaa, kitaabota, yoo sadarkaa hubannoo dhaggeeffachuu chaanaalii televijiinii biyya alaa hin geenye ta’e.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Mata dureewwan xiqqaan lammaffaan mata dureewwan xiqqaa jalqabaa ti. Fakkeenyaaf qormaata seensaa idil-addunyaatiif itti fayyadamaa.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Afaan alagaa barachuu kee dura, televijiinii walduraa duubaan marii baay’ee qabu filadhu. Yoo tapha TV hin beekamne ta'e, sana booda qulqullina, walxaxiinsaa fi dhangala'aa marii TV series keessatti madaaluuf afaan dhaloota keetiin xiqqoo ilaalaa.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Gabatee irratti TV series ani Afaan Ingiliffaa barachaa ture agarsiisa. Lakkoofsa ce’umsa televijiinii salphaa irraa gara chaanaalii televijiinii walxaxaa ta’etti hir’isuuf yaali. Garuu suuta suutaan rakkina TV series guddisuu akka jechootni haaraa fi seera caaslugaa baay'ee hin taaneef.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Hiika jechootaa.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Caasluga Afaan Oromoo.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Dubbii.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Sadarkaa seensaa.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV series Alf, Hiriyyoota.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV series Alf fi Hiriyyoota isaa.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Sadarkaa giddu galeessaa.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV series Abbaa Ameerikaa, Gurbaa Maatii, Akkamitti Haadha Kee Wal Barre.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Dhiirota Lama fi Walakkaa.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Dhiirota Lama fi Walakkaa.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Sadarkaa olaanaa.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV series The Simpsons, Tiyoorii Dhohinsa Guddaa.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Hubannoo dhaggeeffachuu qaxxaamuraa chaanaalii televijiinii.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Yoo afaan alagaa barbaaddaniin walduraa duubaan ykn anime hin arganne ta’e, sana booda viidiyoo mata duree xiqqaa (Youtube, Netflix, artificial intelligence) qabu kamiyyuu fayyadamaa.</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Jalqaba irraa kaasee hanga bara dhumaatti tapha televijiinii ilaaluun, ykn tapha televijiinii gurradhaan guutummaatti hubachuun hin barbaachisu. Yeroo tokko tokko televijiinii walxaxaa taʼe ykn chaanaalii TV biyya alaa ilaaluu; yoo hiika waliigalaa marii hubatte, sana booda gara sadarkaa itti aanutti walxaxiinsa televijiinii walduraa duubaan jiruutti utaali. Fakkeenyaaf, bara afur Friends booda, irra caalaan marii The Big Bang Theory keessatti hubachuu jalqabda, sana booda gara The Big Bang Theory ilaaluutti utaalta. Akkasumas, bara shan The Simpsons booda, yaada kennitoota siyaasaa CNN irratti hubachuu yoo jalqabde, gara sadarkaa olaanaatti ce'i...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Gargaarsa televijiinii tokkoon afaan alagaa barachuun waan na nuffisiiseef, yeroo tokkotti tartiiba televijiinii 3-5 walxaxaa walqixa ta’e, daqiiqaa 2-5tti isaan gidduutti jijjiiraa ture. Fakkeenyaaf, wal-xaxiinsa televijiinii “Two and a Half Men” jedhu kan televijiinii “Friends” wajjin wal qixa, “American Dad” immoo tilmaamaan “Family Guy” wajjin walqixa.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Sadarkaa \"Jeequmsa\". Afaan alagaa barachuu keessatti ji'oota 2-3 jalqabaa qofatu ulfaataadha.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Afaanota alagaa barachuuf TV series salphaa filachuu qabdu. Sadarkaa kanatti, jalqabbii fi dhumni jechootaa haasawa alagaa keessatti eessa akka jiran hin hubannu. Yoo marii xiqqoo televijiinii tokko keessatti hubatte, sana booda wal-duraa duubaan televijiinii ilaaluu itti fufuu kee mirkaneessi, jechoota galmee jechootaa keessatti siif hin galle hunda ilaaluun hin barbaachisu. Yoo marii siif hin galle ta'e, sana booda viidiyoo sana yeroo 1-2-3 duubatti deebi'i. Marii dheeraa kutaalee sekondii 1-2tti qoodi, kan akka bakka taphatichi itti dhaabatu ykn hafuura itti fudhatu. Itti aansee algorithm armaan gadiiti:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Mariin erga 1-2-3 irra deddeebi’amee booda hubattee?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Eeyyee. Tapha TV daawwachuu itti fufna.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Lakkii algorithm hordofna.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Yeroo baay’ee dubbii alagaa keessatti jecha hubatamuu hin dandeenye kan dubbii alagaa keessatti jecha tokko ykn walakkaa jecha ykn jechoota hedduu uumu dhageessa? Kun jecha istaandaardii (\"gabatee\", \"nuti\", \"xuraa'aa\", \"gochuu\") ykn jecha seera caaslugaatiin fooyya'e (\"magariisa\", \"hojjetame\", \"kan koo\") ta'uu danda'a. Jechoota akka jecha haala murtaa’e tokko keessatti fayyadamutti malee akka jecha bifa “irregular past tense verb” jedhutti osoo hin taane sammuutti qabadhu.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Dogoggorri wal fakkaataan asitti kan uumamu yeroo lakkoofsa hunda yeroo tokkotti sammuutti qabattan. Akkasumas lakkoofsa \"5\" jechuuf yeroo yaaltu lakkoofsa \"1\" irraa gara lakkoofsa \"5\"tti lakkaa'uuf dirqamta.  Lakkoofsi tokkoon tokkoon isaa adda addaan sammuutti qabamuu qaba; ji’a jalqabaa afaan alagaa barachuu kee keessatti lakkoofsota “0” fi “1” akka lakkoofsa baay’ee beekamaa ta’anitti ni qunnama, lakkoofsi “9” immoo ji’a lama lama booda si qunnama. Jechoonni “ani”, “koo”, “teessoo”, “ana” jedhan jechoota adda addaa afur yoo ta’an, garee gochuun hin barbaachisu.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Jechoota dubbii alagaa keessatti sammuutti qabachuuf baay’ee beekaman qofa filadhu. Yaadannoo kee keessatti jecha tokko yaadachuuf erga yaaliin jalqabaa gootee booda, daqiiqaa 15 keessatti jecha kana deebitee televijiinii irratti yoo sitti hin mul’anne, jecha kana ni dagatta. Jecha tokko yaadachuuf erga yaaliin lammaffaa gootanii booda jecha kana TV series keessatti qunnamuuf gara sa'aatii 1 qabaatta, yaaliin sadaffaan sa'aatii 8, yaaliin afraffaan sa'aatii 24. Kana jechuun jechi kun jecha kana akka hin daganneef yeroo baay’ee televijiinii irratti mul’achuu qaba. Xiyyaarri kun sa'aatii tokkotti kiiloo meetira 180 ol yoo saffisa hin fudhanne gonkumaa hin ka'u.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Eeyyee. Jecha hin beekamne tokko tokko haasaa alagaa keessatti yeroo hedduu akka dhageessan beekamaadha. Jecha kana mata duree xiqqaa afaan dhaloota keetiin argachuuf yaali. Yoo jecha sirrii ta’e mata duree xiqqaa afaan dhaloota keetiin argachuu kee mirkaneeffachuu baatte, yeroo itti aanutti jecha sana darbi. Yoo mirkanaa’aa ta’e, sana booda jecha kana akka gaariitti dhaga’uu fi yaadachuuf jecha kutaa marii bakka jechi kun jiru si’a 1-2-3 dhaggeeffadhu. Yoo dhuguma jecha alagaa keessatti barame ta’e, jecha kana irra deddeebitee argita. Tokkoon tokkoon jecha kanaan erga wal qunnamtee booda yeroon kuusaa jecha kanaa yaadannoo kee keessatti ni dabala. Jechoota baay'ee hin argamneef xiyyeeffannaa hin kenninaa! Jechoota afaan alagaatiin sitti hin galle hunda sammuutti qabachuuf fedhii sitti dhaga’amu falmi! Faayidaa hin qabu! Yoo jecha tokko sekondii 10-20 keessatti yaadachuuf jecha walfakkaataa argachuu hin dandeenye, sana booda jecha kana yeroo itti aanuuf dhiisi.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Lakki.Algoritmicha irratti caalaatti socho'i.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Jechoota afaan alagaatiin dubbataman hunda jechuun ni danda’ama ni beekta, garuu mariin sitti hin galle?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Eeyyee. Kana jechuun rakkoon jiru caasluga waliin wal qabata. Sekondii 20-30 keessatti marii wal-duraa duubaan televijiinii keessatti taasifamu, jechoota alagaa maal akka ta’ee fi jechoonni kun akkamitti seera caaslugaa akka uumuu (“Yoo.., egaa..”, “Hin qaban..”, “.. ijaaramee ture..”) xiinxaluu qabda. Yoo kun baayyee sitti ulfaate, sana booda yeroo itti aanutti marii kana darbi.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Jechoonni alagaa kamtu caasaa caaslugaa marii akka uumu yoo hubatte, seera caaslugaa kana yeroo meeqa akka si mudatu madaali (“ani nan godha,” “hin gootu”). Ijaarsa caaslugaa akkasii yeroo muraasaaf argita jettee yoo yaadde, marii kana televijiinii irratti hin irra deebi’iin. Yeroo baayyee ibsa caaslugaa akkasii kan sitti mul’ate yoo ta’e, marii kana yeroo muraasa dabalataan televijiinii irratti dhaggeeffadhu. Keessattuu jechoota dubbii alagaa keessatti seera caaslugaa uumuun sirriitti dhaggeeffadhu, akka jecha tokkootti, akka faaruutti yaadadhu. Fakkeenyaaf, akka sagaleen lakkoofsa bilbila keessanii. \"1, 2, 3, 4, 5\" \"5, 6, 2, 2\" ykn \"56, 22\" caalaa sagalee gaarii dha. Seera caaslugaa kana ofumaan hojjechuuf \"5, 6, 2, 2\" yeroo dheeraaf dhaggeeffachuu qabda. “Inni dirqama”, “Sababni isaas si barbaachisa” jechoota adda addaa lama.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Lakki mata duree xiqqaa dubbisaatii TV series ilaaluu itti fufaa.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Kutaan ulfaataa ta'e dhumeera! Afaan alagaa dubbachuuf yaalaa jirra.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Yoo sadarkaa gahaa TV salphaa ilaaluuf qabda jettee yaadde, sana booda afaan alagaa yaadannoo keessan keessatti eeguuf guyyaatti sa'aatii 1-2 qofa TV series ilaaluu qofa. Haala kanaan waggaa 1-2 keessatti sadarkaa hubannoo chaanaalii televijiinii irra ni geessan. Garuu yoo daftee sadarkaa olaanaa irra gahuu barbaadde, sana booda algorithm xiqqoo haa jijjiirru.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Jechoota haasawa alagaa keessatti caasluga afaan alagaa uumuun yeroo hunda dhaggeeffachuu qabda. Garuu sababa kanaan lakkoofsi kutaalee televijiinii ilaalaman hir'ata, kanaaf guddinni jechoota keetii ni dhaabbata. Rakkoo kana akkamitti furuu dandeenya?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Jechoota kee guddisuuf TV qormaata taʼe ilaali; Seerluga TV kana keessatti hin xiinxalinaa; Yeroo keessan %70 TV kana irratti dabarsaa.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Seerluga barachuuf, wal-duraa duubaan televijiinii jechoota afaan alagaa hin beekamne muraasa qaban fayyadamuu; yeroo tapha televijiinii kana ilaaltan jechoota sammuutti hin qabatinaa; Yeroo keessan %30 TV kana irratti dabarsaa.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Sadarkaa kana irratti haasaa kee leenjisuu dandeessa. Afaan alagaa sadarkaa dubbachuu barbaadduun yoo hin hubanne, jechootaa fi caasluga barachuu itti fufuun si barbaachisa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Jalqaba irratti xumura maqaa, yeroo gocha, hima jechootaa malee dubbachuu qabda.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Jechoota fi seera caaslugaa sekondii 2-3 jalqabaa keessatti yaadattan qofa fayyadamaa!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Kitaaba barataa fi galmee jechootaa hin fayyadaminaa!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Sagalee sirrii ta'e hin yaadda'inaa!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Fakkeenyaaf, gaalee “Mana daldalaa deemtee aannan bitachuu qabda” jedhu jechuu barbaadda:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ati. Achi. Baay'ee” jechuun yaaliin kee isa jalqabaati. Itti aansuudhaan kallattii mana daldalaa sanaa fi gara qaruuraa aannan duwwaa taʼetti akeekta.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Aannan. Dirqama” - torban tokko keessatti yaaliin kee isa lammaffaa.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ati. Gurguraa. Bitadhaa. Aannan\" - torban sadii booda.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Jechoota alagaa fi seera caaslugaa hin beekamne asitti sammuutti qabachuun hin barbaachisu!  Gaalee sana yeroo hedduu dubbachuuf yaaluun si barbaachisa, sana booda ofumaan ni dubbatta.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Baga gammaddan! Amma nama afaan dhalootaa dubbattee jirta. Haasaa alagaa dhaggeeffachuu fi afaan alagaa dubbachuun hirmaannaa sammuu kee dammaqee malee sammuu keetiin adeemsifama.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Sadarkaa TV rakkisaa ta'etti yeroo geessu, TV series caaslugaaf, TV series jechootaaf adda hin baaftu. Saffisa guddaadhaan TV series ilaalaa, hamma danda'ametti TV series baay'ee ilaaluuf xiqqoo dhaabachuu yaali. Garuu fedhii qabaachuuf marii TV tokko keessatti taasifamu irra caalaan isaa hubachuu qabda. Daqiiqaa 2-5 keessatti jechoota alagaa marii keessatti baay’inaan dubbataman qofa sammuutti qabachuu fi daqiiqaa 3-10tti seer-luga himoota hubatamuu hin dandeenye televijiinii irratti xiinxaluu. Yeroo hunda saffisa, dhaabbii muraasa gochuuf yaali...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Rakkoon guddaan sadarkaa kanaa yeroo hunda of dirqisiisuun barachuu qabda. Boqottee TV series ilaaluu barbaadda, garuu sana gochuu hin dandeessu. Yeroo hunda yeroo tapha televijiinii ilaaltu haasawa alagaa sirriitti dhaggeeffachuu qabda.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Yeroo televijiinii walxaxaa taʼe hubachuu jalqabdu, yeroo tokko tokko chaanaalii oduu biyya alaa banadhu. Sadarkaa baay'ee rakkisaa ta'etti - sadarkaa chaanaalii TVtti ce'uuf qophiidhaa? Marii chaanaalii oduu biyya alaa irratti taasifamu irra caalaan isaa hubachuu qabdu.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Guyyoota jalqabaa haasawa alagaa chaanaalii TV biyya alaa irratti sitti hin galle irraa kan ka'e quuqama keessa galta. Xiqqoo eegaa. Jechoonni alagaa TV irratti dhageessan kan isin hin galle irra caalaan isaanii dhugumatti dursitanii beektudha. Yeroo muraasa booda hubachuu akka jalqabde sitti dhagahama. Algoritmiin chaanaalii TV algoritmiin televijiinii walxaxaa ta'e waliin tokko. Chaanaalii TV suuta jedhu ykn rakkisaa ta’e, kan akka “Discovery Channel”, “Sport”, “News World India” qofa hin ilaalinaa.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Barnoonni afaan alagaa xumurameera.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Ragaa herregaa mala ani afaan alagaa itti baradhu.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Yeroo tokkotti afaan alagaa tokko qofa baradhu.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Afaan alagaa yeroo dheeraaf hin baratin.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Guyyaa guyyaan afaan alagaa baradhu.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Sararoonni keelloo jechoota dagatamanidha. Afaan alagaa hamma xiqqaa barattu, qaxxaamurri qaxxaamuraa guddaa ta’a, jechoota alagaa baay’ee dagatta (turtiin barnoota afaan alagaa sa’aatii 2, sa’aatii 1 fi daqiiqaa 30 dha).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Sararri jabaan diimaan guyyaa 100 keessatti jechoota 1000 barachuuf galma kee ti.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Sarara tuqaa magariisaa - yeroon barnootaa guyyaatti sa’aatii 1; guyyoota 150 keessatti jechoota 1000 sammuutti qabachuu (sarara jabaa diimaa + sarara keelloo sa’aatii 1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Sarara tuqaa bifa diimaa qabu - yeroon barnootaa guyyaatti sa’aatii 0.5; guyyoota 400 keessatti jechoota 1000 sammuutti qabachuu (sarara jabaa diimaa + sarara keelloo daqiiqaa 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Iyyannoowwan</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Iyyannoo barreessaa hubannoo dhaggeeffachuu fi afaan alagaa kamiinuu dubbachuu barsiisuuf.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Appilikeeshinii Android afaan alagaatiin dubbachuu shaakaluuf gargaaru.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Waa'ee application kanaa caalaatti</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Rakkoolee ijoo barumsaa keessatti mul’atan</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Jechoota hin barbaachifne baay'ee. Yeroo barachuu jalqabdu jechoota baay’inaan beekaman 100–300 qofa dhaga’uu fi itti fayyadamuu si barbaachisa. Garuu jireenya idilee keessatti afaan alagaa guutuu al tokkotti dhageessa. Sababa kanaan suuta jettee baratta. Jechoonni %70–80 jalqaba irratti hin barbaachisan - jechoota barbaachisoo yaadachuu gidduu seenu. Appilikeeshiniin keenya jechoota hin barbaachifne haasawa alagaa irraa ni balleessa.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Barreeffamoota hawwataa ta’an argachuun rakkisaadha. Afaan barachaa jirtuun kitaabota fi weebsaayitii argachuun rakkisaadha. Appilikeeshinii kana keessatti kitaabota fi marsariitii kamiyyuu dhaggeeffachuu dandeessu. Afaan sadaffaa tasumaa hin beekneen illee barreeffamuu danda'u.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Deemsa irratti leenji'uuf mijataa dha. Karaan dubbii shaakaluu dandeenyu hundarra gaariin yeroo deemnu ykn karaa hojiitti deemnudha. Iskiriinii ilaaluu dhiisuuf, buttons headphone, bilbila, Bluetooth mouse, remote control ykn joystick keessan irratti fayyadamuun application to'achuu dandeessu.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Hojiif qophaa'uu</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Hammangaa galmee jechootaa fili. Jechoota meeqa leenjisuu akka barbaaddu agarsiisi. Fakkeenyaaf, jechoota 100–300. Hiikkaa AI ibsuu kee mirkaneessi. Isa malee hiikaan idilee (Google ykn Bing) ni hojjeta, innis barreeffamicha akkamitti akka salphisu hin beeku.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Dheerinni gaalee filadhu. Jechoota xiqqaa fi guddaa aplikeeshiniin yeroo tokkotti dubbisu ifteessi. Jalqaba irratti jechoota 2-5 (ykn hieroglyphs) filachuun gaariidha.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Afaanota filadhu. Afaan dhalootaa fi afaan alagaa barachaa jirtu agarsiisi.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>To'annoowwan saagi. Bilbilaa fi headphone keessan irratti swipe ykn button gocha lamaaf ramadi: gaalee ammaa afaan alagaatiin sagalee dhageessisuu; gara gaalee itti aanutti ce’ii afaan dhaloota keetiin sagalee dhageessisi (kun karaa shaakala gaarii dha).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Akkaataa itti leenji'an</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Barreeffama marsariitii ykn kitaaba tokko keessa jiru bakka kamiyyuu cuqaasaa. Appichi gaalee jalqabaa afaan dhaloota keessaniin ni dubbisa.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gaalee kana afaan barachaa jirtuun sagalee ol kaastee dubbachuuf yaali.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Gaalee kana afaan alagaatiin dhaga'uuf button cuqaasaa. Filannoo kee filannoo AI wajjin wal bira qabi ilaali.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Qabduu itti aanu cuqaasaa. Appichi gaalee itti aanu afaan dhaloota keessaniin ni dubbisa.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Amaloota application</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Saayitoota caancalaa fi faayilii meeshaa irraa (FB2, EPUB, DOCX, TXT fi kuusaa) bana.</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Barreeffama afaan dhalootaa fi afaan alagaatiin saffisa adda addaatiin dubbisa. Haasawa alagaa akka gaariitti hubachuuf suuta jechuu dandeessa.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Barreeffama karaa hiiktoota keessaa ijaaramaniin ykn karaa AI filannoo keetiin hiika.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Tajaajiloota OpenAI wajjin walsimu ni deeggara: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Duubaan hojjeta. Iskiriinii cufuu dandeessu, dubbisuu fi bulchiinsi barruu itti fufa.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>To'annoo buttooni kamiyyuu ni deeggara: bilbila irratti, hantuutee Biltuutii, to'annoo fagoo ykn kiiboordii irratti.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Hubannoo dhaggeeffachuu dubbii alagaa shaakaluudhaaf dheerina kiroomii.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Waa'ee application kanaa caalaatti</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Rakkoolee ijoo afaanota barachuu keessatti mul’atan</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Jalqaba leenjii irratti namni tokko jechoota baay’inaan beekaman 100–300 qofa dhaga’uu qaba. Garuu dubbii idilee keessatti jechoonni afaan alagaa hundi ni dhagahama. Sababa kanaan barumsi baayyee suuta jedha. Jalqaba irratti jechoonni %70–80 hin barbaachisan. Jechoota ijoo yaadachuu qofa gidduu seenu. Kanaaf, application keenya jechoota hin barbaachifne dubbii keessaa ni balleessa.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Viidiyoon barsiisaa jechoota salphaa qofatu dhagahamu jiru. Garuu baay'ee nuffisiisaa waan ta'aniif namoonni barachuu dhiisu. Ammallee viidiyoo barsiisaa hawwataa afaanota addunyaa irratti beekamoo ta’an shanan argachuu dandeessu. Afaanota birootiif kun hin danda’amu jechuun ni danda’ama. Garuu namoonni afaanota viidiyoo gosa kamirraayyuu, kan akka guyyaa guyyaan ilaalan irraa barachuu barbaadu.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Qophii</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Hammangaa galmee jechootaa fili. Jechoota meeqa leenjisuu akka barbaaddu agarsiisi. Fakkeenyaaf jecha 100 hanga 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Hiikkaa AI dandeessisi. Kun dirqama. AI malee hiikkaa idilee fi tapha sagalee Google ykn Bing irraa ni hojjeta.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Afaanota filadhu. Mee afaan dhaloota keessanii fi afaan barattan agarsiisaa.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Tarkaanfii duubatti deebi'uu saagi. Yeroo duubatti deebi'uu fi fuulduratti deebisuu filadhu. Jalqabaaf filannoo hundarra gaariin sekondii 1 dha.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Akkaataa itti leenji'an</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Barreeffama marsariitii ykn kitaaba tokko keessa jiru bakka kamiyyuu cuqaasaa. Appichi gaalee jalqabaa afaan dhaloota keessaniin ni dubbisa.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gaalee kana afaan barachaa jirtuun sagalee ol kaastee dubbachuuf yaali.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Gaalee kana afaan alagaatiin dhaga'uuf button cuqaasaa. Filannoo kee filannoo AI wajjin wal bira qabi ilaali.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Qabduu itti aanu cuqaasaa. Appichi gaalee itti aanu afaan dhaloota keessaniin ni dubbisa.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Deeggarsa</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Kitaabni fi marsariitichi bilisa. Malli sun yoo si gargaare, namoota birootti himi ykn barreessaaf barreessi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Kitaaba</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Akkamitti ji’a 4 keessatti afaan dhalootaa afaan alagaa ta’uu dandeenya”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Quunnamtii</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Afaan marsariitii</h2>"
+    }
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "so",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Tag cutubyada buugaagta</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buug</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Codsiyada</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Taageero</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Sida loo noqdo qof ku hadla af-qalaad 4 bilood gudahood</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Habka ugu dhaqsiyaha badan ee barashada afafka qalaad.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Fikradda ugu weyn ee habka waa in si dhakhso ah loo gaaro fahamka maqalka ee kanaalada telefishinka, fahamka macnaha guud, iyada oo aan la falanqeyn faahfaahinta. Buuga oo dhan waa hoosta: dhagsii cutub si aad u ballaariso.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Akhri buug</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Codsiyada qoraaga</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Taageer qoraaga</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buug</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Habka ugu dhaqsiyaha badan ee barashada afafka qalaad.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Fikradda ugu weyn ee habkaygu waa in aan si dhakhso ah u gaaro fahamka maqalka ee kanaalada telefishinka, fahamka macnaha guud, iyada oo aan fahmin faahfaahinta. Af qalaad ma baranaysid, waxaad noqotay af-qalaad af qalaad. Telefishinadu waxay leeyihiin xawaare sare iyo cufnaanta sare ee luqadda lagu hadlo, taas oo kuu oggolaan doonta inaad gaadho naxwaha iyo erayada ugu sarreeya. Heerkan, afka qalaad ayaa lagu ilaaliyaa oo lagu horumariyaa dadaalla'aan. Hadafkaaguna waa inaad heerkan gaadho, haddii kale barashada af qalaad waxay qaadanaysaa weligeed.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Talaabada xigta waa in la daawado taxane TV oo badan, filimaan, iyo bandhigyo tv-ga sida ugu macquulsan maalin kasta, isku day inaad fahanto tafaasiisha hadalka shisheeye. Lix bilood gudahood waxaad fahmi doontaa ilaa 80 boqolkiiba hadalka qalaad.  Dhawr sano oo dheeraad ah, waxaad fahmi doontaa ilaa 95 boqolkiiba hadalka qalaad. Ka dib marka la fahmo kanaalada TV-ga ajnabiga ah ee dhegta, way sahlanaan doontaa in la barto akhrinta, qorista iyo ku hadalka luqad qalaad.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ha ku akhriyin buugaag ama qoraal hoosaadyo ku qoran af qalaad haddi aanad afka qalaad ku fahmin dhegta.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Buugaag, qoraal-hoosaadyo waa luqad lagu hadlo oo laga beddelay habka maqalka loona beddelo habka muuqaalka. Waxay la mid tahay u beddelka urta iyo dhadhanka qoraalka: \"Muusku waa baradho iyo sonkor.\" Luuqadda qorani waa mid ka mid ah siyaabaha loo cuuryaamiyo loona gudbiyo luqadda lagu hadlo, markaa luqad qalaad oo sidan loo barto waa wax aan macquul ahayn. Tusaale ahaan, is barbar dhig cabbirada wada hadal yar oo filim ah oo aad u kaydisay sida faylka fiidiyowga, faylka maqalka ah, iyo faylka qoraalka. Farqiga u dhexeeya faylashani waa kumanyaal jeer - ma u malaynaysaa in tani ay tahay xog aan loo baahnayn?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Tusaale ahaan, weedha \"Maxaad samaynaysaa maanta?\" waa habka kaliya ee aad ku qori karto. Luuqadda lagu hadlo, weedhani waxay leedahay kumaankun dhawaaqyo. Waxay kuxirantahay sifooyinka afkiisa hooyo:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Afka hooyo</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Goobta deganaanshaha</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Heerka bulshada</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Cilladaha hadalka, cudurrada</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Qofka waxa xaddidaya sida uu u kala duwan yahay afkiisa hooyo, taas oo ah, in uu ku hadlo oo uu maqlo tiro dhawaaqyo gaar ah. Sidaas darteed, kaliya at soo noqnoqoshada, kuwaas oo uu maqli karaa luqadaha qalaad oo ku hadlo luqado qalaad.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Luuqaduhu waxa ay hoos u dhigtaa luuqada lagu hadlo ee aan dhamaadka lahayn ilaa tiro yar oo erayo ah iyo xeerar naxwe ahaaneed. Isla markaana, cilmi-afgaradku waxay si gaar ah u adkeynayaan luqadda qoran, taasoo naga sii fogaynaysa afkii asalka ahaa ee lagu hadlo.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Waa maxay qoraalka hieroglyphic? Waa marka erayga sida uu u qoran yahay iyo qoraalkiisu ay kala duwan yihiin. Waxayna soo baxday in Ingiriisida iyo Carabiga ay sidoo kale qayb ahaan yihiin qorista hiroglyphic, sida luqadda Shiinaha. Sidee bay suurtogal ugu tahay in sidan loo barto luqad qalaad?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Waxaad u akhrin kartaa xarfaha shisheeye sidaad doonto, sida xarafka \"A\" sida xarafka \"B\", xarafka \"B\" sida \"274\", xarafka \"C\" sida \"ABC\" iyo wixi la mid ah! Laakiin tani kama hor istaagi doonto inaad fahanto luqad qalaad oo qoran. Sidan ayaad u samaysanaysaa luqadda qalaad ee adiga kuu gaar ah, laakiin haddii aad rabto in aad la xidhiidho qof ku hadla afka qalaad, ma awoodid in ay isfahmaan. Tani waxay dhacdaa, tusaale ahaan, haddii aad ku barato luqad qalaad iyadoo la kaashanayo buugaagta wax laga barto, casharrada, halkaasoo dhawaaqa afka qalaad lagu qiyaaso dhawaaqyada afkaaga hooyo.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Suurtagal ma tahay in murqahaaga lagu tababaro maskax ahaan? Maxaad u malaynaysaa in habkan aad ku baran karto inaad ku fahamto hadalka qalaad ee dhegta (dhaqdhaqaaqa dhegaha). Ama baro ku hadalka af qalaad (dhaqdhaqaaqa murqaha bushimaha iyo carrabka)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>\"Af qalaad\" oo dhab ah macnaheedu waa maqalka \"luqad qalaad\" oo ay qasab tahay in la arko \"luqad shisheeye\". Haddii aad dhegaysato hadalka shisheeye oo keliya, laakiin aanad arkin macnaha guud, markaa si sax ah uma garanaysid waxa socda. Waa inaad wax walba ka qiyaastaa buugga, laakiin wax kasta ma sifeyn karto. Tani waxay kor u qaadaysaa dhibaatada ah sida loo dooranayo tarjumaada saxda ah ee kelmadda qalaad dhowr doorasho.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Haddii aad ku barato luqad qalaad iyada oo loo marayo taxane telefishan oo leh subtitles af qalaad, ka dibna dhab ahaantii, waxaad baraneysaa laba luqadood oo ajnabi ah oo kala duwan isla waqti isku mid ah - luqad qoran iyo luqad lagu hadlo. Maadaama habka aragga aadamuhu uu toban jeer ka awood badan yahay hab-dhiska maqalka, waxa aad xasuusataa kelmad qalaad oo ah sawir dhawr xaraf oo qalaad ah, ereyga maqalka ahna sawirkan ayaa lagu xakamaynayaa. Sidaa darteed, aad bay u fududahay in wax lagu akhriyo af qalaad, mana dhici karto in la barto dhageysiga taxanayaasha telefishannada ee luqad qalaad.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kelmadaha qalaad ee ay tahay inaad hadda xifdiso, kelmadaha dambe, iyo kelmadaha aanad weligaa xafidin.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Waxa ugu adag marka la baranayo luqadda qalaad waa erayada. Ku dhawaad ​​dhammaan ereyada qalaad ee aad isku dayday inaad xasuusato, waxaad illowdaa muddo ka dib. Sababta tani waa mid aad u fudud, awoodda ugu weyn ee maskaxdu waa inay iloobaan. Afkaaga hooyo sidoo kale si joogto ah ayaa loo ilaaway oo dib loo soo nooleeyaa sababtoo ah waxaad si joogto ah u dhegeysataa, ku hadashaa oo aad uga fikirtaa afkaaga hooyo. Taasi waa, mar kasta oo aad dhegaysato, ku hadasho oo aad ka fikirto afkaaga hooyo ama ajnebiba, waxaa yaraanaya erayadaada.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Suuragal maaha in marka ugu horraysa eray qalaad la xasuusto! Isku day kasta oo aad samayso inaad ku xasuusato kelmad qalaad (wakhtigu waxa uu qaatay ku dhawaad ​​5-30 ilbiriqsi erey kasta) ama haddii aad eraygan qalaad ku maqashid aflaan ama qoraal (wax ka yar hal ilbidhiqsi eray kasta) waxa ay kordhisaa \"waqtiga kaydinta\" ereyga ee xusuustaada.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Isku dayga ugu horreeya ee lagu xasuusto kelmed qalaad - \"nolosha kaydinta\" ee ereyga qalaad ee xusuustaada waa qiyaastii 15 daqiiqo (eeg Wikipedia \"Ebbinghaus Curve\").</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Isku dayga labaad ee lagu xasuusto erey qalaad ama aqoonsiga ugu horreeya ee erayga qalaad ee filim ama qoraal.. 1 saac.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Seddexaad isku dayga in lagu xasuusto kelmad qalaad ama aqoonsiga labaad ee kelmad qalaad oo filim ama qoraal ah.. 8 saacadood.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Isku dayga afraad ee lagu xasuusto erey qalaad ama aqoonsiga saddexaad ee kelmad qalaad oo filim ama qoraal ah.. 24 saacadood.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>U fiirso farqiga u dhexeeya inta ay qaadanayso in la xasuusto hal erey oo qalaad iyo inta ay qaadanayso in eraygan qalaad lagu celiyo hal mar. Farqigu waa 100 jeer, laakiin saameyntu waa isku mid!!! Sidaa darteed, si aanad wakhtiga isaga lumin xifdinta ereyada qalaad, waa inaad si joogto ah dib u eegtaa erayadaada. Maxaa ka fiicnaan kara kanaalada wararka ee TV-ga ee kuugu soo celceliya 100-300 eray daqiiqaddii?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Waa maxay sababta kaadhadhka ereyada qalaad aan waxtar lahayn? Aynu nidhaahno inaad rabto inaad xasuusato ereyga qalaad ee \"papaya\". Maalin walba waxaad akhridaa oo maqashaa kun eray oo qalaad. Inta jeer ee ereygan ee qoraalka ahi waa hal mar 20,000 oo kelmadood, taas oo ah, waxaad arki doontaa ereygan hal mar saddexdii toddobaadba mar oo aad illowdo ereygan 15 daqiiqo ka dib. Immisa erey oo noocaas ah ayaad haysaa? Ku dhawaad ​​wax walba...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Taasi waa sababta, ka dib sannado badan oo barashada luqadda qalaad, erayadaadu waa dhowr iyo toban eray. Laakiin haddii aad daawato kanaalada telefishinka xawaare dhan 100-200 erey daqiiqaddii dhowr saacadood maalintii, markaa waxaad xasuusan kartaa ereyada naadir ah sida \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Waxa kuu soo baxaysa in kelmad waliba xawaaraheeda gaarka ah leedahay marka aad ereygan xafidi karto. Haddii xawaaraha fahamkaaga dhegaysigu hooseeyo, markaa hubaal waad illoobi doontaa ereygan.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Sidee si sax ah oo degdeg ah loogu baran karaa kelmad qalaad.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Tusaale ahaan, waxaad rabtaa inaad xasuusato ereyga qalaad \"shimbir\". Luuqaddaada hooyo, ereyga qalaad wuxuu si qiyaasi u eg yahay “geed”, “cas”, “wheel”. \"Shimbir\" iyo \"geed\" maaha kuwo ku filan fursadaha lagu xafido ereyga. Hal isku day oo kale. Waxay kuu muuqataa in eraygan qalaad uu u eg yahay ereyada \"shaqo\", \"digaag\" ee afkaaga hooyo. \"Digaag\" waa doorasho weyn oo lagu xafido kelmad qalaad.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Waxay la mid tahay inaadan baran luqad qalaad, laakiin waxaad ku balaadhinaysaa luqadaada hooyo iyadoo la macno ah. Dabadeed adiga oo beddela inta jeer ee gudahaaga, waxaad ka beddeshaa luqaddaada hooyo oo aad u beddeshaa af qalaad, sida aad uga beddelato luqaddaada hooyo oo aad u beddesho luqad xun.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Sidee uga jawaabi lahayd su'aasha \"ha ha ha?\" (soo noqnoqda luqad qalaad gaar ah)? Waxaan filayaa in jawaabtaadu noqon doonto \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Naxwaha ayaa kaa hor istaagaya inaad barato luqad qalaad.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Waa in aad si madaxbanaan u falanqayso hadalka qalaad oo aad “xeerka naxwaha” kasta u xifdiso hal eray. Aad u muhiim ah, waa in uusan jirin naxwaha: sifooyin, magacyo, qaabka shan iyo labaatanaad ee dareenka mustaqbalka. Markaad ereyga \"shaqo\" ku qeexdo fal, waxaad naftaada ku buuxinaysaa macluumaad aan loo baahnayn oo kaa hor istaagaya inaad barato luqad qalaad. Hadafkaagu maaha inaad xafiddo xeerka naxwaha, balse waa inaad ku dhaqanto ilaa uu si toos ah u noqdo, sida afkaaga hooyo.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Naxwaha waa cilmi been abuur ah. Tusaale ahaan, haddii hadalka hadalka ah nambarka \"5\" waxaa badanaa la helaa ka dib lambarka \"26,\" markaa tani waa xeer naxwe ahaaneed. Haddii nambar kale ay dhacdo ka dib lambarka \"26\", markaa tani waa ka reebban ama sarbeeb. Sidaa darteed, naxwaha wuxuu qeexayaa kaliya 5-10% luqadda lagu hadlo. Yacni, naxwaha waa xisaab, oo ka kooban labaatan ilaa soddon nambar (a, m, s..), laakiin halkan laba jeer laba ma dhigna afar.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Haddii wax aan la malayn karin ay dhacaan oo aad xasuusato dhammaan naxwaha, markaa ma awoodid inaad la xiriirto kuwa ku hadla afka hooyo. Ma aragtay sida dadka gaabis u hadlaya iyagoo isticmaalaya buugaagta naxwaha? Sababtu waxa weeye farsamayaqaanadooda maskaxdu waxa ay ku raran yihiin xeerar naxwe ahaaneed. Maxay dadkani hadhow u hadlaan iyaga oo aan hakad lahayn? Sababtoo ah waxay si tartiib tartiib ah u toosiyaan naxwaha luqadda ajnabiga ah. \"Kufsi\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Waa maxay sababta loo xafido dhammaan xisaabta afka qalaad. Waxaad isla markiiba bilaabi kartaa qaafiyad, adigoo si tartiib tartiib ah u kordhinaya kakanaanta xeerarka naxwaha.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Baro hal af qalaad oo kaliya.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ha noqon hunguri weyn! Ha baran laba ama in ka badan oo af qalaad isku mar, haddii kale ma baran doontid wax luqad ah. Tusaale:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Haddii aad si isku xigta u barato laba luqadood oo ajnabi ah, waxaad ku qaadan doontaa lix bilood luqad kasta oo ajnabi ah.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Haddii aad isku mar barato laba luqadood oo ajnabi ah, waxaad ku qaadan doontaa 2 sano. Haddii aad barato laba luqadood oo ajnabi ah waqti isku mid ah, markaas waxaad ku qaadan doontaa 2 sano (tirada luqadaha ajnabiga ah ee isku mar lagu baranayo awoodda laba).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Maalin kasta waa in ay jiraan 5-10 cashar oo 10-5 daqiiqo ah.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Wadar ahaan, muddada xiisadaha waa inay ahaataa saacad ama ka badan maalin kasta! Gaadhi inta u dhexaysa casharrada ugu yar. Inta u dhaxaysa hakadka u dhexeeya xiisadaha, erayada qalaad ayaa la ilaaway (eeg Wikipedia \"Ebbinghaus Curve\"). 10 cashar oo 5 daqiiqo ah midkiiba wuxuu ka wanaagsan yahay 5 cashar oo 10 daqiiqo ah midkiiba. Marka ay casharadu sii dheeraadaan, wax soo saarkaagu wuu sii xumaanayaa... Ku xaddid muddada casharku in aan ka badnayn 10-15 daqiiqo. Haddii aad dhaaftay waqtigii xaddidan, hubi inaad joojiso casharka oo aad wax cun, nasato, oo ciyaar. Muddada ugu yar ee casharku ma xaddidna, tusaale ahaan, aad musqusha oo isla markaaba daawato taxanaha TV-ga aad jeceshahay. Tusaale:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Waxaad haysataa cashar laba saacadood ah oo luuqad qalaad todobaadkii hal mar. Aynu nidhaahno waxaad xafidday 100 kelmadood hal cashar. Curve Ebbinghaus wuxuu qiyaasayaa in usbuuc ka dib aad awoodi doonto inaad soo xasuusato ilaa 10-20 kelmadood. Laakin isku daygaaga in aad hal mar ku xifdiso erayo badan oo qalaad iyo cashar aad u dheer, waxa kaliya oo aad awoodi doontaa in aad xasuusato 0-5 kelmadood.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Waxaad haysataa shan cashar oo shan daqiiqo ah maalin kasta. Waxaad xifdisanaysaa 15 eray oo qalaad maalintii waxaadna ku celcelisaa ereyo qalaad casharadii hore. Sidaa darteed, usbuuc gudihii waxaad ku xasuusan doontaa 100 eray oo qalaad.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Dhammaan afafka qalaad waxay leeyihiin dhib isku mid ah.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Saamaynta kale ee cajiibka ah ee habkayga ayaa ah in dhammaan luqadaha ajnabiga ah ay leeyihiin dhib isku mid ah. Shiine = Ingiriis = Ruush = Turki iyo wixi la mida. Aan isku dayno inaan xisaabino:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Tirada ereyada dhammaan luqadaha qalaad waa isku mid.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kakanaanta luqadaha Yurub iyo Aasiyaanka waa isku mid.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Waayo-aragnimadayda, dadka aan aqoonta lahayn waxay si degdeg ah u bartaan luqadaha qalaad.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Maxaa ka dhigaya luqadaha bari inay ka adag yihiin luqadaha kale? Qoraal! Afafka Yurub, dhawaaq kastaa wuxuu leeyahay xaraf u gaar ah, Shiinaha, eray kastaa wuxuu leeyahay dabeecad u gaar ah, taas oo kun jeer ka sii adag. Xitaa markaad barato luqadaha Yurub \"fudud\", wax ku akhrinta luqadda qalaad waxay si buuxda u joojisaa fahamka dhegeysiga; marka aad barato Chinese-ka, dhamaan waxa ay isu rogaan riyo xun...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Sidee ku suurtowdaa in af qalaad lagu hadlo, laakiin aan afka qalaad dhegta lagu fahmin?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ma maqashay sida aan caadiga ahayn ee dadka ku dhashay dhegoolaha ay u hadlaan? Inkasta oo ay xakameeyaan dhaqdhaqaaq kasta oo carrabkooda, dibnaha, neefsashada si ay \"sax\" ugu dhawaaqaan dhawaaq kasta, xaraf, eray kasta. Laakiin weligood may maqlin hadalka! Sidaa darteed, ha isku dayin inaad ku hadasho af qalaad ka hor intaadan af qalaad dhegta ku fahmin. Dadka nacaska ah waxay abuuraan qallafsanaan iyagoo isticmaalaya qaacido naxwe ahaaneed, marka qofku \"ku hadli karo\" luqad qalaad, laakiin uusan fahmin hadalka qalaad ee dhegta.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Runtii ma u baahan tahay ku dhawaaqida saxda ah ee luqad qalaad? Hadday haa tahay, dhegayso oo in badan ku hadal af qalaad maskaxdaaduna waxay hagaajin doontaa dhawaaqaaga. Maxaad ugu hadashaa afkaaga hooyo bilaa lahjad?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Inaad kor ugu akhrido buugaagta si aad ugu dhawaaqdo af qalaad waa caajis.  Heesuhuna waa ikhtiyaarka ugu fiican! Waxaan doortay rap si aan ugu dhawaaqo. Codka dheer ayaa ka sii fiican. Uma baahnid inaad heeso badan xafido. Waxa kaliya oo aad u baahan tahay inaad hal ama laba hees ku xifdiso af qalaad, sababtoo ah waxaynu carrabka iyo bushimahayaga u tababarnaa ku dhawaaqida dhawaaqyada afka qalaad.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Maxaad ugu baahan tahay inaad aragto qof ku hadlaya af qalaad?  Markaad aragto dhaq-dhaqaaqa afhayeenka, waxaa kuu fududaanaysa inaad fahanto hadalkiisa. Hadhow, markaad isku daydo inaad ku hadasho luqad qalaad, waxaad si miyir la'aan ah ugu celin doontaa dhaqdhaqaaqyadan kuwa hadlaya.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ma maqli karaa ama dhib ma ku qabtaa maqalka qaar ka mid ah telefoonnada luqadda qalaad?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Dhibaato ma ku qabtaa inaad maqasho xarfaha qaar ama erayada af qalaad? Ha ka welwelin, tani kama joojin doonto inaad barato luqad shisheeye. U fiirso, tusaale ahaan, sida adiga laftaadu u qalloocinayso afkaaga hooyo. Ha baran dhawaaqa luqadda qalaad.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Miyaad aragtay tijaabo xiiso leh oo qoraal ah oo dhammaan xarfaha ereyadu ay yihiin kuwo aan toos ahayn, marka laga reebo xarfaha hore iyo kuwa u dambeeya? Laakiin qoraalka ayaa weli ah mid la fahmi karo! Tani waxay sidoo kale dhacdaa marka la baranayo luqad shisheeye. Qaar ka mid ah xarfaha luqadda qalaad waxaad isla markiiba maqashaa, xarfaha qaar waxaad bilaabaysaa inaad maqasho dhawr bilood ka dib.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Luqadaha qaarkood waxay leeyihiin o's badan, sida Vietnamese. Ama dhowr xaraf \"s\", tusaale ahaan af Ruush. Sidee loo sharaxaa farqiga u dhexeeya? Sida kaliya ee looga bixi karo waa in aad daawato oo aad dhegeysato luqad qalaad muddo dheer.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Ma jeceshahay inaad barato sida loo hagaajiyo gaarigaaga? Mar dhif ah ayaad u baahan tahay inaad hagaajiso gaarigaaga, waxayna qaadataa waqti dheer inaad wax barato. Sidaa darteed, waxaad doorbideysaa inaad la xiriirto dukaanka dayactirka baabuurta. Ma rabtaa inaad barato sida wax loo qoro? Ma ugu yaraan wax u qori kartaa sida sirdoon macmal ah? Maya..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Waa maxay heerka luqadda qalaad ee nadiifiyaha iyo turjubaanka u baahan yahay?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Waa maxay heerka luqadda qalaad ee aad u baahan tahay? Ma doonaysaa in aad ka shaqeyso sidii turjubaan isku mar ah gudaha Shiinaha ama aad u safartid Faransiiska? Waxaa laga yaabaa inaad rabto inaad qof kasta kaga yaabsato ku dhawaaqidaada saxda ah, ereyada 100 milyan oo kelmadood? Haddii aad u baahan tahay luqad qalaad isgaarsiin maalinle ah, markaa tababarka iyo taageerada kuma qaadan doonto waqti badan.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Haddii aad rabto in aad ka shaqeyso Saudi Arabia ama China muddo gaaban, maxaad ugu baahan tahay Carabi ama Chinese? Maxaad ugu qaadanaysaa lix bilood inaad barato luqad shisheeye haddii aad u baahan tahay luqad qalaad hal sano oo keliya?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Haddii aad si dhakhso ah u aadayso dibadda muddo dheer, ka dibna u tababar fahamkaaga dhegeysiga ee hadalka qalaad intii suurtogal ah. Dhawr bilood ka hor intaadan u dhoofin waddan kale, dhaqaaji hadalkaaga shisheeye.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Haddii aad rabto inaad ka baxdo 1-2 sano, ka dibna sidoo kale u tababar fahamkaaga dhegeysiga ee hadalka ajnabiga ah sida ugu macquulsan. Oo markaad gaarto heerka aad rabto ee luqadda ajnabiga ah, markaa waa inaad ku ilaalisaa luqadda qalaad ee xusuusta adigoo kaashanaya kanaalada TV-ga (habka taagan). Sidoo kale, dhowr bilood ka hor intaadan u dhoofin waddan kale, dhaqaaji hadalkaaga.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Xadka da'da 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Sheegashada ah in carruurtu luqad shisheeye u bartaan si ka dhaqso badan dadka waaweyn waa wax aan jirin. Dadka waaweyni waxay si degdeg ah u falanqeeyaan naxwaha waxayna si degdeg ah u xafidaan erayada qalaad. Waxay ila tahay in tani ay tahay sababta carruurta da'doodu ka yar tahay 14-15 sano aysan u baran luqadaha ajnabiga ah. Carruurtu waxay ku qaataan 7-10 sano deegaanka afkooda hooyo si ay u gaaraan heerka dadka waaweyn ay gaaraan lix bilood gudahood. Haddii waalidiinta ama facooda aysan ahayn kuwa ku hadla afka hooyo, markaa carruurtu ma yaqaaniin af qalaad. Caruurtaada ha ku cadaabin afafka qalaad! Haddi aanad hubin in caruurtaadu ay wadan kale wax ku baran doonaan ama ka shaqayn doonaan, markaas haku qasbin inay bartaan af qalaad.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms ee tababarka erayada, naxwaha, dhegeysiga af qalaad iyo ku hadalka af qalaad.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Haddii aad rabto inaad barato luqad shisheeye, ha isticmaalin filimada, podcasts, isticmaal kaliya taxanaha TV-ga, anime. Sababtoo ah filim kasta, kartoonku wuxuu leeyahay ereyo u gaar ah. Oo waa inaad dhegaysataa erayada ugu badan ee afka qalaad muddo dheer si aad u xasuusato erayadan. Tusaale ahaan, waxaad daawatay filim ku saabsan dhakhaatiirta oo aad xafidday ereyga \"stethoscope\" oo luqad shisheeye ah. Kadib waxaad daawataa filim ku saabsan dinosaurs, iyo ereyga \"stethoscope\" waa la ilaaway. Natiijo ahaan, waxaad lumisay 10-30 ilbiriqsi.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Taxanaha TV-ga oo dhami kuma habboona barashada af qalaad. Haddii aad baranayso Ingiriisida Ameerika, ka dib iska dhaaf dhammaan bandhigyada TV-ga ee leh lahjadaha Ingiriiska iyo Talyaaniga. Tani waxay la mid tahay barashada 2-3-4 luqadaha qalaad isku mar. Marka hore waxaad u baahan tahay inaad barato Ingiriisiga Ameerika, ka dib waxaad si fudud u baran kartaa lahjadaha Ingiriiska iyo Hindida.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Habkaygu wuxuu isticmaalaa hal qoraal-hoosaad oo keliya:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Qoraal-hoosaadyada ugu horreeya waa qoraal-hoosaadyadii asalka ahaa, kuwaas oo uu turjumo tarjumaan kasta oo Online ah (tusaale ahaan, turjumaadda tooska ah ee YouTube) ee luqaddaada hooyo. Turjubaanka khadka tooska ah mararka qaarkood waxaa ku jira dhibaatooyin xagga naxwaha ah. Laakiin Turjumaanka khadka tooska ah wuxuu sameeyaa tarjumaad wanaagsan oo kelmado ah, isagoo tixgelinaya macnaha guud.  Tani waxay naga badbaadisaa in aan qiyaasno tarjumaada erayada 10-20 doorasho ee qaamuuska. Iyo gaar ahaan isku daygaaga aan faa'iido doonka ahayn ee aad ku xasuusato dhammaan xulashooyinka tarjumaada kelmadda qalaad. Aad bay muhiim u tahay in habka erayada la turjumay ee hoos-hoosaadka ay ku dhow yihiin la mid ah fiidiyoowga asalka ah. Iyo tan ugu muhiimsan, ma ku akhrin kartid luqad qalaad: qaamuusyada, subtitles asalka ah, buugaagta, haddii aadan gaarin heerka fahamka dhegeysiga ee kanaalada telefishinka ajnabiga ah.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Qoraal-hoosaadyada labaad waa qoraal-hoosaadyada asalka ah. U isticmaal, tusaale ahaan, imtixaanada gelitaanka caalamiga ah.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kahor intaadan baran luqad qalaad, dooro taxane telefishan oo leh cufnaanta sare ee wada hadalka. Haddii ay tahay taxane TV oo aan la garanayn, dabadeed wax yar ka daawo afkaaga hooyo si aad u qiimeyso tayada, kakanaanta iyo cufnaanta wada hadalka taxanaha TV-ga.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Jadwalku wuxuu muujinayaa taxanaha TV-ga ee aan baran jiray Ingiriisiga. Isku day inaad yarayso tirada ka gudubka taxanaha telefiishanka ee fudud una gudbaya kanaalada telefishinka ee adag. Laakin si tartiib tartiib ah u kordhi dhibka taxanaha TV-ga si aysan u badneyn ereyo cusub iyo xeerar naxwe ahaaneed.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Erayada.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Naxwaha.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Hadal.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Heerka gelitaanka</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Taxanaha TV-ga Alf, Saaxiibada.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Taxanaha TV-ga Alf iyo Saaxiibada.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Celceliska heerka</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Taxanaha TV-ga Aabaha Mareykanka, Guy Qoyska, Sidan Ula Kulmay Hooyadaa.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Taxane Laba Nin iyo Bar.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Taxane Laba Nin iyo Bar.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Heer sare.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Taxanaha TV-ga Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Fahamka ku habboon ee dhagaysiga kanaalada telefishinka.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Haddii aadan ka helin taxane ama anime luqadda qalaad ee aad rabto, ka dib isticmaal fiidiyow kasta oo leh qoraal-hoosaadyo (Youtube, Netflix, sirdoonka macmal).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Looma baahna in la daawado taxane telefishan laga bilaabo bilowga ilaa xilli-ciyaareedka u dambeeya, ama in si buuxda dhegaha loogu fahmo taxanaha talefishanka. Mararka qaarkood daawato taxane telefishin oo aad u adag ama kanaalada TV-ga ajnabiga ah; haddii aad fahamto macnaha guud ee wada-hadallada, ka dib u bood heerka xiga ee kakanaanta taxanaha telefishanka. Tusaale ahaan, ka dib afar xilli oo saaxiibo ah, waxaad bilaabaysaa inaad fahanto inta badan wada hadalka ku jira Aragtida Bang Weyn, ka dibna u bood daawashada Aragtida Bangi Weyn. Oo haddii, ka dib shan xilli ee Simpsons, waxaad bilowday inaad fahamto faallooyinka siyaasadeed ee CNN, ka dibna u gudub heerka ugu sarreeya ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Waxa aan ku caajisay barashada af qalaad aniga oo kaashanaya hal taxane oo telefishan ah, sidaa awgeed waxa aan isku mar daawaday 3-5 taxanayaal telefishan ah oo isku mid ah, iyaga oo isu beddelaya 2-5 daqiiqo kasta. Tusaale ahaan, taxanaha telefishanka \"Laba nin iyo badh\" waxay la mid yihiin kakanaanta taxanaha telefishanka \"Saaxiibayaal,\" iyo \"Aabaha Maraykanka\" wuxuu la mid yahay \"Guy Qoyska.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Heerka \"Fowdada\". Barashada luqadda ajnabiga ah, kaliya 2-3 bilood ee ugu horreeya ayaa adag.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Waa inaad doorataa taxanaha TV-ga ugu fudud si aad u barato luqadaha qalaad. Marka heerkan la joogo, ma fahmin halka ay ka yihiin bilowga iyo dhammaadka ereyada hadalka shisheeye. Haddii aad fahamto wada hadal yar oo taxane ah oo telefishan ah, markaa hubso inaad sii wadato daawashada taxanaha telefishanka, uma baahnid inaad eegto dhammaan ereyada aadan fahmin qaamuuska. Haddii aadan fahmin wada hadalka, ka dibna dib u celi fiidiyowga 1-2-3 jeer. U qaybi wada-hadallada dhaadheer 1-2 qaybood oo ilbiriqsi, sida halka uu jilaaku ku hakado ama neefsado. Marka xigta waa algorithm soo socda:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ma fahantay wada hadalka 1-2-3 ku celcelin ka dib?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Haa Waxaan sii wadeynaa daawashada taxanaha TV-ga.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Maya. Waxaan raacnaa algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Ma waxaad marar badan ku maqashaa kelmad aan la fahmi karin oo ku jirta hadal qalaad oo ka samaysan kelmad ama kelmad badhkeed ama dhawr eray oo hadal qalaad ku jira? Tani waxay noqon kartaa erey halbeeg ah (\"miiska\", \"annaga\", \"wasakh\", \"samayn\") ama eray lagu beddelay xeer naxwe ahaaneed (\"greener\", \"done\", \"mine\"). U xifdi erayada eray ahaan loo isticmaalo xaalad gaar ah, oo ha ahaan sida eray ahaan qaabka \"falka aan joogtada ahayn ee hore\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Qalad isku mid ah ayaa halkan ku dhacaya marka aad xafiddo dhammaan tirooyinka isku mar. Oo markaad isku daydo inaad tiraahdo lambarka \"5\", waxaa lagugu qasbay inaad tirto lambarka \"1\" ilaa lambarka \"5\".  Nambar kasta waa in si gaar ah loo xafidaa; Waxaad la kulmi doontaa lambarrada \"0\" iyo \"1\" bisha ugu horreysa ee barashada luqadda ajnabiga ah ee tirada ugu badan, lambarka \"9\" ayaa ku soo bixi doona dhowr bilood ka dib. Erayada \"Aniga\", \"Aniga\", \"kursiga\", \"aniga\" waa afar eray oo kala duwan, looma baahna in la kooxeeyo.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Kaliya dooro ereyada ugu caansan ee lagu xafido hadalka qalaad. Kadib isku daygii ugu horeeyay ee aad ku xasuusato kelmad ku jirta xusuustaada, hadii 15 daqiiqo gudahood aad mar labaad kula kulmi waydo ereygan taxane telefishan, markaas waxaad illoobi doontaa eraygan. Isku daygaaga labaad ee aad ku xasuusato kelmad ka dib, waxa aad heli doontaa ilaa 1 saac si aad ula kulanto kelmadan taxane TV ah, isku dayga saddexaad waa 8 saacadood, isku dayga afraadna waa 24 saacadood. Taasi waa, ereygani waa inuu ka soo baxaa taxanaha telefishanka marar badan oo kugu filan inaadan iloobin ereygan. Haddii ay diyaaraddu qaadi waydo xawaare ka sarreeya 180 kilomitir saacaddii, weligeed ma kici doonto.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Haa Waxa hubaal ah in aad dhawr jeer maqashay eray aan la garanayn oo hadal qalaad ku jira. Isku day inaad eraygan ka heshid qoraal hoosaadka afkaaga hooyo. Haddii aadan hubin in aad ka heshay kelmadda saxda ah ee hoos-hoosaadka afkaaga hooyo, ka dib ka bood ereygaas marka xigta. Haddaad hubto, dhegayso qaybta wada-hadalka 1-2-3 jeer halka eraygani ku yaal si aad u maqasho oo aad si fiican u xasuusato ereygan. Haddii ay run ahaantii tahay erey caan ku ah hadalka qalaad, markaas waxaad arki doontaa ereygan marar badan. Ka dib kulan kasta oo kelmaddan, muddada kaydinta ereygan ee xusuustaadu way kordhi doontaa. Ha u fiirsan erayada naadir ah! La dagaallan rabitaanka inaad xafiddo dhammaan erayada af qalaad oo aadan fahmin! Wax faa'iido ah ma leh! Haddii aadan heli karin erey isku mid ah oo aad ku xasuusato kalmad 10-20 ilbiriqsi gudahood, dabadeed ereygan u dhaaf wakhtiga xiga.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Maya. Horey ugu sii soco algorithm-ka.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Waxaad taqaanaa ku dhawaad ​​dhammaan ereyada af qalaad, laakiin ma fahmaysid wada-hadallada?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Haa Tani waxay ka dhigan tahay dhibaatadu waxay la xiriirtaa naxwaha. 20-30 ilbiriqsi gudahood waxaad u baahan tahay inaad falanqeyso wadahadalka taxanaha telefishanka, erayada qalaad iyo sida erayadani u sameeyaan xeer naxwe ahaaneed (\"Haddii .., ka dibna...\", \"Waa inay lahaadaan ...\", \"... la dhisay ...\"). Haddii aad dareento in tani ay kugu adag tahay, ka dib ka bood wada hadalkan marka xigta.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Haddii aad fahanto ereyada qalaad ee sameeya qaab-dhismeedka naxwe ahaaneed ee wadahadalka, qiimee inta jeer ee aad la kulanto xeerkan naxwe ahaaneed (\"Waan doonaa,\" \"ma yeeli doontid\"). Haddii aad u maleyneyso inaad dhif u tahay inaad aragto dhismo naxwe ahaaneed, markaa ha ku celin wadahadalkan taxanaha telefishanka. Haddii ay kula muuqato in aad inta badan la kulanto tibaaxaha naxwe ahaaneed ee noocaas ah, ka dib dhegayso wada hadalkan taxanaha telefishanka dhawr jeer oo kale. Si gaar ah u dhegayso ereyada ku jira hadalka qalaad ee naxwe ahaan xeer u ah, una xasuuso sida hal eray oo qaafiyad ah. Tusaale ahaan, sida ku dhawaaqida lambarka taleefankaaga. \"1, 2, 3, 4, 5\" way ka fiican tahay \"5, 6, 2, 2\" ama \"56, 22.\" Waa inaad dhegaysataa \"5, 6, 2, 2\" wakhti dheer si aad u toosiso xeerka naxwaha. \"Waa inuu\", \"Waxaad u baahan tahay sababtoo ah\" waa laba eray oo kala duwan.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Maya. Akhri qoraalka hoose oo sii wad daawashada taxanaha TV-ga.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Qaybtii ugu adkeyd way dhammaatay! Waxaan isku dayeynaa inaan ku hadalno af qalaad.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Haddii aad u malaynayso inaad haysato heer ku filan oo aad ku daawato taxane TV fudud, ka dibna kaliya daawado taxanaha TV-ga 1-2 saacadood maalintii si aad u ilaaliso luqad qalaad xusuustaada. Sidaa darteed, 1-2 sano gudahood, waxaad gaari doontaa heerka fahamka kanaalada telefishinka. Laakiin haddii aad rabto inaad si dhakhso ah u gaadho heerka ugu sarreeya, markaa aynu beddelno algorithm yar.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Waa inaad si joogto ah u dhegaysataa erayada hadalka qalaad ee ka kooban naxwaha af qalaad. Laakiin sababtaas awgeed, tirada qaybaha taxanaha telefishanka ee la daawado ayaa hoos u dhacaya, sidaas darteed kobaca erayadaada ayaa joogsada. Sidee loo xalliyaa dhibaatadan?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Daawo taxane TV oo adag si aad u kordhiso erayadaada; Ha ku lafagurin naxwaha taxanahan TV-ga; Ku bixi 70% wakhtigaaga taxanaha TV-gan.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Si aad u barato naxwaha, isticmaal taxane telefishan oo leh tiro yar oo erayo aan la garanayn oo af qalaad ah; ha xafidin ereyada markaad daawato taxanahan telefishinka; Ku bixi 30% wakhtigaaga taxanaha TV-gan.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Heerkan waxaad ku tababari kartaa hadalkaaga. Haddii aadan luqadda qalaad ku fahmin heerka aad rabto inaad ku hadasho, waxaad u baahan doontaa inaad sii wadato barashada erayada iyo naxwaha.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Bilawga waa in aad ku hadashaa adoon dhamaanin magacyo, falcelisyo, sarbeebyo.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Isticmaal erayo iyo xeerar naxwaha oo keliya oo aad ku xasuusatay 2-3 ilbiriqsi ee ugu horreeya gudahooda!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ha isticmaalin buugaag waxbarasho iyo qaamuusyo!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ha ka werwerin ku dhawaaqida saxda ah!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Tusaale ahaan, waxaad rabtaa inaad tidhaahdo weedha \"Waa inaad dukaanka tagtaa oo aad caano soo iibsataa\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Adiga. Halkaas. Aad\" waa isku daygii ugu horreeyay ee aad ku tidhaahdo. Marka xigta, waxaad tilmaantaa jihada bakhaarka iyo dhinaca dhalooyinka caanaha ee madhan.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"caano. Waa inaad\" - isku daygaaga labaad ee toddobaad gudihiis.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Adiga. Iibi. Dukaan. Caano\" - saddex toddobaad gudahood.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Looma baahna in halkan lagu xafido erayada qalaad iyo xeerarka naxwaha ee aan la garanayn!  Waxaad u baahan tahay inaad isku daydo inaad tidhaahdo weedha dhawr jeer, ka dib waxaad si toos ah u odhan doontaa.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Hambalyo! Hadda waxaad tahay qof ku hadla afka hooyo. Dhegeysiga hadalka qalaad iyo ku hadalka af qalaad waxaa farsameeya maskaxdaada iyada oo aan maskaxdaada miyir qabta ka qaybgelin.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Markaad gaadho heerka taxanaha TV-ga adag, uma kala saartid taxanaha TV-ga ee naxwaha iyo taxanaha TV-ga ereyada. Ku daawo taxanaha TV-ga xawliga ugu badan, isku day in aad yara hakiso si aad u daawato taxanayaasha TV-ga ugu badan ee suurtogalka ah. Laakin waa inaad fahantaa inta badan wada hadalka taxanaha TV si aad u xiisaynayso. Xafid kaliya ereyada ajnabiga ah ee ugu badan ee wada hadalada 2-5 daqiiqo kasta oo falanqee naxwaha weedhaha aan la fahmi karin ee taxanaha telefishanka 3-10 daqiiqo kasta. Si joogto ah u darso, isku day inaad joogsiyo yar samayso...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Dhibaatada ugu weyn ee heerkan ayaa ah inaad si joogto ah naftaada ugu qasabto inaad wax barato. Waxaad doonaysaa inaad nasato oo aad daawato musalsalka TV-ga, laakiin taas ma samayn kartid. Waa inaad si taxadar leh u dhageysataa hadalka shisheeye markaad daawato musalsalka telefiishanka.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Markaad bilowdo inaad fahamto taxanaha telefishinka ee kakan, mararka qaarkood shido kanaalada wararka shisheeye. Diyaar ma u tahay inaad u gudubto heerka ugu adag - heerka kanaalada TV-ga? Waa in aad fahanto inta badan wada hadalka kanaalada wararka shisheeye.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Maalmaha ugu horreeya waxaad ku jiri doontaa miyir-beel, sababtoo ah ma fahmin hadalka qalaad ee TV-yada shisheeye. Sug xoogaa Inta badan ereyada qalaad ee aanad fahmin ee aad ka maqashaan TV-ga waa kuwa aad dhab ahaan u garanaysay. Muddo ka dib waxaad dareemi doontaa inaad bilowday inaad fahamto. Algorithm-ka kanaalada TV-ga waxay la mid yihiin algorithm-ka taxanaha telefishanka adag. Kaliya ha daawan kanaalada TV-ga gaabis ah ama adag, sida \"Channel Discovery\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Barashada afka qalaad waa la dhammeeyay.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Caddeynta xisaabeed ee habkayga aan u baranayo luqadaha qalaad.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Baro hal af qalaad oo kaliya.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Af qalaad muddo dheer ha baran.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Baro luqad qalaad maalin kasta.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Khadadka jaalaha ah waa erayo la ilaaway. Inta yar ee aad barato luuqada qalaad, waxaa sii badanaya jiirada qalooca, waxaa badanaya erayada qalaad ee aad ilowdo (muddada casharka luuqada qalaad waa 2 saacadood, 1 saac iyo 30 daqiiqo).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Xariiqda adag ee cas waa yoolkaaga inaad ku barato 1000 kelmadood 100 maalmood gudahood.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Khad cagaaran oo dhibco leh - muddada casharka 1 saac maalin kasta; xifdisan 1000 kelmadood 150 maalmood gudahood (khad adag oo cas + khad huruud ah 1 saac).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Khad buluug ah oo buluug ah - muddada casharku waa 0.5 saacadood maalin kasta; xafidida 1000 kelmadood 400 maalmood gudahood</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Codsiyada</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Codsiyada qoraaga ee baridda fahamka dhegeysiga iyo ku hadalka luqad kasta oo qalaad.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Codsiga Android ee ku hadalka luuqada qalaad</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Wax badan oo ku saabsan codsiga</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Dhibaatooyinka ugu waaweyn ee waxbarashada</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Erayo badan oo aan loo baahnayn Markaad bilowdo barashada, waxaad u baahan tahay oo kaliya inaad maqasho oo aad isticmaasho 100-300 kelmadood ee ugu caansan. Laakiin nolosha caadiga ah, waxaad maqashaa afka qalaad oo dhan hal mar. Taas awgeed, si tartiib ah ayaad wax u baranaysaa. 70-80% ereyada looma baahna bilowga - waxay farageliyaan xusuusta erayada muhiimka ah. Codsigayagu wuxuu ka saarayaa ereyada aan loo baahnayn hadalka qalaad.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Way adag tahay in la helo qoraallo xiiso leh. Way adag tahay in la helo buugaag iyo mareegaha internetka ee luqadda aad baraneyso. Codsigan waxaad ku dhageysan kartaa buug kasta iyo goob kasta. Xataa waxaa lagu qori karaa luqad saddexaad oo aadan aqoonba.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Ku habboon in lagu tababaro socodka. Sida ugu fiican ee hadalka loogu celceliyo waa markaad socoto ama jidka shaqada. Si aad isaga ilaaliso in aad eegto shaashadda, waxa aad koontarooli kartaa arjiga adiga oo isticmaalaya badhamada dhegaha-dhegahaaga, taleefankaaga, mouse-ka Bluetooth-ka, kontoroolka fog-fog ama joystick-ga.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>U diyaargarowga shaqada</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Dooro cabbirka qaamuuska. Tilmaan inta kelmadood ee aad rabto inaad ku tababarto. Tusaale ahaan, 100-300 eray. Hubi inaad shido tarjumaada AI. La'aanteed, turjumaan joogto ah (Google ama Bing) ayaa shaqayn doona, kaas oo aan garanayn sida loo fududeeyo qoraalka.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Dooro dhererka weedha Sheeg erayada ugu yar iyo kuwa ugu badan ee codsigu hal mar akhrin doono. Si aad u bilawdo, waxa fiican inaad doorato 2-5 kelmadood (ama hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Dooro luqado Tilmaan afkaaga hooyo iyo afka qalaad ee aad baranayso.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Samee kontaroolada U qoondee xabagta ama badhamada teleefankaaga iyo taleefoonnada gacanta laba fal: ku dhawaaq kelmada hadda jirta luqad qalaad; U gudub odhaahda xigta oo ku hadal afkaaga hooyo (tani waa habka ugu fiican ee lagu dhaqmo).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Sida loo tababaro</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Guji meel kasta oo qoraalka ka mid ah bogga internetka ama buug. Appku waxa uu ku akhriyi doonaa kelmada koowaad ee afkaaga hooyo.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Isku day inaad odhaahdan kor ugu sheegto luqadda aad baranayso.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Guji badhanka si aad u maqasho weedhan oo af qalaad ku jirta. Is barbar dhig doorashadaada iyo doorashada AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Guji badhanka xiga Appku wuxuu ku akhrin doonaa kelmada xigta ee afkaaga hooyo.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Astaamaha codsiga</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Wuxuu furayaa goobaha tabs iyo faylalka qalabka (FB2, EPUB, DOCX, TXT iyo kaydka).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Wuxuu ku akhriyaa qoraalka luqadaha hooyo iyo kuwa ajnabiga ah xawaare kala duwan. Waxaad hoos u dhigi kartaa hadalka qalaad si aad si fiican u fahanto.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Wuxuu ku turjumayaa qoraalka turjumaano ku dhex jira ama AI aad dooratay.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Waxay taageertaa adeegyada ku habboon OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Ka shaqeeya gadaal. Waxaad damin kartaa shaashadda, akhrinta iyo maamulka qoraalka ayaa sii socon doona.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Waxay taageertaa xakamaynta badhamada kasta: taleefanka, mouse Bluetooth, kontoroolka fog ama kiiboodhka.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Kordhinta Chrome ee ku celcelinta fahamka dhegeysiga hadalka shisheeye.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Wax badan oo ku saabsan codsiga</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Dhibaatooyinka ugu waaweyn ee barashada luqadaha</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Bilawga tababarka, qofku waa inuu maqlo kaliya 100-300 ereyada ugu caansan. Laakiin hadalka caadiga ah waxaa la maqlaa dhammaan erayada af qalaad. Taas awgeed, waxbarashadu aad ayay u gaabis u tahay. Bilawga, 70-80% ereyada looma baahna. Kaliya waxay farageliyaan xusuusta erayada muhiimka ah. Sidaa darteed, codsigayagu wuxuu ka saarayaa erayada aan loo baahnayn hadalka.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Waxaa jira fiidiyowyo waxbarasho oo kaliya laga maqlo ereyo fudud. Laakiin aad bay u caajiseen, dadkuna waxbarashadii way iska daayeen. Waxaad weli ka heli kartaa fiidiyowyo waxbarasho oo xiiso leh oo loogu talagalay shanta luqadood ee ugu caansan adduunka. Luqadaha kale tani waa wax aan macquul aheyn. Laakiin dadku waxay rabaan inay luqadaha ka bartaan nooc kasta oo muuqaal ah, sida kuwa ay daawadaan maalin kasta.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Diyaarinta</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Dooro cabbirka qaamuuska. Tilmaan inta kelmadood ee aad rabto inaad ku tababarto. Tusaale ahaan, laga bilaabo 100 ilaa 300 erey.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Daar tarjumaada AI Tani waa waajib. AI la'aanteed, turjumaada joogtada ah iyo ku shaqaynta codka Google ama Bing ayaa shaqayn doona.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Dooro luqado Fadlan sheeg afkaaga hooyo iyo luqadda aad baranayso.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Deji talaabada dib u dabaysha Dooro dib-u-celinta iyo wakhtiga soo-celinta. Kuwa bilowga ah, doorashada ugu fiican waa 1 ilbiriqsi.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Sida loo tababaro</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Guji meel kasta oo qoraalka ka mid ah bogga internetka ama buug. Appku waxa uu ku akhriyi doonaa kelmada koowaad ee afkaaga hooyo.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Isku day inaad odhaahdan kor ugu sheegto luqadda aad baranayso.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Guji badhanka si aad u maqasho weedhan oo af qalaad ku jirta. Is barbar dhig doorashadaada iyo doorashada AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Guji badhanka xiga Appku wuxuu ku akhrin doonaa kelmada xigta ee afkaaga hooyo.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Taageero</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buuga iyo mareegaha waa bilaash. Haddii dariiqadu ku caawisay, u sheeg dadka kale ama u qor qoraaga.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buug</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Sida loo noqdo qof ku hadla luqadaha ajnabiga ah 4 bilood gudahood\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Xiriirada</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Luuqadda goobta</h2>"
+    }
+  }
+}

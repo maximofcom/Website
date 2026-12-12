@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "tr",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Kitap bölümlerine git</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Kitap</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Uygulamalar</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Destek</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">4 ayda nasıl yabancı dil anadili olunur?</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Yabancı dil öğrenmenin en hızlı yöntemi.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Yöntemin ana fikri, ayrıntıları analiz etmeden, televizyon kanallarının işitsel olarak anlaşılmasını, genel anlamının anlaşılmasını hızlı bir şekilde sağlamaktır. Kitabın tamamı aşağıdadır: Genişletmek için bir bölüme tıklayın.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Bir kitap oku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Yazarın Başvuruları</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Yazarı destekleyin</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Kitap</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Yabancı dil öğrenmenin en hızlı yöntemi.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Yöntemimin ana fikri, televizyon kanallarının işitsel olarak anlaşılmasını, detayların anlaşılmasından ziyade genel anlamının anlaşılmasını hızlı bir şekilde sağlamaktır. Yabancı dil öğrenmiyorsunuz, yabancı dilin anadili oluyorsunuz. Televizyon kanalları, maksimum gramer ve kelime dağarcığı elde etmenizi sağlayacak yüksek hızlı ve yüksek yoğunluklu konuşma diline sahiptir. Bu seviyede yabancı dil zahmetsizce korunur ve geliştirilir. Ve amacınız bu seviyeye ulaşmaktır, aksi takdirde yabancı dil öğrenmek sonsuza kadar sürecektir.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Bir sonraki adım, her gün mümkün olduğunca çok sayıda dizi, film ve TV şovu izlemek ve yabancı konuşmanın ayrıntılarını anlamaya çalışmaktır. Altı ay içinde yabancı konuşmaların yüzde 80'ine kadar anlayacaksınız.  Birkaç yıl içinde yabancı konuşmaların yüzde 95'ini anlayacaksınız. Yabancı TV kanallarını kulaktan anladıktan sonra yabancı dil okumayı, yazmayı ve konuşmayı öğrenmek kolaylaşacaktır.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Yabancı dili kulaktan kulağa anlamıyorsanız, yabancı dilde kitap veya altyazı okumayın.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Kitaplar, altyazılar, işitsel sistemden görsel sisteme dönüştürülen konuşma dilidir. Kokuyu ve tadı metne dönüştürmek gibi: \"Muz patates ve şekerdir.\" Yazılı dil, konuşulan dili sıkıştırmanın ve aktarmanın yollarından biridir, dolayısıyla bu şekilde yabancı dil öğrenmek imkansızdır. Örneğin, video dosyası, ses dosyası ve metin dosyası olarak kaydettiğiniz bir filmdeki küçük bir diyaloğun boyutlarını karşılaştırın. Bu dosyalar arasındaki fark binlerce kattır - bunun gereksiz bir bilgi olduğunu mu düşünüyorsunuz?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Örneğin, \"Bugün ne yapıyorsun?\" bunu yazmanın tek yolu budur. Konuşma dilinde bu ifadenin binlerce telaffuzu vardır. Anadili İngilizce olan kişinin özelliklerine bağlıdır:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Ana dil</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>İkamet yeri</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sosyal statü</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Konuşma kusurları, hastalıklar</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Kişi ana dilinin spektrumu ile sınırlıdır, yani belirli ses frekanslarında konuşur ve duyar. Buna göre ancak bu frekanslarda yabancı dil duyabiliyor ve yabancı dil konuşabiliyor.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Dilbilim, sonsuz konuşma dilini az sayıda kelimeye ve dilbilgisi kurallarına indirger. Aynı zamanda dilbilim özellikle yazı dilini karmaşıklaştırıyor ve bu da bizi orijinal konuşma dilinden daha da uzaklaştırıyor.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Hiyeroglif yazı nedir? Bu, bir kelimenin yazılışının ve transkripsiyonunun birbirinden farklı olduğu zamandır. Ve İngilizce ve Arapçanın da Çin dili gibi kısmen hiyeroglif yazı olduğu ortaya çıktı. Bu şekilde yabancı dil öğrenmek nasıl mümkün olabilir?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>\"A\" harfini \"B\" harfi, \"B\" harfini \"274\", \"C\" harfini \"ABC\" gibi yabancı harfleri dilediğiniz gibi okuyabilirsiniz! Ancak bu, yazılı bir yabancı dili anlamanıza engel olmayacaktır. Bu sayede yabancı dilin kendi versiyonunu oluşturmuş olursunuz ancak yabancı dili anadili olarak konuşan biriyle iletişim kurmak isterseniz birbirinizi anlayamayacaksınız. Bu, örneğin, yabancı bir dilin fonetiklerinin yaklaşık olarak ana dilinizin sesleriyle tanımlandığı ders kitapları, öğreticiler yardımıyla bir yabancı dil öğrenirseniz olur.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Kaslarınızı sadece zihinsel olarak eğitmek mümkün mü? Yabancı konuşmayı kulaktan (kulak zarının hareketi) anlamayı neden bu şekilde öğrenebileceğinizi düşünüyorsunuz? Veya yabancı bir dil konuşmayı mı öğreneceksiniz (dudak ve dil kaslarının hareketi)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Gerçek bir “yabancı dil”, bir “yabancı dil” duymak ve mutlaka bir “yabancı dil” görmek anlamına gelir. Yalnızca yabancı konuşmaları dinler ancak bağlamın tamamını göremezseniz, o zaman tam olarak neler olup bittiğini bilemezsiniz. Kitaptan her şeyi tahmin etmeniz gerekiyor ama her şeyi anlatmak imkansız. Bu, yabancı bir kelimenin çeşitli seçenekler arasından doğru tercümesinin nasıl seçileceği sorununu gündeme getirmektedir.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yabancı dilde altyazılı televizyon dizileri aracılığıyla bir yabancı dil öğreniyorsanız, aslında aynı anda iki farklı yabancı dil öğreniyorsunuz demektir; biri yazılı dil, diğeri konuşma dili. Ve insanın görsel sistemi işitsel sistemden on kat daha güçlü olduğu için, yabancı bir kelimeyi birkaç yabancı harfin resmi olarak hatırlarsınız ve işitsel kelime bu resim tarafından bastırılır. Bu nedenle yabancı dilde okumayı öğrenmek çok kolayken, yabancı dilde dizi dinlemeyi öğrenmek imkansızdır.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Hangi yabancı kelimeleri şimdi ezberlemelisiniz, hangi kelimeleri daha sonra ezberlemelisiniz, hangi kelimeleri asla ezberlememelisiniz.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Yabancı dil öğrenirken en zor şey kelime bilgisidir. Hatırlamaya çalıştığınız yabancı kelimelerin hemen hemen hepsini bir süre sonra unutuyorsunuz. Bunun nedeni çok basit, beynin en büyük süper gücü unutmaktır. Sürekli anadilinizde dinlediğiniz, konuştuğunuz ve düşündüğünüz için ana diliniz de sürekli unutulmakta ve yenilenmektedir. Yani anadilinizde veya yabancı dilinizde ne kadar az dinler, konuşur ve düşünürseniz kelime dağarcığınız o kadar az olur.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Yabancı bir kelimeyi ilk defa hatırlamak imkansızdır! Yabancı bir kelimeyi hatırlamaya çalıştığınızda (kelime başına yaklaşık 5-30 saniye harcanan süre) ya da bu yabancı kelimeyi filmlerde veya metinlerde duyduğunuzda (kelime başına bir saniyeden az), kelimenin hafızanızda “saklanma süresi” artar.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Yabancı bir kelimeyi hatırlamaya yönelik ilk girişim - yabancı bir kelimenin hafızanızdaki \"depolama ömrü\" yaklaşık 15 dakikadır (Wikipedia \"Ebbinghaus Eğrisi\" ne bakın).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Yabancı bir kelimeyi hatırlamaya yönelik ikinci girişim veya bir film veya metindeki yabancı bir kelimenin ilk kez tanınması.. 1 saat.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Yabancı bir kelimeyi hatırlamaya yönelik üçüncü girişim veya bir film veya metindeki yabancı bir kelimenin ikinci kez tanınması.. 8 saat.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Yabancı bir kelimeyi hatırlamaya yönelik dördüncü girişim veya bir film veya metindeki yabancı bir kelimenin üçüncü kez tanınması.. 24 saat.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Yabancı bir kelimeyi hatırlamanın ne kadar sürdüğü ile bu yabancı kelimeyi bir kez tekrarlamanın ne kadar sürdüğü arasındaki farka dikkat edin. Fark 100 kat ama etkisi aynı!!! Bu nedenle yabancı kelimeleri ezberleyerek zaman kaybetmemek için kelime dağarcığınızı sürekli gözden geçirmelisiniz. Sizin için dakikada 100-300 kelimeyi tekrarlayan TV haber kanallarından daha iyi ne olabilir?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Yabancı kelime içeren kartlar neden işe yaramaz? Diyelim ki yabancı \"papaya\" kelimesini hatırlamak istiyorsunuz. Her gün bin yabancı kelime okuyor ve duyuyorsunuz. Bu kelimenin metindeki sıklığı 20.000 kelimede birdir, yani bu kelimeyi üç haftada bir göreceksiniz ve 15 dakika sonra bu kelimeyi unutacaksınız. Böyle kaç kelimeniz var? Neredeyse her şey...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Bu nedenle, uzun yıllar yabancı dil öğrendikten sonra kelime dağarcığınızın birkaç düzine kelimeye ulaşmasının nedeni budur. Ancak günde birkaç saat, dakikada 100-200 kelime hızında televizyon kanallarını izlerseniz, o zaman “papaya” gibi nadir kelimeleri hatırlayabilirsiniz.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Bu kelimeyi ezberleyebildiğinizde her kelimenin kendine has bir hızı olduğu ortaya çıkıyor. Dinlediğini anlama hızınız düşükse bu kelimeyi mutlaka unutacaksınız.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Yabancı bir kelime doğru ve hızlı bir şekilde nasıl öğrenilir?</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Örneğin yabancı \"kuş\" kelimesini hatırlamak istiyorsunuz. Bu yabancı kelime sizin ana dilinizde kabaca “ağaç”, “kırmızı”, “tekerlek” gibi ses çıkarır. \"Kuş\" ve \"ağaç\" sözcüğü ezberlemek için yeterince iyi seçenekler değildir. Bir deneme daha. Size öyle geliyor ki bu yabancı kelime yaklaşık olarak ana dilinizdeki \"iş\", \"tavuk\" kelimelerine benziyor. \"Tavuk\" yabancı bir kelimeyi ezberlemek için harika bir seçenektir.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sanki yabancı bir dil öğrenmiyorsunuz ama ana dilinizi eşanlamlılarla genişletiyorsunuz. Ve sonra iç frekansınızı değiştirerek, tıpkı ana dilinizden müstehcen bir dile geçiş yaptığınız gibi, ana dilinizden yabancı bir dile geçersiniz.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>“Ha ha ha?” sorusuna nasıl cevap verirsiniz? (belirli bir yabancı dilin sıklığı)? Cevabınızın \"la la la\" olacağını düşünüyorum.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramer yabancı dil öğrenmenizi engeller.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Yabancı konuşmayı bağımsız olarak analiz etmeli ve her \"gramer kuralını\" tek kelime olarak ezberlemelisiniz. Çok önemli, dilbilgisi olmamalıdır: sıfatlar, isimler, gelecek zamanın yirmi beşinci edilgen biçimi. “İş” kelimesini fiil olarak tanımladığınızda, yabancı dil öğrenmenizi engelleyen gereksiz bilgilerle kendinizi aşırı yüklüyorsunuz. Amacınız bir gramer kuralını ezberlemek değil, anadilinizde olduğu gibi tamamen otomatik hale gelinceye kadar pratik yapmaktır.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Dilbilgisi bir sahte bilimdir. Örneğin, günlük konuşmada \"5\" sayısı genellikle \"26\" sayısından sonra bulunuyorsa, bu bir dilbilgisi kuralıdır. \"26\" rakamından sonra başka bir rakam geliyorsa bu bir istisna veya deyimdir. Bu nedenle dilbilgisi konuşma dilinin yalnızca %5-10'unu açıklar. Yani dilbilgisi yirmi ila otuz rakamdan (a, m, s...) oluşan matematiktir, ancak burada iki kere iki dört etmez.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Eğer akla hayale gelmeyecek bir durum gerçekleşirse ve gramerin tamamını hatırlıyorsanız, o zaman anadili İngilizce olan kişilerle iletişim kuramazsınız. İnsanların gramer kitaplarını kullanarak ne kadar yavaş konuştuklarını gördünüz mü? Bunun nedeni beyin işlemcilerinin gramer kurallarıyla aşırı yüklü olmasıdır. Bu insanlar neden daha sonra hiç duraksamadan konuşuyorlar? Çünkü yavaş yavaş yabancı dilin gramerini otomatikleştiriyorlar. \"Rap\" \"Kafiye\" \"MCing.\" \"La-la-la.\" Neden bir yabancı dilin tüm matematiğini ezberleyelim? Dilbilgisi kurallarının karmaşıklığını giderek artırarak kafiye yapmaya hemen başlayabilirsiniz.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Aynı anda yalnızca bir yabancı dil öğrenin.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Açgözlü olmayın! İki veya daha fazla yabancı dili aynı anda öğrenmeyin, aksi halde hiçbir dili öğrenemezsiniz. Örnek:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>İki yabancı dili arka arkaya öğrenirseniz her yabancı dile altı ay harcayacaksınız.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>İki yabancı dili aynı anda öğrenirseniz 2 yılınızı buna harcarsınız. Aynı anda iki yabancı dil öğrenirseniz, o zaman 2 yılınızı buna harcayacaksınız (aynı anda öğrenilen yabancı dil sayısı ikinin kuvvetine eşittir).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Her gün 10-5 dakikalık 5-10 ders olmalı.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Toplamda derslerin süresi her gün bir saat veya daha fazla olmalıdır! Dersler arasında minimum aralıklara ulaşın. Dersler arasındaki duraklama ne kadar uzun olursa, o kadar çok yabancı kelime unutulur (bkz. Vikipedi \"Ebbinghaus Eğrisi\"). Her biri 5 dakikalık 10 ders, her biri 10 dakikalık 5 dersten daha iyidir. Dersler ne kadar uzun olursa verimliliğiniz o kadar kötü olur... Dersin süresini 10-15 dakikayı geçmeyecek şekilde sınırlayın. Süre sınırlarını aştıysanız mutlaka dersi durdurun ve yemek yiyin, rahatlayın ve oynayın. Dersin minimum süresi sınırlı değildir; örneğin tuvalete gidin ve aynı anda orada en sevdiğiniz dizileri izleyin. Örnek:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Haftada bir kez iki saatlik yabancı dil dersiniz var. Diyelim ki bir derste 100 kelime ezberlediniz. Ebbinghaus Eğrisi, bir hafta sonra yaklaşık 10-20 kelimeyi hatırlayabileceğinizi tahmin ediyor. Ancak tek seferde çok fazla yabancı kelime ezberlemeye çalışmanız ve çok uzun bir ders almanız nedeniyle sadece 0-5 kelimeyi hatırlayabileceksiniz.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Her gün beş dakikalık beş dersiniz var. Günde 15 yeni yabancı kelime ezberliyorsunuz ve önceki derslerdeki yabancı kelimeleri tekrarlıyorsunuz. Böylece bir hafta içinde 100 yabancı kelimeyi hatırlayacaksınız.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Bütün yabancı diller aynı zorluktadır.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Yöntemimin bir diğer harika etkisi de tüm yabancı dillerin aynı zorlukta olmasıdır. Çince = İngilizce = Rusça = Türkçe vb. Hesaplamaya çalışalım:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Tüm yabancı dillerdeki kelime sayısı hemen hemen aynıdır.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Avrupa ve Asya dillerinin karmaşıklığı neredeyse aynıdır.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Deneyimlerime göre eğitimsiz insanlar yabancı dilleri daha hızlı öğreniyor.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Doğu dillerini diğer dillere göre zorlaştıran şey nedir? Yazıyorum! Avrupa dillerinde her sesin kendi harfi, Çince'de ise her kelimenin kendi karakteri vardır ki bu da bin kat daha karmaşıktır. “Kolay” Avrupa dillerini öğrenirken bile yabancı dilde okumak dinlediğini anlama becerisini tamamen bastırır; Çince öğrenirken her şey bir kabusa dönüşüyor...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Yabancı bir dil konuşup da yabancı dili kulaktan anlayamamak nasıl mümkün olabilir?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Sağır doğan insanların ne kadar alışılmadık konuştuğunu duydunuz mu? Her sesin, harfin, kelimenin “doğru” telaffuzu için dillerinin, dudaklarının, nefeslerinin her hareketini kontrol etseler de. Ama konuşmayı hiç duymadılar! Bu nedenle yabancı dili kulaktan dolmadan, yabancı dili konuşmaya çalışmayın. Aptal insanlar, bir kişi yabancı bir dili “konuşabildiğinde” ancak yabancı konuşmayı kulaktan anlamadığında, gramer formüllerini kullanarak bir paradoks yaratır.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Yabancı bir dilde gerçekten doğru telaffuza ihtiyacınız var mı? Cevabınız evet ise, o zaman yabancı bir dilde bol bol dinleyin ve konuşun; beyniniz telaffuzunuzu ayarlayacaktır. Neden ana dilinizi aksansız konuşuyorsunuz?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Yabancı bir dilde telaffuzunuzu geliştirmek için yüksek sesle kitap okumak sıkıcıdır.  Ve şarkılar en iyi seçenektir! Telaffuz pratiği yapmak için rap'i seçtim. Ne kadar yüksek sesle o kadar iyi. Çok fazla şarkıyı ezberlemenize gerek yok. Yabancı dilde sadece bir veya iki şarkıyı ezberlemeniz yeterli çünkü dilimizi ve dudaklarımızı yabancı dilin seslerini telaffuz etmek için eğitiyoruz.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Neden yabancı dil konuşan birini görmeniz gerekiyor?  Konuşmacının hareketlerini gördüğünüzde konuşmasını anlamanız daha kolay olur. Daha sonra yabancı bir dil konuşmaya çalıştığınızda farkında olmadan konuşmacının bu hareketlerini tekrarlayacaksınız.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Yabancı dildeki bazı sesleri duyamıyor musunuz veya duymakta zorluk mu çekiyorsunuz?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Yabancı dildeki bazı harfleri veya kelimeleri duymakta zorluk mu çekiyorsunuz? Endişelenmeyin, bu sizin yabancı dil öğrenmenize engel olmayacaktır. Örneğin ana dilinizi nasıl çarpıttığınıza dikkat edin. Yabancı bir dilin fonetiğini çalışmayın.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>İlk ve son harfler dışında kelimelerdeki tüm harflerin rastgele olduğu ilginç bir metin deneyi gördünüz mü? Ancak metin hala anlaşılır durumda! Bu aynı zamanda yabancı dil öğrenirken de olur. Yabancı dildeki bazı harfleri hemen duyarsınız, bazılarını ise ancak birkaç ay sonra duymaya başlarsınız.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Vietnamca gibi bazı dillerde birden fazla o harfi bulunur. Veya örneğin Rusça'da olduğu gibi birkaç \"s\" harfi. Aralarındaki fark nasıl açıklanır? Tek çıkış yolu uzun süre yabancı dil izlemek ve dinlemek.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Arabanızı nasıl tamir edeceğinizi öğrenmek ister misiniz? Arabanızı nadiren tamir etmeniz gerekir ve öğrenmesi uzun zaman alır. Bu nedenle bir araba tamircisi ile iletişime geçmeyi tercih edersiniz. Yazmayı öğrenmek ister misin? En azından yapay zeka gibi yazabilir misin? HAYIR..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Bir temizlikçi ve tercüman ne düzeyde yabancı dile ihtiyaç duyar?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Hangi düzeyde yabancı dile ihtiyacınız var? Çin'de simültane tercüman olarak mı çalışmak istiyorsunuz yoksa Fransa'yı mı gezmek istiyorsunuz? Belki de mükemmel telaffuzunuzla, 100 milyon kelimelik kelime dağarcığınızla herkesi şaşırtmak istiyorsunuz? Günlük iletişim için yabancı dile ihtiyacınız varsa, eğitim ve destek size fazla zaman almayacaktır.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Suudi Arabistan'da veya Çin'de kısa bir süreliğine çalışmak istiyorsanız neden Arapça'ya veya Çince'ye ihtiyacınız var? Yalnızca bir yıl boyunca yabancı dile ihtiyacınız varken neden altı ayınızı yabancı dil öğrenmeye harcayasınız ki?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Yakında uzun bir süre yurt dışına gidecekseniz, yabancı konuşmaları dinlediğinizi anlama yeteneğinizi mümkün olduğunca geliştirin. Başka bir ülkeye gitmeden birkaç ay önce yabancı dil konuşmanızı etkinleştirin.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>1-2 yıl içinde ayrılacaksanız, yabancı konuşmaları dinlediğinizi anlama yeteneğinizi de mümkün olduğunca geliştirin. Ve istenilen yabancı dil seviyesine ulaştığınızda, yabancı dili TV kanalları (bekleme modu) yardımıyla hafızada tutmalısınız. Ayrıca başka bir ülkeye gitmeden birkaç ay önce konuşmanızı etkinleştirin.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Yaş sınırı 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Çocukların yabancı dili yetişkinlerden daha hızlı öğrendikleri iddiası saçmalıktır. Yetişkinler dilbilgisini daha hızlı analiz eder ve yabancı kelimeleri daha hızlı ezberler. Bu nedenle 14-15 yaş altı çocukların yabancı dil öğrenmemesi gerektiğini düşünüyorum. Çocuklar, yetişkinlerin altı ayda ulaştıkları seviyeye ulaşmak için 7-10 yıllarını ana dil ortamlarında geçirirler. Ebeveynler veya akranları anadili değilse, çocuklar yabancı dil bilmeyecektir. Çocuklarınıza yabancı dille eziyet etmeyin! Çocuklarınızın başka bir ülkede eğitim göreceğinden veya çalışacağından emin değilseniz onları yabancı dil öğrenmeye zorlamayın.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Kelime bilgisi, dil bilgisi, yabancı dilde dinleme ve yabancı dilde konuşma eğitimi için algoritmalar.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yabancı dil öğrenmek istiyorsanız film, podcast kullanmayın, sadece dizi, anime kullanın. Çünkü her filmin, çizgi filmin kendine has bir söz dağarcığı vardır. Ve bu kelimeleri hatırlamak için yabancı dilin en yaygın kelimelerini uzun süre dinlemeniz gerekir. Mesela doktorlarla ilgili bir film izlediniz ve yabancı dilde “steteskop” kelimesini ezberlediniz. Sonra dinozorlarla ilgili bir film izliyorsunuz ve “steteskop” kelimesi unutuluyor. Sonuç olarak 10-30 saniye kaybettiniz.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Her dizi yabancı dil öğrenmeye uygun değildir. Amerikan İngilizcesi öğreniyorsanız İngiliz ve İtalyan aksanlı tüm TV programlarını görmezden gelin. Bu aynı anda 2-3-4 yabancı dili öğrenmekle aynı şeydir. Öncelikle Amerikan İngilizcesini öğrenmeniz gerekiyor, sonrasında İngiliz ve Hint aksanlarını kolaylıkla öğrenebilirsiniz.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Yöntemim yalnızca bir alt başlık kullanıyor:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>İlk altyazılar, herhangi bir Çevrimiçi Çevirmen tarafından (örneğin, YouTube'dan otomatik çeviri) ana dilinize çevrilen orijinal altyazılardır. Çevrimiçi Çevirmen bazen dilbilgisi konusunda sorunlar yaşayabilir. Ancak Çevrimiçi Çevirmen, genel bağlamı dikkate alarak kelimelerin iyi bir çevirisini yapar.  Bu bizi sözlükteki 10-20 seçenek arasından kelimelerin çevirisini tahmin etmekten kurtarıyor. Ve özellikle de yabancı bir kelimenin tüm çeviri seçeneklerini hatırlamaya yönelik gereksiz girişimleriniz. Altyazıdaki çevrilen kelimelerin sırasının orijinal videodakiyle hemen hemen aynı olması çok önemlidir. Ve en önemlisi yabancı dilde okuyamıyorsunuz: sözlükleri, orijinal altyazıları, kitapları, eğer yabancı televizyon kanallarının dinlediğini anlama düzeyine ulaşmadıysanız.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>İkinci altyazılar orijinal altyazılardır. Bunları örneğin uluslararası giriş sınavları için kullanın.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yabancı dil öğrenmeden önce diyalog yoğunluğu yüksek televizyon dizilerini tercih edin. Bilinmeyen bir dizi ise o zaman dizideki kaliteyi, karmaşıklığı ve diyalog yoğunluğunu değerlendirmek için ana dilinizde biraz izleyin.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabloda İngilizce öğrendiğim diziler gösteriliyor. Basit televizyon dizilerinden karmaşık televizyon kanallarına geçiş sayısını azaltmaya çalışın. Ancak dizilerin zorluklarını yavaş yavaş artırın ki çok fazla yeni kelime ve gramer kuralı olmasın.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Kelime bilgisi.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Dilbilgisi.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Konuşma.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Giriş seviyesi.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Alf, Arkadaşlar dizisi.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Alf ve Arkadaşları dizisi.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Ortalama seviye.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Amerikalı Baba, Family Guy, Annenle Nasıl Tanıştığım dizileri.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>İki Buçuk Adam dizisi.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>İki Buçuk Adam dizisi.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Yüksek seviye.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV dizisi The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Televizyon kanallarını akıcı dinlediğini anlama.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>İstediğiniz yabancı dilde dizi veya anime bulamadıysanız altyazılı herhangi bir videoyu (Youtube, Netflix, yapay zeka) kullanın.</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Dizileri başından son sezonuna kadar izlemenize ya da dizileri kulaktan kulağa tam olarak anlamanıza gerek yok. Bazen daha karmaşık dizileri veya yabancı TV kanallarını izleyin; Diyalogların genel anlamını anlarsanız televizyon dizisinin bir sonraki karmaşıklık düzeyine geçin. Örneğin, Friends dizisinin dört sezonunun ardından The Big Bang Theory'deki diyalogların çoğunu anlamaya başlıyorsunuz ve ardından The Big Bang Theory'yi izlemeye başlıyorsunuz. Ve eğer Simpsonlar'ın beş sezonunun ardından CNN'deki siyasi yorumcuları anlamaya başladıysanız, o zaman en üst seviyeye geçin...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Bir televizyon dizisi yardımıyla yabancı dil öğrenmekten sıkıldım, bu yüzden aynı anda 3-5 aynı karmaşıklıkta televizyon dizisini 2-5 dakikada bir aralarında geçiş yaparak izledim. Örneğin, “Two and a Half Men” televizyon dizisi karmaşıklık açısından “Friends” televizyon dizisine eşittir ve “American Dad” yaklaşık olarak “Family Guy”a eşittir.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Seviye \"Kaos\". Yabancı dil öğrenmede sadece ilk 2-3 ay zordur.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Yabancı dil öğrenmek için en kolay dizileri seçmelisiniz. Bu düzeyde yabancı dildeki kelimelerin başı ve sonunun nerede olduğunu anlamıyoruz. Bir televizyon dizisindeki küçük bir diyaloğu anladıysanız mutlaka diziyi izlemeye devam edin, anlamadığınız tüm kelimeleri sözlükte aramanıza gerek yok. Diyaloğu anlamadıysanız videoyu 1-2-3 kez geri sarın. Uzun diyalogları, oyuncunun durakladığı veya nefes aldığı yerler gibi 1-2 saniyelik bölümlere bölün. Sonraki algoritma şu:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Diyaloğu 1-2-3 tekrardan sonra anladınız mı?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Evet. Dizi izlemeye devam ediyoruz.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Hayır. Algoritmayı takip ediyoruz.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Yabancı bir konuşmada bir kelimeyi, yarım kelimeyi veya birkaç kelimeyi oluşturan, yabancı bir konuşmada sıklıkla anlaşılmaz bir kelime duyuyor musunuz? Bu standart bir kelime (\"masa\", \"biz\", \"kirli\", \"yapmak\") veya dilbilgisi kuralıyla değiştirilmiş bir kelime (\"daha yeşil\", \"bitti\", \"benimki\") olabilir. Kelimeleri “düzensiz geçmiş zaman fiili” formundaki bir kelime olarak değil, belirli bir durumda kullanılan bir kelime olarak ezberleyin.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Tüm sayıları aynı anda ezberlediğinizde aynı hata burada da olur. Ve \"5\" rakamını söylemeye çalıştığınızda \"1\" rakamından \"5\" rakamına kadar saymak zorunda kalıyorsunuz.  Her numara ayrı ayrı ezberlenmelidir; Yabancı dil öğrenmeye başladığınız ilk ayda en sık rastlanan sayılar olarak “0” ve “1” rakamlarıyla karşılaşacaksınız, birkaç ay sonra ise “9” rakamı karşınıza çıkacak. “Ben”, “benim”, “sandalye”, “ben” kelimeleri dört farklı kelimedir, bunları gruplandırmaya gerek yoktur.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Yabancı konuşmada ezberlemek için yalnızca en yaygın kelimeleri seçin. Hafızanızdaki bir kelimeyi ilk hatırlama denemenizden sonra, 15 dakika içinde bu kelimeye bir daha bir televizyon dizisinde rastlamazsanız o kelimeyi unutacaksınız demektir. Bir kelimeyi hatırlamak için ikinci denemenizden sonra bu kelimeyle bir dizide karşılaşmak için yaklaşık 1 saatiniz olacaktır, üçüncü denemeniz 8 saat, dördüncü denemeniz ise 24 saattir. Yani bu kelimenin televizyon dizilerinde o kadar sık ​​yer alması gerekiyor ki, bu kelimeyi unutmayacaksınız. Uçak saatte 180 kilometrenin üzerine çıkamazsa asla havalanamayacak.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Evet. Kesinlikle yabancı konuşmalarda bilinmeyen bir kelimeyi birkaç kez duymuşsunuzdur. Bu kelimeyi ana dilinizdeki alt başlıkta bulmaya çalışın. Ana dilinizdeki altyazıda doğru kelimeyi bulduğunuzdan emin değilseniz bir dahaki sefere o kelimeyi atlayın. Eğer eminseniz bu kelimeyi iyi duymak ve hatırlamak için diyaloğun bu kelimenin bulunduğu kısmını 1-2-3 kez dinleyin. Eğer yabancı dillerde gerçekten yaygın bir kelime ise o zaman bu kelimeyi tekrar tekrar göreceksiniz. Bu kelimeyle her karşılaştığınızda bu kelimenin hafızanızda saklanma süresi artacaktır. Nadir kelimelere dikkat etmeyin! Yabancı bir dilde anlamadığınız tüm kelimeleri ezberleme dürtüsüne karşı savaşın! Faydasız! Eğer 10-20 saniye içinde bir kelimeyi hatırlamak için eşanlamlısını bulamazsanız, bu kelimeyi bir dahaki sefere bırakın.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Hayır. Algoritma boyunca ilerleyin.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Yabancı dildeki hemen hemen tüm kelimeleri biliyorsunuz ama diyalogları anlamıyor musunuz?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Evet. Bu, sorunun dilbilgisi ile ilgili olduğu anlamına gelir. 20-30 saniye içerisinde dizideki diyaloğu, hangi yabancı kelimelerin ve bu kelimelerin nasıl gramer kuralı oluşturduğunu analiz etmeniz gerekiyor (“If..,then..”, “Onlar olmalıydı..”, “.. inşa edildi..”). Bunun sizin için çok zor olduğunu düşünüyorsanız bir dahaki sefere bu diyaloğu atlayın.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Bir diyaloğun dilbilgisi yapısını hangi yabancı kelimelerin oluşturduğunu anlıyorsanız, bu dilbilgisi kuralıyla ne sıklıkta karşılaştığınızı değerlendirin (\"yapacağım\", \"yapmayacaksınız\"). Böyle bir gramer yapısına nadiren rastladığınızı düşünüyorsanız bu diyaloğu bir televizyon dizisinde tekrarlamayın. Eğer bu tür gramer ifadeleriyle sık sık karşılaşıyorsanız, televizyon dizisindeki bu diyaloğu birkaç kez daha dinleyin. Yabancı dildeki dilbilgisi kuralını oluşturan kelimeleri özellikle dikkatle dinleyin ve bunları tek bir kelime, bir kafiye olarak hatırlayın. Örneğin telefon numaranızın telaffuzu gibi. \"1, 2, 3, 4, 5\" kulağa \"5, 6, 2, 2\" veya \"56, 22\"den daha iyi geliyor. Bu gramer kuralını otomatikleştirmek için \"5, 6, 2, 2\"yi uzun süre dinlemeniz gerekiyor. \"Yapmalı\" ve \"İhtiyacın var çünkü\" iki farklı kelimedir.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Hayır. Altyazıyı okuyun ve diziyi izlemeye devam edin.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">En zor kısım bitti! Yabancı dil konuşmaya çalışıyoruz.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Basit dizileri izleyecek kadar seviyenizin olduğunu düşünüyorsanız yabancı dili hafızanızda tutmak için günde 1-2 saat dizi izlemeniz yeterli. Böylece 1-2 yıl içerisinde televizyon kanallarını anlayacak seviyeye ulaşacaksınız. Ancak hızlı bir şekilde en yüksek seviyeye ulaşmak istiyorsanız algoritmayı biraz değiştirelim.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Yabancı bir dilin gramerini oluşturan yabancı konuşmadaki kelimeleri sürekli dinlemelisiniz. Ancak bu nedenle izlenen dizilerin bölüm sayısı azalır ve dolayısıyla kelime dağarcığınızın gelişimi durur. Bu sorun nasıl çözülür?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Kelime dağarcığınızı geliştirmek için zorlu dizileri izleyin; Bu dizilerdeki grameri analiz etmeyin; Zamanınızın %70'ini bu dizilere ayırın.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Dilbilgisi öğrenmek için az sayıda yabancı dilin bilinmeyen kelimelerinin yer aldığı televizyon dizilerini kullanın; bu dizileri izlerken kelime ezberlemeyin; Zamanınızın %30'unu bu dizilere ayırın.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Bu seviyede konuşmanızı geliştirebilirsiniz. Yabancı dili konuşmak istediğiniz düzeyde anlamıyorsanız kelime ve gramer öğrenmeye devam etmeniz gerekecektir.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Başlangıçta isimlerin, fiil zamanlarının, deyimlerin sonları olmadan konuşmalısınız.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Yalnızca ilk 2-3 saniye içinde hatırladığınız kelimeleri ve dilbilgisi kurallarını kullanın!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ders kitaplarını ve sözlükleri kullanmayın!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Doğru telaffuz konusunda endişelenmeyin!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Örneğin “Markete gidip süt almalısın” cümlesini söylemek istiyorsunuz:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Sen. Orada. Çok\" demek ilk girişiminizdir. Daha sonra mağazanın yönünü ve boş süt şişelerini işaret ediyorsunuz.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Süt. Yapmalısın\" - bir hafta içindeki ikinci denemeniz.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Sen. Sat. Alışveriş yap. Süt\" - üç hafta içinde.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Burada bilmediğiniz yabancı kelimeleri ve gramer kurallarını ezberlemenize gerek yok!  İfadeyi birkaç kez söylemeniz gerekiyor, ardından otomatik olarak söyleyeceksiniz.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Tebrikler! Artık anadilinizdir. Yabancı konuşmaları dinlemek ve yabancı bir dili konuşmak, bilinçli zihninizin katılımı olmadan beyniniz tarafından işlenir.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Zor diziler seviyesine geldiğinizde gramer açısından dizileri, kelime bilgisi açısından dizileri ayırmazsınız. Dizileri maksimum hızda izleyin, mümkün olduğunca çok dizi izlemek için daha az duraklatmaya çalışın. Ancak ilginizi çekebilmek için bir dizideki diyalogların çoğunu anlamalısınız. Her 2-5 dakikada bir diyaloglarda yalnızca en sık karşılaşılan yabancı kelimeleri ezberleyin ve her 3-10 dakikada bir bir televizyon dizisindeki anlaşılmaz cümlelerin gramerini analiz edin. Sürekli hızlanın, daha az durmaya çalışın...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Bu seviyedeki temel sorun, kendinizi sürekli öğrenmeye zorlamanız gerektiğidir. Rahatlamak ve dizi izlemek istiyorsunuz ama bunu yapamıyorsunuz. Televizyon dizilerini izlerken sürekli olarak yabancı konuşmaları dikkatle dinlemelisiniz.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Karmaşık televizyon dizilerini anlamaya başladığınızda bazen yabancı haber kanallarını açın. En zor seviyeye, TV kanalları seviyesine geçmeye hazır mısınız? Yabancı haber kanallarındaki diyalogların çoğunu anlamalısınız.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Yabancı TV kanallarındaki yabancı konuşmaları anlamadığınız için ilk birkaç gün şaşkınlık içinde olacaksınız. Biraz bekle. Televizyonda duyduğunuz ve anlamadığınız yabancı kelimelerin çoğu aslında zaten bildiğiniz kelimelerdir. Bir süre sonra anlamaya başladığınızı hissedeceksiniz. TV kanallarına yönelik algoritma, karmaşık televizyon dizilerine yönelik algoritmayla aynıdır. “Discovery Channel”, “Sport”, “News World India” gibi yavaş veya zor TV kanallarını izlemeyin.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Yabancı dil öğrenimi tamamlandı.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Yabancı dil öğrenme yöntemimin matematiksel kanıtı.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Aynı anda yalnızca bir yabancı dil öğrenin.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Uzun süre yabancı dil çalışmayın.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Her gün bir yabancı dil öğrenin.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Sarı çizgiler unutulmuş kelimelerdir. Yabancı dili ne kadar az öğrenirseniz, eğrinin eğimi o kadar fazla olur, o kadar çok yabancı kelimeyi unutursunuz (yabancı dil dersinin süresi 2 saat 1 saat 30 dakikadır).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Kırmızı düz çizgi, 100 günde 1000 kelime öğrenme hedefinizdir.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Yeşil noktalı çizgi - ders süresi her gün 1 saattir; 150 günde 1000 kelime ezberlemek (kırmızı düz çizgi + sarı çizgi 1 saat).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mavi noktalı çizgi - ders süresi her gün 0,5 saattir; 400 günde 1000 kelime ezberlemek (kırmızı düz çizgi + sarı çizgi 30 dakika).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Uygulamalar</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Yazarın herhangi bir yabancı dilde dinlediğini anlama ve konuşmayı öğretmeye yönelik uygulamaları.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Yabancı dilde konuşma pratiği yapmak için Android uygulaması.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Uygulama hakkında daha fazla bilgi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Öğrenmedeki temel sorunlar</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Çok fazla gereksiz kelime var. Öğrenmeye başladığınızda yalnızca en yaygın 100-300 kelimeyi duymanız ve kullanmanız gerekir. Ancak sıradan hayatta yabancı dilin tamamını aynı anda duyarsınız. Bu nedenle yavaş öğrenirsiniz. Başlangıçta kelimelerin %70-80'ine ihtiyaç duyulmaz; bunlar önemli kelimelerin hatırlanmasını engeller. Uygulamamız yabancı konuşmalardaki gereksiz kelimeleri kaldırmaktadır.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>İlginç metinler bulmak zordur. Öğrendiğiniz dilde kitap ve web sitesi bulmak zordur. Bu uygulamada istediğiniz kitabı ve siteyi dinleyebilirsiniz. Hatta hiç bilmediğiniz üçüncü bir dilde bile yazılabilirler.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Hareket halindeyken antrenman yapmak uygun. Konuşma pratiği yapmanın en iyi yolu yürürken veya işe giderken yapılır. Ekrana bakmamak için kulaklığınızdaki, telefonunuzdaki, Bluetooth farenizdeki, uzaktan kumandanızdaki veya joystickinizdeki tuşları kullanarak uygulamayı kontrol edebilirsiniz.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>İşe hazırlanma</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Sözlük boyutunu seçin. Kaç kelimeyi eğitmek istediğinizi belirtin. Örneğin 100-300 kelime. AI çevirisini açtığınızdan emin olun. Bu olmadan, metni nasıl basitleştireceğini bilmeyen normal bir çevirmen (Google veya Bing) çalışacaktır.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Cümle uzunluğunu seçin. Uygulamanın aynı anda okuyacağı minimum ve maksimum kelimeleri belirtin. Başlamak için 2-5 kelime (veya hiyeroglif) seçmek daha iyidir.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Dilleri seçin. Ana dilinizi ve öğrenim gördüğünüz yabancı dili belirtiniz.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Kontrolleri ayarlayın. Telefonunuzda ve kulaklığınızda iki eylem için kaydırma veya düğmeler atayın: geçerli ifadeyi yabancı dilde seslendirmek; bir sonraki ifadeye geçin ve onu ana dilinizde söyleyin (bu, pratik yapmanın en iyi yoludur).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Nasıl eğitilir</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Bir web sitesindeki veya kitaptaki metnin herhangi bir yerini tıklayın. Uygulama ana dilinizdeki ilk cümleyi okuyacaktır.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bu cümleyi öğrendiğiniz dilde yüksek sesle söylemeyi deneyin.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bu cümleyi yabancı dilde duymak için butona tıklayın. Seçeneğinizi yapay zekanın seçeneğiyle karşılaştırın.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Sonraki düğmeye tıklayın. Uygulama bir sonraki ifadeyi ana dilinizde okuyacaktır.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Uygulama özellikleri</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Siteleri cihazdaki sekmelerde ve dosyalarda açar (FB2, EPUB, DOCX, TXT ve arşivler).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Yerli ve yabancı dillerdeki metinleri farklı hızlarda okur. Daha iyi anlamak için yabancı konuşmayı yavaşlatabilirsiniz.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Metni yerleşik çevirmenler veya seçtiğiniz yapay zeka aracılığıyla çevirir.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>OpenAI ile uyumlu hizmetleri destekler: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Arka planda çalışır. Ekranı kapatabilirsiniz, okuma ve metin yönetimi devam edecektir.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Herhangi bir düğmenin kontrolünü destekler: telefonda, Bluetooth farede, uzaktan kumandada veya klavyede.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Yabancı konuşmaları dinlediğini anlama pratiği yapmak için Chrome uzantısı.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Uygulama hakkında daha fazla bilgi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Dil öğrenmedeki temel sorunlar</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Eğitimin başlangıcında kişi yalnızca en yaygın 100-300 kelimeyi duymalıdır. Ancak sıradan konuşmada yabancı dilin tüm kelimeleri duyulur. Bu nedenle öğrenme çok yavaştır. Başlangıçta kelimelerin %70-80'ine ihtiyaç duyulmaz. Sadece ana kelimeleri hatırlamaya müdahale ediyorlar. Bu nedenle uygulamamız gereksiz kelimeleri konuşmadan kaldırır.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Sadece basit kelimelerin duyulduğu eğitici videolar var. Ama çok sıkıcılar ve insanlar çalışmayı bırakıyorlar. Dünyanın en popüler beş dili için hala ilgi çekici eğitim videoları bulabilirsiniz. Diğer diller için bu neredeyse imkansızdır. Ancak insanlar her gün izledikleri videolardan dil öğrenmek istiyor.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Hazırlık</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Sözlük boyutunu seçin. Kaç kelimeyi eğitmek istediğinizi belirtin. Örneğin 100 ile 300 kelime arasında.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>AI çevirisini etkinleştirin. Bu bir zorunluluktur. Yapay zeka olmadan Google veya Bing'den düzenli çeviri ve seslendirme çalışacaktır.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Dilleri seçin. Lütfen ana dilinizi ve öğrenim gördüğünüz dili belirtiniz.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Geri sarma adımını ayarlayın. Geri sarma ve ileri alma süresini seçin. Yeni başlayanlar için en iyi seçenek 1 saniyedir.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Nasıl eğitilir</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Bir web sitesindeki veya kitaptaki metnin herhangi bir yerini tıklayın. Uygulama ana dilinizdeki ilk cümleyi okuyacaktır.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bu cümleyi öğrendiğiniz dilde yüksek sesle söylemeyi deneyin.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bu cümleyi yabancı dilde duymak için butona tıklayın. Seçeneğinizi yapay zekanın seçeneğiyle karşılaştırın.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Sonraki düğmeye tıklayın. Uygulama bir sonraki ifadeyi ana dilinizde okuyacaktır.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Destek</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Kitap ve web sitesi ücretsizdir. Yöntem size yardımcı olduysa başkalarına bundan bahsedin veya yazara yazın.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Kitap</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“4 ayda nasıl yabancı dil anadili olunur?”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kişiler</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Site dili</h2>"
+    }
+  }
+}

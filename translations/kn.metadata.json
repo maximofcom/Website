@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "kn",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"ಪದಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಲು ಮತ್ತು ಮರೆಯಲು ವೇಳಾಪಟ್ಟಿ\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"kn\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>4 ತಿಂಗಳಲ್ಲಿ ವಿದೇಶಿ ಭಾಷೆಗಳ ಸ್ಥಳೀಯ ಸ್ಪೀಕರ್ ಆಗುವುದು ಹೇಗೆ - ಮ್ಯಾಕ್ಸಿಮೋವ್ ಅಲೆಕ್ಸಾಂಡರ್</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"ಪುಸ್ತಕ ಮ್ಯಾಕ್ಸಿಮೋವ್ ಅಲೆಕ್ಸಾಂಡರ್: ವಿದೇಶಿ ಭಾಷೆಗಳನ್ನು ಕಲಿಯುವ ತ್ವರಿತ ವಿಧಾನ. ಒಂದು ಪುಟದಲ್ಲಿ ಎಲ್ಲಾ ಅಧ್ಯಾಯಗಳು.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"4 ತಿಂಗಳಲ್ಲಿ ವಿದೇಶಿ ಭಾಷೆಗಳ ಸ್ಥಳೀಯ ಭಾಷಿಕರು ಆಗುವುದು ಹೇಗೆ\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"ವಿದೇಶಿ ಭಾಷೆಗಳನ್ನು ಕಲಿಯುವ ತ್ವರಿತ ವಿಧಾನ: ಮೊದಲನೆಯದಾಗಿ, ಗ್ರಹಿಕೆಯನ್ನು ಆಲಿಸುವುದು, ವ್ಯಾಕರಣವನ್ನು ಕ್ರ್ಯಾಮ್ ಮಾಡದೆ. ಆನ್‌ಲೈನ್ ಪುಸ್ತಕವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/kn/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"ಪುಸ್ತಕದ ಕವರ್: 4 ತಿಂಗಳುಗಳಲ್ಲಿ ವಿದೇಶಿ ಭಾಷೆಗಳ ಸ್ಥಳೀಯ ಸ್ಪೀಕರ್ ಆಗುವುದು ಹೇಗೆ\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"4 ತಿಂಗಳಲ್ಲಿ ವಿದೇಶಿ ಭಾಷೆಗಳ ಸ್ಥಳೀಯ ಭಾಷಿಕರು ಆಗುವುದು ಹೇಗೆ\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"ವಿದೇಶಿ ಭಾಷೆಗಳನ್ನು ಕಲಿಯುವ ತ್ವರಿತ ವಿಧಾನ: ಮೊದಲನೆಯದಾಗಿ, ಗ್ರಹಿಕೆಯನ್ನು ಆಲಿಸುವುದು, ವ್ಯಾಕರಣವನ್ನು ಕ್ರ್ಯಾಮ್ ಮಾಡದೆ. ಆನ್‌ಲೈನ್ ಪುಸ್ತಕವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"ಪುಸ್ತಕದ ಕವರ್: 4 ತಿಂಗಳುಗಳಲ್ಲಿ ವಿದೇಶಿ ಭಾಷೆಗಳ ಸ್ಥಳೀಯ ಸ್ಪೀಕರ್ ಆಗುವುದು ಹೇಗೆ\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"4 ತಿಂಗಳಲ್ಲಿ ವಿದೇಶಿ ಭಾಷೆಗಳ ಸ್ಥಳೀಯ ಭಾಷಿಕರು ಆಗುವುದು ಹೇಗೆ\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"kn\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/kn/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"ವಿದೇಶಿ ಭಾಷೆಗಳನ್ನು ಕಲಿಯುವ ತ್ವರಿತ ವಿಧಾನ: ಮೊದಲನೆಯದಾಗಿ, ಗ್ರಹಿಕೆಯನ್ನು ಆಲಿಸುವುದು, ವ್ಯಾಕರಣವನ್ನು ಕ್ರ್ಯಾಮ್ ಮಾಡದೆ. ಆನ್‌ಲೈನ್ ಪುಸ್ತಕವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"ಸೈಟ್ ವಿಭಾಗಗಳು\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"ಲೈಟ್ ಮತ್ತು ಡಾರ್ಕ್ ಥೀಮ್ ಬದಲಾಯಿಸಿ\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">ಸೈಟ್ ಭಾಷೆ</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">ಸೈಟ್ ಭಾಷೆ</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>ಬಾಹ್ಯ ಲೈಬ್ರರಿಗಳಿಲ್ಲದ HTML, CSS ಮತ್ತು JavaScript</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"kn\",\"loadError\":\"ಪುಸ್ತಕ ಪಠ್ಯವನ್ನು ಲೋಡ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ: ಡೇಟಾ ಫೈಲ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ.\",\"themeToDark\":\"ಡಾರ್ಕ್ ಥೀಮ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ\",\"themeToLight\":\"ಬೆಳಕಿನ ಥೀಮ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ\"};</script>"
+    }
+  ]
+}

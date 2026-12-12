@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ht",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Ale nan chapit liv yo</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Liv</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikasyon</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Sipò</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Ki jan yo vin yon moun ki pale natif natal nan lang etranje nan 4 mwa</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Metòd ki pi rapid pou aprann lang etranje.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Lide prensipal metòd la se byen vit reyalize yon konpreyansyon odyal sou chanèl televizyon, konprann siyifikasyon jeneral la, san yo pa analize detay yo. Tout liv la anba a: klike sou yon chapit pou elaji li.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Li yon liv</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplikasyon otè a</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Sipòte otè a</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Liv</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Metòd ki pi rapid pou aprann lang etranje.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Lide prensipal metòd mwen an se byen vit reyalize yon konpreyansyon sonor sou chanèl televizyon, konprann siyifikasyon jeneral la, san yo pa konprann detay yo. Ou pa aprann yon lang etranje, ou vin yon moun ki pale natif natal yon lang etranje. Chanèl televizyon gen gwo vitès ak gwo dansite langaj pale, ki pral pèmèt ou reyalize maksimòm gramè ak vokabilè. Nan nivo sa a, yo kenbe yon lang etranje ak devlope san efò. Ak objektif ou se rive nan nivo sa a, otreman aprann yon lang etranje ap pran pou tout tan.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Pwochen etap la se gade anpil seri televizyon, fim, ak emisyon televizyon ke posib chak jou, ap eseye konprann detay yo nan diskou etranje. Nan sis mwa ou pral konprann jiska 80 pousan nan diskou etranje.  Nan kèk ane ankò, ou pral konprann jiska 95 pousan nan diskou etranje. Apre w fin konprann chèn televizyon etranje nan zòrèy, li pral fasil pou aprann li, ekri ak pale yon lang etranje.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Pa li liv oswa sou-titre nan yon lang etranje si ou pa konprann lang etranje a nan zòrèy.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Liv, sous-titres yo pale lang konvèti soti nan sistèm oditif la nan sistèm vizyèl la. Se tankou konvèti sant ak gou nan tèks: \"Bannann se pòmdetè ak sik.\" Lang ekri se youn nan fason yo konprese ak transmèt lang pale, kidonk aprann yon lang etranje nan fason sa a se enposib. Pou egzanp, konpare gwosè yon ti dyalòg nan yon fim ke ou sove kòm yon dosye videyo, yon dosye odyo, ak yon dosye tèks. Diferans ki genyen ant fichye sa yo se dè milye de fwa - èske w panse sa a se enfòmasyon ki pa nesesè?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Pa egzanp, fraz \"Kisa w ap fè jodi a?\" se sèl fason ou ka ekri li. Nan langaj pale, fraz sa a gen plizyè milye pwononsyasyon. Sa depann de karakteristik moun ki pale natif natal la:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Lang natif natal</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Kote rezidans</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Estati sosyal</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Defo lapawòl, maladi</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Yon moun limite pa spectre lang natif natal li, sa vle di, li pale ak tande nan sèten frekans son. An konsekans, sèlman nan frekans sa yo ka tande lang etranje ak pale lang etranje.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lengwistik redwi langaj pale kontinuèl nan yon ti kantite mo ak règ gramatikal. An menm tan, lengwistik espesyalman konplike lang ekri a, ki deplase nou menm pi lwen lwen lang orijinal la pale.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Ki sa ki ekriti yeroglifik? Sa a se lè òtograf yon mo ak transkripsyon li diferan youn ak lòt. Epi li sanble ke angle ak arab yo tou an pati ekriti yeroglifik, tankou lang Chinwa a. Ki jan li posib pou aprann yon lang etranje konsa?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Ou ka li lèt etranje jan ou renmen, tankou lèt \"A\" kòm lèt \"B\", lèt \"B\" kòm \"274\", lèt \"C\" kòm \"ABC\" ak sou sa! Men, sa p ap anpeche w konprann yon lang etranje ekri. Nan fason sa a, ou kreye pwòp vèsyon ou nan yon lang etranje, men si ou vle kominike ak yon moun ki pale natif natal nan yon lang etranje, ou pa yo pral kapab konprann youn ak lòt. Sa rive, pou egzanp, si ou aprann yon lang etranje avèk èd nan liv, leson patikilye, kote fonetik nan yon lang etranje yo apeprè dekri pa son yo nan lang natif natal ou.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Èske li posib pou antrene misk ou jis mantalman? Poukisa ou panse ke nan fason sa a ou ka aprann konprann lang etranje nan zòrèy (mouvman nan tanpon yo). Oswa aprann pale yon lang etranje (mouvman misk bouch ak lang)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Yon vrè \"lang etranjè\" vle di tande yon \"lang etranje\" e nesesèman wè yon \"lang etranje\". Si ou sèlman koute diskou etranje, men pa wè tout kontèks la, lè sa a ou pa konnen egzakteman sa k ap pase. Ou sipoze devine tout bagay nan liv la, men li enposib dekri tout bagay. Sa a soulve pwoblèm nan nan ki jan yo chwazi tradiksyon ki kòrèk la pou yon mo etranje nan plizyè opsyon.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Si ou aprann yon lang etranje atravè seri televizyon ak sous-titre nan yon lang etranje, an reyalite, w ap aprann de lang etranje diferan an menm tan - yon lang ekri ak yon lang pale. Epi paske sistèm vizyèl imen an se dis fwa pi pwisan pase sistèm oditif la, ou sonje yon mo etranje kòm yon foto plizyè lèt etranje, epi mo odyo a siprime pa foto sa a. Se poutèt sa, li trè fasil pou aprann li nan yon lang etranje, epi li enposib pou aprann koute seri televizyon nan yon lang etranje.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ki mo etranje ou ta dwe memorize kounye a, ki mo pita, ak ki mo ou pa ta dwe janm memorize.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Bagay ki pi difisil lè aprann yon lang etranje se vokabilè. Prèske tout mo etranje ke ou te eseye sonje, ou bliye apre yon ti tan. Rezon ki fè la pou sa a se trè senp, gwo pwisans prensipal la nan sèvo a se bliye. Lang natif natal ou tou toujou ap bliye ak rejenere paske ou toujou ap koute, pale ak panse nan lang natif natal ou. Sa vle di, mwens ou koute, pale ak panse nan lang natif natal oswa etranje, se pi piti vokabilè ou.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Li enposib sonje yon mo etranje premye fwa a! Chak tantativ ou fè pou w sonje yon mo etranje (tan pase apeprè 5-30 segonn pou chak mo) oswa si w tande mo etranje sa a nan fim oswa tèks (mwens pase yon segonn pou chak mo) ogmante \"tan depo\" mo a nan memwa ou.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Premye tantativ pou w sonje yon mo etranje - \"lavi depo\" yon mo etranje nan memwa ou se apeprè 15 minit (gade Wikipedia \"Ebbinghaus Curve\").</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Dezyèm tantativ pou sonje yon mo etranje oswa premye rekonesans yon mo etranje nan yon fim oswa tèks.. 1 èdtan.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Twazyèm eseye sonje yon mo etranje oswa dezyèm rekonesans yon mo etranje nan yon fim oswa tèks.. 8 èdtan.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Katriyèm tantativ pou sonje yon mo etranje oswa twazyèm rekonesans yon mo etranje nan yon fim oswa tèks.. 24 èdtan.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Fè atansyon sou diferans ki genyen nan konbyen tan li pran pou sonje yon mo etranje ak konbyen tan li pran pou repete mo etranje sa a yon fwa. Diferans lan se 100 fwa, men efè a se menm bagay la tou!!! Se poutèt sa, nan lòd pa gaspiye tan memorize mo etranje, ou ta dwe toujou ap revize vokabilè ou. Ki sa ki ta ka pi bon pase chèn televizyon nouvèl ki repete 100-300 mo pa minit pou ou?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Poukisa kat ki gen mo etranje pa itil? Ann di ou vle sonje mo etranje \"papaya\". Chak jou ou li ak tande mil mo etranje. Frekans mo sa a nan tèks la se yon fwa pa 20,000 mo, sa vle di, ou pral wè mo sa a yon fwa chak twa semèn epi yo pral bliye mo sa a apre 15 minit. Konbyen mo konsa ou genyen? Prèske tout bagay...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Se poutèt sa, apre plizyè ane nan etidye yon lang etranje, vokabilè ou se plizyè douzèn mo. Men, si ou gade chanèl televizyon nan yon vitès 100-200 mo pou chak minit pandan plizyè èdtan nan yon jounen, Lè sa a, ou ka sonje mo ki ra tankou \"papay\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Li sanble ke chak mo gen vitès pwòp li yo lè ou ka memorize mo sa a. Si vitès konpreyansyon koute ou a pi ba, Lè sa a, ou pral definitivman bliye mo sa a.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Ki jan yo aprann yon mo etranje kòrèkteman ak byen vit.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Pou egzanp, ou vle sonje mo etranje \"zwazo\". Nan lang natif natal ou, mo etranje sa a apeprè son tankou \"pyebwa\", \"wouj\", \"wou\". \"Zwazo\" ak \"pyebwa\" yo pa bon ase opsyon pou memorize mo a. Yon lòt eseye. Li sanble ou ke mo etranje sa a son apeprè tankou mo \"travay\", \"poul\" nan lang natif natal ou. \"Poul\" se yon bon opsyon pou memorize yon mo etranje.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Se tankou ou pa aprann yon lang etranje, men ou ap elaji lang natif natal ou ak sinonim. Apre sa, lè w chanje frekans entèn ou, ou chanje soti nan lang natif natal ou nan yon lang etranje, menm jan ou chanje soti nan lang natif natal ou nan yon lang obsèn.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Ki jan ou ta reponn kesyon \"ha ha ha?\" (frekans yon sèten lang etranje)? Mwen panse ke repons ou ta dwe \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramè anpeche w aprann yon lang etranje.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Ou dwe poukont analize diskou etranje epi memorize chak \"règleman gramatikal\" kòm yon sèl mo. Trè enpòtan, pa ta dwe gen okenn gramè: adjektif, non, vennsenkyèm fòm pasif nan tan kap vini an. Lè ou defini mo \"travay\" kòm yon vèb, ou chaje tèt ou ak enfòmasyon ki pa nesesè ki anpeche w aprann yon lang etranje. Objektif ou se pa memorize yon règ gramatikal, men pratike jiskaske li vin konplètman otomatik, tankou nan lang natif natal ou.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramè se yon pseudosyans. Pou egzanp, si nan diskou pale souvan nimewo \"5\" la jwenn apre nimewo \"26,\" Lè sa a, sa a se yon règ gramatikal. Si yon lòt nimewo rive apre nimewo \"26 la\", Lè sa a, sa a se yon eksepsyon oswa yon idiom. Se poutèt sa, gramè dekri sèlman 5-10% nan lang pale. Sa vle di, gramè se matematik, ki gen ven a trant chif (a, m, s...), men isit la de fwa de pa egal kat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Si enkwayab la rive epi ou sonje tout gramè a, Lè sa a, ou pa yo pral kapab kominike ak moun ki pale natif natal. Èske w te wè jan moun ralanti yo pale lè l sèvi avèk liv gramè? Sa a se paske processeurs sèvo yo twò chaje ak règ gramatikal. Poukisa moun sa yo pita pale san poz? Paske yo piti piti otomatize gramè yon lang etranje. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Poukisa memorize tout matematik nan yon lang etranje. Ou ka kòmanse rim touswit, piti piti ogmante konpleksite règ gramè yo.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Aprann sèlman yon lang etranje nan yon moman.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ou pa bezwen visye! Pa aprann de oswa plis lang etranje an menm tan, sinon ou pa pral aprann okenn lang. Egzanp:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Si ou aprann de lang etranje sekans, ou pral pase sis mwa nan chak lang etranje.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Si ou etidye de lang etranje an menm tan, ou pral pase 2 ane sou li. Si ou etidye de lang etranje an menm tan, Lè sa a, ou pral pase 2 ane sou li (kantite lang etranje etidye ansanm ak pouvwa a nan de).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Chak jou ta dwe gen 5-10 leson nan 10-5 minit.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>An total, dire klas yo ta dwe yon èdtan oswa plis chak jou! Reyalize entèval minimòm ant leson yo. Plis poz ant klas yo pi long, se plis mo etranje yo bliye (gade Wikipedia \"Ebbinghaus Curve\"). 10 leson 5 minit chak pi bon pase 5 leson 10 minit chak. Plis leson yo pi long, se pi mal pwodiktivite ou... Limite dire leson an pa plis pase 10-15 minit. Si ou te depase limit tan yo, asire w ke ou sispann leson an epi ale manje, detann, epi jwe. Dire minimòm leson an pa limite, pou egzanp, ale nan twalèt la epi gade seri televizyon pi renmen ou la an menm tan an. Egzanp:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Ou gen yon leson de èdtan nan yon lang etranje yon fwa pa semèn. Ann di ou memorize 100 mo nan yon leson. Koub Ebbinghaus estime ke apre yon semèn ou yo pral kapab sonje sou 10-20 mo. Men, akòz tantativ ou pou memorize twòp mo etranje nan yon sèl fwa ak yon leson trè long, ou pral sèlman kapab sonje 0-5 mo.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Ou gen senk leson senk minit chak jou. Ou memorize 15 nouvo mo etranje chak jou epi repete mo etranje nan leson anvan yo. Kidonk, nan yon semèn ou pral sonje 100 mo etranje.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Tout lang etranje gen menm difikilte.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Yon lòt efè kokenn nan metòd mwen an se ke tout lang etranje gen menm difikilte. Chinwa = Angle = Ris = Tik ak sou sa. Ann eseye kalkile:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Kantite mo nan tout lang etranje se prèske menm.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Konpleksite nan lang Ewopeyen ak Azyatik se prèske menm bagay la.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Nan eksperyans mwen, moun ki pa edike aprann lang etranje pi vit.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ki sa ki fè lang lès yo pi difisil pase lòt lang? Ekri! Nan lang Ewopeyen yo, chak son gen pwòp lèt li, ak nan Chinwa, chak mo gen karaktè pwòp li yo, ki se mil fwa pi konplèks. Menm lè etidye \"fasil\" lang Ewopeyen an, lekti nan yon lang etranje konplètman siprime konpreyansyon koute; lè aprann Chinwa, tout bagay tounen yon kochma...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Ki jan li posib pou pale yon lang etranje, men pa konprann lang etranje nan zòrèy?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Èske w te tande jan moun ki te fèt soud yo pale dwòl? Malgre ke yo kontwole chak mouvman nan lang yo, bouch yo, respire pou pwononsyasyon \"kòrèk\" nan chak son, lèt, mo. Men, yo pa janm tande diskou a! Se poutèt sa, pa eseye pale yon lang etranje anvan ou ka konprann lang etranje sa a nan zòrèy. Moun sòt kreye yon paradoks lè l sèvi avèk fòmil gramatikal, lè yon moun ka \"pale\" yon lang etranje, men li pa konprann diskou etranje nan zòrèy.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Èske ou reyèlman bezwen pwononsyasyon kòrèk nan yon lang etranje? Si wi, lè sa a koute epi pale anpil nan yon lang etranje ak sèvo ou pral melodi pwononsyasyon ou. Poukisa ou pale lang natif natal ou san aksan?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Lekti liv byen fò pou amelyore pwononsyasyon ou nan yon lang etranje se raz.  Ak chante yo se opsyon ki pi bon! Mwen te chwazi rap pou m pratike pwononsyasyon. Plis fò se pi bon. Ou pa bezwen memorize anpil chante. Ou bezwen sèlman memorize youn oubyen de chante nan yon lang etranje, paske nou antrene lang nou ak bouch nou pou pwononse fonèm yon lang etranje.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Poukisa ou bezwen wè yon moun ki pale yon lang etranje?  Lè w wè mouvman oratè a, li pi fasil pou w konprann pawòl li. Apre sa, lè w eseye pale yon lang etranje, w ap repete mouvman sa yo nan moun k ap pale a san konesans.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ou pa ka tande oswa ou gen difikilte pou tande kèk fonèm nan yon lang etranje?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Èske w gen difikilte pou tande kèk lèt ​​oswa mo nan yon lang etranje? Pa enkyete w, sa p ap anpeche w aprann yon lang etranje. Remake, pa egzanp, ki jan ou menm ou defòme lang natif natal ou. Pa etidye fonetik yon lang etranje.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Èske w te wè yon eksperyans enteresan ak tèks kote tout lèt ki nan mo yo o aza, eksepte premye ak dènye lèt yo? Men tèks la toujou rete konprann! Sa rive tou lè aprann yon lang etranje. Gen kèk lèt ​​nan yon lang etranje ou tande imedyatman, kèk lèt ​​ou kòmanse tande sèlman apre kèk mwa.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Gen kèk lang ki gen plizyè o, tankou Vyetnamyen. Oswa plizyè lèt \"s\", tankou pou egzanp nan Ris. Ki jan yo eksplike diferans ki genyen ant yo? Sèl fason pou sòti se gade ak koute yon lang etranje pou yon tan long.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Èske ou ta renmen aprann kijan pou repare machin ou a? Ou raman bezwen repare machin ou, epi li pran anpil tan pou aprann. Se poutèt sa, ou pito kontakte yon magazen reparasyon machin. Ou vle aprann ekri? Èske ou ka omwen ekri tankou yon entèlijans atifisyèl? Non..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Ki nivo lang etranje yon netwayaj ak tradiktè bezwen?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Ki nivo lang etranje ou bezwen? Èske ou vle travay kòm yon entèprèt similtane nan Lachin oswa vwayaje atravè Lafrans? Petèt ou vle sipriz tout moun ak pwononsyasyon pafè ou a, yon vokabilè 100 milyon mo? Si ou bezwen yon lang etranje pou kominikasyon chak jou, Lè sa a, fòmasyon ak sipò pa pral pran anpil tan.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Si ou vle travay nan Arabi Saoudit oswa Lachin pou yon kout peryòd de tan, Lè sa a, poukisa ou bezwen arab oswa Chinwa? Poukisa ou ta pase sis mwa aprann yon lang etranje si ou sèlman bezwen yon lang etranje pou yon ane?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Si ou pral byento ale aletranje pou yon tan long, Lè sa a, fòme konpreyansyon koute ou nan diskou etranje otank posib. Kèk mwa anvan ou kite pou yon lòt peyi, aktive diskou etranje ou.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Si ou pral kite nan 1-2 ane, Lè sa a, tou antrene konpreyansyon koute ou nan diskou etranje otank posib. Men, lè ou rive nan nivo a vle nan yon lang etranje, Lè sa a, ou dwe kenbe lang etranje a nan memwa avèk èd nan chanèl televizyon (mòd sibstiti). Epi tou, kèk mwa anvan ou kite pou yon lòt peyi, aktive diskou ou.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limit laj 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Reklamasyon ke timoun yo aprann yon lang etranje pi vit pase granmoun se yon istwa san sans. Granmoun analize gramè pi vit epi memorize mo etranje pi vit. Mwen panse se poutèt sa timoun ki poko gen 14-15 ane pa ta dwe aprann lang etranje. Timoun yo pase 7-10 ane nan anviwònman lang natif natal yo pou yo rive nan nivo granmoun yo rive nan sis mwa. Si paran oswa kanmarad yo pa pale natif natal, lè sa a timoun yo pa pral konnen yon lang etranje. Pa toumante pitit ou ak lang etranje! Si ou pa sèten ke pitit ou yo pral etidye oswa travay nan yon lòt peyi, Lè sa a, pa fòse yo aprann yon lang etranje.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritm pou fòmasyon vokabilè, gramè, koute nan yon lang etranje ak pale nan yon lang etranje.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Si ou vle aprann yon lang etranje, pa sèvi ak fim, podcasts, sèvi ak sèlman seri televizyon, anime. Paske chak fim, desen ki pi ba gen pwòp vokabilè inik li yo. Epi ou dwe koute mo ki pi komen nan yon lang etranje pou yon tan long pou w sonje mo sa yo. Pou egzanp, ou gade yon fim sou doktè epi memorize mo \"estetoskop\" nan yon lang etranje. Lè sa a, ou gade yon fim sou dinozò, ak mo \"estetoskòp\" la bliye. Kòm yon rezilta, ou pèdi 10-30 segonn.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Se pa tout seri televizyon ki apwopriye pou aprann yon lang etranje. Si w ap aprann angle Ameriken, Lè sa a, inyore tout emisyon televizyon ak aksan Britanik ak Italyen. Sa a se menm jan ak aprann 2-3-4 lang etranje an menm tan an. Premye ou bezwen aprann angle Ameriken, Lè sa a, ou ka fasilman aprann aksan Britanik ak Endyen.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Metòd mwen an itilize yon sèl soustit:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Premye sous-titres yo se sous-titres orijinal yo, ke nenpòt tradiktè sou entènèt tradui (pa egzanp, tradiksyon otomatik soti nan YouTube) nan lang natif natal ou. Online Translator a pafwa gen pwoblèm ak gramè. Men, Online Translator fè yon bon tradiksyon mo, pran an kont kontèks jeneral la.  Sa a sove nou soti nan devine tradiksyon an nan mo ki soti nan 10-20 opsyon nan diksyonè a. Epi sitou tantativ initil ou yo pou w sonje tout opsyon tradiksyon pou yon mo etranje. Li enpòtan anpil pou lòd mo tradui yo nan soustit la prèske menm jan ak videyo orijinal la. Ak sa ki pi enpòtan, ou pa ka li nan yon lang etranje: diksyonè, soutit orijinal, liv, si ou pa rive nan nivo konpreyansyon koute chèn televizyon etranje yo.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Dezyèm sous-titres yo se sous-titres orijinal yo. Sèvi ak yo, pou egzanp, pou egzamen entènasyonal antre.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Anvan aprann yon lang etranje, chwazi seri televizyon ki gen yon gwo dansite dyalòg. Si se yon seri televizyon enkoni, gade li yon ti kras nan lang natif natal ou pou evalye kalite, konpleksite ak dansite dyalòg nan seri televizyon an.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tablo a montre seri televizyon mwen te konn aprann angle. Eseye diminye kantite tranzisyon ki soti nan seri televizyon senp yo nan chanèl televizyon konplèks. Men, piti piti ogmante difikilte pou seri televizyon pou pa gen twòp nouvo mo ak règ gramè.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vokabilè.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramè.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Lapawòl.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Nivo antre.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Seri televizyon Alf, Zanmi.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Seri televizyon Alf ak Zanmi.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Mwayèn nivo.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Seri TV Ameriken Papa, Fanmi Fanmi, Kijan mwen te rankontre manman w.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri de gason ak yon mwatye.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri de gason ak yon mwatye.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Wo nivo.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Seri televizyon Senpzon yo, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Konpreyansyon tande byen nan chanèl televizyon.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Si ou pa te jwenn yon seri oswa anime nan lang etranje vle a, Lè sa a, sèvi ak nenpòt videyo ki gen sous-titre (Youtube, Netflix, entèlijans atifisyèl).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Pa gen okenn nesesite pou gade seri televizyon depi nan konmansman an jiska dènye sezon an, oswa byen konprann seri televizyon nan zòrèy. Pafwa gade seri televizyon ki pi konplèks oswa chèn televizyon etranje; si ou konprann siyifikasyon an jeneral nan dyalòg yo, Lè sa a, ale nan nivo siperyè-a nan konpleksite nan seri televizyon an. Pou egzanp, apre kat sezon nan Friends, ou kòmanse konprann pi fò nan dyalòg la nan The Big Bang Theory, Lè sa a, ale nan gade The Big Bang Theory. Men, si, apre senk sezon nan Senpzon yo, ou te kòmanse konprann kòmantatè politik yo sou CNN, Lè sa a, ale nan nivo ki pi wo a ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Mwen te anwiye aprann yon lang etranje avèk èd nan yon seri televizyon, kidonk mwen te gade ansanm 3-5 seri televizyon ki gen menm konpleksite, chanje ant yo chak 2-5 minit. Pou egzanp, seri televizyon \"Two and a Half Men\" egal nan konpleksite ak seri televizyon \"Friends\", ak \"American Dad\" se apeprè egal a \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivo \"Dezòd\". Nan aprann yon lang etranje, sèlman premye 2-3 mwa yo difisil.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Ou ta dwe chwazi seri televizyon ki pi fasil pou aprann lang etranje. Nan nivo sa a, nou pa konprann kote kòmansman ak fen mo nan diskou etranje yo ye. Si ou konprann yon ti dyalòg nan yon seri televizyon, Lè sa a, asire w ke ou kontinye gade seri televizyon an, pa bezwen gade tout mo ou pa konprann nan diksyonè a. Si ou pa konprann dyalòg la, lè sa a remonte videyo a 1-2-3 fwa. Divize dyalòg long yo an 1-2 segonn segman, tankou kote aktè a pran yon poz oswa pran yon souf. Apre sa se algorithm sa a:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Eske ou te konprann dyalòg la apre 1-2-3 repetisyon?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Wi. Nou kontinye gade seri televizyon an.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Non. Nou swiv algorithm la.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Èske ou konn tande yon mo enkonpreyansib nan yon diskou etranje ki fòme yon mo oswa mwatye yon mo oswa plizyè mo nan yon diskou etranje? Sa a kapab yon mo estanda (\"tab\", \"nou\", \"sal\", \"fè\") oswa yon mo ki modifye pa yon règ gramatikal (\"greener\", \"fè\", \"mwen\"). Memorize mo yo kòm yon mo yo itilize nan yon sitiyasyon espesifik, epi pa kòm yon mo nan fòm \"irregular past tense verb\" la.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Menm erè a rive isit la lè ou memorize tout nimewo yo an menm tan. Epi lè w eseye di nimewo \"5\", ou oblije konte soti nan nimewo \"1\" pou rive nan nimewo \"5\".  Chak nimewo dwe memorize separeman; ou pral rankontre nimewo \"0\" ak \"1\" nan premye mwa a nan aprann yon lang etranje kòm nimewo yo ki pi komen, ak nimewo \"9\" la ap vin jwenn ou yon koup de mwa pita. Mo \"mwen\", \"mwen\", \"chèz\", \"mwen\" se kat mo diferan, pa gen okenn nesesite pou gwoupe yo.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Chwazi sèlman mo ki pi komen pou memorize nan diskou etranje. Apre premye tantativ ou sonje yon mo nan memwa ou, si nan 15 minit ou pa rankontre mo sa a nan yon seri televizyon ankò, Lè sa a, ou pral bliye mo sa a. Apre dezyèm tantativ ou pou w sonje yon mo, w ap gen apeprè 1 èdtan pou w rankontre mo sa a nan yon seri televizyon, twazyèm tantativ la se 8 èdtan, katriyèm tantativ la se 24 èdtan. Sa vle di, mo sa a ta dwe parèt nan seri televizyon ase souvan ke ou pa pral bliye mo sa a. Si avyon an pa pran vitès pi wo pase 180 kilomèt pa èdtan, li pap janm dekole.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Wi. Ou te definitivman tande kèk mo enkoni nan diskou etranje plizyè fwa. Eseye jwenn mo sa a nan soustit la nan lang natif natal ou. Si ou pa sèten ke ou jwenn mo ki kòrèk la nan yon sous-titre nan lang natif natal ou, alò sote mo sa a pwochen fwa. Si w sèten, alò koute pati dyalòg la 1-2-3 fwa kote mo sa a ye pou w ka tande epi sonje mo sa a byen. Si se yon mo vrèman komen nan diskou etranje, Lè sa a, ou pral wè mo sa a ankò e ankò. Apre chak rankont ak mo sa a, peryòd estoke mo sa a nan memwa ou ap ogmante. Pa peye atansyon sou mo ki ra! Konbat anvi memorize tout mo yo nan yon lang etranje ke ou pa konprann! Li pa itil! Si ou pa ka jwenn yon sinonim pou sonje yon mo nan 10-20 segonn, Lè sa a, kite mo sa a pou pwochen fwa.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Non. Deplase pi lwen sou algorithm la.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Ou konnen prèske tout mo yo nan yon lang etranje, men ou pa konprann dyalòg yo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Wi. Sa vle di pwoblèm nan gen rapò ak gramè. Nan 20-30 segonn ou bezwen analize dyalòg la nan seri televizyon an, ki mo etranje ak ki jan mo sa yo fòme yon règ gramatikal (\"Si..., Lè sa a,..\", \"Yo ta dwe gen..\", \".. te bati..\"). Si ou santi ke sa a twò difisil pou ou, Lè sa a, sote dyalòg sa a pwochen fwa.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Si w konprann ki mo etranje ki fòme estrikti gramatikal yon dyalòg, evalye konbyen fwa ou rankontre règ gramatikal sa a (\"mwen pral,\" \"ou pa pral\"). Si ou panse ou raman wè tankou yon konstriksyon gramatikal, Lè sa a, pa repete dyalòg sa a nan yon seri televizyon. Si ou sanble ou souvan rankontre ekspresyon gramatikal sa yo, alò koute dyalòg sa a nan seri televizyon an kèk fwa ankò. Koute ak anpil atansyon espesyalman mo yo nan diskou etranje ki fòme yon règ gramatikal, epi sonje yo kòm yon sèl mo, yon rim. Pa egzanp, tankou pwononsyasyon nimewo telefòn ou. \"1, 2, 3, 4, 5\" son pi bon pase \"5, 6, 2, 2\" oswa \"56, 22.\" Ou dwe koute \"5, 6, 2, 2\" pou yon bon bout tan pou otomatize règ gramè sa a. \"Li dwe\", \"Ou bezwen paske\" se de mo diferan.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Non. Li soutit la epi kontinye gade seri televizyon an.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Pati ki pi difisil la fini! Nou ap eseye pale yon lang etranje.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Si ou panse ke ou gen ase nivo yo gade seri televizyon senp, Lè sa a, jis gade seri televizyon pou 1-2 èdtan nan yon jounen pou kenbe yon lang etranje nan memwa ou. Kidonk, nan 1-2 ane, ou pral rive nan yon nivo konpreyansyon sou chanèl televizyon. Men, si ou vle byen vit rive nan nivo ki pi wo a, Lè sa a, kite a chanje algorithm la yon ti kras.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Ou dwe toujou ap koute mo yo nan diskou etranje ki fè gramè a nan yon lang etranje. Men, poutèt sa, kantite epizòd nan seri televizyon gade diminye, ak Se poutèt sa kwasans lan nan vokabilè ou sispann. Ki jan yo rezoud pwoblèm sa a?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Gade seri televizyon difisil pou ogmante vokabilè ou; Pa analize gramè nan seri televizyon sa yo; Pase 70% tan ou nan seri televizyon sa yo.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Pou etidye gramè, sèvi ak seri televizyon ak yon ti kantite mo enkoni nan yon lang etranje; pa memorize mo lè w ap gade seri televizyon sa yo; Pase 30% tan ou nan seri televizyon sa yo.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Nan nivo sa a ou ka fòme diskou ou. Si w pa konprann lang etranje nan nivo w vle pale a, w ap bezwen kontinye aprann vokabilè ak gramè.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Nan kòmansman an ou ta dwe pale san yo pa fini nan non, tans vèb, idioms.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Sèvi ak sèlman mo ak règ gramè ke ou sonje nan premye 2-3 segonn yo!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Pa sèvi ak liv ak diksyonè!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Pa enkyete w pou pwononsyasyon ki kòrèk la!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Pou egzanp, ou vle di fraz \"Ou ta dwe ale nan magazen an epi achte lèt\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ou. Gen. Trè\" se premye tantativ ou pou di. Apre sa, ou montre nan direksyon magazen an ak nan direksyon boutèy vid yo nan lèt.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Lèt. Ou dwe\" - dezyèm tantativ ou nan yon semèn.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ou. Vann. Shop. Lèt\" - nan twa semèn.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Pa bezwen memorize mo etranje enkoni ak règ gramè isit la!  Ou bezwen eseye di fraz la plizyè fwa, Lè sa a, ou pral di li otomatikman.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Felisitasyon! Kounye a ou se yon moun ki pale natif natal. Koute lapawòl etranje ak pale yon lang etranje se sèvo ou trete san patisipasyon lespri konsyan ou.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Lè ou rive nan nivo seri televizyon difisil, ou pa separe seri televizyon pou gramè ak seri televizyon pou vokabilè. Gade seri televizyon a vitès maksimòm, eseye fè yon poz mwens pou gade anpil seri televizyon ke posib. Men, ou dwe konprann pi fò nan dyalòg la nan yon seri televizyon yo dwe enterese. Memorize sèlman mo etranje ki pi souvan nan dyalòg chak 2-5 minit epi analize gramè fraz enkonpreyansib yo nan yon seri televizyon chak 3-10 minit. Toujou pi vit, eseye fè mwens arè...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Pwoblèm prensipal ak nivo sa a se ke ou dwe toujou ap fòse tèt ou aprann. Ou vle rilaks epi gade seri televizyon, men ou pa ka fè sa. Ou dwe toujou ap koute ak anpil atansyon diskou etranje lè w ap gade seri televizyon.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Lè ou kòmanse konprann seri televizyon konplèks, pafwa vire sou chanèl nouvèl etranje yo. Èske w pare pou avanse pou pi sou nivo ki pi difisil - nivo chanèl televizyon yo? Ou ta dwe konprann pi fò nan dyalòg la sou chanèl nouvèl etranje yo.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Premye jou yo ou pral nan yon stupor akòz lefèt ke ou pa konprann diskou etranje sou chèn televizyon etranje yo. Tann yon ti jan. Pifò nan mo etranje ou pa konprann ke ou tande sou televizyon yo se moun ou aktyèlman deja konnen. Apre yon ti tan ou pral santi ke ou te kòmanse konprann. Algorithm pou chèn televizyon se menm jan ak algorithm pou seri televizyon konplèks. Jis pa gade chèn televizyon ralanti oswa difisil, tankou \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Aprantisaj lang etranje fini.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Prèv matematik metòd mwen aprann lang etranje.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Aprann sèlman yon lang etranje nan yon moman.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Pa etidye yon lang etranje pou yon tan long.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Aprann yon lang etranje chak jou.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Liy jòn yo se mo bliye. Mwens ou etidye yon lang etranje, se pi gwo pant koub la, se plis ou bliye mo etranje (dire yon leson lang etranje se 2 èdtan, 1 èdtan ak 30 minit).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Liy solid wouj la se objektif ou pou w aprann 1000 mo nan 100 jou.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Liy pwenti vèt - dire leson 1 èdtan chak jou; memorize 1000 mo nan 150 jou (liy solid wouj + liy jòn 1 èdtan).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Liy pwenti ble - dire leson an se 0.5 èdtan chak jou; memorize 1000 mo nan 400 jou (liy solid wouj + liy jòn 30 minit).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikasyon</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplikasyon otè a pou anseye konpreyansyon pou tande ak pale nan nenpòt lang etranje.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikasyon android pou pratike pale nan yon lang etranje.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Plis sou aplikasyon an</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Pwoblèm prensipal yo nan aprantisaj</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Twòp mo pa nesesè. Lè w kòmanse aprann, ou bezwen sèlman tande epi itilize 100-300 mo ki pi komen yo. Men, nan lavi òdinè, ou tande tout lang etranje a nan yon fwa. Poutèt sa, ou aprann tou dousman. 70-80% nan mo yo pa nesesè nan kòmansman an - yo entèfere ak sonje mo enpòtan yo. Aplikasyon nou an retire mo ki pa nesesè nan diskou etranje.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Li difisil pou jwenn tèks enteresan. Li difisil pou jwenn liv ak sit entènèt nan lang w ap aprann nan. Nan aplikasyon sa a ou ka koute nenpòt liv ak sit. Yo ka menm ekri nan yon twazyèm lang ou pa konnen ditou.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Pratik pou antrene sou ale la. Pi bon fason pou pratike lapawòl se pandan w ap mache oswa sou wout pou w travay. Pou evite gade nan ekran an, ou ka kontwole aplikasyon an lè l sèvi avèk bouton sou kas ekoutè ou, telefòn, sourit Bluetooth, kontwòl remote oswa joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Preparasyon pou travay</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Chwazi gwosè diksyonè a. Endike konbyen mo ou vle antrene. Pa egzanp, 100–300 mo. Asire w ou vire sou tradiksyon AI. San li, yon tradiktè regilye (Google oswa Bing) ap travay, ki pa konnen ki jan yo senplifye tèks la.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Chwazi longè fraz la. Espesifye mo minimòm ak maksimòm aplikasyon an pral li alafwa. Pou kòmanse, li pi bon yo chwazi 2-5 mo (oswa yeroglif).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Chwazi lang. Endike lang natif natal ou ak lang etranje w ap etidye a.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Mete kanpe kontwòl yo. Bay glise oswa bouton sou telefòn ou ak kas ekoutè pou de aksyon: vwa fraz aktyèl la nan yon lang etranje; ale nan pwochen fraz la epi vwa li nan lang natif natal ou (sa a se pi bon fason pou pratike).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ki jan yo antrene</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klike nenpòt kote nan tèks la sou yon sit entènèt oswa nan yon liv. Aplikasyon an pral li premye fraz nan lang natif natal ou.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Eseye di fraz sa a byen fò nan lang w ap aprann nan.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klike sou bouton an pou w tande fraz sa a nan yon lang etranje. Konpare opsyon ou a ak opsyon AI a.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klike sou bouton kap vini an. Aplikasyon an pral li pwochen fraz la nan lang natif natal ou.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Karakteristik aplikasyon yo</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Louvri sit nan onglè ak dosye ki soti nan aparèy la (FB2, EPUB, DOCX, TXT ak achiv).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Li tèks nan lang natif natal ak lang etranje nan diferan vitès. Ou ka ralanti diskou etranje pou w konprann li pi byen.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Tradwi tèks atravè tradiktè entegre oswa atravè AI ou chwazi.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Sipòte sèvis konpatib ak OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Travay nan background nan. Ou ka fèmen ekran an, lekti ak jesyon tèks yo ap kontinye.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Sipòte kontwòl nenpòt bouton: sou telefòn la, sourit Bluetooth, kontwòl remote oswa klavye.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome ekstansyon pou pratike konpreyansyon koute nan diskou etranje.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Plis sou aplikasyon an</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Pwoblèm prensipal yo nan aprann lang yo</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Nan kòmansman fòmasyon an, yon moun ta dwe tande sèlman 100-300 mo ki pi komen yo. Men, nan diskou òdinè tout mo yo nan yon lang etranje yo tande. Poutèt sa, aprann se trè dousman. Nan kòmansman an, 70-80% nan mo yo pa nesesè. Yo sèlman entèfere ak sonje mo prensipal yo. Se poutèt sa, aplikasyon nou an retire mo ki pa nesesè nan diskou.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Gen videyo edikatif kote yo tande sèlman mo senp. Men, yo trè raz, ak moun kite etidye. Ou ka toujou jwenn videyo edikatif enteresan pou senk lang ki pi popilè nan mond lan. Pou lòt lang sa a se prèske enposib. Men, moun vle aprann lang nan nenpòt kalite videyo, tankou sa yo gade chak jou.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Preparasyon</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Chwazi gwosè diksyonè a. Endike konbyen mo ou vle antrene. Pou egzanp, soti nan 100 a 300 mo.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Pèmèt AI tradiksyon. Sa a se yon dwe. San AI, tradiksyon regilye ak aji vwa soti nan Google oswa Bing ap travay.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Chwazi lang. Tanpri endike lang natif natal ou ak lang w ap etidye a.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Mete etap la remonte. Chwazi tan an remonte ak pi devan. Pou débutan, opsyon ki pi bon an se 1 segonn.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ki jan yo antrene</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klike nenpòt kote nan tèks la sou yon sit entènèt oswa nan yon liv. Aplikasyon an pral li premye fraz nan lang natif natal ou.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Eseye di fraz sa a byen fò nan lang w ap aprann nan.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klike sou bouton an pou w tande fraz sa a nan yon lang etranje. Konpare opsyon ou a ak opsyon AI a.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klike sou bouton kap vini an. Aplikasyon an pral li pwochen fraz la nan lang natif natal ou.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Sipò</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Liv la ak sit entènèt yo gratis. Si metòd la te ede w, di lòt moun sou li oswa ekri otè a.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Liv</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Ki jan yo vin yon moun ki pale natif natal nan lang etranje nan 4 mwa\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Lang sit la</h2>"
+    }
+  }
+}

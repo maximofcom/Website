@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "jv",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Pindhah menyang bab buku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikasi</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Dhukungan</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kepiye carane dadi penutur asli basa asing sajrone 4 wulan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Cara paling cepet sinau basa manca.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ide utama metode kasebut yaiku kanthi cepet entuk pangerten saluran televisi, ngerteni makna umum, tanpa nganalisa rincian. Kabeh buku ing ngisor iki: klik ing bab kanggo nggedhekake.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Maca buku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplikasi Pengarang</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Ndhukung penulis</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Cara paling cepet sinau basa manca.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ide utama metodeku yaiku kanthi cepet entuk pangerten saluran televisi, ngerteni makna umum, tanpa ngerti rincian. Sampeyan ora sinau basa manca, sampeyan dadi penutur asli saka basa manca. Saluran televisi nduweni kacepetan dhuwur lan kapadhetan dhuwur saka basa lisan, sing bakal ngidini sampeyan entuk grammar lan kosakata maksimal. Ing tingkat iki, basa manca dijaga lan dikembangake kanthi gampang. Lan tujuan sampeyan tekan level iki, yen ora sinau basa asing bakal suwe.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Langkah sabanjure yaiku nonton serial TV, film, lan acara TV sabisa-bisa saben dina, nyoba ngerteni rincian pidato asing. Ing nem sasi sampeyan bakal ngerti nganti 80 persen wicara manca.  Ing sawetara taun maneh, sampeyan bakal ngerti nganti 95 persen wicara manca. Sawise ngerti saluran TV manca kanthi kuping, bakal gampang sinau maca, nulis lan nganggo basa manca.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Aja maca buku utawa subtitle ing basa manca yen sampeyan ora ngerti basa manca dening kuping.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Buku, subtitle minangka basa lisan sing diowahi saka sistem pendengaran menyang sistem visual. Iku kaya ngowahi mambu lan rasa menyang teks: \"Pisang iku kentang lan gula.\" Basa tulis minangka salah sawijining cara kanggo ngompres lan ngirimake basa lisan, mula ora bisa sinau basa asing kanthi cara iki. Contone, mbandhingake ukuran dialog cilik ing film sing disimpen minangka file video, file audio, lan file teks. Bentenipun antarane file iki kaping ewu - apa sampeyan mikir iki informasi sing ora perlu?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Contone, ukara \"Apa sing sampeyan tindakake dina iki?\" iku mung cara sampeyan bisa nulis. Ing basa lisan, frasa iki nduweni ewonan lafal. Iku gumantung ing karakteristik saka native speaker:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Basa pribumi</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Panggonan panggonan</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Status sosial</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Cacat wicara, penyakit</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Wong diwatesi dening spektrum basa pribumi, yaiku, dheweke ngomong lan krungu ing frekuensi swara tartamtu. Mulane, mung ing frekuensi iki dheweke bisa krungu basa manca lan ngomong basa manca.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistik nyuda basa lisan tanpa wates dadi sawetara tembung lan aturan gramatikal. Ing wektu sing padha, linguistik khusus ngrumitake basa tulis, sing ndadekake kita luwih adoh saka basa lisan asli.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Apa tulisan hieroglif? Iki nalika ejaan tembung lan transkripsi beda-beda saka siji liyane. Lan pranyata Inggris lan Arab uga sebagian tulisan hieroglif, kaya basa Cina. Kepiye carane bisa sinau basa manca kanthi cara iki?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Sampeyan bisa maca aksara asing kaya sing dikarepake, kayata huruf \"A\" minangka huruf \"B\", huruf \"B\" minangka \"274\", huruf \"C\" minangka \"ABC\" lan liya-liyane! Nanging iki ora bakal nyegah sampeyan ngerti basa asing sing ditulis. Kanthi cara iki, sampeyan nggawe versi dhewe saka basa manca, nanging yen sampeyan pengin komunikasi karo penutur asli saka basa manca, sampeyan ora bakal bisa ngerti saben liyane. Iki kedadeyan, contone, yen sampeyan sinau basa manca kanthi bantuan buku teks, tutorial, ing ngendi fonetik basa manca kira-kira diterangake kanthi swara saka basa asli sampeyan.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Apa bisa nglatih otot mung kanthi mental? Apa sampeyan mikir yen kanthi cara iki sampeyan bisa sinau ngerti wicara asing kanthi kuping (gerakan gendang telinga). Utawa sinau basa manca (obahe otot lambe lan ilat)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>A \"basa manca\" nyata tegese krungu \"basa manca\" lan kudu ndeleng \"basa manca\". Yen sampeyan mung ngrungokake pidato manca, nanging ora ndeleng konteks lengkap, sampeyan ora ngerti persis apa sing kedadeyan. Sampeyan mestine kanggo guess kabeh saka buku, nanging iku mokal kanggo njlèntrèhaké kabeh. Iki nuwuhake masalah carane milih terjemahan sing bener kanggo tembung manca saka sawetara opsi.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yen sampeyan sinau basa manca liwat serial televisi karo subtitles ing basa manca, ing kasunyatan, sampeyan sinau loro basa manca beda ing wektu sing padha - basa tinulis lan basa lisan. Lan amarga sistem visual manungsa sepuluh kaping luwih kuat tinimbang sistem pendengaran, sampeyan ngelingi tembung manca minangka gambar sawetara aksara asing, lan tembung audio ditindhes dening gambar iki. Mula, gampang banget sinau maca ing basa manca, lan ora bisa sinau ngrungokake serial televisi nganggo basa manca.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Tembung manca endi sing kudu dieling-eling saiki, tembung endi sing mengko, lan tembung endi sing ora kudu dieling-eling.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Sing paling angel nalika sinau basa manca yaiku kosakata. Meh kabeh tembung manca sing nyoba kanggo elinga, banjur lali. Alesan kanggo iki gampang banget, kekuwatan utama otak yaiku lali. Basa ibumu uga tansah dilalekake lan diuripake maneh amarga tansah ngrungokake, ngomong lan mikir nganggo basa ibumu. Tegese, kurang ngrungokake, ngomong lan mikir ing basa asli utawa manca, luwih cilik kosakata sampeyan.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Iku mokal kanggo ngelingi tembung manca pisanan! Saben nyoba kanggo ngelingi tembung manca (wektu ngginakaken kira-kira 5-30 detik saben tembung) utawa yen sampeyan krungu tembung manca iki ing film utawa teks (kurang saka detik saben tembung) nambah \"wektu panyimpenan\" tembung ing memori.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Upaya pisanan kanggo ngelingi tembung manca - \"urip panyimpenan\" saka tembung manca ing memori sampeyan kira-kira 15 menit (deleng ing Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Upaya kapindho kanggo ngelingi tembung manca utawa pangenalan pisanan saka tembung manca ing film utawa teks.. 1 jam.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Usaha katelu kanggo ngelingi tembung manca utawa pangenalan liya saka tembung manca ing film utawa teks.. 8 jam.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Upaya kaping papat kanggo ngelingi tembung manca utawa pangenalan katelu saka tembung manca ing film utawa teks.. 24 jam.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Priksa manawa bedane suwene wektu kanggo ngelingi siji tembung asing lan suwene wektu kanggo mbaleni tembung asing iki sapisan. Bedane 100 kali, nanging efeke padha!!! Mulane, supaya ora mbuwang wektu kanggo ngeling-eling tembung manca, sampeyan kudu terus-terusan mriksa kosakata sampeyan. Apa sing luwih apik tinimbang saluran warta TV sing mbaleni 100-300 tembung saben menit kanggo sampeyan?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Napa kertu nganggo tembung manca ora ana gunane? Ayo ngomong sampeyan pengin ngelingi tembung manca \"pepaya\". Saben dina maca lan krungu sewu tembung manca. Frekuensi tembung iki ing teks sapisan saben 20.000 tembung, yaiku, sampeyan bakal weruh tembung iki saben telung minggu lan bakal lali tembung iki sawise 15 menit. Pira tembung kaya ngono? Meh kabeh...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Mulane, sawise pirang-pirang taun sinau basa manca, kosakata sampeyan sawetara rolas tembung. Nanging yen sampeyan nonton saluran televisi kanthi kacepetan 100-200 tembung saben menit kanggo sawetara jam dina, sampeyan bisa ngelingi tembung langka kayata \"pepaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Pranyata saben tembung duwe kacepetan dhewe nalika sampeyan bisa ngapalake tembung iki. Yen kacepetan pangerten ngrungokake luwih murah, sampeyan mesthi bakal lali tembung iki.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Carane sinau tembung manca kanthi bener lan cepet.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Contone, sampeyan pengin ngelingi tembung manca \"manuk\". Ing basa asli sampeyan, tembung asing iki kira-kira kaya \"wit\", \"abang\", \"roda\". \"Manuk\" lan \"wit\" ora cukup pilihan kanggo memorizing tembung. Coba maneh. Sampeyan misale jek tembung manca iki meh padha karo tembung \"karya\", \"pitik\" ing basa asli sampeyan. \"Ayam\" minangka pilihan sing apik kanggo ngeling-eling tembung asing.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kayane sampeyan ora sinau basa manca, nanging sampeyan ngembangake basa asli kanthi sinonim. Banjur kanthi ngganti frekuensi internal, sampeyan ngalih saka basa pribumi menyang basa manca, kaya sampeyan ngalih saka basa pribumi menyang basa saru.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kepiye carane sampeyan mangsuli pitakon \"ha ha ha?\" (frekuensi basa manca tartamtu)? Aku mikir jawaban sampeyan bakal dadi \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammar ngalangi sampeyan sinau basa manca.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Sampeyan kudu nganalisa wicara manca lan ngeling-eling saben \"aturan gramatikal\" minangka siji tembung. Penting banget, ora ana grammar: adjectives, nouns, rong puluh lima wangun pasif saka tegang mangsa ngarep. Nalika sampeyan nemtokake tembung \"karya\" minangka kriya, sampeyan kakehan informasi sing ora perlu sing ngalangi sampeyan sinau basa manca. Tujuan sampeyan ora kanggo ngeling-eling aturan gramatikal, nanging kanggo latihan nganti rampung otomatis, kaya ing basa asli sampeyan.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar minangka pseudoscience. Contone, yen ing wicara colloquial nomer \"5\" asring ditemokake sawise nomer \"26\", banjur iki aturan gramatikal. Yen nomer liyane ana sawise nomer \"26\", iku pangecualian utawa idiom. Mulane, grammar mung nggambarake 5-10% basa lisan. Tegese, grammar yaiku matematika, sing dumadi saka rong puluh nganti telung puluh digit (a, m, s...), nanging ing kene kaping pindho loro ora padha karo papat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Yen ora bisa dipikirake lan sampeyan ngelingi kabeh grammar, mula sampeyan ora bakal bisa komunikasi karo penutur asli. Apa sampeyan ndeleng carane alon wong ngomong nggunakake buku grammar? Iki amarga prosesor otak sing overloaded karo aturan grammatical. Wong-wong iki kok mengko ngomong tanpa ngaso? Amarga padha mboko sithik ngotomatisasi grammar saka basa manca. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Kok apal kabeh matematika basa manca. Sampeyan bisa miwiti sajak langsung, mboko sithik nambah kerumitan aturan grammar.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Sinau mung siji basa manca ing wektu.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Aja srakah! Aja sinau loro utawa luwih basa manca ing wektu sing padha, yen ora, sampeyan ora bakal sinau basa apa wae. Tuladha:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Yen sampeyan sinau rong basa manca kanthi berurutan, sampeyan bakal nglampahi nem sasi kanggo saben basa manca.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Yen sampeyan sinau loro basa manca ing wektu sing padha, sampeyan bakal nglampahi 2 taun. Yen sampeyan sinau loro basa manca ing wektu sing padha, sampeyan bakal nglampahi 2 taun ing (jumlah basa manca sinau bebarengan kanggo daya loro).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Saben dina kudu ana 5-10 pelajaran 10-5 menit.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Secara total, durasi kelas kudu jam utawa luwih saben dina! Entuk interval minimal antarane pelajaran. Suwene jeda ing antarane kelas, tembung liyane sing dilalekake (pirsani Wikipedia \"Ebbinghaus Curve\"). 10 pelajaran saben 5 menit luwih apik tinimbang 5 pelajaran saben 10 menit. Suwene pelajaran, produktivitas sampeyan luwih elek ... Batesi durasi pelajaran ora luwih saka 10-15 menit. Yen sampeyan wis ngluwihi watesan wektu, mesthine mungkasi pelajaran lan lunga mangan, santai, lan dolanan. Durasi minimal pelajaran ora diwatesi, contone, menyang jamban lan nonton serial TV favorit sampeyan ing wektu sing padha. Tuladha:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Sampeyan duwe wulangan rong jam ing basa manca seminggu sepisan. Contone, sampeyan wis apal 100 tembung ing siji pelajaran. Kurva Ebbinghaus ngira yen sawise seminggu sampeyan bakal bisa ngelingi udakara 10-20 tembung. Nanging amarga sampeyan nyoba ngapalake akeh banget tembung asing ing siji wektu lan pelajaran sing dawa banget, sampeyan mung bisa ngelingi 0-5 tembung.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Sampeyan duwe limang pelajaran limang menit saben dina. Sampeyan apal 15 tembung manca anyar saben dina lan mbaleni tembung manca saka pelajaran sadurunge. Mangkono, ing seminggu sampeyan bakal ngelingi 100 tembung manca.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Kabeh basa manca duwe kesulitan sing padha.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Efek apik liyane saka metodeku yaiku kabeh basa manca duwe kesulitan sing padha. Cina = Inggris = Rusia = Turki lan liya-liyane. Ayo coba ngitung:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Jumlah tembung ing kabeh basa manca meh padha.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kerumitan basa Eropa lan Asia meh padha.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Ing pengalamanku, wong sing ora duwe pendidikan luwih cepet sinau basa manca.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Apa sing nggawe basa Timur luwih angel tinimbang basa liyane? Nulis! Ing basa Eropah, saben swara duwe huruf dhewe, lan ing basa Cina, saben tembung duwe karakter dhewe, sing kaping ewu luwih rumit. Malah nalika sinau basa Eropah \"gampang\", maca ing basa manca rampung suppresses pangerten ngrungokake; nalika sinau basa Cina, kabeh dadi ngipi elek ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kepiye carane bisa nganggo basa manca, nanging ora ngerti basa asing kanthi kuping?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Apa sampeyan krungu carane ora biasa wong sing lair budheg bisa ngomong? Senajan padha ngontrol saben gerakan saka ilat, lambe, AMBEGAN kanggo pronunciation \"bener\" saben swara, huruf, tembung. Nanging padha ora tau krungu wicara! Mula, aja nyoba nganggo basa manca sadurunge bisa ngerti basa manca iki kanthi kuping. Wong bodho nggawe paradoks nggunakake rumus gramatikal, nalika wong bisa \"ngomong\" basa manca, nanging ora ngerti wicara manca kanthi kuping.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Apa sampeyan butuh lafal sing bener ing basa manca? Yen ya, banjur ngrungokake lan ngomong akeh ing basa manca lan otak bakal nyetel pronunciation. Apa sebabe sampeyan nganggo basa asli tanpa logat?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Maca buku kanthi banter kanggo nambah lafal ing basa manca iku mboseni.  Lan lagu minangka pilihan sing paling apik! Aku milih rap kanggo latihan pronunciation. Sing banter luwih apik. Sampeyan ora perlu apal akeh lagu. Sampeyan mung kudu ngapalake siji utawa loro tembang ing basa manca, amarga kita nglatih lathi lan lambe kanggo ngucapake fonem basa asing.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Napa sampeyan kudu ndeleng wong sing nganggo basa manca?  Yen sampeyan ndeleng obahe penutur, sampeyan bakal luwih gampang ngerti omongane. Mengko, nalika sampeyan nyoba nganggo basa manca, sampeyan bakal kanthi ora sadar mbaleni obahe penutur kasebut.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ora bisa krungu utawa angel krungu sawetara fonem saka basa manca?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Apa sampeyan angel krungu sawetara huruf utawa tembung saka basa manca? Aja kuwatir, iki ora bakal ngalangi sampeyan sinau basa manca. Coba, contone, carane sampeyan dhewe kleru basa ibu. Aja sinau fonetik saka basa manca.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Apa sampeyan ndeleng eksperimen sing menarik karo teks sing kabeh huruf ing tembung acak, kajaba huruf pisanan lan pungkasan? Nanging teks isih tetep dingerteni! Iki uga kedadeyan nalika sinau basa manca. Sawetara aksara saka basa manca sampeyan langsung krungu, sawetara aksara sing wiwit krungu mung sawise sawetara sasi.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Sawetara basa duwe pirang-pirang o, kayata Vietnam. Utawa sawetara huruf \"s\", kayata ing basa Rusia. Kepiye carane nerangake bedane? Cara metu mung kanggo nonton lan ngrungokake basa manca kanggo dangu.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Apa sampeyan pengin sinau carane ndandani mobil sampeyan? Sampeyan arang kudu ndandani mobil, lan butuh wektu suwe kanggo sinau. Mulane, sampeyan luwih seneng ngubungi bengkel mobil. Apa sampeyan pengin sinau nulis? Apa sampeyan paling ora bisa nulis kaya intelijen buatan? ora..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Apa tingkat basa manca sing dibutuhake resik lan penerjemah?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Apa tingkat basa manca sing sampeyan butuhake? Apa sampeyan pengin kerja minangka juru basa bebarengan ing China utawa lelungan ing Prancis? Mungkin sampeyan pengin kaget kabeh wong kanthi lafal sing sampurna, kosakata 100 yuta tembung? Yen sampeyan butuh basa manca kanggo komunikasi saben dina, latihan lan dhukungan ora bakal entuk akeh wektu.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Yen sampeyan pengin kerja ing Arab Saudi utawa China kanggo wektu sing cendhak, kenapa sampeyan kudu Arab utawa Cina? Yagene sampeyan butuh nem sasi sinau basa manca yen sampeyan mung butuh basa manca sajrone setahun?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Yen sampeyan arep menyang luar negeri kanggo dangu, banjur latihan pangerten ngrungokake pidato manca sabisa. Sawetara sasi sadurunge budhal menyang negara liya, aktifake pidato asing sampeyan.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Yen sampeyan arep lunga ing 1-2 taun, banjur uga nglatih pangerten ngrungokake pidato manca sabisa. Lan nalika sampeyan tekan tingkat sing dikarepake ing basa manca, sampeyan kudu njaga basa manca ing memori kanthi bantuan saluran TV (mode siyaga). Lan uga, sawetara sasi sadurunge budhal menyang negara liya, aktifake pidato sampeyan.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Watesan umur 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Pratelan yen bocah sinau basa manca luwih cepet tinimbang wong diwasa iku omong kosong. Wong diwasa luwih cepet nganalisa grammar lan luwih cepet ngapalake tembung manca. Aku iki sebabe bocah-bocah ing umur 14-15 taun ora kudu sinau basa manca. Anak-anak nglampahi 7-10 taun ing lingkungan basa pribumi kanggo nggayuh tingkat sing digayuh wong diwasa sajrone nem sasi. Yen wong tuwa utawa kanca-kanca dudu penutur asli, mula bocah-bocah ora bakal ngerti basa manca. Aja nyiksa anak nganggo basa manca! Yen sampeyan ora yakin yen anak sampeyan bakal sinau utawa kerja ing negara liya, aja dipeksa sinau basa asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritma kanggo latihan kosakata, grammar, ngrungokake basa manca lan ngomong nganggo basa manca.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yen sampeyan pengin sinau basa manca, aja nggunakake film, podcast, mung nggunakake serial TV, anime. Amarga saben film, kartun duwe kosakata sing unik. Lan sampeyan kudu ngrungokake tembung sing paling umum saka basa manca kanggo dangu kanggo ngelingi tembung iki. Contone, sampeyan nonton film babagan dokter lan apal tembung \"stetoskop\" ing basa asing. Banjur sampeyan nonton film babagan dinosaurus, lan tembung \"stetoskop\" dilalekake. Akibaté, sampeyan ilang 10-30 detik.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ora kabeh serial TV cocok kanggo sinau basa manca. Yen sampeyan lagi sinau basa Inggris Amerika, aja lali kabeh acara TV nganggo aksen Inggris lan Italia. Iki padha karo sinau 2-3-4 basa manca ing wektu sing padha. Pisanan sampeyan kudu sinau basa Inggris Amerika, banjur sampeyan bisa kanthi gampang sinau aksen Inggris lan India.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Caraku mung nggunakake siji subtitle:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Subtitle pisanan yaiku subtitle asli, sing diterjemahake dening Penerjemah Online (contone, terjemahan otomatis saka YouTube) menyang basa asli sampeyan. Penerjemah Online kadhangkala duwe masalah karo tata basa. Nanging Penerjemah Online nindakake terjemahan tembung sing apik, kanthi nggatekake konteks umum.  Iki nylametake kita saka ngira terjemahan tembung saka 10-20 opsi ing kamus. Lan utamane usaha sing ora ana guna kanggo ngelingi kabeh opsi terjemahan kanggo tembung manca. Penting banget yen urutan tembung sing diterjemahake ing subtitle meh padha karo video asline. Lan sing paling penting, sampeyan ora bisa maca ing basa manca: kamus, subtitle asli, buku, yen sampeyan durung tekan tingkat pangerten ngrungokake saluran televisi manca.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Subtitle kapindho yaiku subtitle asli. Gunakake, contone, kanggo ujian mlebu internasional.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sadurunge sinau basa manca, milih serial televisi karo Kapadhetan dhuwur saka dialog. Yen seri TV sing ora dingerteni, mula nonton sethithik nganggo basa ibu kanggo ngevaluasi kualitas, kerumitan lan kapadhetan dialog ing seri TV kasebut.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabel kasebut nuduhake seri TV sing aku sinau basa Inggris. Coba nyuda jumlah transisi saka seri televisi sing prasaja menyang saluran televisi sing kompleks. Nanging mboko sithik nambah kangelan saka seri TV supaya ora kakehan tembung anyar lan aturan grammar.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vocabulary.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Tata basa.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Wicara.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Tingkat mlebu.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serial TV Alf, Kanca.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serial TV Alf lan Kanca.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Tingkat rata-rata.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serial TV American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri Loro lan Setengah Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri Loro lan Setengah Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>tingkat dhuwur.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serial TV The Simpsons, Teori Big Bang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Pangerten ngrungokake lancar saluran televisi.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Yen sampeyan durung nemokake seri utawa anime ing basa manca sing dikarepake, banjur gunakake video kanthi subtitle (Youtube, Netflix, intelijen buatan).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ora perlu nonton serial televisi saka wiwitan nganti musim pungkasan, utawa ngerti serial televisi kanthi kuping. Kadhangkala nonton seri televisi sing luwih rumit utawa saluran TV manca; Yen sampeyan ngerti makna umum saka dialog, banjur mlumpat menyang tingkat sabanjuré saka kerumitan serial televisi. Contone, sawise patang musim Kanca, sampeyan wiwit ngerti akeh dialog ing Teori Big Bang, banjur mlumpat nonton Teori Big Bang. Lan yen, sawise limang musim The Simpsons, sampeyan wis mulai ngerti komentator politik ing CNN, banjur pindhah menyang tingkat paling dhuwur ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Aku bosen sinau basa manca kanthi bantuan siji seri televisi, mula aku nonton 3-5 seri televisi kanthi kerumitan sing padha, ngalih ing antarane saben 2-5 menit. Contone, seri televisi \"Two and a Half Men\" padha karo kerumitan serial televisi \"Friends\", lan \"American Dad\" kira-kira padha karo \"Family Guy.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Tingkat \"Chaos\". Ing sinau basa manca, mung 2-3 sasi pisanan angel.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Sampeyan kudu milih seri TV sing paling gampang kanggo sinau basa manca. Ing tingkat iki, kita ora ngerti ngendi wiwitan lan pungkasan tembung ing wicara manca. Yen sampeyan ngerti dialog sethithik ing serial televisi, mula kudu terus nonton serial televisi, ora perlu nggoleki kabeh tembung sing ora dingerteni ing kamus. Yen sampeyan ora ngerti dialog kasebut, gulung maneh video kasebut kaping 1-2-3. Dibagi dialog sing dawa dadi 1-2 segmen detik, kayata ing ngendi aktor ngaso utawa njupuk ambegan. Sabanjure yaiku algoritma ing ngisor iki:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Apa sampeyan ngerti dialog sawise 1-2-3 repetisi?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>ya wis. Kita terus nonton serial TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ora. Kita tindakake algoritma.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Apa sampeyan kerep krungu tembung sing ora bisa dingerteni ing tuturan manca sing awujud tembung utawa setengah tembung utawa sawetara tembung ing tuturan manca? Iki bisa dadi tembung standar (\"meja\", \"kita\", \"reged\", \"do\") utawa tembung sing diowahi kanthi aturan gramatikal (\"ijo\", \"rampung\", \"tambang\"). Apal tembung minangka tembung sing digunakake ing kahanan tartamtu, lan dudu minangka tembung ing wangun \"kata kerja sing ora duwe aturan baku\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kesalahan sing padha kedadeyan ing kene nalika sampeyan apal kabeh nomer ing wektu sing padha. Lan nalika sampeyan nyoba ngucapake angka \"5\", sampeyan kudu ngetung saka nomer \"1\" nganti nomer \"5\".  Saben nomer kudu diapalake kanthi kapisah; sampeyan bakal nemoni nomer \"0\" lan \"1\" ing sasi kapisan sinau basa manca minangka nomer paling umum, lan nomer \"9\" bakal ketemu sampeyan sawetara sasi mengko. Tembung “kula”, “kula”, “kursi”, “kula” menika wonten sekawan tembung, boten prelu dipunkelompokaken.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pilih mung tembung sing paling umum kanggo diapalake ing wicara manca. Sawise nyoba pisanan kanggo ngelingi tembung ing memori, yen ing 15 menit sampeyan ora nemoni tembung iki ing serial televisi maneh, sampeyan bakal lali tembung iki. Sawise nyoba kaping pindho kanggo ngelingi tembung, sampeyan bakal duwe udakara 1 jam kanggo nemoni tembung iki ing serial TV, upaya kaping telu yaiku 8 jam, upaya kaping papat yaiku 24 jam. Tegese, tembung iki kudu kerep katon ing serial televisi supaya sampeyan ora bakal lali tembung iki. Yen pesawat ora njupuk kacepetan luwih saka 180 kilometer per jam, iku ora bakal take off.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>ya wis. Sampeyan mesthi wis krungu sawetara tembung sing ora dingerteni ing wicara asing kaping pirang-pirang. Coba golek tembung iki ing subtitle ing basa ibu sampeyan. Yen sampeyan ora yakin manawa sampeyan nemokake tembung sing bener ing subtitle ing basa ibu, lewati tembung kasebut sabanjure. Yen wis yakin, banjur rungokna perangane dialog ping 1-2-3 panggonane tembung iki supaya bisa ngrungokake lan ngelingi tembung iki kanthi becik. Yen tembung kasebut pancen umum ing wicara manca, mula sampeyan bakal weruh tembung iki maneh lan maneh. Sawise saben ketemu karo tembung iki, wektu panyimpenan tembung iki ing memori sampeyan bakal nambah. Aja nggatekake tembung langka! Perangan kepinginan kanggo apal kabeh tembung ing basa manca sing sampeyan ora ngerti! Ora ana gunane! Yen sampeyan ora bisa nemokake sinonim kanggo ngelingi tembung ing 10-20 detik, banjur ninggalake tembung iki kanggo wektu sabanjuré.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ora Pindhah luwih bebarengan algoritma.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Sampeyan ngerti meh kabeh tembung ing basa manca, nanging sampeyan ora ngerti dialog?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>ya wis. Iki tegese masalah kasebut ana hubungane karo gramatika. Ing 20-30 detik sampeyan kudu nganalisa dialog ing serial televisi, apa tembung manca lan carane tembung iki mbentuk aturan gramatikal (\"Yen .., banjur ..\", \"Padha kudu ..\", \".. dibangun ..\"). Yen sampeyan rumangsa angel banget kanggo sampeyan, lewati dialog iki sabanjure.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Yen sampeyan ngerti tembung manca sing mbentuk struktur gramatikal dialog, evaluasi sepira kerepe sampeyan nemoni aturan gramatikal iki (\"Aku bakal,\" \"sampeyan ora bakal\"). Yen sampeyan mikir sampeyan arang ndeleng konstruksi gramatikal kasebut, mula aja mbaleni dialog kasebut ing serial televisi. Yen misale jek sampeyan kerep nemoni ekspresi gramatikal kasebut, banjur ngrungokake dialog kasebut ing serial televisi kaping pirang-pirang. Rungokake kanthi teliti tembung-tembung ing wicara manca sing mbentuk aturan gramatikal, lan elinga minangka siji tembung, sajak. Contone, kaya lafal nomer telpon. \"1, 2, 3, 4, 5\" muni luwih apik tinimbang \"5, 6, 2, 2\" utawa \"56, 22.\" Sampeyan kudu ngrungokake \"5, 6, 2, 2\" nganti suwe kanggo ngotomatisasi aturan tata basa iki. \"Dheweke kudu\", \"Sampeyan kudu amarga\" rong tembung sing beda.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>No. Waca subtitle lan terus nonton serial TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Sisih paling angel wis rampung! Kita nyoba nganggo basa manca.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Yen sampeyan mikir yen sampeyan duwe level sing cukup kanggo nonton serial TV sing prasaja, mula mung nonton serial TV sajrone 1-2 jam saben dina kanggo njaga basa asing ing memori sampeyan. Mangkono, ing 1-2 taun, sampeyan bakal tekan tingkat pangerten saluran televisi. Nanging yen sampeyan pengin cepet tekan tingkat paling dhuwur, banjur ngganti algoritma sethitik.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Sampeyan kudu terus-terusan ngrungokake tembung-tembung ing wicara manca sing nggawe grammar saka basa manca. Nanging amarga iki, jumlah episode serial televisi sing ditonton suda, lan mulane wutah kosakata sampeyan mandheg. Carane ngatasi masalah iki?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Nonton seri TV sing tantangan kanggo nambah kosakata; Aja nganalisa grammar ing seri TV kasebut; Nglampahi 70% wektu sampeyan ing serial TV iki.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Kanggo sinau grammar, gunakake serial televisi kanthi jumlah tembung sing ora dingerteni saka basa manca; aja apal tembung nalika nonton serial televisi iki; Nglampahi 30% wektu sampeyan ing serial TV iki.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ing tingkat iki sampeyan bisa nglatih wicara. Yen sampeyan ora ngerti basa manca ing tingkat sing pengin diomongake, sampeyan kudu terus sinau kosakata lan tata basa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Ing wiwitan sampeyan kudu ngomong tanpa endings nouns, tenses kriya, idioms.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gunakake tembung lan aturan tata basa sing sampeyan eling sajrone 2-3 detik pisanan!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Aja nggunakake buku teks lan kamus!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Aja kuwatir babagan lafal sing bener!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Contone, sampeyan pengin ngucapake ukara \"Sampeyan kudu menyang toko lan tuku susu\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Sampeyan. Ana. Banget\" iku pisanan nyoba kanggo ngomong. Sabanjure, sampeyan nuding menyang arah toko lan menyang botol susu kosong.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Susu. Sampeyan kudu \"- nyoba kaping pindho ing minggu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Sampeyan. Jual. Toko. Susu \"- ing telung minggu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ora perlu ngapalake tembung manca lan aturan tata basa sing ora dingerteni ing kene!  Sampeyan kudu nyoba ngucapake tembung kasebut kaping pirang-pirang, banjur bakal kanthi otomatis.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Sugeng rawuh! Sampeyan saiki dadi penutur asli. Ngrungokake pidato manca lan ngomong basa manca diproses dening otak tanpa partisipasi pikiran sadar.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Yen sampeyan tekan level seri TV sing angel, sampeyan ora misahake seri TV kanggo grammar lan seri TV kanggo kosakata. Nonton seri TV kanthi kacepetan maksimal, coba ngaso kurang kanggo nonton seri TV sabisa-bisa. Nanging sampeyan kudu ngerti akeh dialog ing serial TV supaya kasengsem. Apal mung tembung manca sing paling kerep ing dialog saben 2-5 menit lan analisa grammar kalimat sing ora bisa dingerteni ing serial televisi saben 3-10 menit. Terus nyepetake, coba mandheg mandheg ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Masalah utama ing level iki yaiku sampeyan kudu terus-terusan meksa sinau. Sampeyan pengin santai lan nonton serial TV, nanging sampeyan ora bisa nindakake. Sampeyan kudu terus-terusan ngrungokake pidato manca nalika nonton serial televisi.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Nalika sampeyan wiwit ngerti seri televisi Komplek, kadhangkala nguripake saluran warta manca. Apa sampeyan siap pindhah menyang level sing paling angel - level saluran TV? Sampeyan kudu ngerti umume dialog ing saluran warta manca.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Sawetara dina pisanan sampeyan bakal stupor amarga sampeyan ora ngerti ucapan manca ing saluran TV manca. Ngenteni sethithik. Umume tembung manca sing sampeyan ora ngerti sing sampeyan krungu ing TV yaiku sing sampeyan wis ngerti. Sawise sawetara wektu sampeyan bakal ngrasa yen sampeyan wis mulai ngerti. Algoritma kanggo saluran TV padha karo algoritma kanggo seri televisi sing kompleks. Cukup aja nonton saluran TV sing alon utawa angel, kayata \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Sinau basa manca wis rampung.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Bukti matematika caraku sinau basa manca.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Sinau mung siji basa manca ing wektu.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Aja dangu sinau basa manca.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Sinau basa manca saben dina.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Garis kuning minangka tembung sing lali. Kurang sinau basa manca, saya gedhe kemiringan kurva, luwih akeh tembung asing sing lali (durasi pelajaran basa manca yaiku 2 jam, 1 jam lan 30 menit).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Garis padhet abang minangka tujuan sampeyan sinau 1000 tembung sajrone 100 dina.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Garis titik ijo - durasi pelajaran 1 jam saben dina; ngapalake 1000 tembung sajrone 150 dina (garis padat abang + garis kuning 1 jam).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Garis titik biru - durasi pelajaran yaiku 0,5 jam saben dina; ngapalake 1000 tembung sajrone 400 dina (garis padat abang + garis kuning 30 menit).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikasi</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplikasi penulis kanggo mulang pemahaman ngrungokake lan ngomong ing basa manca.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikasi Android kanggo latihan ngomong nganggo basa manca.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Luwih lengkap babagan aplikasi kasebut</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Masalah utama ing sinau</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Kakehan tembung sing ora perlu. Nalika sampeyan miwiti sinau, sampeyan mung perlu ngrungokake lan nggunakake 100-300 tembung sing paling umum. Nanging ing urip biasa, sampeyan krungu kabeh basa manca bebarengan. Amarga iki, sampeyan sinau alon-alon. 70-80% tembung ora dibutuhake ing wiwitan - padha ngganggu ngelingi tembung-tembung penting. Aplikasi kita mbusak tembung sing ora perlu saka wicara manca.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Iku angel golek teks menarik. Pancen angel golek buku lan situs web ing basa sing sampeyan sinau. Ing aplikasi iki, sampeyan bisa ngrungokake buku lan situs apa wae. Malah bisa ditulis nganggo basa katelu sing sampeyan ora ngerti.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Trep kanggo olahraga ing Go. Cara sing paling apik kanggo latihan wicara yaiku nalika mlaku-mlaku utawa ing dalan kerja. Supaya ora ndeleng layar, sampeyan bisa ngontrol aplikasi nggunakake tombol ing headphone, telpon, mouse Bluetooth, remot kontrol utawa joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Nyiapake kanggo karya</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pilih ukuran kamus. Tuduhake jumlah tembung sing pengin dilatih. Contone, 100-300 tembung. Pesthekake kanggo nguripake terjemahan AI. Tanpa iku, penerjemah biasa (Google utawa Bing) bakal bisa digunakake, sing ora ngerti carane nyederhanakake teks kasebut.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pilih dawa tembung. Nemtokake tembung minimal lan maksimal sing bakal diwaca aplikasi sekaligus. Kanggo miwiti, luwih becik milih 2-5 tembung (utawa hieroglif).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pilih basa. Tandhani basa pribumi lan basa manca sing sampeyan sinau.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Nggawe kontrol. Temtokake geser utawa tombol ing telpon lan headphone kanggo rong tumindak: swarane tembung saiki ing basa manca; pindhah menyang frasa sabanjuré lan swara ing basa ibu (iki cara paling apik kanggo latihan).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Carane nglatih</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik ing ngendi wae ing teks ing situs web utawa ing buku. Aplikasi bakal maca frasa pisanan ing basa ibu sampeyan.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Coba ucapake tembung iki kanthi banter ing basa sing sampeyan sinau.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol kanggo ngrungokake frasa iki ing basa manca. Bandhingake pilihan sampeyan karo pilihan AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol sabanjure. Aplikasi bakal maca frasa sabanjure ing basa ibu sampeyan.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Fitur aplikasi</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Mbukak situs ing tab lan file saka piranti (FB2, EPUB, DOCX, TXT lan arsip).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Maca teks ing basa pribumi lan manca kanthi kecepatan sing beda. Sampeyan bisa alon mudhun wicara manca kanggo ngerti luwih.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Nerjemahake teks liwat penerjemah sing dibangun utawa liwat AI sing sampeyan pilih.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Ndhukung layanan sing kompatibel karo OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Dianggo ing latar mburi. Sampeyan bisa mateni layar, maca lan manajemen teks bakal terus.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Ndhukung kontrol tombol apa wae: ing telpon, mouse Bluetooth, remot kontrol utawa keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ekstensi Chrome kanggo latihan pangerten ngrungokake pidato asing.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Luwih lengkap babagan aplikasi kasebut</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Masalah utama ing sinau basa</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Ing wiwitan latihan, wong kudu krungu mung 100-300 tembung sing paling umum. Nanging ing wicara biasa kabeh tembung saka basa manca krungu. Amarga iki, sinau banget alon. Ing wiwitan, 70-80% tembung ora dibutuhake. Padha mung ngganggu ngelingi tembung utama. Mulane, aplikasi kita mbusak tembung sing ora perlu saka wicara.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ana video pendidikan sing mung dirungokake tembung-tembung prasaja. Nanging dheweke bosen banget, lan wong-wong mandheg sinau. Sampeyan isih bisa nemokake video pendidikan sing menarik kanggo limang basa sing paling populer ing donya. Kanggo basa liyane, iki meh ora mungkin. Nanging wong pengin sinau basa saka video apa wae, kayata sing ditonton saben dina.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Persiapan</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pilih ukuran kamus. Tuduhake jumlah tembung sing pengin dilatih. Contone, saka 100 nganti 300 tembung.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktifake terjemahan AI. Iki kudu. Tanpa AI, terjemahan reguler lan akting swara saka Google utawa Bing bakal bisa digunakake.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pilih basa. Tuduhake basa ibu lan basa sing sampeyan sinau.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Setel langkah mundur. Pilih wektu mundur lan maju. Kanggo pamula, pilihan sing paling apik yaiku 1 detik.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Carane nglatih</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik ing ngendi wae ing teks ing situs web utawa ing buku. Aplikasi bakal maca frasa pisanan ing basa ibu sampeyan.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Coba ucapake tembung iki kanthi banter ing basa sing sampeyan sinau.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol kanggo ngrungokake frasa iki ing basa manca. Bandhingake pilihan sampeyan karo pilihan AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol sabanjure. Aplikasi bakal maca frasa sabanjure ing basa ibu sampeyan.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Dhukungan</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku lan situs web gratis. Yen cara kasebut mbantu sampeyan, critakna marang wong liya utawa nulis menyang penulis.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Carane dadi penutur asli basa asing sajrone 4 wulan\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Basa situs</h2>"
+    }
+  }
+}

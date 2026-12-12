@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "uz",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Kitob bo'limlariga o'ting</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Kitob</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ilovalar</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Qo'llab-quvvatlash</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Qanday qilib 4 oy ichida chet tillarida ona tilida so'zlashuvchi bo'lish mumkin</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Chet tillarini o'rganishning eng tezkor usuli.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Usulning asosiy g'oyasi - tafsilotlarni tahlil qilmasdan, umumiy ma'noni tushunish, televizion kanallarni eshitish orqali tezda tushunishdir. Butun kitob quyida: uni kengaytirish uchun bobni bosing.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Kitob o'qing</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Muallifning arizalari</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Muallifni qo'llab-quvvatlang</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Kitob</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Chet tillarini o'rganishning eng tezkor usuli.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Mening usulimning asosiy g'oyasi - tafsilotlarni tushunmasdan, umumiy ma'noni tushunib, televizion kanallarni eshitish orqali tezda tushunishdir. Siz chet tilini o'rganmaysiz, siz chet tilining ona tiliga aylanasiz. Televizion kanallar og'zaki nutqning yuqori tezligi va yuqori zichligiga ega, bu sizga maksimal grammatika va lug'atga erishish imkonini beradi. Bu darajada chet tili hech qanday qiyinchiliksiz saqlanadi va rivojlanadi. Va sizning maqsadingiz - bu darajaga erishish, aks holda chet tilini o'rganish abadiy davom etadi.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Keyingi qadam, chet el nutqining tafsilotlarini tushunishga harakat qilib, har kuni imkon qadar ko'proq seriallar, filmlar va teleko'rsatuvlarni tomosha qilishdir. Olti oy ichida siz xorijiy nutqning 80 foizini tushunasiz.  Yana bir necha yil ichida siz xorijiy nutqning 95 foizini tushunasiz. Xorijiy telekanallarni quloq bilan tushunganingizdan so'ng, chet tilini o'qish, yozish va gapirishni o'rganish oson bo'ladi.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Agar siz chet tilini quloqqa tushunmasangiz, chet tilida kitoblar yoki subtitrlarni o'qimang.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Kitoblar, subtitrlar eshitish tizimidan vizual tizimga aylantirilgan nutq tilidir. Bu hid va ta'mni matnga aylantirishga o'xshaydi: \"Banan - kartoshka va shakar\". Yozma til og'zaki tilni siqish va uzatish usullaridan biridir, shuning uchun chet tilini bu tarzda o'rganish mumkin emas. Masalan, video fayl, audio fayl va matn fayli sifatida saqlagan filmdagi kichik dialogning o'lchamlarini solishtiring. Ushbu fayllar orasidagi farq minglab marta - bu keraksiz ma'lumot deb o'ylaysizmi?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Masalan, “Bugun nima qilyapsan?” iborasi. uni yozishingizning yagona yo'li. Og'zaki tilda bu ibora minglab talaffuzga ega. Bu ona tilida so'zlashuvchining xususiyatlariga bog'liq:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Mahalliy til</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Yashash joyi</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Ijtimoiy holat</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Nutq nuqsonlari, kasalliklar</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Inson o'z ona tilining spektri bilan cheklangan, ya'ni u ma'lum tovush chastotalarida gapiradi va eshitadi. Shunga ko'ra, faqat shu chastotalarda u chet tillarini eshitishi va chet tillarida gaplashishi mumkin.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Tilshunoslik cheksiz so'zlashuv tilini oz sonli so'zlar va grammatik qoidalarga qisqartiradi. Shu bilan birga, tilshunoslik yozma tilni ayniqsa murakkablashtiradi, bu esa bizni asl nutqiy tildan yanada uzoqlashtiradi.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Ieroglif yozuvi nima? Bunda so‘zning yozilishi va transkripsiyasi bir-biridan farq qiladi. Va ma'lum bo'lishicha, ingliz va arab tillari ham xitoy tili kabi qisman ieroglif yozuvidir. Qanday qilib chet tilini shu tarzda o'rganish mumkin?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Xohlagancha xorijiy harflarni o'qishingiz mumkin, masalan, \"A\" harfini \"B\" harfi, \"B\" harfini \"274\", \"C\" harfini \"ABC\" va hokazo! Ammo bu yozma chet tilini tushunishingizga to'sqinlik qilmaydi. Shunday qilib, siz o'zingizning xorijiy tilingiz versiyasini yaratasiz, lekin agar siz chet tilida so'zlashuvchi bilan muloqot qilishni istasangiz, bir-biringizni tushuna olmaysiz. Bu, masalan, agar siz chet tilini darsliklar, o'quv qo'llanmalar yordamida o'rgansangiz sodir bo'ladi, bu erda chet tilining fonetikasi taxminan ona tilingiz tovushlari bilan tavsiflanadi.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Mushaklaringizni faqat aqliy jihatdan mashq qilish mumkinmi? Nima uchun shunday deb o'ylaysiz, siz chet el nutqini quloq orqali tushunishni o'rganishingiz mumkin (quloq pardasi harakati). Yoki chet tilida gapirishni o'rganasizmi (lablar va til mushaklarining harakati)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Haqiqiy “xorijiy til” degani “xorijiy til”ni eshitish va “xorijiy til”ni albatta ko‘rish demakdir. Agar siz faqat xorijiy nutqni tinglasangiz-u, lekin to'liq kontekstni ko'rmasangiz, unda nima bo'layotganini aniq bilmaysiz. Siz kitobdan hamma narsani taxmin qilishingiz kerak, ammo hamma narsani tasvirlab bo'lmaydi. Bu bir nechta variantlardan xorijiy so'z uchun to'g'ri tarjimani qanday tanlash masalasini ko'taradi.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Agar siz chet tilidagi subtitrli teleseriallar orqali chet tilini o'rgansangiz, aslida siz bir vaqtning o'zida ikki xil chet tilini - yozma va og'zaki tilni o'rganasiz. Insonning ko‘rish tizimi eshitish tizimidan o‘n barobar kuchliroq bo‘lgani uchun esa bir qancha xorijiy harflar tasviri sifatida chet so‘zni eslab qolasiz va audio so‘z bu rasm orqali bosiladi. Shuning uchun, chet tilida o'qishni o'rganish juda oson, va chet tilida teleseriallarni tinglashni o'rganish mumkin emas.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Qaysi xorijiy so'zlarni hozir yodlash kerak, qaysi so'zlarni keyinroq va qaysi so'zlarni hech qachon yodlamaslik kerak.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Chet tilini o'rganishda eng qiyin narsa bu so'z boyligi. Siz eslashga uringan deyarli barcha xorijiy so'zlarni bir muncha vaqt o'tgach unutasiz. Buning sababi juda oddiy, miyaning asosiy super kuchi unutishdir. Ona tilingiz ham doimo unutilib, yangilanib boraveradi, chunki siz doimo ona tilingizda tinglaysiz, gapirasiz va fikr yuritasiz. Ya’ni ona tilingizda yoki chet tilingizda qancha kam tinglasangiz, gapirsangiz va fikr yuritsangiz, so‘z boyligingiz shunchalik kam bo‘ladi.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Chet so'zni birinchi marta eslab qolishning iloji yo'q! Chet so'zni eslab qolish uchun qilgan har bir urinish (har bir so'z uchun taxminan 5-30 soniya vaqt) yoki ushbu xorijiy so'zni filmlar yoki matnlarda eshitsangiz (har bir so'z uchun bir soniyadan kam) xotirangizdagi so'zning \"saqlash vaqtini\" oshiradi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Chet so'zni eslab qolishga birinchi urinish - xorijiy so'zning xotirangizdagi \"saqlash muddati\" taxminan 15 daqiqani tashkil qiladi (Vikipediya \"Ebbinghaus Curve\" ga qarang).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Chet so'zni eslab qolishga ikkinchi urinish yoki film yoki matnda xorijiy so'zni birinchi marta tanib olish.. 1 soat.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Chet so'zni eslab qolishga uchinchi urinish yoki film yoki matnda xorijiy so'zni ikkinchi marta tanib olish.. 8 soat.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Chet so'zni eslab qolishga to'rtinchi urinish yoki film yoki matnda xorijiy so'zni uchinchi tan olish.. 24 soat.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Bitta xorijiy so'zni eslab qolish uchun qancha vaqt kerakligini va bu xorijiy so'zni bir marta takrorlash uchun qancha vaqt ketishiga e'tibor bering. Farqi 100 marta, lekin ta'siri bir xil!!! Shuning uchun, xorijiy so'zlarni yodlashga vaqt sarflamaslik uchun siz doimo so'z boyligingizni ko'rib chiqishingiz kerak. Siz uchun daqiqada 100-300 so'zni takrorlaydigan telekanallardan yaxshiroq nima bo'lishi mumkin?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Nima uchun chet el so'zlari yozilgan kartalar foydasiz? Aytaylik, siz “papayya” xorijiy so‘zini eslamoqchisiz. Har kuni minglab xorijiy so'zlarni o'qiysiz va eshitasiz. Matndagi bu so'zning chastotasi 20 000 so'z uchun bir marta, ya'ni siz bu so'zni har uch haftada bir marta ko'rasiz va 15 daqiqadan so'ng bu so'zni unutasiz. Sizda qancha shunday so'zlar bor? Deyarli hammasi...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Shuning uchun ko'p yillar davomida chet tilini o'rganganingizdan so'ng, sizning so'z boyligingiz bir necha o'nlab so'zlardan iborat. Ammo agar siz kuniga bir necha soat davomida daqiqada 100-200 so'z tezlikda televizor kanallarini tomosha qilsangiz, \"papayya\" kabi noyob so'zlarni eslab qolishingiz mumkin.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ma’lum bo‘lishicha, har bir so‘zning o‘ziga xos tezligi bo‘ladi, qachonki bu so‘zni yodlash mumkin. Tinglab tushunish tezligi pastroq bo'lsa, bu so'zni albatta unutasiz.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Qanday qilib chet el so'zini to'g'ri va tez o'rganish kerak.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Misol uchun, siz \"qush\" xorijiy so'zini eslashni xohlaysiz. Sizning ona tilingizda bu xorijiy so'z taxminan \"daraxt\", \"qizil\", \"g'ildirak\" kabi eshitiladi. \"Qush\" va \"daraxt\" so'zni yodlash uchun etarlicha yaxshi variant emas. Yana bir urinish. Sizningcha, bu xorijiy so'z sizning ona tilingizdagi \"ish\", \"tovuq\" so'zlariga o'xshaydi. \"Tovuq\" - chet el so'zini yodlash uchun ajoyib imkoniyat.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Go‘yo siz chet tilini o‘rganmayapsiz, lekin o‘z ona tilingizni sinonimlar bilan kengaytirayotganga o‘xshaysiz. Keyin esa ichki chastotangizni o‘zgartirib, ona tilingizdan behayo tilga o‘tganingizdek, ona tilingizdan chet tiliga o‘tasiz.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>\"Ha ha ha?\" Degan savolga qanday javob bergan bo'lardingiz? (ma'lum bir chet tilining chastotasi)? Menimcha, sizning javobingiz \"la la la\" bo'ladi.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammatika chet tilini o'rganishingizga xalaqit beradi.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Siz mustaqil ravishda xorijiy nutqni tahlil qilishingiz va har bir \"grammatik qoidani\" bitta so'z sifatida yodlashingiz kerak. Juda muhim, grammatika bo'lmasligi kerak: sifatlar, otlar, kelajak zamonning yigirma beshinchi passiv shakli. \"Ish\" so'zini fe'l sifatida aniqlaganingizda, siz o'zingizni chet tilini o'rganishga to'sqinlik qiladigan keraksiz ma'lumotlar bilan ortiqcha yuklaysiz. Maqsadingiz grammatik qoidani yodlab olish emas, balki o'z ona tilingizda bo'lgani kabi u to'liq avtomatik holga kelguncha mashq qilishdir.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammatika soxta fandir. Misol uchun, agar so'zlashuv nutqida \"5\" raqami ko'pincha \"26\" raqamidan keyin topilsa, bu grammatik qoidadir. Agar “26” raqamidan keyin boshqa raqam kelsa, bu istisno yoki idiomadir. Shuning uchun grammatika og'zaki nutqning atigi 5-10 foizini tavsiflaydi. Ya'ni, grammatika matematika bo'lib, u yigirma-o'ttiz raqamdan iborat (a, m, s...), lekin bu erda ikki karra ikki to'rtga teng emas.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Agar aqlga sig'maydigan narsa ro'y bersa va siz barcha grammatikani eslab qolsangiz, unda siz ona tilida so'zlashuvchilar bilan muloqot qila olmaysiz. Grammatika kitoblari yordamida odamlar qanchalik sekin gapirishlarini ko'rdingizmi? Buning sababi, ularning miya protsessorlari grammatik qoidalar bilan ortiqcha yuklangan. Nega bu odamlar keyin to'xtamasdan gapirishadi? Chunki ular asta-sekin chet tili grammatikasini avtomatlashtirmoqda. \"Rep\" \"Qofiyalash\" \"MCing.\" \"La-la-la.\" Nega chet tilining barcha matematikasini yodlash kerak. Siz grammatik qoidalarning murakkabligini asta-sekin oshirib, darhol qofiyalashni boshlashingiz mumkin.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Bir vaqtning o'zida faqat bitta chet tilini o'rganing.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ochko'z bo'lmang! Bir vaqtning o'zida ikki yoki undan ortiq chet tilini o'rganmang, aks holda siz hech qanday tilni o'rganmaysiz. Misol:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Agar siz ikkita chet tilini ketma-ket o'rgansangiz, har bir chet tiliga olti oy vaqt ajratasiz.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Agar siz bir vaqtning o'zida ikkita chet tilini o'rgansangiz, unga 2 yil sarflaysiz. Agar siz bir vaqtning o'zida ikkita chet tilini o'rgansangiz, unda siz unga 2 yil vaqt sarflaysiz (bir vaqtning o'zida o'rganilgan chet tillari soni ikkitaga teng).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Har kuni 10-5 daqiqadan 5-10 ta dars bo'lishi kerak.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Umuman olganda, darslarning davomiyligi har kuni bir soat yoki undan ko'proq bo'lishi kerak! Darslar orasidagi minimal intervallarga erishing. Sinflar orasidagi pauza qancha uzoq bo'lsa, ko'proq xorijiy so'zlar unutiladi (qarang Vikipediya \"Ebbinghaus Curve\"). Har biri 5 daqiqalik 10 ta dars har biri 10 daqiqalik 5 darsdan yaxshiroqdir. Darslar qancha uzoq bo'lsa, unumdorligingiz shunchalik yomonlashadi... Dars davomiyligini 10-15 daqiqadan ko'p bo'lmagan muddatga cheklang. Agar siz belgilangan vaqtdan oshib ketgan bo'lsangiz, darsni to'xtatib, ovqatlaning, dam oling va o'ynang. Darsning minimal davomiyligi cheklanmagan, masalan, hojatxonaga boring va u erda bir vaqtning o'zida sevimli teleserialingizni tomosha qiling. Misol:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Haftada bir marta chet tilidan ikki soatlik darsingiz bor. Aytaylik, siz bir darsda 100 ta so‘z yodladingiz. Ebbinghaus egri chizig'iga ko'ra, bir haftadan so'ng siz taxminan 10-20 so'zni eslay olasiz. Ammo bir vaqtning o'zida juda ko'p xorijiy so'zlarni yodlashga urinish va juda uzoq dars tufayli siz faqat 0-5 so'zni eslay olasiz.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Sizda har kuni besh daqiqadan beshta dars bor. Siz kuniga 15 ta yangi xorijiy so'zlarni yodlaysiz va oldingi darslardagi xorijiy so'zlarni takrorlaysiz. Shunday qilib, bir hafta ichida siz 100 ta xorijiy so'zni eslaysiz.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Barcha chet tillari bir xil qiyinchilikka ega.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Mening usulimning yana bir ajoyib ta'siri shundaki, barcha chet tillari bir xil qiyinchilikka ega. Xitoy = ingliz = rus = turk va hokazo. Keling, hisoblashga harakat qilaylik:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Barcha xorijiy tillardagi so'zlar soni deyarli bir xil.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Yevropa va Osiyo tillarining murakkabligi deyarli bir xil.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Mening tajribamga ko'ra, o'qimagan odamlar chet tillarini tezroq o'rganishadi.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Sharq tillarini boshqa tillarga qaraganda nima qiyinlashtiradi? Yozilmoqda! Yevropa tillarida har bir tovushning o‘z harfi, xitoy tilida esa har bir so‘zning o‘ziga xos xususiyati bo‘lib, u ming marta murakkabroqdir. Hatto \"oson\" Evropa tillarini o'rganayotganda ham, chet tilida o'qish tinglab tushunishni butunlay bostiradi; Xitoy tilini o'rganayotganda hammasi dahshatli tushga aylanadi...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Qanday qilib chet tilida gapirish mumkin, lekin chet tilini quloq bilan tushunmaydi?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Tug'ilgan karlar qanday g'ayrioddiy gapirishlarini eshitganmisiz? Ular har bir tovush, harf, so'zning \"to'g'ri\" talaffuzi uchun tilining, lablarining, nafas olishining har bir harakatini nazorat qilsalar ham. Lekin ular hech qachon nutqni eshitmaganlar! Shuning uchun, bu chet tilini quloq bilan tushunishingizdan oldin, chet tilida gapirishga urinmang. Ahmoq odamlar grammatik formulalar yordamida paradoks yaratadilar, agar odam chet tilida \"gapira oladi\", lekin chet tilidagi nutqni quloq bilan tushunmaydi.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Sizga haqiqatan ham chet tilida to'g'ri talaffuz kerakmi? Ha bo'lsa, chet tilida ko'p tinglang va gapiring va miyangiz talaffuzingizni sozlaydi. Nega ona tilingizda aksentsiz gapirasiz?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Chet tilida talaffuzni yaxshilash uchun kitoblarni ovoz chiqarib o'qish zerikarli.  Qo'shiqlar esa eng yaxshi variant! Men talaffuzni mashq qilish uchun rapni tanladim. Qanchalik balandroq bo'lsa, shuncha yaxshi. Ko'p qo'shiqlarni yodlash shart emas. Chet tilida bir yoki ikkita qo‘shiqni yodlash kifoya, chunki biz til va lablarimizni chet tili fonemalarini talaffuz qilishga o‘rgatamiz.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Nega chet tilida gaplashayotgan odamni ko'rish kerak?  Spikerning harakatlarini ko'rsangiz, uning nutqini tushunishingiz osonroq bo'ladi. Keyinchalik, siz chet tilida gaplashmoqchi bo'lganingizda, so'zlovchining bu harakatlarini ongsiz ravishda takrorlaysiz.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Chet tilining ba'zi fonemalarini eshitmayapsizmi yoki eshitishda qiynalayapsizmi?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Chet tilidagi ba'zi harflar yoki so'zlarni eshitishda qiynalayapsizmi? Xavotir olmang, bu sizni chet tilini o'rganishingizga to'sqinlik qilmaydi. Masalan, ona tilingizni qanday buzayotganingizga e'tibor bering. Chet tilining fonetikasini o'rganmang.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Birinchi va oxirgi harflardan tashqari so'zlardagi barcha harflar tasodifiy bo'lgan matn bilan qiziqarli tajribani ko'rdingizmi? Ammo matn hali ham tushunarli bo'lib qolmoqda! Bu chet tilini o'rganishda ham sodir bo'ladi. Chet tilidagi ba'zi harflarni darhol eshitasiz, ba'zi harflarni esa bir necha oydan keyin eshita boshlaysiz.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Ba'zi tillarda bir nechta o'lar mavjud, masalan, Vetnam. Yoki bir nechta \"s\" harflari, masalan, rus tilida. Ularning orasidagi farqni qanday tushuntirish mumkin? Yagona yo'l - uzoq vaqt davomida chet tilini tomosha qilish va tinglash.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Avtomobilingizni ta'mirlashni o'rganmoqchimisiz? Siz kamdan-kam hollarda mashinangizni ta'mirlashingiz kerak bo'ladi va buni o'rganish uchun uzoq vaqt kerak bo'ladi. Shuning uchun siz avtoulovlarni ta'mirlash ustaxonasiga murojaat qilishni afzal ko'rasiz. Yozishni o'rganmoqchimisiz? Hech bo'lmaganda sun'iy intellekt kabi yoza olasizmi? Yo'q..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Farrosh va tarjimonga chet tilining qaysi darajasi kerak?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Sizga qaysi darajadagi chet tili kerak? Xitoyda sinxron tarjimon sifatida ishlashni yoki Frantsiya bo'ylab sayohat qilishni xohlaysizmi? Balki siz o'zingizning mukammal talaffuzingiz, 100 million so'zdan iborat lug'atingiz bilan barchani hayratda qoldirmoqchimisiz? Agar sizga kundalik muloqot uchun chet tili kerak bo'lsa, unda trening va yordam ko'p vaqt talab qilmaydi.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Agar siz Saudiya Arabistoni yoki Xitoyda qisqa muddatga ishlashni istasangiz, unda arab yoki xitoy tili nimaga kerak? Agar sizga bir yilgina chet tili kerak bo'lsa, nega chet tilini o'rganish uchun olti oy vaqt sarflaysiz?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Agar siz yaqinda uzoq muddatga chet elga ketmoqchi bo'lsangiz, iloji boricha chet el nutqini tinglab tushunishni o'rgating. Boshqa davlatga ketishdan bir necha oy oldin xorijiy nutqingizni faollashtiring.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Agar siz 1-2 yildan keyin ketmoqchi bo'lsangiz, iloji boricha chet el nutqini tinglab tushunishni o'rgating. Chet tilining kerakli darajasiga erishganingizda, siz televizor kanallari (kutish rejimi) yordamida chet tilini xotirada saqlashingiz kerak. Shuningdek, boshqa davlatga ketishdan bir necha oy oldin nutqingizni faollashtiring.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Yosh chegarasi 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Bolalar chet tilini kattalarnikidan tezroq o'rganadi, degan da'volar safsata. Kattalar grammatikani tezroq tahlil qiladi va xorijiy so'zlarni tezroq yodlaydi. Menimcha, shuning uchun 14-15 yoshgacha bo'lgan bolalar chet tillarini o'rganmasligi kerak. Kattalar olti oyda erishadigan darajaga erishish uchun bolalar 7-10 yilni o'z ona tili muhitida o'tkazadilar. Agar ota-onalar yoki tengdoshlar ona tili bo'lmasa, bolalar chet tilini bilmaydilar. Farzandlaringizni chet tillari bilan qiynamang! Farzandlaringiz boshqa davlatga o‘qish yoki ishlashga ketayotganiga ishonchingiz komil bo‘lmasa, ularni chet tilini o‘rganishga majburlamang.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Lug'at, grammatika, chet tilida tinglash va chet tilida gapirishni o'rgatish algoritmlari.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Agar siz chet tilini o'rganmoqchi bo'lsangiz, filmlar, podkastlardan foydalanmang, faqat teleseriallar, animelardan foydalaning. Chunki har bir film, multfilmning o‘ziga xos so‘z boyligi bor. Va bu so'zlarni eslab qolish uchun uzoq vaqt davomida chet tilining eng keng tarqalgan so'zlarini tinglashingiz kerak. Misol uchun, siz shifokorlar haqidagi filmni tomosha qildingiz va chet tilida \"stetoskop\" so'zini yod oldingiz. Keyin siz dinozavrlar haqidagi filmni tomosha qilasiz va \"stetoskop\" so'zi unutiladi. Natijada siz 10-30 soniyani yo'qotdingiz.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Hamma teleseriallar chet tilini o‘rganish uchun mos emas. Agar siz amerikacha ingliz tilini o'rganayotgan bo'lsangiz, unda ingliz va italyancha aksentli barcha teleko'rsatuvlarga e'tibor bermang. Bu bir vaqtning o'zida 2-3-4 xorijiy tilni o'rganish bilan bir xil. Avval siz amerikacha ingliz tilini o'rganishingiz kerak, keyin ingliz va hind aksentlarini osongina o'rganishingiz mumkin.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Mening usulim faqat bitta subtitrdan foydalanadi:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Birinchi subtitrlar har qanday Onlayn Tarjimon (masalan, YouTube'dan avtomatik tarjima) tomonidan ona tilingizga tarjima qilingan asl subtitrlardir. Onlayn tarjimon ba'zan grammatika bilan bog'liq muammolarga duch keladi. Ammo Online Translator umumiy kontekstni hisobga olgan holda so'zlarni yaxshi tarjima qiladi.  Bu bizni lug'atdagi 10-20 variantdan so'zlarning tarjimasini taxmin qilishdan qutqaradi. Va ayniqsa, chet el so'zining barcha tarjima variantlarini eslab qolishga bo'lgan befoyda urinishlaringiz. Subtitrdagi tarjima qilingan so'zlarning tartibi asl videodagi kabi deyarli bir xil bo'lishi juda muhimdir. Va eng muhimi, siz chet tilida o'qiy olmaysiz: lug'atlar, asl subtitrlar, kitoblar, agar siz xorijiy telekanallarni tinglash darajasiga etmagan bo'lsangiz.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ikkinchi subtitrlar asl subtitrlardir. Ulardan, masalan, xalqaro kirish imtihonlari uchun foydalaning.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Chet tilini o'rganishdan oldin, dialogning yuqori zichligi bo'lgan teleseriallarni tanlang. Agar u noma'lum serial bo'lsa, teleserialdagi dialogning sifati, murakkabligi va zichligiga baho berish uchun uni ona tilingizda ozgina tomosha qiling.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Jadvalda men ingliz tilini o'rgangan seriallar ko'rsatilgan. Oddiy teleseriallardan murakkab televizion kanallarga o'tish sonini kamaytirishga harakat qiling. Lekin juda ko'p yangi so'zlar va grammatika qoidalari bo'lmasligi uchun teleseriallarning qiyinligini asta-sekin oshiring.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Lug'at.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Nutq.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Kirish darajasi.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Alf, do'stlar seriali.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Alf va do'stlar seriali.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>O'rtacha daraja.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Amerikalik dadam, oila yigiti, onang bilan qanday tanishganman.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Ikki yarim erkaklar seriyasi.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Ikki yarim erkaklar seriyasi.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Yuqori daraja.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Simpsonlar seriali, Katta portlash nazariyasi.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Televizion kanallarni ravon tinglab tushunish.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Agar siz xohlagan chet tilida serial yoki anime topmagan bo'lsangiz, subtitrli har qanday videodan foydalaning (Youtube, Netflix, sun'iy intellekt).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Teleseriallarni boshidan oxirgi mavsumigacha tomosha qilish yoki teleseriallarni quloq bilan to'liq tushunishning hojati yo'q. Ba'zan murakkabroq teleseriallarni yoki xorijiy telekanallarni tomosha qiling; agar siz dialoglarning umumiy ma'nosini tushunsangiz, teleserialning keyingi murakkablik darajasiga o'ting. Masalan, “Do‘stlar”ning to‘rt faslidan so‘ng siz “Katta portlash nazariyasi”dagi dialogning ko‘p qismini tushuna boshlaysiz, so‘ngra “Katta portlash nazariyasi”ni tomosha qilishga o‘tasiz. Va agar Simpsonsning besh faslidan so'ng, siz CNNdagi siyosiy sharhlovchilarni tushuna boshlagan bo'lsangiz, unda eng yuqori darajaga o'ting ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Men bitta teleserial yordamida chet tilini o'rganishdan zerikdim, shuning uchun men bir vaqtning o'zida bir xil murakkablikdagi 3-5 ta teleserialni tomosha qildim, har 2-5 daqiqada ularni almashtirdim. Masalan, \"Ikki yarim erkak\" teleseriali murakkabligi bo'yicha \"Do'stlar\" teleserialiga, \"Amerikalik ota\" esa \"Oila yigiti\" ga teng.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">\"Xaos\" darajasi. Chet tilini o'rganishda faqat dastlabki 2-3 oy qiyin kechadi.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Chet tillarini o'rganish uchun eng oson teleserialni tanlashingiz kerak. Bu darajada biz chet el nutqidagi so'zlarning boshi va oxiri qayerda ekanligini tushunmaymiz. Agar siz teleserialdagi ozgina dialogni tushunsangiz, teleserialni tomosha qilishni davom ettiring, tushunmagan barcha so'zlaringizni lug'atdan qidirishingiz shart emas. Agar dialogni tushunmasangiz, videoni 1-2-3 marta orqaga aylantiring. Uzoq dialoglarni 1-2 soniyali segmentlarga ajrating, masalan, aktyor to'xtab turadigan yoki nafas oladigan joyda. Keyingi algoritm quyidagidir:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. 1-2-3 marta takrorlangandan keyin dialogni tushundingizmi?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ha. Biz seriallarni tomosha qilishda davom etamiz.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Yo'q. Biz algoritmga amal qilamiz.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Chet el nutqida bir so'z yoki yarim so'z yoki bir nechta so'zlarni tashkil etadigan tushunarsiz so'zni tez-tez eshitasizmi? Bu standart so'z (\"stol\", \"biz\", \"iflos\", \"do\") yoki grammatik qoida bilan o'zgartirilgan so'z (\"yashilroq\", \"bajarildi\", \"meniki\") bo'lishi mumkin. So'zlarni \"noto'g'ri o'tgan zamon fe'li\" shaklida emas, balki muayyan vaziyatda ishlatiladigan so'z sifatida yodlang.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Xuddi shu xato bu erda bir vaqtning o'zida barcha raqamlarni yodlaganingizda sodir bo'ladi. “5” raqamini aytmoqchi bo‘lganingizda esa “1” raqamidan “5” sonigacha sanashga majbur bo‘lasiz.  Har bir raqam alohida yodlanishi kerak; Siz chet tilini o'rganishning birinchi oyida \"0\" va \"1\" raqamlarini eng ko'p uchraydigan raqamlar sifatida uchratasiz va \"9\" soni bir necha oydan keyin sizga duch keladi. \"Men\", \"mening\", \"stul\", \"men\" so'zlari to'rt xil so'z bo'lib, ularni guruhlashning hojati yo'q.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Chet el nutqida yodlash uchun faqat eng keng tarqalgan so'zlarni tanlang. Xotirangizdagi biror so'zni eslab qolishga birinchi urinishingizdan so'ng, agar 15 daqiqa ichida siz ushbu so'zni teleserialda yana uchratmasangiz, bu so'zni unutasiz. So'zni eslab qolishga ikkinchi urinishingizdan so'ng, teleserialda ushbu so'zni uchratish uchun taxminan 1 soat vaqtingiz bo'ladi, uchinchi urinish - 8 soat, to'rtinchi urinish - 24 soat. Ya'ni, bu so'z teleseriallarda tez-tez paydo bo'lishi kerak, shunda siz bu so'zni unutmaysiz. Agar samolyot soatiga 180 kilometrdan yuqori tezlikka chiqmasa, u hech qachon havoga ko'tarilmaydi.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ha. Siz, albatta, bir necha bor xorijiy nutqda noma'lum so'zlarni eshitgansiz. Ushbu so'zni ona tilingizdagi subtitrda topishga harakat qiling. Agar ona tilingizdagi subtitrda toʻgʻri soʻzni topganingizga ishonchingiz komil boʻlmasa, keyingi safar bu soʻzni oʻtkazib yuboring. Agar ishonchingiz komil bo'lsa, bu so'zni yaxshi eshitish va eslab qolish uchun dialogning ushbu so'z joylashgan qismini 1-2-3 marta tinglang. Agar u chet el nutqida haqiqatan ham keng tarqalgan so'z bo'lsa, unda siz bu so'zni qayta-qayta ko'rasiz. Ushbu so'z bilan har bir uchrashgandan so'ng, ushbu so'zni xotirangizda saqlash muddati ortadi. Noyob so'zlarga e'tibor bermang! Siz tushunmaydigan chet tilidagi barcha so'zlarni yodlash istagi bilan kurashing! Undan foydalanib bo'lmaydi! Agar so'zni 10-20 soniya ichida eslab qolish uchun sinonim topa olmasangiz, bu so'zni keyingi safarga qoldiring.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Yo'q. Algoritm bo'ylab oldinga siljiting.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Chet tilidagi deyarli barcha so'zlarni bilasiz, lekin dialoglarni tushunmaysizmi?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ha. Bu muammoning grammatika bilan bog'liqligini anglatadi. 20-30 soniya ichida teleserialdagi dialogni tahlil qilishingiz kerak, qaysi xorijiy so'zlar va bu so'zlar qanday grammatik qoidani tashkil qiladi (\"Agar.., keyin..\", \"Ular bo'lishi kerak..\", \".. qurilgan..\"). Agar bu siz uchun juda qiyin deb hisoblasangiz, keyingi safar ushbu suhbatni o'tkazib yuboring.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Agar dialogning grammatik tuzilishini qaysi chet el so'zlari tashkil etganini tushunsangiz, ushbu grammatik qoidaga qanchalik tez-tez duch kelishingizni baholang (\"men\", \"siz qilmaysiz\"). Agar siz bunday grammatik qurilishni kamdan-kam ko'rasiz deb o'ylasangiz, teleserialda ushbu dialogni takrorlamang. Agar siz bunday grammatik iboralarga tez-tez duch kelsangiz, teleserialdagi ushbu dialogni yana bir necha marta tinglang. Xorijiy nutqdagi grammatik qoidani tashkil etuvchi so'zlarni ayniqsa diqqat bilan tinglang va ularni bir so'z, qofiya sifatida eslang. Masalan, telefon raqamingizning talaffuzi kabi. \"1, 2, 3, 4, 5\" \"5, 6, 2, 2\" yoki \"56, 22\" dan ko'ra yaxshiroq eshitiladi. Ushbu grammatika qoidasini avtomatlashtirish uchun siz uzoq vaqt davomida \"5, 6, 2, 2\" ni tinglashingiz kerak. \"U kerak\", \"Sizga kerak, chunki\" ikki xil so'z.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Yo'q. Subtitrni o'qing va serialni tomosha qilishni davom eting.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Eng qiyin qismi tugadi! Biz chet tilida gapirishga harakat qilamiz.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Oddiy teleseriallarni ko'rish uchun saviyam yetarli deb hisoblasangiz, xotirangizda chet tilini saqlab qolish uchun kuniga 1-2 soat serial tomosha qiling. Shunday qilib, 1-2 yil ichida siz telekanallarni tushunish darajasiga erishasiz. Ammo agar siz tezda eng yuqori darajaga erishmoqchi bo'lsangiz, unda algoritmni biroz o'zgartiraylik.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Siz doimo chet tilining grammatikasini tashkil etuvchi xorijiy nutqdagi so'zlarni tinglashingiz kerak. Ammo shu sababli, tomosha qilingan teleseriallarning epizodlari soni kamayadi va shuning uchun sizning so'z boyligingiz o'sishi to'xtaydi. Bu muammoni qanday hal qilish mumkin?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>So‘z boyligingizni oshirish uchun murakkab teleseriallarni tomosha qiling; Bu seriallardagi grammatikani tahlil qilmang; Vaqtingizning 70 foizini ushbu seriallarga sarflang.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Grammatikani o'rganish uchun chet tilining kam sonli noma'lum so'zlari bo'lgan teleseriallardan foydalaning; ushbu teleseriallarni tomosha qilayotganda so'zlarni yodlamang; Vaqtingizning 30 foizini ushbu seriallarga sarflang.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ushbu darajada siz nutqingizni mashq qilishingiz mumkin. Agar siz chet tilini o'zingiz xohlagan darajada tushunmasangiz, so'z boyligi va grammatikasini o'rganishni davom ettirishingiz kerak bo'ladi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Boshida siz otlar, fe'l zamonlari, idiomalarni oxirisiz gapirishingiz kerak.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Faqat dastlabki 2-3 soniya ichida eslab qolgan so'zlar va grammatik qoidalardan foydalaning!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Darslik va lug'atlardan foydalanmang!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>To'g'ri talaffuz haqida qayg'urmang!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Masalan, siz \"Do'konga borib sut sotib olishingiz kerak\" iborasini aytmoqchisiz:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Siz. U erda. Juda\" - aytishga birinchi urinish. Keyin, siz do'kon yo'nalishiga va bo'sh shisha sutga ishora qilasiz.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Sut. Siz kerak\" - bir hafta ichida ikkinchi urinish.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Siz. Sotasiz. Do'kon. Sut\" - uch hafta ichida.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Bu erda noma'lum xorijiy so'zlarni va grammatika qoidalarini yodlashning hojati yo'q!  Siz iborani bir necha marta aytishga harakat qilishingiz kerak, keyin siz uni avtomatik ravishda aytasiz.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Tabriklaymiz! Siz endi ona tilida so'zlashuvchisiz. Chet el nutqini tinglash va chet tilida gapirish ongli ongingiz ishtirokisiz miya tomonidan qayta ishlanadi.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Qiyin serial darajasiga yetganingizda grammatikaga serial, lug‘at uchun serialni ajratmaysiz. Teleseriallarni maksimal tezlikda tomosha qiling, imkon qadar ko'proq serial tomosha qilish uchun kamroq to'xtatib turishga harakat qiling. Lekin siz qiziq bo'lish uchun teleserialdagi dialogning ko'p qismini tushunishingiz kerak. Har 2-5 daqiqada dialoglarda faqat eng ko'p uchraydigan xorijiy so'zlarni yodlang va har 3-10 daqiqada teleserialdagi tushunarsiz jumlalarning grammatikasini tahlil qiling. Doim tezlikni oshiring, kamroq to'xtashga harakat qiling...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ushbu darajadagi asosiy muammo shundaki, siz doimo o'zingizni o'rganishga majbur qilishingiz kerak. Siz dam olishni va seriallarni tomosha qilishni xohlaysiz, lekin buni qila olmaysiz. Televizion seriallarni tomosha qilishda siz doimo chet el nutqini diqqat bilan tinglashingiz kerak.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Murakkab teleseriallarni tushunishni boshlaganingizda, ba'zida xorijiy yangiliklar kanallarini yoqing. Siz eng qiyin darajaga - telekanallar darajasiga o'tishga tayyormisiz? Xorijiy yangiliklar kanallaridagi muloqotlarning ko'pini tushunishingiz kerak.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Birinchi kunlarda siz xorij telekanallaridagi chet el nutqlarini tushunmasligingiz sababli hang-mang bo'lasiz. Bir oz kuting. Televizorda eshitadigan siz tushunmaydigan xorijiy so'zlarning aksariyati siz allaqachon bilgan so'zlardir. Biroz vaqt o'tgach, siz tushuna boshlaganingizni his qilasiz. Telekanallar algoritmi murakkab teleseriallar algoritmi bilan bir xil. Faqat \"Discovery Channel\", \"Sport\", \"News World India\" kabi sekin yoki qiyin telekanallarni tomosha qilmang.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Chet tilini o'rganish tugallandi.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Chet tillarini o'rganish metodimning matematik isboti.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Bir vaqtning o'zida faqat bitta chet tilini o'rganing.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Uzoq vaqt davomida chet tilini o'rganmang.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Har kuni chet tilini o'rganing.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Sariq chiziqlar unutilgan so'zlardir. Chet tilini qanchalik kam o'rgansangiz, egri chiziqning qiyaligi qanchalik katta bo'lsa, shunchalik ko'p xorijiy so'zlarni unutasiz (chet tili darsining davomiyligi 2 soat 1 soat 30 daqiqa).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Qizil rangli chiziq 100 kun ichida 1000 ta soʻzni oʻrganish maqsadingizdir.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Yashil nuqta - dars davomiyligi har kuni 1 soat; 150 kun ichida 1000 ta so'zni yodlash (qizil qattiq chiziq + sariq chiziq 1 soat).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Moviy nuqta chiziq - dars davomiyligi har kuni 0,5 soat; 400 kun ichida 1000 ta so'zni yodlash (qizil qattiq chiziq + sariq chiziq 30 daqiqa).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ilovalar</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Tinglab tushunish va istalgan chet tilida gapirishni o'rgatish uchun mualliflik arizalari.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Chet tilida gapirishni mashq qilish uchun Android ilovasi.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ilova haqida batafsil</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ta'limdagi asosiy muammolar</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Juda ko'p keraksiz so'zlar. O'rganishni boshlaganingizda, siz faqat 100-300 ta eng keng tarqalgan so'zlarni eshitishingiz va ishlatishingiz kerak. Ammo oddiy hayotda siz bir vaqtning o'zida butun chet tilini eshitasiz. Shu tufayli siz asta-sekin o'rganasiz. So'zlarning 70-80 foizi boshida kerak emas - ular muhim so'zlarni eslab qolishga xalaqit beradi. Bizning ilovamiz chet el nutqidan keraksiz so'zlarni olib tashlaydi.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Qiziqarli matnlarni topish qiyin. Siz o'rganayotgan tilda kitob va veb-saytlarni topish qiyin. Ushbu ilovada siz istalgan kitob va saytlarni tinglashingiz mumkin. Ular hatto siz umuman bilmagan uchinchi tilda ham yozilishi mumkin.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Yo'lda mashq qilish uchun qulay. Nutqni mashq qilishning eng yaxshi usuli - bu yurish yoki ishga ketayotganda. Ekranga qaramaslik uchun naushnik, telefon, Bluetooth sichqonchasi, masofadan boshqarish pulti yoki joystikdagi tugmalar yordamida ilovani boshqarishingiz mumkin.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Ishga tayyorgarlik</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Lug'at hajmini tanlang. Qancha so'zni mashq qilmoqchi ekanligingizni ko'rsating. Masalan, 100-300 so'z. AI tarjimasini yoqishni unutmang. Busiz oddiy tarjimon (Google yoki Bing) ishlaydi, u matnni qanday soddalashtirishni bilmaydi.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Gap uzunligini tanlang. Ilova bir vaqtning o'zida o'qiydigan minimal va maksimal so'zlarni belgilang. Boshlash uchun 2-5 so'zni (yoki ierogliflarni) tanlash yaxshidir.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Tillarni tanlang. Ona tilingizni va o'rganayotgan chet tilini ko'rsating.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Boshqaruvlarni sozlang. Telefoningiz va minigarniturangizda ikki amal uchun surish yoki tugmalarni belgilang: joriy iborani xorijiy tilda ovozli qiling; keyingi iboraga o'ting va uni ona tilingizda ayting (bu mashq qilishning eng yaxshi usuli).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Qanday mashq qilish kerak</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Veb-sayt yoki kitobdagi matnning istalgan joyini bosing. Ilova sizning ona tilingizda birinchi iborani o'qiydi.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bu iborani oʻrganayotgan tilingizda baland ovozda aytishga harakat qiling.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Ushbu iborani chet tilida eshitish uchun tugmani bosing. Variantingizni AI varianti bilan solishtiring.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Keyingi tugmani bosing. Ilova keyingi iborani ona tilingizda o'qiydi.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Ilova xususiyatlari</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Qurilmadagi yorliqlar va fayllardagi saytlarni ochadi (FB2, EPUB, DOCX, TXT va arxivlar).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Ona va xorijiy tillardagi matnni turli tezlikda o'qiydi. Chet el nutqini yaxshiroq tushunish uchun sekinlashtirishingiz mumkin.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>O'rnatilgan tarjimonlar yoki siz tanlagan AI orqali matnni tarjima qiladi.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>OpenAI bilan mos keladigan xizmatlarni qo'llab-quvvatlaydi: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Orqa fonda ishlaydi. Siz ekranni o'chirib qo'yishingiz mumkin, o'qish va matnni boshqarish davom etadi.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Har qanday tugmachalarni boshqarishni qo'llab-quvvatlaydi: telefonda, Bluetooth sichqonchasida, masofadan boshqarish pultida yoki klaviaturada.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chet el nutqini tinglab tushunishni mashq qilish uchun Chrome kengaytmasi.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ilova haqida batafsil</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Til o'rganishdagi asosiy muammolar</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Treningning boshida odam faqat 100-300 ta eng keng tarqalgan so'zlarni eshitishi kerak. Ammo oddiy nutqda chet tilining barcha so'zlari eshitiladi. Shu sababli, o'rganish juda sekin. Boshida 70-80% so'z kerak emas. Ular faqat asosiy so'zlarni eslab qolishga xalaqit beradi. Shuning uchun bizning ilovamiz nutqdan keraksiz so'zlarni olib tashlaydi.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Faqat oddiy so'zlar eshitiladigan ta'lim videolari mavjud. Ammo ular juda zerikarli va odamlar o'qishni tark etishadi. Siz hali ham dunyodagi eng mashhur beshta til uchun qiziqarli o'quv videolarini topishingiz mumkin. Boshqa tillar uchun bu deyarli mumkin emas. Ammo odamlar har qanday videodan, masalan, har kuni tomosha qiladigan videolardan tillarni o'rganishni xohlashadi.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Tayyorgarlik</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Lug'at hajmini tanlang. Qancha so'zni mashq qilmoqchi ekanligingizni ko'rsating. Masalan, 100 dan 300 so'zgacha.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>AI tarjimasini yoqing. Bu shart. AI bo'lmasa, Google yoki Bing-dan muntazam tarjima va ovozli harakatlar ishlaydi.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Tillarni tanlang. Iltimos, ona tilingiz va o'qiyotgan tilingizni ko'rsating.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Orqaga o'tkazish bosqichini o'rnating. Orqaga va oldinga o'tkazish vaqtini tanlang. Yangi boshlanuvchilar uchun eng yaxshi variant - 1 soniya.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Qanday mashq qilish kerak</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Veb-sayt yoki kitobdagi matnning istalgan joyini bosing. Ilova sizning ona tilingizda birinchi iborani o'qiydi.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Bu iborani oʻrganayotgan tilingizda baland ovozda aytishga harakat qiling.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Ushbu iborani chet tilida eshitish uchun tugmani bosing. Variantingizni AI varianti bilan solishtiring.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Keyingi tugmani bosing. Ilova keyingi iborani ona tilingizda o'qiydi.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Qo'llab-quvvatlash</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Kitob va veb-sayt bepul. Agar usul sizga yordam bergan bo'lsa, bu haqda boshqalarga ayting yoki muallifga yozing.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Kitob</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Qanday qilib 4 oy ichida chet tillarida ona tilida so'zlashuvchi bo'lish mumkin\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontaktlar</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Sayt tili</h2>"
+    }
+  }
+}

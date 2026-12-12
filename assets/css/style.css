@@ -586,6 +586,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   gap: 12px;
   padding: 24px;
   border: 1.5px solid var(--line);
+  scroll-margin-top: calc(var(--header-offset, 70px) + 16px);
 }
 
 .card-title {
@@ -688,6 +689,37 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   display: grid;
   gap: 8px;
   font-size: 0.92rem;
+}
+
+.footer-social {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid var(--line-soft);
+  color: var(--fg);
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.footer-social a:hover {
+  border-color: currentColor;
+}
+
+.footer-social svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
 }
 
 .footer-list a {

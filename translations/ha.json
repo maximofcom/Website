@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ha",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Je zuwa surori na littafi</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Littafi</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aikace-aikace</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Taimako</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Yadda ake zama mai magana da harshen waje a cikin watanni 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Hanya mafi sauri na koyon harsunan waje.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Babban ra'ayin hanyar shine a hanzarta cimma fahimtar tashoshi na talabijin, fahimtar ma'anar ma'ana, ba tare da bincika cikakkun bayanai ba. Duk littafin yana ƙasa: danna kan babi don faɗaɗa shi.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Karanta littafi</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aikace-aikace na marubuci</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Goyi bayan marubucin</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Littafi</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Hanya mafi sauri na koyon harsunan waje.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Babban manufar hanyara ita ce ta hanzarta cimma fahimtar tashoshi na talabijin, fahimtar ma'anar ma'ana, ba tare da fahimtar cikakkun bayanai ba. Ba ka koyan yaren baƙo, ka zama ɗan asalin yaren baƙon. Tashoshin talabijin suna da babban saurin gudu da yawan yaren magana, wanda zai ba ka damar cimma iyakar nahawu da ƙamus. A wannan matakin, ana kiyaye harshen waje kuma ana haɓaka ba tare da wahala ba. Kuma burin ku shine ku kai ga wannan matakin, in ba haka ba koyon yaren waje zai ɗauki har abada.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Mataki na gaba shi ne kallon jerin shirye-shiryen talabijin, fina-finai, da shirye-shiryen talabijin da yawa kowace rana, ƙoƙarin fahimtar cikakkun bayanai na furcin waje. A cikin watanni shida za ku fahimci har zuwa kashi 80 na maganganun waje.  A cikin 'yan wasu shekaru, za ku fahimci har zuwa kashi 95 na maganganun waje. Bayan fahimtar tashoshin talabijin na kasashen waje ta hanyar kunne, zai kasance da sauƙi a koyi karatu, rubutu da magana da harshen waje.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Kada ku karanta littattafai ko subtitles a cikin yaren waje idan ba ku fahimci yaren baƙon ta kunne ba.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Littattafai, fassarar harshe ana magana da yaren da aka canza daga tsarin saurare zuwa tsarin gani. Kamar canza wari da dandano zuwa rubutu: \"Banana dankali ne da sukari.\" Harshen da aka rubuta yana ɗaya daga cikin hanyoyin damfara da watsa harshen da ake magana, don haka koyon wani yaren waje ta wannan hanya ba zai yiwu ba. Misali, kwatanta girman ƙaramin tattaunawa a cikin fim ɗin da kuka adana azaman fayil ɗin bidiyo, fayil mai jiwuwa, da fayil ɗin rubutu. Bambanci tsakanin waɗannan fayilolin shine sau dubbai - kuna tsammanin wannan bayanin ba dole bane?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Misali, kalmar \"Me kuke yi yau?\" ita ce kawai hanyar da za ku iya rubuta shi. A cikin yaren magana, wannan jimlar tana da dubban karin magana. Ya dogara da halayen mai magana da harshe:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Harshe</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Wurin zama</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Matsayin zamantakewa</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Lalacewar magana, cututtuka</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Mutum yana iyakance ta bakan harshensa na asali, wato yana magana da ji a wasu mitocin sauti. Saboda haka, a waɗannan mitoci ne kawai zai iya jin harsunan waje kuma ya yi magana da harsunan waje.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistics yana rage harshen magana mara iyaka zuwa ƙaramin adadin kalmomi da ƙa'idodin nahawu. Hakazalika, ilimin harshe musamman yana rikitar da rubuce-rubucen harshe, wanda ke motsa mu har ma da nisa daga ainihin harshen magana.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Menene rubutun hieroglyphic? Wannan shine lokacin da rubutun kalma da rubutunta suka bambanta da juna. Kuma ya zama cewa Turanci da Larabci suma wani bangare ne na rubuce-rubucen da aka yi da rubutu, kamar harshen Sinanci. Ta yaya zai yiwu a koyi yaren waje ta wannan hanya?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Kuna iya karanta haruffan waje kamar yadda kuke so, kamar harafin \"A\" kamar harafin \"B\", harafin \"B\" kamar \"274\", harafin \"C\" a matsayin \"ABC\" da sauransu! Amma wannan ba zai hana ku fahimtar rubutaccen harshe na waje ba. Ta wannan hanyar, za ku ƙirƙiri nau'in yaren baƙon ku, amma idan kuna son yin magana da mai magana da harshen waje, ba za ku iya fahimtar juna ba. Wannan yana faruwa, alal misali, idan kun koyi yaren waje tare da taimakon litattafai, koyawa, inda sautin harshe na harshen waje ke kwatanta sautin harshenku na asali.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Shin zai yiwu a horar da tsokoki kawai a hankali? Me yasa kuke tunanin cewa ta wannan hanyar zaku iya koyan fahimtar magana ta waje ta kunne (motsin kunne). Ko koyi magana da baƙon harshe (motsi na tsokoki na lebe da harshe)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ainihin \"harshen waje\" yana nufin jin \"harshen waje\" kuma dole ne a ga \"harshen waje\". Idan kawai kuna sauraron maganganun waje, amma ba ku ga cikakken mahallin ba, to ba ku san ainihin abin da ke faruwa ba. Ya kamata ku yi tsammani komai daga littafin, amma ba zai yiwu a kwatanta komai ba. Wannan yana ɗaga matsalar yadda ake zaɓar madaidaicin fassarar kalma na waje daga zaɓuɓɓuka da yawa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Idan kun koyi wani harshe na waje ta hanyar jerin talabijin tare da subtitles a cikin harshen waje, to, a gaskiya, kuna koyan harsunan waje guda biyu daban-daban a lokaci guda - yaren da aka rubuta da kuma harshen magana. Kuma saboda tsarin kallon ɗan adam ya fi ƙarfin tsarin sauti sau goma, za ku tuna wata kalma ta waje a matsayin hoton haruffan waje da yawa, kuma kalmar sauti tana danne ta wannan hoton. Saboda haka, yana da sauƙin koyon karatu da harshe na waje, kuma ba shi yiwuwa a koyi sauraron shirye-shiryen talabijin da yaren waje.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Waɗanne kalmomi na ƙasashen waje ya kamata ku haddace yanzu, waɗanne kalmomi daga baya, da waɗanne kalmomin da ba za ku taɓa haddace su ba.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Abu mafi wahala lokacin koyan yaren waje shine ƙamus. Kusan duk kalmomin waje da kuka yi ƙoƙarin tunawa, kun manta bayan ɗan lokaci. Dalilin wannan abu ne mai sauqi qwarai, babban ikon da ke cikin kwakwalwa shine mantawa. Har ila yau, ana mantawa da yaren ku na asali kuma a kullum saboda kuna saurare, magana da tunani a cikin harshenku na asali. Wato, ƙarancin sauraron ku, magana da tunani cikin yarenku na asali ko na waje, ƙananan ƙamus ɗin ku.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ba shi yiwuwa a tuna da kalmar waje a karon farko! Duk ƙoƙarin da kuka yi don tunawa da wata kalma ta waje (lokacin da aka kashe kusan daƙiƙa 5-30 a kowace kalma) ko kuma idan kun ji wannan kalmar baƙon a cikin fina-finai ko rubutu (kasa da daƙiƙa ɗaya a kowace kalma) yana ƙara “lokacin ajiya” kalmar a cikin ƙwaƙwalwar ajiyar ku.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ƙoƙarin farko na tunawa da wata kalma ta waje - \"rayuwar ajiya\" na kalmar waje a cikin ƙwaƙwalwar ajiyar ku kusan minti 15 ne (duba Wikipedia \"Ebbinghaus Curve\").</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Ƙoƙari na biyu don tunawa da wata kalma ta waje ko farkon fahimtar kalmar baƙon a cikin fim ko rubutu.. Sa'a 1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Ƙoƙari na uku don tunawa da wata kalma ta waje ko fahimtar kalmar waje ta biyu a cikin fim ko rubutu.. Sa'o'i 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ƙoƙari na huɗu don tunawa da wata kalma ta waje ko na uku gane kalmar waje a cikin fim ko rubutu.. 24 hours.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Kula da bambancin tsawon lokacin da ake ɗaukan tunawa da kalma ɗaya na waje da tsawon lokacin da ake ɗaukan maimaita wannan kalmar baƙon sau ɗaya. Bambancin sau 100 ne, amma tasirin daya ne!!! Don haka, don kada ku ɓata lokaci don haddar kalmomin waje, ya kamata ku ci gaba da bitar kalmomin ku. Menene zai fi kyau fiye da tashoshin labarai na TV waɗanda ke maimaita kalmomi 100-300 a minti ɗaya don ku?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Me yasa katunan da kalmomin waje ba su da amfani? Bari mu ce kuna so ku tuna kalmar waje \"papaya\". Kowace rana kuna karantawa kuna jin kalmomin waje dubu ɗaya. Yawan adadin wannan kalma a cikin rubutun shine sau ɗaya a cikin kalmomi 20,000, wato, za ku ga wannan kalma sau ɗaya a kowane mako uku kuma za ku manta da wannan kalma bayan minti 15. Nawa irin waɗannan kalmomi kuke da su? Kusan komai...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Shi ya sa, bayan shekaru da yawa na nazarin wani waje harshe, your ƙamus ne da yawa dozin kalmomi. Amma idan kuna kallon tashoshin talabijin a cikin saurin kalmomi 100-200 a minti daya na tsawon sa'o'i da yawa a rana, za ku iya tunawa da irin waɗannan kalmomi masu wuya kamar \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ya zama cewa kowace kalma tana da nata gudun lokacin da za ka iya haddace wannan kalmar. Idan saurin fahimtar sauraron ku ya ragu, to tabbas za ku manta da wannan kalmar.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Yadda ake koyon kalmar baƙo daidai da sauri.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Alal misali, kana so ka tuna da kalmar waje \"tsuntsaye\". A cikin yarenku na asali, wannan kalmar baƙon tana da kama da \"itace\", \"ja\", \"dabaran\". \"Tsuntsaye\" da \"itace\" ba su da isasshen zaɓuɓɓuka don haddace kalmar. Gwada daya. Ga alama wannan kalmar baƙon tana kama da kalmomin “aiki”, “kaza” a cikin yarenku na asali. \"Kaza\" babban zaɓi ne don haddace kalmar waje.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kamar ba ka koyan yaren waje, amma kuna faɗaɗa yarenku na asali tare da ma'ana. Sannan ta hanyar canza mitar ku na cikin gida, zaku canza daga yarenku na asali zuwa yaren waje, kamar yadda kuka canza daga harshenku na asali zuwa harshen batsa.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Ta yaya za ku amsa tambayar \"ha ha ha?\" (yawan wani harshe na waje)? Ina tsammanin amsar ku za ta kasance \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Nahawu yana hana ku koyon yaren waje.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Dole ne ku yi nazarin maganganun waje daban-daban kuma ku haddace kowace \"ka'idar nahawu\" a matsayin kalma ɗaya. Mahimmanci sosai, bai kamata a kasance da nahawu: siffai, sunaye, nau'i na ishirin da biyar na yanayin gaba ba. Lokacin da ka ayyana kalmar “aiki” a matsayin fi’ili, za ka cika kanka da bayanan da ba dole ba wanda zai hana ka koyan yaren waje. Burin ku ba shine ku haddace ƙa'idar nahawu ba, amma kuyi aiki har sai ta zama ta atomatik, kamar yadda yake cikin yaren ku na asali.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Nahawu shi ne ilimin kimiyya. Alal misali, idan a cikin maganganun magana ana yawan samun lambar \"5\" bayan lambar \"26,\" to wannan ka'ida ce ta nahawu. Idan wata lamba ta zo bayan lambar “26”, to wannan keɓantacce ne ko kuma salon magana. Saboda haka, nahawu ya bayyana kashi 5-10 ne kawai na harshen magana. Wato nahawu shi ne lissafi, wanda ya kunshi lambobi ashirin zuwa talatin (a, m, s...), amma a nan sau biyu sau biyu bai kai hudu ba.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Idan abin da ba a iya tsammani ya faru kuma kun tuna duk nahawu, to ba za ku iya sadarwa tare da masu magana da harshe ba. Shin kun ga yadda mutane ke magana a hankali ta amfani da littattafan nahawu? Hakan ya faru ne saboda na'urorin sarrafa kwakwalwarsu sun yi yawa da ka'idojin nahawu. Me ya sa waɗannan mutane daga baya suke magana ba tare da dakata ba? Domin a hankali suna sarrafa nahawun harshen waje. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Me yasa ake haddace duk math na wani harshe na waje. Za ku iya fara yin waƙa nan da nan, sannu a hankali ƙara rikitattun ƙa'idodin nahawu.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Koyi yaren waje ɗaya kawai a lokaci guda.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Kar ku zama masu hadama! Kada ku koyi harsuna biyu ko fiye na kasashen waje a lokaci guda, in ba haka ba ba za ku koyi kowane harshe ba. Misali:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Idan kun koyi harsunan waje guda biyu a jere, za ku yi watanni shida akan kowane harshe na waje.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Idan kun yi nazarin harsunan waje guda biyu a lokaci guda, za ku shafe shekaru 2 akan shi. Idan kun yi nazarin harsunan waje guda biyu a lokaci guda, to, za ku ciyar da shekaru 2 akan shi (yawan harsunan waje da aka yi karatu a lokaci guda zuwa ikon biyu).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Kowace rana yakamata a sami darussan 5-10 na mintuna 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Gabaɗaya, tsawon azuzuwan ya kamata ya zama sa'a ɗaya ko fiye kowace rana! Cimma mafi ƙarancin tazara tsakanin darussa. Da tsayin dakatawa tsakanin azuzuwan, ana mance da kalmomin waje (duba Wikipedia “Ebbinghaus Curve”). Darasi 10 na mintuna 5 kowanne ya fi darasi 5 na mintuna 10 kowanne. Da tsayin darussan, mafi munin aikinku… Kayyade tsawon darasin zuwa fiye da mintuna 10-15. Idan kun ƙetare ƙayyadaddun lokaci, tabbatar da dakatar da darasi kuma ku ci abinci, shakatawa, da wasa. Matsakaicin lokacin darasi bai iyakance ba, misali, shiga bayan gida don kallon shirye-shiryen talabijin da kuka fi so a can lokaci guda. Misali:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Kuna da darasi na sa'o'i biyu a cikin yaren waje sau ɗaya a mako. A ce kun haddace kalmomi 100 a darasi daya. Ebbinghaus Curve ya kiyasta cewa bayan mako guda za ku iya tunawa kusan kalmomi 10-20. Amma saboda yunƙurin ku na haddace kalmomin waje da yawa a lokaci ɗaya da kuma dogon darasi, za ku iya tunawa kawai kalmomi 0-5.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Kuna da darussa biyar na mintuna biyar kowace rana. Kuna haddace sabbin kalmomi 15 na waje a kowace rana kuma kuna maimaita kalmomin waje daga darussan da suka gabata. Don haka, a cikin mako guda za ku tuna kalmomin waje 100.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Duk harsunan waje suna da matsala iri ɗaya.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Wani babban tasiri na hanyata shine cewa duk harsunan waje suna da matsala iri ɗaya. Sinanci = Turanci = Rashanci = Baturke da sauransu. Mu gwada lissafin:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Yawan kalmomi a cikin duk harsunan waje kusan iri ɗaya ne.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Rukunin harsunan Turai da Asiya kusan iri ɗaya ne.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>A cikin kwarewata, mutane marasa ilimi suna koyon harsunan waje da sauri.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Menene ya sa harsunan Gabas suka fi sauran harsuna wahala? Rubutu! A cikin harsunan Turai, kowane sauti yana da harafinsa, kuma a cikin Sinanci, kowace kalma tana da halayenta, wanda ya fi rikitarwa sau dubu. Ko da lokacin nazarin harsunan Turai \"mai sauƙi\", karatu a cikin harshe na waje yana hana fahimtar sauraro gaba ɗaya; Lokacin koyon Sinanci, duk yakan juya zuwa mafarki mai ban tsoro ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Ta yaya zai yiwu a yi magana da harshe na waje, amma ba fahimtar harshen waje ta kunne?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Kun ji yadda wasu kurame da aka haifa suka yi magana da ba a saba ba? Ko da yake suna sarrafa kowane motsi na harshensu, lebe, numfashi don \"daidai\" furcin kowane sauti, harafi, kalma. Amma ba su taba jin jawabin ba! Saboda haka, kada ku yi ƙoƙarin yin magana da wani harshe kafin ku iya fahimtar wannan harshe na waje da kunne. Wawaye suna haifar da rashin fahimta ta hanyar amfani da dabarun nahawu, lokacin da mutum zai iya \"magana\" wani harshe na waje, amma ba ya fahimtar magana ta waje ta kunne.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Shin da gaske kuna buƙatar daidaitaccen furci a cikin yaren waje? Idan eh, to, ku saurare ku kuma ku yi magana da yawa a cikin yaren waje kuma kwakwalwarku za ta daidaita lafazin ku. Me yasa kuke magana da yarenku na asali ba tare da lafazi ba?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Karanta littattafai da babbar murya don inganta furcin ku a cikin yaren waje yana da ban sha'awa.  Kuma waƙoƙi sune mafi kyawun zaɓi! Na zaɓi rap don aiwatar da furucin. Da ƙarfi ya fi kyau. Ba kwa buƙatar haddace wakoki da yawa. Kuna buƙatar haddace waƙa ɗaya ko biyu kawai a cikin yaren waje, saboda muna horar da harshenmu da leɓunanmu don yin sautin wayar wani harshe.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Me yasa kuke buƙatar ganin wani yana magana da yaren waje?  Idan ka ga motsin lasifikar, yana da sauƙi a gare ka ka fahimci jawabinsa. Daga baya, lokacin da kuke ƙoƙarin yin magana da yaren waje, zaku maimaita waɗannan motsi na mai magana a cikin rashin sani.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ba a iya ji ko samun wahalar jin wasu wayoyi na wani harshe na waje?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Kuna da wahalar jin wasu haruffa ko kalmomin wani yare? Kada ku damu, wannan ba zai hana ku koyon yaren waje ba. Ka lura, alal misali, yadda kai da kanka ke gurbata harshenka na asali. Kada ku yi nazarin sautin harshe na wani harshe na waje.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Shin kun ga gwaji mai ban sha'awa tare da rubutu inda duk haruffa a cikin kalmomi ba su da tushe, sai dai haruffa na farko da na ƙarshe? Amma har yanzu rubutun ya kasance mai fahimta! Wannan kuma yana faruwa lokacin koyan yaren waje. Wasu haruffa na wani baƙon harshe za ka ji nan da nan, wasu haruffa za ka fara ji kawai bayan 'yan watanni.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Wasu harsuna suna da o's da yawa, kamar Vietnamese. Ko haruffa \"s\", misali a cikin Rashanci. Yadda za a bayyana bambanci tsakanin su? Hanya daya tilo ita ce kallo da sauraron wani yare na dogon lokaci.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Kuna so ku koyi yadda ake gyaran motar ku? Ba kasafai kuke buƙatar gyara motar ku ba, kuma yana ɗaukar lokaci mai tsawo don koyo. Don haka, kun fi son tuntuɓar kantin gyaran mota. Kuna so ku koyi rubutu? Za ku iya aƙalla rubuta kamar hankali na wucin gadi? A'a..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Wane matakin harshe na waje mai tsabta da mai fassara ke buƙata?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Wane matakin harshen waje kuke buƙata? Shin kuna son yin aiki azaman mai fassara na lokaci ɗaya a China ko tafiya kusa da Faransa? Wataƙila kuna so ku ba kowa mamaki da cikakkiyar lafazin ku, ƙamus na kalmomi miliyan 100? Idan kana buƙatar harshen waje don sadarwar yau da kullum, to horo da tallafi ba zai dauki lokaci mai yawa ba.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Idan kana son yin aiki a Saudi Arabia ko China na ɗan lokaci, to me yasa kake buƙatar Larabci ko Sinanci? Me yasa za ku kwashe watanni shida kuna koyon yaren waje idan kuna buƙatar yaren waje na shekara ɗaya?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Idan ba da daɗewa ba za ku fita waje na dogon lokaci, to, ku horar da fahimtar sauraron ku na maganganun waje gwargwadon iko. Bayan 'yan watanni kafin tafiya zuwa wata ƙasa, kunna jawabin ku na waje.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Idan za ku tafi a cikin shekaru 1-2, sannan kuma horar da fahimtar sauraron ku na maganganun waje gwargwadon yiwuwa. Kuma idan kun isa matakin da ake so na harshen waje, to dole ne ku kula da harshen waje a cikin ƙwaƙwalwar ajiya tare da taimakon tashoshin TV (yanayin jiran aiki). Hakanan, 'yan watanni kafin tafiya zuwa wata ƙasa, kunna jawabin ku.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Iyakar shekarun shekaru 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Da'awar cewa yara suna koyon yaren waje da sauri fiye da manya shirme ne. Manya suna nazarin nahawu da sauri kuma suna haddace kalmomin waje da sauri. Ina tsammanin wannan shine dalilin da ya sa yara a ƙarƙashin shekaru 14-15 kada su koyi harsunan waje. Yara suna shafe shekaru 7-10 a yanayin yarensu na asali don isa ga matakin da manya ke kaiwa cikin watanni shida. Idan iyaye ko takwarorinsu ba 'yan asalin ba ne, to yara ba za su san yaren waje ba. Kada ku azabtar da yaranku da harsunan waje! Idan ba ku da tabbacin cewa yaranku za su yi karatu ko aiki a wata ƙasa, to, kada ku tilasta musu su koyi yare na waje.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms don horar da ƙamus, nahawu, saurare a cikin wani harshe na waje da magana a cikin yaren waje.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Idan kuna son koyan yaren waje, kar ku yi amfani da fina-finai, kwasfan fayiloli, yi amfani da jerin talabijin kawai, anime. Domin kowane fim, zane mai ban dariya yana da nasa ƙamus na musamman. Kuma dole ne ku saurari kalmomin da aka fi sani da harshen waje na dogon lokaci don tunawa da waɗannan kalmomi. Alal misali, ka kalli fim game da likitoci kuma ka haddace kalmar “stethoscope” a wani yare. Sa'an nan kuma ku kalli fim din game da dinosaur, kuma kalmar \"stethoscope\" an manta. Sakamakon haka, kun yi asarar daƙiƙa 10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ba duk jerin talabijin ba ne suka dace da koyan yaren waje. Idan kuna koyon Turancin Amurka, to ku yi watsi da duk shirye-shiryen talabijin tare da lafazin Burtaniya da Italiyanci. Wannan daidai yake da koyon harsunan waje 2-3-4 a lokaci guda. Da farko kuna buƙatar koyon Turancin Amurka, sannan zaku iya koyan lafuzza na Biritaniya da Indiya cikin sauƙi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Hanyara tana amfani da juzu'i ɗaya kawai:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Fassarar farko ita ce fassarar asali, waɗanda kowane Mai Fassara Kan layi (misali, fassarar atomatik daga YouTube) ke fassarawa zuwa yarenku na asali. Mai Fassarar Kan layi wani lokaci yana samun matsaloli tare da nahawu. Amma Mai Fassara Kan Layi yana yin kyakkyawan fassarar kalmomi, tare da la'akari da mahallin gabaɗaya.  Wannan yana ceton mu daga hasashen fassarar kalmomi daga zaɓuɓɓuka 10-20 a cikin ƙamus. Kuma musamman yunƙurinku marasa amfani don tunawa da duk zaɓin fassarar kalma na waje. Yana da matukar mahimmanci cewa tsarin kalmomin da aka fassara a cikin fassarar ya kusan iri ɗaya da na ainihin bidiyo. Kuma mafi mahimmanci, ba za ku iya karantawa cikin harshen waje ba: ƙamus, ƙamus na asali, littattafai, idan ba ku kai matakin fahimtar tashoshin talabijin na kasashen waje ba.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Fassarar magana ta biyu ita ce ta asali. Yi amfani da su, misali, don jarrabawar shiga ƙasa.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kafin koyon yaren waje, zaɓi jerin talabijin tare da yawan tattaunawa. Idan jerin talabijin ne da ba a san su ba, to, ku kalli shi kaɗan a cikin yarenku na asali don kimanta inganci, rikitarwa da yawan tattaunawa a cikin jerin talabijin.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Teburin yana nuna jerin shirye-shiryen talabijin da na saba koyon Turanci. Yi ƙoƙarin rage adadin sauyawa daga jerin talabijin masu sauƙi zuwa tashoshin talabijin masu rikitarwa. Amma sannu a hankali yana ƙara wahalhalun shirye-shiryen TV ta yadda ba za a sami sabbin kalmomi da ƙa'idodin nahawu da yawa ba.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Kalmomi.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Nahawu.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Magana.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Matsayin shigarwa.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV jerin Alf, abokai.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV jerin Alf da abokai.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Matsakaicin matakin.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Jerin Talabijan Baba Ba'amurke, Dan Iyali, Yadda Na Sadu da Mahaifiyarku.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>jerin Maza biyu da rabi.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>jerin Maza biyu da rabi.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Babban matakin.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Jerin talabijin The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Sauraron fahimtar tashoshin talabijin.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Idan baku sami jerin abubuwa ko anime a cikin yaren waje da ake so ba, to kuyi amfani da kowane bidiyo tare da taken (Youtube, Netflix, hankali na wucin gadi).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Babu buƙatar kallon jerin talabijin tun daga farko har zuwa kakar wasa ta ƙarshe, ko don fahimtar jerin talabijin da kunne. Wani lokaci kallon jerin shirye-shiryen talabijin masu rikitarwa ko tashoshin talabijin na kasashen waje; idan kun fahimci ma'anar ma'anar tattaunawa, to, ku yi tsalle zuwa mataki na gaba na rikitarwa na jerin talabijin. Misali, bayan yanayi hudu na Abokai, kun fara fahimtar yawancin tattaunawa a cikin The Big Bang Theory, sannan ku tsallake zuwa kallon The Big Bang Theory. Kuma idan, bayan yanayi biyar na The Simpsons, kun fara fahimtar masu sharhin siyasa akan CNN, sannan ku matsa zuwa matakin mafi girma ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Na gaji da koyon yaren waje tare da taimakon jerin shirye-shiryen talabijin guda ɗaya, don haka a lokaci guda na kalli jerin talabijin 3-5 masu kama da juna, suna canzawa tsakanin su kowane minti 2-5. Misali, jerin shirye-shiryen talabijin na “Maza Biyu da Rabi” sun yi daidai da sarkakiya da jerin shirye-shiryen talabijin na “Friends,” kuma “Uban Amurka” kusan daidai yake da “Guy Family.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Level \"Chaos\". A cikin koyon harshen waje, kawai watanni 2-3 na farko suna da wahala.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Ya kamata ku zaɓi jerin talabijin mafi sauƙi don koyan harsunan waje. A wannan matakin, ba mu fahimci inda farkon kalmomi da ƙarshen kalmomi a cikin maganganun waje suke ba. Idan kun fahimci ɗan ƙaramin tattaunawa a cikin jerin talabijin, to, ku tabbata ku ci gaba da kallon jerin talabijin, babu buƙatar bincika duk kalmomin da ba ku fahimta ba a cikin ƙamus. Idan baku fahimci tattaunawar ba, to ku mayar da bidiyon sau 1-2-3. Raba dogayen tattaunawa zuwa kashi 1-2 na daƙiƙa, kamar inda ɗan wasan ya dakata ko ɗaukar numfashi. Na gaba shine algorithm mai zuwa:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Shin kun fahimci tattaunawar bayan maimaitawar 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ee. Muna ci gaba da kallon shirye-shiryen talabijin.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>A'a. Muna bin algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Shin sau da yawa kuna jin kalmar da ba a fahimta ba a cikin wani harshe na waje wanda ya zama kalma ko rabin kalma ko kalmomi da yawa a cikin bakon magana? Wannan na iya zama madaidaicin kalma (\"tebur\", \"mu\", \"datti\", \"yi\") ko kalmar da aka gyara ta hanyar ƙa'idar nahawu (\"greener\", \"done\", \"mine\"). Ka haddace kalmomi a matsayin kalmar da aka yi amfani da ita a cikin wani yanayi na musamman, kuma ba a matsayin kalma a cikin sigar \"fi'ili maras ƙa'ida ba.\"</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kuskure iri ɗaya yana faruwa a nan lokacin da kuka haddace duk lambobi a lokaci guda. Kuma lokacin da kake ƙoƙarin faɗi lambar \"5\", an tilasta maka ƙidaya daga lamba \"1\" zuwa lambar \"5\".  Dole ne a haddace kowace lamba daban; Za ku ci karo da lambobin \"0\" da \"1\" a cikin watan farko na koyon harshen waje a matsayin lambobi mafi yawan gaske, kuma lambar \"9\" za ta ci karo da ku bayan watanni biyu. Kalmomin \"Ni\", \"na\", \"kujera\", \"ni\" kalmomi ne daban-daban guda hudu, babu buƙatar haɗa su.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Zaɓi kalmomin da aka fi sani kawai don haddace a cikin maganganun waje. Bayan yunƙurinku na farko na tuna wata kalma a ƙwaƙwalwar ajiyar ku, idan a cikin mintuna 15 ba ku sake cin karo da wannan kalmar a cikin jerin talabijin ba, to zaku manta da wannan kalmar. Bayan yunƙurinku na biyu na tuna kalma, zaku sami kusan awa 1 don saduwa da wannan kalmar a cikin jerin talabijin, ƙoƙari na uku shine awa 8, ƙoƙari na huɗu shine awa 24. Wato ya kamata wannan kalma ta fito a cikin jerin shirye-shiryen talabijin sau da yawa wanda ba za ku manta da wannan kalmar ba. Idan jirgin bai tashi sama da kilomita 180 cikin sa'a ba, ba zai taba tashi ba.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ee. Tabbas kun ji wasu kalmomin da ba a san su ba a cikin maganganun waje sau da yawa. Yi ƙoƙarin nemo wannan kalmar a cikin ƙaramin taken a cikin yarenku na asali. Idan ba ku da tabbacin cewa kun sami madaidaicin kalma a cikin fassarar harshe a cikin yarenku na asali, to ku tsallake kalmar nan gaba. Idan kun tabbata, to ku saurari sashin tattaunawar sau 1-2-3 inda wannan kalmar take domin a ji da kuma tunawa da wannan kalma da kyau. Idan da gaske kalmar gama gari ce a cikin maganganun waje, to, za ku sake ganin wannan kalmar. Bayan kowace saduwa da wannan kalma, lokacin ajiyar wannan kalmar a cikin ƙwaƙwalwar ajiyar ku zai ƙaru. Kar ku kula da kalmomin da ba kasafai ba! Yi gwagwarmaya don haddace duk kalmomin cikin yaren waje waɗanda ba ku fahimta ba! Ba amfani! Idan ba za ku iya samun ma'anar ma'ana don tunawa da kalma a cikin daƙiƙa 10-20 ba, to ku bar wannan kalmar don lokaci na gaba.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>A'a. Matsa gaba tare da algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Kun san kusan dukkanin kalmomi a cikin harshe na waje, amma ba ku fahimci maganganun ba?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ee. Wannan yana nufin matsalar tana da alaƙa da nahawu. A cikin 20-30 seconds kana buƙatar nazarin tattaunawa a cikin jerin talabijin, menene kalmomin waje da kuma yadda waɗannan kalmomi suka zama ka'idar nahawu (\"Idan .., to ...\", \"Ya kamata su kasance ...\", \"... an gina su ...\"). Idan kun ji cewa wannan ya fi muku wuya, to ku tsallake wannan tattaunawar a gaba.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Idan kun fahimci waɗanne kalmomin ƙasashen waje ne suka samar da tsarin nahawu na tattaunawa, kimanta sau nawa kuka ci karo da wannan ka'idar nahawu (\"Zan yi,\" \"ba za ku yi ba\"). Idan kuna tunanin da wuya ku ga irin wannan ginin nahawu, to, kada ku maimaita wannan tattaunawa a cikin jerin talabijin. Idan kuna ganin sau da yawa kuna ci karo da irin waɗannan maganganu na nahawu, to, ku saurari wannan tattaunawa a cikin jerin talbijin sau kaɗan. Saurara musamman ga kalmomin da ke cikin baƙon magana waɗanda ke yin ƙa'idar nahawu, kuma ku tuna da su azaman kalma ɗaya, waƙa. Misali, kamar lafazin lambar wayar ku. \"1, 2, 3, 4, 5\" yana da kyau fiye da \"5, 6, 2, 2\" ko \"56, 22.\" Dole ne ku saurari \"5, 6, 2, 2\" na dogon lokaci don sarrafa wannan ƙa'idar nahawu. \"Dole ne\", \"Kuna bukata saboda\" kalmomi ne daban-daban guda biyu.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>A'a. Karanta subtitle kuma ci gaba da kallon jerin talabijin.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Abu mafi wahala ya ƙare! Muna ƙoƙarin yin magana da yaren waje.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Idan kuna tunanin cewa kuna da isasshen matakin don kallon jerin shirye-shiryen TV masu sauƙi, to kawai ku kalli jerin shirye-shiryen TV na sa'o'i 1-2 a rana don kula da yaren waje a cikin ƙwaƙwalwar ku. Don haka, a cikin shekaru 1-2, zaku isa matakin fahimtar tashoshin talabijin. Amma idan kuna son hanzarta isa matakin mafi girma, to, bari mu canza algorithm kaɗan.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Dole ne ku ci gaba da sauraron kalmomin da ke cikin baƙon magana waɗanda suka haɗa da nahawu na harshe na waje. Amma saboda wannan, adadin shirye-shiryen talabijin da aka kallo yana raguwa, sabili da haka ci gaban kalmomin ku yana tsayawa. Yadda za a magance wannan matsala?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Kalli ƙalubalen jerin talabijin don haɓaka ƙamus ɗin ku; Kada ku yi nazarin nahawu a cikin waɗannan jerin talabijin; Ku ciyar da kashi 70% na lokacinku akan waɗannan jerin talabijin.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Don nazarin nahawu, yi amfani da jerin talabijin tare da ƙaramin adadin kalmomin da ba a sani ba na wani harshe na waje; kada ku haddace kalmomi lokacin kallon waɗannan jerin talabijin; Ku ciyar da kashi 30% na lokacinku akan waɗannan jerin talabijin.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>A wannan matakin za ku iya horar da jawabin ku. Idan ba ku fahimci yaren waje a matakin da kuke son yin magana ba, kuna buƙatar ci gaba da koyon ƙamus da nahawu.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>A farkon ya kamata ku yi magana ba tare da ƙarewar sunaye ba, kalmomin fi'ili, kalmomi.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Yi amfani da kalmomi kawai da dokokin nahawu waɗanda kuka tuna a cikin daƙiƙa 2-3 na farko!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Kada ku yi amfani da littattafan karatu da ƙamus!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Kada ku damu da madaidaicin furci!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Misali, kuna son faɗin kalmar “Ya kamata ku je kantin sayar da madara”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Kai. Akwai sosai\" shine ƙoƙarinku na farko na faɗi. Bayan haka, kuna nuna hanyar kantin sayar da ku zuwa ga kwalabe na madara mara komai.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Madara. Dole ne ku\" - ƙoƙari na biyu a cikin mako guda.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Kai. Sayar. Shop. Milk\" - a cikin makonni uku.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Babu buƙatar haddace kalmomin waje waɗanda ba a san su ba da ka'idodin nahawu a nan!  Kuna buƙatar ƙoƙarin faɗin jimlar sau da yawa, sannan zaku faɗi ta ta atomatik.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Taya murna! Yanzu kai mai magana ne. Sauraron baƙon magana da magana da harshe na waje ana sarrafa su ta hanyar kwakwalwar ku ba tare da sa hannun hankalin ku ba.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Lokacin da kuka isa matakin jerin shirye-shiryen TV masu wahala, ba ku raba jerin talabijin don nahawu da jerin talabijin don ƙamus. Kalli jerin shirye-shiryen TV a matsakaicin saurin gudu, yi ƙoƙarin ɗan dakata kaɗan don kallon jerin talabijin da yawa gwargwadon yiwuwa. Amma dole ne ku fahimci yawancin tattaunawa a cikin jerin talabijin don sha'awar. Ƙaddamar da kalmomin waje da suka fi yawa a cikin tattaunawa kowane minti 2-5 kuma bincika nahawu na jimlolin da ba za a iya fahimta ba a cikin jerin talabijin kowane minti 3-10. Yi sauri akai-akai, yi ƙoƙarin yin ƴan tasha...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Babban matsalar wannan matakin shine dole ne ku tilasta wa kanku koyaushe don koyo. Kuna son shakatawa da kallon jerin talabijin, amma ba za ku iya yin hakan ba. Dole ne ku ci gaba da saurara a hankali ga maganganun waje yayin kallon jerin talabijin.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Lokacin da kuka fara fahimtar jerin shirye-shiryen talabijin masu rikitarwa, wani lokacin kunna tashoshin labarai na kasashen waje. Shin kuna shirye don matsawa zuwa matakin mafi wahala - matakin tashoshin TV? Ya kamata ku fahimci yawancin tattaunawa akan tashoshin labarai na kasashen waje.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Kwanaki na farko za ku kasance cikin damuwa saboda rashin fahimtar maganganun waje a tashoshin talabijin na kasashen waje. Jira kadan. Galibin kalmomin kasashen waje da ba ku gane ba da kuke ji a talabijin, wadanda a zahiri kun riga kuka sani. Bayan wani lokaci za ku ji cewa kun fara fahimta. Algorithm don tashoshin TV iri ɗaya ne da algorithm na jerin shirye-shiryen talabijin masu rikitarwa. Kada ku kalli tashoshi na TV a hankali ko masu wahala, kamar \"Tashar Gano\", \"Wasanni\", \"Labaran Duniyar Indiya\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>An kammala koyan harshen waje.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Tabbacin lissafi na hanyara na koyan harsunan waje.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Koyi yaren waje ɗaya kawai a lokaci guda.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Kada ku yi nazarin yaren waje na dogon lokaci.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Koyi yaren waje kowace rana.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Layukan rawaya sune kalmomin manta. Ƙarƙashin karatun harshe na waje, mafi girman gangaren lanƙwasa, yawancin kalmomin da kuka manta (tsawon lokacin darasin harshen waje yana da awa 2, awa 1 da minti 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Babban layin ja shine burin ku don koyon kalmomi 1000 a cikin kwanaki 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Layi mai digo koren kore - tsawon darasi awa 1 kowace rana; haddar kalmomi 1000 a cikin kwanaki 150 (layin ja mai ƙarfi + layin rawaya 1 hour).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Layi mai dige-dige blue - tsawon darasi shine sa'o'i 0.5 kowace rana; haddar kalmomi 1000 a cikin kwanaki 400 (layin ja mai ƙarfi + layin rawaya minti 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aikace-aikace</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aikace-aikacen marubuci don koyar da fahimtar sauraro da magana cikin kowane harshe na waje.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aikace-aikacen Android don koyar da magana cikin yaren waje.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Karin bayani game da aikace-aikacen</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Babban matsalolin ilmantarwa</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Kalmomin da ba dole ba da yawa. Lokacin da kuka fara koyo, kawai kuna buƙatar ji da amfani da kalmomin gama gari 100-300. Amma a rayuwar yau da kullun, kuna jin duk yaren waje lokaci guda. Saboda wannan, kuna koyo a hankali. 70-80% na kalmomi ba a buƙata a farkon - suna tsoma baki tare da tunawa da mahimman kalmomi. Aikace-aikacen mu yana cire kalmomin da ba dole ba daga maganganun waje.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Yana da wuya a sami rubutu mai ban sha'awa. Yana da wuya a sami littattafai da gidajen yanar gizo a cikin yaren da kuke koyo. A cikin wannan aikace-aikacen zaku iya sauraron kowane littafi da shafuka. Har ma ana iya rubuta su da yare na uku wanda ba ku sani ba kwata-kwata.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Dace don horarwa akan tafiya. Hanya mafi kyau don aiwatar da magana ita ce lokacin tafiya ko kan hanyar zuwa aiki. Don guje wa kallon allon, zaku iya sarrafa aikace-aikacen ta amfani da maɓalli akan belun kunne, wayarku, linzamin kwamfuta na Bluetooth, nesa ko joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Ana shirya don aiki</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Zaɓi girman ƙamus. Nuna kalmomi nawa kuke son horarwa. Misali, kalmomi 100-300. Tabbatar kun kunna fassarar AI. Idan ba tare da shi ba, mai fassara na yau da kullun (Google ko Bing) zai yi aiki, wanda bai san yadda ake sauƙaƙa rubutun ba.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Zaɓi tsayin jumlar. Ƙayyade mafi ƙanƙanta da matsakaicin kalmomi waɗanda aikace-aikacen za su karanta a lokaci ɗaya. Don farawa, yana da kyau a zaɓi kalmomi 2-5 (ko hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Zaɓi harsuna. Nuna yarenku na asali da kuma yaren waje da kuke karantawa.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Saita sarrafawa. Sanya maɓallai ko maɓalli akan wayarka da belun kunne don ayyuka biyu: muryar magana ta yanzu cikin yaren waje; matsa zuwa jimla ta gaba kuma ku faɗi ta cikin yarenku na asali (wannan ita ce hanya mafi kyau don yin aiki).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Yadda ake horarwa</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Danna ko'ina a cikin rubutun akan gidan yanar gizo ko a cikin littafi. Ka'idar za ta karanta jumla ta farko a cikin yarenku na asali.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gwada faɗin wannan jumla da ƙarfi a cikin yaren da kuke koyo.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Danna maɓallin don jin wannan jumla a cikin yaren waje. Kwatanta zaɓinku tare da zaɓi na AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Danna maballin na gaba. Ka'idar za ta karanta jumla ta gaba a cikin yarenku na asali.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Siffofin aikace-aikacen</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Yana buɗe shafuka a shafuka da fayiloli daga na'urar (FB2, EPUB, DOCX, TXT da ma'ajiyar bayanai).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Yana karanta rubutu cikin yarukan asali da na waje a cikin sauri daban-daban. Kuna iya rage yawan maganganun waje don fahimtar shi da kyau.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Fassara rubutu ta hanyar ginanniyar masu fassara ko ta AI da kuka zaɓa.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Yana goyan bayan ayyukan da suka dace da OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Yana aiki a bango. Kuna iya kashe allon, karantawa da sarrafa rubutu za su ci gaba.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Yana goyan bayan sarrafa kowane maɓalli: akan wayar, linzamin kwamfuta na Bluetooth, sarrafa nesa ko madannai.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Tsawaita Chrome don aiwatar da fahimtar sauraren magana na waje.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Karin bayani game da aikace-aikacen</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Babban matsalolin koyon harsuna</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>A farkon horo, mutum ya kamata ya ji kawai kalmomin 100-300 da aka fi sani. Amma a cikin magana ta yau da kullun ana jin duk kalmomin wani harshe na waje. Saboda haka, ilmantarwa yana da sannu a hankali. A farkon, 70-80% na kalmomi ba a buƙata. Suna tsoma baki ne kawai tare da tunawa da manyan kalmomi. Don haka, aikace-aikacen mu yana cire kalmomin da ba dole ba daga magana.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Akwai bidiyoyi masu ilmantarwa inda kawai ake jin kalmomi masu sauƙi. Amma suna da ban sha'awa sosai, kuma mutane sun daina karatu. Har yanzu kuna iya samun bidiyoyin ilimi masu ban sha'awa don shahararrun yaruka biyar a duniya. Ga sauran harsuna wannan kusan ba zai yiwu ba. Amma mutane suna son su koyi harsuna daga kowane irin bidiyo, kamar waɗanda suke kallo kowace rana.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Shiri</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Zaɓi girman ƙamus. Nuna kalmomi nawa kuke son horarwa. Misali, daga kalmomi 100 zuwa 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Kunna fassarar AI. Wannan wajibi ne. Ba tare da AI ba, fassarar yau da kullun da aikin murya daga Google ko Bing za su yi aiki.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Zaɓi harsuna. Da fatan za a nuna yarenku na asali da harshen da kuke karantawa.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Saita matakin maidowa. Zaɓi lokacin juyawa da turawa. Don masu farawa, mafi kyawun zaɓi shine 1 seconds.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Yadda ake horarwa</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Danna ko'ina a cikin rubutun akan gidan yanar gizo ko a cikin littafi. Ka'idar za ta karanta jumla ta farko a cikin yarenku na asali.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gwada faɗin wannan jumla da ƙarfi a cikin yaren da kuke koyo.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Danna maɓallin don jin wannan jumla a cikin yaren waje. Kwatanta zaɓinku tare da zaɓi na AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Danna maballin na gaba. Ka'idar za ta karanta jumla ta gaba a cikin yarenku na asali.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Taimako</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Littafin da gidan yanar gizon kyauta ne. Idan hanyar ta taimaka muku, gaya wa wasu game da shi ko rubuta zuwa ga marubucin.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Littafi</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Yadda ake zama ɗan asalin mai magana da harsunan waje a cikin watanni 4\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Lambobin sadarwa</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Harshen yanar gizo</h2>"
+    }
+  }
+}

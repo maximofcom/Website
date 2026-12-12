@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "vi",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Đi tới các chương sách</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Sách</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ứng dụng</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Ủng hộ</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Làm thế nào để trở thành người bản xứ ngoại ngữ trong 4 tháng</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Phương pháp học ngoại ngữ nhanh nhất.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ý tưởng chính của phương pháp này là nhanh chóng đạt được sự hiểu biết về âm thanh của các kênh truyền hình, hiểu ý nghĩa chung mà không cần phân tích chi tiết. Toàn bộ cuốn sách ở bên dưới: nhấp vào một chương để mở rộng nó.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Đọc một cuốn sách</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Ứng dụng của tác giả</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Ủng hộ tác giả</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Sách</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Phương pháp học ngoại ngữ nhanh nhất.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ý tưởng chính trong phương pháp của tôi là nhanh chóng đạt được sự hiểu biết về âm thanh của các kênh truyền hình, hiểu ý nghĩa chung mà không hiểu chi tiết. Bạn không học ngoại ngữ, bạn trở thành người bản xứ của ngoại ngữ. Các kênh truyền hình có tốc độ cao và mật độ ngôn ngữ nói cao, điều này sẽ cho phép bạn đạt được ngữ pháp và từ vựng tối đa. Ở cấp độ này, ngoại ngữ được duy trì và phát triển một cách dễ dàng. Và mục tiêu của bạn là đạt được trình độ này, nếu không việc học ngoại ngữ sẽ mất rất nhiều thời gian.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Bước tiếp theo là xem càng nhiều phim truyền hình, phim và chương trình truyền hình mỗi ngày càng tốt, cố gắng hiểu chi tiết các bài phát biểu nước ngoài. Trong sáu tháng, bạn sẽ hiểu tới 80 phần trăm lời nói nước ngoài.  Trong vài năm nữa, bạn sẽ hiểu tới 95% tiếng nước ngoài. Sau khi nghe hiểu các kênh truyền hình nước ngoài, bạn sẽ dễ dàng học đọc, viết và nói ngoại ngữ.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Đừng đọc sách hoặc phụ đề bằng tiếng nước ngoài nếu bạn không hiểu được tiếng nước ngoài đó.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Sách, phụ đề là ngôn ngữ nói được chuyển đổi từ hệ thống thính giác sang hệ thống thị giác. Nó giống như việc chuyển mùi và vị thành văn bản: \"Chuối là khoai tây và đường\". Ngôn ngữ viết là một trong những cách nén và truyền tải ngôn ngữ nói nên việc học ngoại ngữ theo cách này là không thể. Ví dụ: so sánh kích thước của một đoạn hội thoại nhỏ trong phim mà bạn đã lưu dưới dạng tệp video, tệp âm thanh và tệp văn bản. Sự khác biệt giữa các tập tin này là hàng ngàn lần - bạn có nghĩ đây là thông tin không cần thiết?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Ví dụ: cụm từ \"Hôm nay bạn làm gì?\" là cách duy nhất bạn có thể viết nó. Trong ngôn ngữ nói, cụm từ này có hàng nghìn cách phát âm. Nó phụ thuộc vào đặc điểm của người bản ngữ:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Tiếng mẹ đẻ</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Nơi cư trú</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Địa vị xã hội</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Khuyết tật về giọng nói, bệnh tật</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Một người bị giới hạn bởi phổ ngôn ngữ mẹ đẻ của mình, nghĩa là anh ta nói và nghe ở những tần số âm thanh nhất định. Theo đó, chỉ ở những tần số này anh ta mới có thể nghe được tiếng nước ngoài và nói được tiếng nước ngoài.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Ngôn ngữ học quy giản ngôn ngữ nói vô tận thành một số ít từ và quy tắc ngữ pháp. Đồng thời, ngôn ngữ học đặc biệt làm phức tạp ngôn ngữ viết, khiến chúng ta càng rời xa ngôn ngữ nói ban đầu.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Viết chữ tượng hình là gì? Đây là khi cách viết của một từ và cách phiên âm của nó khác nhau. Và hóa ra tiếng Anh và tiếng Ả Rập cũng một phần là chữ tượng hình, giống như tiếng Trung Quốc. Làm thế nào có thể học ngoại ngữ theo cách này?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Bạn có thể đọc chữ nước ngoài tùy thích, chẳng hạn như chữ “A” là chữ “B”, chữ “B” là “274”, chữ “C” là “ABC”, v.v.! Nhưng điều này sẽ không ngăn cản bạn hiểu tiếng nước ngoài bằng văn bản. Bằng cách này, bạn tạo ra phiên bản ngoại ngữ của riêng mình, nhưng nếu bạn muốn giao tiếp với người bản ngữ nói tiếng nước ngoài, các bạn sẽ không thể hiểu nhau. Điều này xảy ra, ví dụ, nếu bạn học ngoại ngữ với sự trợ giúp của sách giáo khoa, sách hướng dẫn, trong đó ngữ âm của ngoại ngữ được mô tả gần đúng bằng âm thanh của ngôn ngữ mẹ đẻ của bạn.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Có thể rèn luyện cơ bắp của bạn chỉ bằng tinh thần? Tại sao bạn nghĩ rằng bằng cách này bạn có thể học cách hiểu lời nói nước ngoài bằng tai (chuyển động của màng nhĩ). Hoặc học nói ngoại ngữ (chuyển động của cơ môi và lưỡi)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Ngoại ngữ” thực sự có nghĩa là nghe “ngoại ngữ” và nhất thiết phải nhìn thấy “ngoại ngữ”. Nếu bạn chỉ nghe tiếng nước ngoài mà không nhìn thấy ngữ cảnh đầy đủ thì bạn không biết chính xác chuyện gì đang xảy ra. Bạn phải đoán mọi thứ từ cuốn sách, nhưng không thể mô tả hết mọi thứ. Điều này đặt ra vấn đề làm thế nào để chọn cách dịch chính xác cho một từ nước ngoài từ một số phương án.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Nếu bạn học ngoại ngữ thông qua loạt phim truyền hình có phụ đề bằng tiếng nước ngoài thì trên thực tế, bạn đang học cùng lúc hai ngoại ngữ khác nhau - ngôn ngữ viết và ngôn ngữ nói. Và bởi vì hệ thống thị giác của con người mạnh hơn hệ thống thính giác gấp mười lần, nên bạn nhớ một từ nước ngoài dưới dạng hình ảnh của một số chữ cái nước ngoài, và từ âm thanh sẽ bị hình ảnh này triệt tiêu. Vì vậy, việc học đọc bằng tiếng nước ngoài rất dễ dàng và việc học nghe phim truyền hình bằng tiếng nước ngoài là điều không thể.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Những từ nước ngoài nào bạn nên ghi nhớ bây giờ, những từ nào sau này và những từ nào bạn không bao giờ nên ghi nhớ.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Điều khó khăn nhất khi học ngoại ngữ là từ vựng. Hầu như tất cả những từ nước ngoài mà bạn cố gắng ghi nhớ, sau một thời gian bạn sẽ quên mất. Lý do rất đơn giản, siêu năng lực chính của bộ não là quên. Ngôn ngữ mẹ đẻ của bạn cũng liên tục bị lãng quên và được tái tạo bởi vì bạn liên tục nghe, nói và suy nghĩ bằng ngôn ngữ mẹ đẻ của mình. Nghĩa là, bạn càng ít nghe, nói và suy nghĩ bằng tiếng mẹ đẻ hoặc tiếng nước ngoài thì vốn từ vựng của bạn càng ít.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Không thể nhớ một từ nước ngoài lần đầu tiên! Mỗi nỗ lực của bạn để ghi nhớ một từ nước ngoài (thời gian dành khoảng 5-30 giây cho mỗi từ) hoặc nếu bạn nghe thấy từ nước ngoài này trong phim hoặc văn bản (ít hơn một giây cho mỗi từ) sẽ làm tăng “thời gian lưu trữ” từ đó trong trí nhớ của bạn.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Lần thử đầu tiên để ghi nhớ một từ nước ngoài - “thời gian lưu trữ” của một từ nước ngoài trong trí nhớ của bạn là khoảng 15 phút (xem Wikipedia “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Lần thử thứ hai để ghi nhớ một từ nước ngoài hoặc lần đầu tiên nhận ra một từ nước ngoài trong phim hoặc văn bản.. 1 giờ.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Lần thử thứ ba để ghi nhớ một từ nước ngoài hoặc lần thứ hai nhận ra một từ nước ngoài trong phim hoặc văn bản.. 8 giờ.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Nỗ lực thứ tư để ghi nhớ một từ nước ngoài hoặc lần thứ ba nhận ra một từ nước ngoài trong phim hoặc văn bản.. 24 giờ.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Hãy chú ý đến sự khác biệt giữa thời gian ghi nhớ một từ nước ngoài và thời gian để lặp lại từ nước ngoài này một lần. Sự khác biệt là 100 lần, nhưng hiệu quả là như nhau!!! Vì vậy, để không lãng phí thời gian ghi nhớ từ vựng nước ngoài, bạn nên liên tục ôn lại vốn từ vựng của mình. Điều gì có thể tốt hơn các kênh tin tức truyền hình lặp lại 100-300 từ mỗi phút cho bạn?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Tại sao những tấm thiệp có chữ nước ngoài lại vô dụng? Giả sử bạn muốn nhớ từ nước ngoài \"đu đủ\". Mỗi ngày bạn đọc và nghe một nghìn từ nước ngoài. Tần suất của từ này trong văn bản là 20.000 từ một lần, tức là bạn sẽ nhìn thấy từ này ba tuần một lần và sẽ quên từ này sau 15 phút. Bạn có bao nhiêu từ như vậy? Hầu như mọi thứ...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Chính vì vậy mà sau nhiều năm học ngoại ngữ, vốn từ vựng của bạn chỉ có vài chục từ. Nhưng nếu bạn xem các kênh truyền hình với tốc độ 100-200 từ mỗi phút trong vài giờ mỗi ngày, thì bạn có thể nhớ những từ hiếm như “đu đủ”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Hóa ra mỗi từ đều có tốc độ riêng khi bạn có thể ghi nhớ từ này. Nếu tốc độ nghe hiểu của bạn thấp hơn thì chắc chắn bạn sẽ quên từ này.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Làm thế nào để học một từ nước ngoài một cách chính xác và nhanh chóng.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Ví dụ, bạn muốn nhớ từ nước ngoài \"chim\". Trong tiếng mẹ đẻ của bạn, từ nước ngoài này phát âm gần giống như “cây”, “đỏ”, “bánh xe”. “Chim” và “cây” không phải là những lựa chọn đủ tốt để ghi nhớ từ. Một lần thử nữa. Đối với bạn, có vẻ như từ nước ngoài này nghe gần giống các từ “làm việc”, “gà” trong ngôn ngữ mẹ đẻ của bạn. \"Gà\" là một lựa chọn tuyệt vời để ghi nhớ một từ nước ngoài.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Giống như bạn không phải đang học ngoại ngữ mà đang mở rộng ngôn ngữ mẹ đẻ của mình bằng các từ đồng nghĩa. Và sau đó bằng cách thay đổi tần số bên trong của mình, bạn chuyển từ ngôn ngữ mẹ đẻ sang ngoại ngữ, giống như bạn chuyển từ ngôn ngữ mẹ đẻ sang ngôn ngữ tục tĩu.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Bạn sẽ trả lời câu hỏi “ha ha ha như thế nào?” (tần số của một ngoại ngữ nhất định)? Tôi nghĩ câu trả lời của bạn sẽ là “la la la”.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ngữ pháp ngăn cản bạn học ngoại ngữ.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Bạn phải phân tích độc lập lời nói nước ngoài và ghi nhớ từng “quy tắc ngữ pháp” thành một từ. Rất quan trọng, không nên có ngữ pháp: tính từ, danh từ, dạng bị động thứ 25 của thì tương lai. Khi bạn định nghĩa từ “công việc” là một động từ, bạn sẽ khiến bản thân bị quá tải với những thông tin không cần thiết khiến bạn không thể học ngoại ngữ. Mục tiêu của bạn không phải là ghi nhớ một quy tắc ngữ pháp mà là luyện tập cho đến khi nó trở nên hoàn toàn tự động, như trong ngôn ngữ nói mẹ đẻ của bạn.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ngữ pháp là một khoa học giả. Ví dụ: nếu trong lời nói thông tục, số “5” thường được tìm thấy sau số “26” thì đây là một quy tắc ngữ pháp. Nếu một số khác xuất hiện sau số \"26\" thì đây là một ngoại lệ hoặc một thành ngữ. Vì vậy, ngữ pháp chỉ mô tả được 5-10% ngôn ngữ nói. Nghĩa là, ngữ pháp là toán học, bao gồm hai mươi đến ba mươi chữ số (a, m, s...), nhưng ở đây hai nhân hai không bằng bốn.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Nếu điều không thể tưởng tượng được xảy ra và bạn nhớ hết ngữ pháp thì bạn sẽ không thể giao tiếp được với người bản xứ. Bạn đã thấy người ta nói chậm thế nào khi sử dụng sách ngữ pháp chưa? Điều này là do bộ xử lý não của họ bị quá tải với các quy tắc ngữ pháp. Tại sao những người này về sau lại nói không ngừng nghỉ? Bởi vì họ đang dần tự động hóa ngữ pháp của một ngoại ngữ. \"Rapping\" \"Vần điệu\" \"MCing.\" “La-la-la.” Tại sao phải ghi nhớ tất cả các phép toán của một ngoại ngữ. Bạn có thể bắt đầu gieo vần ngay lập tức, tăng dần độ phức tạp của các quy tắc ngữ pháp.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Mỗi lần chỉ học một ngoại ngữ.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Đừng tham lam! Đừng học hai hoặc nhiều ngoại ngữ cùng một lúc, nếu không bạn sẽ không học được bất kỳ ngôn ngữ nào. Ví dụ:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Nếu bạn học hai ngoại ngữ liên tục, bạn sẽ dành sáu tháng cho mỗi ngoại ngữ.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Nếu bạn học hai ngoại ngữ cùng một lúc, bạn sẽ dành 2 năm cho nó. Nếu bạn học hai ngoại ngữ cùng một lúc, thì bạn sẽ dành 2 năm cho nó (số lượng ngoại ngữ được học đồng thời là hai).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Mỗi ngày nên có 5-10 bài học 10-5 phút.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Tổng cộng, thời lượng của các lớp học nên là một giờ hoặc hơn mỗi ngày! Đạt được khoảng thời gian tối thiểu giữa các bài học. Khoảng thời gian tạm dừng giữa các lớp càng dài thì càng quên nhiều từ nước ngoài (xem Wikipedia “Ebbinghaus Curve”). 10 bài học, mỗi bài 5 phút sẽ tốt hơn 5 bài học 10 phút. Bài học càng dài, năng suất của bạn càng kém... Giới hạn thời lượng của bài học không quá 10-15 phút. Nếu vượt quá thời gian quy định, hãy nhớ dừng buổi học và đi ăn, thư giãn và vui chơi. Thời lượng tối thiểu của bài học không bị giới hạn, chẳng hạn như đi vệ sinh và xem bộ phim truyền hình yêu thích của bạn ở đó cùng một lúc. Ví dụ:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Bạn có một bài học hai giờ bằng tiếng nước ngoài mỗi tuần một lần. Giả sử bạn ghi nhớ được 100 từ trong một bài học. Đường cong Ebbinghaus ước tính rằng sau một tuần bạn sẽ có thể nhớ được khoảng 10-20 từ. Nhưng do bạn cố gắng ghi nhớ quá nhiều từ nước ngoài cùng một lúc và một bài học rất dài nên bạn sẽ chỉ nhớ được 0-5 từ.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Bạn có năm bài học, mỗi bài năm phút mỗi ngày. Bạn ghi nhớ 15 từ nước ngoài mới mỗi ngày và lặp lại các từ nước ngoài từ các bài học trước. Như vậy, trong vòng một tuần bạn sẽ nhớ được 100 từ nước ngoài.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Tất cả các ngoại ngữ đều có độ khó như nhau.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Một tác dụng tuyệt vời khác của phương pháp của tôi là tất cả các ngoại ngữ đều có độ khó như nhau. Tiếng Trung = Tiếng Anh = Tiếng Nga = Tiếng Thổ Nhĩ Kỳ, v.v. Hãy thử tính toán:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Số lượng từ trong tất cả các ngoại ngữ gần như giống nhau.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Độ phức tạp của ngôn ngữ châu Âu và châu Á gần như giống nhau.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Theo kinh nghiệm của tôi, những người ít học học ngoại ngữ nhanh hơn.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Điều gì khiến ngôn ngữ phương Đông khó hơn các ngôn ngữ khác? Viết! Trong các ngôn ngữ châu Âu, mỗi âm có một chữ cái riêng, còn trong tiếng Trung, mỗi từ đều có một ký tự riêng, phức tạp hơn gấp ngàn lần. Ngay cả khi học các ngôn ngữ châu Âu “dễ”, việc đọc bằng tiếng nước ngoài sẽ cản trở hoàn toàn khả năng nghe hiểu; khi học tiếng Trung, tất cả đều biến thành cơn ác mộng...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Làm sao có thể nói được ngoại ngữ nhưng tai lại không hiểu được ngoại ngữ?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Bạn đã bao giờ nghe thấy những người điếc bẩm sinh nói chuyện khác thường như thế nào chưa? Mặc dù họ kiểm soát mọi cử động của lưỡi, môi, hơi thở để phát âm “chính xác” từng âm, chữ, từ. Nhưng họ chưa bao giờ nghe thấy bài phát biểu! Vì vậy, đừng cố gắng nói ngoại ngữ trước khi bạn có thể hiểu được ngoại ngữ này bằng tai. Những người ngu ngốc tạo ra một nghịch lý bằng cách sử dụng các công thức ngữ pháp, khi một người có thể “nói” tiếng nước ngoài, nhưng bằng tai lại không hiểu được lời nói nước ngoài.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Bạn có thực sự cần phát âm chính xác bằng tiếng nước ngoài? Nếu có, hãy nghe và nói thật nhiều bằng ngoại ngữ và bộ não của bạn sẽ điều chỉnh cách phát âm của bạn. Tại sao bạn nói tiếng mẹ đẻ của bạn mà không có giọng?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Đọc sách thành tiếng để cải thiện khả năng phát âm bằng tiếng nước ngoài thật nhàm chán.  Và bài hát là lựa chọn tốt nhất! Tôi chọn rap để luyện phát âm. Càng to càng tốt. Bạn không cần phải học thuộc nhiều bài hát. Bạn chỉ cần ghi nhớ một hoặc hai bài hát bằng tiếng nước ngoài, vì chúng ta luyện lưỡi và môi để phát âm các âm vị của tiếng nước ngoài.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Tại sao bạn cần nhìn thấy ai đó nói tiếng nước ngoài?  Khi bạn nhìn thấy chuyển động của người nói, bạn sẽ dễ hiểu được lời nói của họ hơn. Sau này, khi bạn cố gắng nói một ngoại ngữ, bạn sẽ vô thức lặp lại những chuyển động này của người nói.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Không thể nghe hoặc gặp khó khăn khi nghe một số âm vị của tiếng nước ngoài?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Bạn có gặp khó khăn khi nghe một số chữ cái hoặc từ của tiếng nước ngoài? Đừng lo lắng, điều này sẽ không ngăn cản bạn học ngoại ngữ. Ví dụ, hãy chú ý đến cách bạn bóp méo ngôn ngữ mẹ đẻ của mình. Đừng học ngữ âm của một ngoại ngữ.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Bạn đã từng thấy một thử nghiệm thú vị với văn bản trong đó tất cả các chữ cái trong từ là ngẫu nhiên, ngoại trừ chữ cái đầu tiên và cuối cùng chưa? Nhưng văn bản vẫn có thể hiểu được! Điều này cũng xảy ra khi học ngoại ngữ. Một số chữ cái bằng tiếng nước ngoài bạn nghe thấy ngay lập tức, một số chữ cái bạn bắt đầu nghe được chỉ sau vài tháng.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Một số ngôn ngữ có nhiều o, chẳng hạn như tiếng Việt. Hoặc một số chữ cái \"s\", ví dụ như trong tiếng Nga. Làm thế nào để giải thích sự khác biệt giữa chúng? Cách duy nhất là xem và nghe ngoại ngữ trong thời gian dài.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Bạn có muốn học cách sửa chữa ô tô của mình không? Bạn hiếm khi cần sửa xe và phải mất nhiều thời gian để học. Vì vậy, bạn nên liên hệ với một cửa hàng sửa chữa ô tô. Bạn có muốn học viết không? Ít nhất bạn có thể viết như một trí tuệ nhân tạo không? KHÔNG..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Người dọn dẹp và phiên dịch cần trình độ ngoại ngữ như thế nào?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Bạn cần trình độ ngoại ngữ nào? Bạn có muốn làm thông dịch viên đồng thời ở Trung Quốc hoặc đi du lịch khắp nước Pháp không? Có lẽ bạn muốn làm mọi người ngạc nhiên với khả năng phát âm hoàn hảo, vốn từ vựng 100 triệu từ của mình? Nếu bạn cần ngoại ngữ để giao tiếp hàng ngày thì việc đào tạo và hỗ trợ sẽ không làm bạn mất nhiều thời gian.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Nếu bạn muốn làm việc ở Ả Rập Saudi hoặc Trung Quốc trong một thời gian ngắn, thì tại sao bạn lại cần tiếng Ả Rập hoặc tiếng Trung Quốc? Tại sao bạn lại dành sáu tháng để học ngoại ngữ nếu bạn chỉ cần ngoại ngữ trong một năm?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Nếu bạn sắp đi nước ngoài một thời gian dài, thì hãy rèn luyện khả năng nghe hiểu tiếng nước ngoài của bạn càng nhiều càng tốt. Một vài tháng trước khi đến một đất nước khác, hãy kích hoạt khả năng nói tiếng nước ngoài của bạn.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Nếu bạn định rời đi sau 1-2 năm nữa, thì hãy rèn luyện khả năng nghe hiểu lời nói nước ngoài của bạn càng nhiều càng tốt. Và khi bạn đạt được trình độ ngoại ngữ mong muốn thì bạn phải duy trì ngoại ngữ đó trong bộ nhớ với sự trợ giúp của các kênh TV (chế độ chờ). Ngoài ra, một vài tháng trước khi đến một quốc gia khác, hãy kích hoạt bài phát biểu của bạn.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Giới hạn độ tuổi 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Cho rằng trẻ em học ngoại ngữ nhanh hơn người lớn là vô nghĩa. Người lớn phân tích ngữ pháp nhanh hơn và ghi nhớ từ nước ngoài nhanh hơn. Tôi nghĩ đây chính là lý do vì sao trẻ em dưới 14-15 tuổi không nên học ngoại ngữ. Trẻ em dành 7-10 năm trong môi trường ngôn ngữ mẹ đẻ để đạt được trình độ mà người lớn đạt được trong sáu tháng. Nếu cha mẹ hoặc bạn bè không phải là người bản ngữ thì trẻ sẽ không biết ngoại ngữ. Đừng làm khổ con bạn bằng ngoại ngữ! Nếu bạn không chắc chắn rằng con mình sẽ học tập hoặc làm việc ở nước khác thì đừng ép chúng học ngoại ngữ.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Các thuật toán luyện từ vựng, ngữ pháp, nghe và nói tiếng nước ngoài.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Nếu bạn muốn học ngoại ngữ, đừng sử dụng phim, podcast, chỉ sử dụng phim truyền hình, phim hoạt hình. Bởi mỗi bộ phim, phim hoạt hình đều có vốn từ vựng riêng. Và bạn phải nghe những từ thông dụng nhất của ngoại ngữ trong một thời gian dài thì mới có thể nhớ được những từ này. Ví dụ, bạn xem một bộ phim về bác sĩ và ghi nhớ từ “ống nghe” bằng tiếng nước ngoài. Sau đó, bạn xem một bộ phim về khủng long và quên mất từ ​​“ống nghe”. Kết quả là bạn mất 10-30 giây.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Không phải tất cả các bộ phim truyền hình đều phù hợp để học ngoại ngữ. Nếu bạn đang học tiếng Anh Mỹ thì hãy bỏ qua tất cả các chương trình truyền hình có giọng Anh và Ý. Điều này cũng giống như việc học 2-3-4 ngoại ngữ cùng một lúc. Đầu tiên bạn cần học tiếng Anh Mỹ, sau đó bạn có thể dễ dàng học giọng Anh và giọng Ấn Độ.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Phương pháp của tôi chỉ sử dụng một phụ đề:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Phụ đề đầu tiên là phụ đề gốc, được dịch bởi bất kỳ Trình dịch trực tuyến nào (ví dụ: dịch tự động từ YouTube) sang ngôn ngữ mẹ đẻ của bạn. Trình dịch trực tuyến đôi khi gặp vấn đề về ngữ pháp. Nhưng Online Translator thực hiện dịch từ tốt, có tính đến ngữ cảnh chung.  Điều này giúp chúng ta không phải đoán nghĩa của từ trong số 10-20 lựa chọn trong từ điển. Và đặc biệt là những nỗ lực vô ích của bạn để ghi nhớ tất cả các phương án dịch cho một từ nước ngoài. Điều rất quan trọng là thứ tự các từ dịch trong phụ đề gần như giống với video gốc. Và quan trọng nhất là bạn không thể đọc được ngoại ngữ: từ điển, phụ đề gốc, sách nếu chưa đạt đến trình độ nghe hiểu các kênh truyền hình nước ngoài.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Phụ đề thứ 2 là phụ đề gốc. Ví dụ, hãy sử dụng chúng cho các kỳ thi tuyển sinh quốc tế.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Trước khi học ngoại ngữ, hãy chọn những bộ phim truyền hình có mật độ lời thoại cao. Nếu là một bộ phim truyền hình không rõ nguồn gốc thì hãy xem một chút bằng ngôn ngữ mẹ đẻ của bạn để đánh giá chất lượng, độ phức tạp và mật độ hội thoại trong bộ phim truyền hình.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Bảng này hiển thị bộ phim truyền hình mà tôi đã từng học tiếng Anh. Cố gắng giảm số lần chuyển đổi từ loạt phim truyền hình đơn giản sang các kênh truyền hình phức tạp. Nhưng hãy tăng dần độ khó của phim truyền hình để không có quá nhiều từ mới và quy tắc ngữ pháp.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Từ vựng.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Ngữ pháp.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Lời nói.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Cấp độ đầu vào.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Phim truyền hình Alf, Những người bạn.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Phim truyền hình Alf và những người bạn.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Mức độ trung bình.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Phim truyền hình American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>loạt phim Hai người đàn ông rưỡi.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>loạt phim Hai người đàn ông rưỡi.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Trình độ cao.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Phim truyền hình The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Nghe hiểu thông thạo các kênh truyền hình.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Nếu bạn chưa tìm thấy bộ truyện hoặc phim hoạt hình bằng tiếng nước ngoài mong muốn thì hãy sử dụng bất kỳ video nào có phụ đề (Youtube, Netflix, trí tuệ nhân tạo).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Không cần thiết phải xem phim truyền hình từ đầu đến cuối mùa hoặc hiểu đầy đủ về phim truyền hình bằng tai. Đôi khi xem những bộ phim truyền hình phức tạp hơn hoặc các kênh truyền hình nước ngoài; nếu bạn hiểu ý nghĩa chung của các đoạn hội thoại, thì hãy chuyển sang cấp độ phức tạp tiếp theo của loạt phim truyền hình. Ví dụ: sau bốn mùa của Friends, bạn bắt đầu hiểu hầu hết các đoạn hội thoại trong The Big Bang Theory, sau đó chuyển sang xem The Big Bang Theory. Và nếu sau năm mùa của The Simpsons, bạn đã bắt đầu hiểu các nhà bình luận chính trị trên CNN, thì hãy chuyển sang cấp độ cao nhất...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Tôi cảm thấy nhàm chán khi học ngoại ngữ với sự trợ giúp của một bộ phim truyền hình dài tập nên tôi xem đồng thời 3-5 bộ phim truyền hình có độ phức tạp như nhau, chuyển đổi giữa chúng sau mỗi 2-5 phút. Ví dụ: loạt phim truyền hình “Two and a Half Men” có độ phức tạp tương đương với loạt phim truyền hình “Friends” và “American Dad” gần bằng “Family Guy”.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Cấp độ \"Hỗn loạn\". Trong việc học ngoại ngữ, chỉ có 2-3 tháng đầu là khó khăn.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Bạn nên chọn những bộ phim truyền hình dễ học ngoại ngữ nhất. Ở cấp độ này, chúng ta không hiểu đâu là điểm bắt đầu và kết thúc của các từ trong lời nói nước ngoài. Nếu bạn hiểu được một đoạn hội thoại trong phim truyền hình thì hãy nhớ tiếp tục xem phim truyền hình đó, không cần tra từ điển hết những từ không hiểu. Nếu không hiểu lời thoại thì hãy tua lại video 1-2-3 lần. Chia các đoạn hội thoại dài thành các đoạn 1-2 giây, chẳng hạn như đoạn diễn viên tạm dừng hoặc hít một hơi. Tiếp theo là thuật toán sau:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Bạn có hiểu đoạn hội thoại sau 1-2-3 lần lặp lại không?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Đúng. Chúng tôi tiếp tục xem phim truyền hình.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Không. Chúng tôi tuân theo thuật toán.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Bạn có thường xuyên nghe thấy một từ khó hiểu trong lời nói nước ngoài tạo thành một từ hoặc nửa từ hoặc vài từ trong lời nói nước ngoài không? Đây có thể là một từ tiêu chuẩn (\"bàn\", \"chúng tôi\", \"bẩn\", \"làm\") hoặc một từ được sửa đổi theo quy tắc ngữ pháp (\"xanh hơn\", \"xong\", \"của tôi\"). Ghi nhớ các từ như một từ được sử dụng trong một tình huống cụ thể chứ không phải là một từ ở dạng “động từ thì quá khứ bất quy tắc”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Sai lầm tương tự cũng xảy ra ở đây khi bạn ghi nhớ tất cả các con số cùng một lúc. Và khi bạn cố gắng nói số \"5\", bạn buộc phải đếm từ số \"1\" đến số \"5\".  Mỗi số phải được ghi nhớ riêng biệt; bạn sẽ bắt gặp những con số “0” và “1” trong tháng đầu tiên học ngoại ngữ là những con số phổ biến nhất, và con số “9” sẽ đến với bạn vài tháng sau đó. Các từ “tôi”, “của tôi”, “ghế”, “tôi” là bốn từ khác nhau, không cần phải nhóm chúng lại.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Chỉ chọn những từ phổ biến nhất để ghi nhớ trong bài phát biểu nước ngoài. Sau lần đầu tiên bạn cố gắng ghi nhớ một từ trong trí nhớ, nếu trong vòng 15 phút bạn không gặp lại từ này trong phim truyền hình dài tập thì bạn sẽ quên từ này. Sau lần cố gắng nhớ từ thứ hai, bạn sẽ có khoảng 1 giờ để gặp từ này trong một bộ phim truyền hình, lần thứ ba là 8 giờ, lần thứ tư là 24 giờ. Nghĩa là, từ này sẽ xuất hiện trong phim truyền hình thường xuyên đến mức bạn sẽ không quên từ này. Nếu máy bay không đạt tốc độ trên 180 km/h, nó sẽ không bao giờ cất cánh.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Đúng. Bạn chắc chắn đã nghe thấy một số từ chưa biết trong bài phát biểu nước ngoài vài lần. Hãy thử tìm từ này trong phụ đề bằng ngôn ngữ mẹ đẻ của bạn. Nếu bạn không chắc mình đã tìm được từ chính xác trong phụ đề bằng ngôn ngữ mẹ đẻ của mình thì lần sau hãy bỏ qua từ đó. Nếu bạn chắc chắn thì hãy nghe đoạn hội thoại 1-2-3 lần có từ này để nghe và nhớ tốt từ này. Nếu đó là một từ thực sự phổ biến trong tiếng nước ngoài thì bạn sẽ thấy từ này lặp đi lặp lại. Sau mỗi lần gặp từ này, thời gian lưu trữ từ này trong trí nhớ của bạn sẽ tăng lên. Đừng chú ý đến những từ hiếm! Chống lại sự thôi thúc ghi nhớ tất cả các từ bằng tiếng nước ngoài mà bạn không hiểu! Vô ích thôi! Nếu bạn không tìm được từ đồng nghĩa để ghi nhớ một từ trong vòng 10-20 giây thì hãy để từ đó cho lần sau.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Không. Di chuyển xa hơn theo thuật toán.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Bạn biết hầu hết các từ trong tiếng nước ngoài nhưng lại không hiểu đoạn hội thoại?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Đúng. Điều này có nghĩa là vấn đề có liên quan đến ngữ pháp. Trong vòng 20-30 giây, bạn cần phân tích đoạn hội thoại trong phim truyền hình, những từ nước ngoài nào và những từ này tạo thành quy tắc ngữ pháp như thế nào (“Nếu.., thì..”, “Họ đáng lẽ phải có..”, “.. được xây dựng..”). Nếu bạn cảm thấy điều này quá khó đối với mình thì lần sau hãy bỏ qua đoạn hội thoại này.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Nếu bạn hiểu những từ nước ngoài nào tạo thành cấu trúc ngữ pháp của một cuộc đối thoại, hãy đánh giá tần suất bạn gặp phải quy tắc ngữ pháp này (“Tôi sẽ”, “bạn sẽ không”). Nếu bạn cho rằng mình hiếm khi thấy cách xây dựng ngữ pháp như vậy thì đừng lặp lại đoạn hội thoại này trong một bộ phim truyền hình dài tập. Nếu bạn có vẻ thường xuyên gặp những cách diễn đạt ngữ pháp như vậy thì hãy nghe đoạn hội thoại này trong phim truyền hình thêm vài lần nữa. Đặc biệt chú ý lắng nghe những từ trong lời nói nước ngoài hình thành nên quy tắc ngữ pháp và ghi nhớ chúng dưới dạng một từ, một vần điệu. Ví dụ như cách phát âm số điện thoại của bạn. \"1, 2, 3, 4, 5\" nghe hay hơn \"5, 6, 2, 2\" hoặc \"56, 22\". Bạn phải nghe “5, 6, 2, 2” thật lâu để tự động hóa quy tắc ngữ pháp này. “Anh ấy phải”, “Bạn cần vì” là hai từ khác nhau.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Không. Hãy đọc phụ đề và tiếp tục xem phim truyền hình dài tập.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Phần khó nhất đã qua! Chúng tôi đang cố gắng nói một ngôn ngữ nước ngoài.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Nếu bạn cho rằng mình đủ trình độ để xem những phim truyền hình đơn giản thì chỉ cần xem phim truyền hình 1-2 tiếng mỗi ngày để duy trì ngoại ngữ trong trí nhớ. Như vậy, trong vòng 1-2 năm, bạn sẽ đạt được mức độ hiểu biết về các kênh truyền hình. Nhưng nếu bạn muốn nhanh chóng đạt đến mức cao nhất thì hãy thay đổi thuật toán một chút.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Bạn phải liên tục lắng nghe những từ trong tiếng nước ngoài tạo nên ngữ pháp của tiếng nước ngoài. Nhưng vì điều này, số tập phim truyền hình dài tập được xem giảm đi, và do đó quá trình phát triển vốn từ vựng của bạn dừng lại. Làm thế nào để giải quyết vấn đề này?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Xem những bộ phim truyền hình đầy thử thách để nâng cao vốn từ vựng của bạn; Đừng phân tích ngữ pháp trong những bộ phim truyền hình này; Hãy dành 70% thời gian của bạn cho những bộ phim truyền hình này.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Để học ngữ pháp, hãy sử dụng loạt phim truyền hình có một số ít từ chưa biết của ngoại ngữ; không ghi nhớ từ khi xem những bộ phim truyền hình này; Hãy dành 30% thời gian của bạn cho những bộ phim truyền hình này.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ở cấp độ này, bạn có thể rèn luyện khả năng nói của mình. Nếu bạn không hiểu ngoại ngữ ở mức độ bạn muốn nói, bạn sẽ cần phải tiếp tục học từ vựng và ngữ pháp.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Lúc đầu bạn nên nói không có đuôi danh từ, thì động từ, thành ngữ.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Chỉ sử dụng các từ và quy tắc ngữ pháp mà bạn nhớ được trong vòng 2-3 giây đầu tiên!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Không sử dụng sách giáo khoa và từ điển!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Đừng lo lắng về cách phát âm chính xác!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Ví dụ bạn muốn nói câu “Bạn nên đến cửa hàng và mua sữa”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Bạn. Đó. Rất\" là nỗ lực đầu tiên của bạn để nói. Tiếp theo, bạn chỉ về hướng cửa hàng và hướng tới những chai sữa đã hết.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Sữa. Bạn phải\" - nỗ lực thứ hai của bạn trong một tuần.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Bạn. Bán. Mua sắm. Sữa\" - trong ba tuần.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Không cần phải ghi nhớ các từ nước ngoài và quy tắc ngữ pháp chưa biết ở đây!  Bạn cần cố gắng nói cụm từ đó nhiều lần, sau đó bạn sẽ tự động nói được cụm từ đó.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Chúc mừng! Bây giờ bạn đã là người bản xứ. Việc nghe tiếng nước ngoài và nói tiếng nước ngoài được bộ não của bạn xử lý mà không có sự tham gia của ý thức.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Khi bạn đạt đến cấp độ của những bộ phim truyền hình khó, bạn không tách riêng bộ phim truyền hình cho ngữ pháp và bộ phim truyền hình cho từ vựng. Xem phim truyền hình dài tập ở tốc độ tối đa, cố gắng tạm dừng ít hơn để xem được nhiều phim truyền hình nhất có thể. Nhưng bạn phải hiểu hầu hết các đoạn hội thoại trong phim truyền hình thì mới thấy thú vị. Chỉ ghi nhớ những từ nước ngoài thường gặp nhất trong các đoạn hội thoại cứ sau 2-5 phút và phân tích ngữ pháp của những câu khó hiểu trong phim truyền hình dài tập cứ sau 3-10 phút. Hãy liên tục tăng tốc, cố gắng dừng lại ít hơn...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Vấn đề chính của cấp độ này là bạn phải không ngừng ép mình học hỏi. Bạn muốn thư giãn và xem phim truyền hình dài tập, nhưng bạn không thể làm được điều đó. Bạn phải thường xuyên lắng nghe cẩn thận những bài phát biểu của người nước ngoài khi xem phim truyền hình.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Khi bạn bắt đầu hiểu những bộ phim truyền hình phức tạp, thỉnh thoảng hãy bật các kênh tin tức nước ngoài. Bạn đã sẵn sàng chuyển sang cấp độ khó nhất - cấp độ của các kênh truyền hình chưa? Bạn nên hiểu hầu hết các đoạn hội thoại trên các kênh tin tức nước ngoài.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Những ngày đầu tiên bạn sẽ sững sờ vì không hiểu lời nói nước ngoài trên các kênh truyền hình nước ngoài. Đợi một chút. Hầu hết những từ nước ngoài bạn không hiểu khi nghe trên TV đều là những từ bạn thực sự đã biết. Sau một thời gian bạn sẽ cảm thấy rằng bạn đã bắt đầu hiểu được. Thuật toán cho các kênh truyền hình cũng giống như thuật toán cho các bộ phim truyền hình phức tạp. Chỉ cần không xem các kênh truyền hình chậm hoặc khó, chẳng hạn như “Kênh Discovery”, “Thể thao”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Việc học ngoại ngữ đã hoàn tất.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Chứng minh toán học về phương pháp học ngoại ngữ của tôi.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Mỗi lần chỉ học một ngoại ngữ.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Đừng học ngoại ngữ trong thời gian dài.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Học ngoại ngữ mỗi ngày.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Dòng màu vàng là những từ bị lãng quên. Càng học ngoại ngữ ít, độ dốc của đường cong càng lớn, bạn càng quên nhiều từ nước ngoài (thời lượng một buổi học ngoại ngữ là 2 giờ, 1 giờ 30 phút).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Đường liền màu đỏ là mục tiêu của bạn là học 1000 từ trong 100 ngày.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Đường chấm màu xanh lá cây - thời lượng bài học 1 giờ mỗi ngày; ghi nhớ 1000 từ trong 150 ngày (vạch liền màu đỏ + vạch vàng 1 giờ).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Đường chấm màu xanh - thời lượng bài học là 0,5 giờ mỗi ngày; ghi nhớ 1000 từ trong 400 ngày (vạch liền màu đỏ + vạch vàng 30 phút).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ứng dụng</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Ứng dụng của tác giả trong việc dạy nghe hiểu và nói bằng bất kỳ ngoại ngữ nào.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Ứng dụng Android để luyện nói tiếng nước ngoài.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Thông tin thêm về ứng dụng</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Những vấn đề chính trong học tập</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Quá nhiều lời không cần thiết. Khi bắt đầu học, bạn chỉ cần nghe và sử dụng 100–300 từ thông dụng nhất. Nhưng trong cuộc sống bình thường, bạn nghe được toàn bộ ngoại ngữ cùng một lúc. Bởi vì điều này, bạn học từ từ. 70–80% từ không cần thiết khi bắt đầu - chúng cản trở việc ghi nhớ những từ quan trọng. Ứng dụng của chúng tôi loại bỏ những từ không cần thiết khỏi lời nói nước ngoài.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Thật khó để tìm thấy những văn bản thú vị. Rất khó để tìm được sách và trang web bằng ngôn ngữ bạn đang học. Trong ứng dụng này, bạn có thể nghe bất kỳ cuốn sách và trang web nào. Chúng thậm chí có thể được viết bằng ngôn ngữ thứ ba mà bạn không hề biết.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Thuận tiện để đào tạo khi đang di chuyển. Cách tốt nhất để luyện nói là khi đi bộ hoặc trên đường đi làm. Để tránh nhìn vào màn hình, bạn có thể điều khiển ứng dụng bằng các nút trên tai nghe, điện thoại, chuột Bluetooth, điều khiển từ xa hoặc cần điều khiển.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Chuẩn bị cho công việc</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Chọn kích thước từ điển. Cho biết bạn muốn đào tạo bao nhiêu từ. Ví dụ: 100–300 từ. Hãy nhớ bật dịch thuật AI. Nếu không có nó, một trình dịch thông thường (Google hoặc Bing) sẽ không biết cách đơn giản hóa văn bản.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Chọn độ dài cụm từ. Chỉ định số từ tối thiểu và tối đa mà ứng dụng sẽ đọc cùng một lúc. Để bắt đầu, tốt hơn là chọn 2-5 từ (hoặc chữ tượng hình).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Chọn ngôn ngữ. Cho biết ngôn ngữ mẹ đẻ của bạn và ngoại ngữ bạn đang học.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Thiết lập điều khiển. Chỉ định các thao tác vuốt hoặc nút trên điện thoại và tai nghe của bạn cho hai hành động: nói cụm từ hiện tại bằng tiếng nước ngoài; chuyển sang cụm từ tiếp theo và nói nó bằng ngôn ngữ mẹ đẻ của bạn (đây là cách thực hành tốt nhất).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Làm thế nào để đào tạo</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Nhấp vào bất kỳ đâu trong văn bản trên trang web hoặc trong sách. Ứng dụng sẽ đọc cụm từ đầu tiên bằng ngôn ngữ mẹ đẻ của bạn.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Hãy thử nói to cụm từ này bằng ngôn ngữ bạn đang học.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bấm vào nút để nghe cụm từ này bằng tiếng nước ngoài. So sánh tùy chọn của bạn với tùy chọn của AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Bấm vào nút tiếp theo. Ứng dụng sẽ đọc cụm từ tiếp theo bằng ngôn ngữ mẹ đẻ của bạn.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Tính năng ứng dụng</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Mở các trang web trong tab và tệp từ thiết bị (FB2, EPUB, DOCX, TXT và kho lưu trữ).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Đọc văn bản bằng tiếng mẹ đẻ và tiếng nước ngoài ở tốc độ khác nhau. Bạn có thể nói chậm lại để hiểu rõ hơn.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Dịch văn bản thông qua trình dịch tích hợp hoặc thông qua AI mà bạn chọn.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Hỗ trợ các dịch vụ tương thích với OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Hoạt động ở chế độ nền. Bạn có thể tắt màn hình, việc đọc và quản lý văn bản sẽ tiếp tục.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Hỗ trợ điều khiển bất kỳ nút nào: trên điện thoại, chuột Bluetooth, điều khiển từ xa hoặc bàn phím.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Tiện ích mở rộng của Chrome để luyện nghe hiểu lời nói nước ngoài.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Thông tin thêm về ứng dụng</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Những vấn đề chính trong việc học ngôn ngữ</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Khi bắt đầu đào tạo, một người chỉ nên nghe 100–300 từ phổ biến nhất. Nhưng trong lời nói thông thường, tất cả các từ của tiếng nước ngoài đều được nghe thấy. Vì thế nên việc học rất chậm. Khi bắt đầu, 70–80% số từ là không cần thiết. Họ chỉ can thiệp vào việc ghi nhớ những từ chính. Do đó, ứng dụng của chúng tôi loại bỏ những từ không cần thiết khỏi lời nói.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Có những video giáo dục chỉ được nghe những từ đơn giản. Nhưng chúng rất nhàm chán và mọi người bỏ học. Bạn vẫn có thể tìm thấy những video giáo dục thú vị về 5 ngôn ngữ phổ biến nhất thế giới. Đối với các ngôn ngữ khác điều này gần như không thể. Nhưng mọi người muốn học ngôn ngữ từ bất kỳ loại video nào, chẳng hạn như những video họ xem hàng ngày.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Sự chuẩn bị</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Chọn kích thước từ điển. Cho biết bạn muốn đào tạo bao nhiêu từ. Ví dụ: từ 100 đến 300 từ.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Kích hoạt dịch thuật AI. Đây là điều bắt buộc. Nếu không có AI, bản dịch và lồng tiếng thông thường từ Google hoặc Bing sẽ hoạt động.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Chọn ngôn ngữ. Vui lòng cho biết ngôn ngữ mẹ đẻ của bạn và ngôn ngữ bạn đang học.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Đặt bước tua lại. Chọn thời gian tua lại và chuyển tiếp. Đối với người mới bắt đầu, lựa chọn tốt nhất là 1 giây.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Làm thế nào để đào tạo</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Nhấp vào bất kỳ đâu trong văn bản trên trang web hoặc trong sách. Ứng dụng sẽ đọc cụm từ đầu tiên bằng ngôn ngữ mẹ đẻ của bạn.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Hãy thử nói to cụm từ này bằng ngôn ngữ bạn đang học.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bấm vào nút để nghe cụm từ này bằng tiếng nước ngoài. So sánh tùy chọn của bạn với tùy chọn của AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Bấm vào nút tiếp theo. Ứng dụng sẽ đọc cụm từ tiếp theo bằng ngôn ngữ mẹ đẻ của bạn.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Ủng hộ</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Cuốn sách và trang web là miễn phí. Nếu phương pháp đó giúp ích cho bạn, hãy kể cho người khác về nó hoặc viết thư cho tác giả.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Sách</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Làm thế nào để trở thành người bản xứ ngoại ngữ trong 4 tháng”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Danh bạ</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Ngôn ngữ trang web</h2>"
+    }
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "de",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Gehen Sie zu den Buchkapiteln</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buch</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Anwendungen</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Unterstützung</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Wie Sie in 4 Monaten Muttersprachler von Fremdsprachen werden</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Die schnellste Methode, Fremdsprachen zu lernen.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Die Hauptidee der Methode besteht darin, schnell ein akustisches Verständnis von Fernsehkanälen zu erlangen und die allgemeine Bedeutung zu verstehen, ohne die Details zu analysieren. Das gesamte Buch finden Sie unten: Klicken Sie auf ein Kapitel, um es zu erweitern.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Lies ein Buch</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Bewerbungen des Autors</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Unterstützen Sie den Autor</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buch</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Die schnellste Methode, Fremdsprachen zu lernen.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Die Hauptidee meiner Methode besteht darin, schnell ein akustisches Verständnis von Fernsehkanälen zu erlangen, die allgemeine Bedeutung zu verstehen, ohne die Details zu verstehen. Man lernt keine Fremdsprache, man wird zum Muttersprachler einer Fremdsprache. Fernsehsender verfügen über eine hohe Geschwindigkeit und eine hohe Dichte an gesprochener Sprache, wodurch Sie ein Maximum an Grammatik und Wortschatz erreichen können. Auf diesem Niveau wird eine Fremdsprache mühelos gepflegt und weiterentwickelt. Und Ihr Ziel ist es, dieses Niveau zu erreichen, sonst dauert das Erlernen einer Fremdsprache ewig.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Der nächste Schritt besteht darin, jeden Tag so viele Fernsehserien, Filme und Fernsehsendungen wie möglich anzusehen und zu versuchen, die Details ausländischer Sprache zu verstehen. In sechs Monaten werden Sie bis zu 80 Prozent der ausländischen Sprache verstehen.  In einigen weiteren Jahren werden Sie bis zu 95 Prozent der ausländischen Sprache verstehen. Nachdem Sie ausländische Fernsehsender nach Gehör verstanden haben, wird es Ihnen leicht fallen, das Lesen, Schreiben und Sprechen einer Fremdsprache zu erlernen.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Lesen Sie keine Bücher oder Untertitel in einer Fremdsprache, wenn Sie die Fremdsprache nicht vom Gehör verstehen.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Bücher, Untertitel sind gesprochene Sprache, die vom auditorischen System in das visuelle System umgewandelt wird. Es ist, als würde man Geruch und Geschmack in Text umwandeln: „Banane ist Kartoffeln und Zucker.“ Die geschriebene Sprache ist eine Möglichkeit, gesprochene Sprache zu komprimieren und zu übertragen, daher ist das Erlernen einer Fremdsprache auf diese Weise unmöglich. Vergleichen Sie beispielsweise die Größe eines kleinen Dialogs in einem Film, den Sie als Videodatei, Audiodatei und Textdatei gespeichert haben. Der Unterschied zwischen diesen Dateien beträgt tausende Male – halten Sie das für unnötige Informationen?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Zum Beispiel der Satz „Was machst du heute?“ Nur so kann man es schreiben. In der gesprochenen Sprache gibt es für diesen Satz Tausende von Aussprachen. Es kommt auf die Eigenschaften des Muttersprachlers an:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Muttersprache</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Wohnort</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sozialer Status</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Sprachfehler, Krankheiten</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Ein Mensch ist durch das Spektrum seiner Muttersprache eingeschränkt, das heißt, er spricht und hört bei bestimmten Schallfrequenzen. Dementsprechend kann er nur auf diesen Frequenzen Fremdsprachen hören und Fremdsprachen sprechen.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Die Linguistik reduziert die endlose gesprochene Sprache auf eine kleine Anzahl von Wörtern und grammatikalischen Regeln. Gleichzeitig verkompliziert die Linguistik gezielt die geschriebene Sprache, was uns noch weiter von der ursprünglichen gesprochenen Sprache entfernt.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Was ist Hieroglyphenschrift? Dabei unterscheiden sich die Schreibweise eines Wortes und seine Transkription voneinander. Und es stellt sich heraus, dass Englisch und Arabisch ebenso wie die chinesische Sprache teilweise Hieroglyphenschriften sind. Wie ist es möglich, auf diese Weise eine Fremdsprache zu lernen?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Sie können ausländische Buchstaben nach Belieben lesen, z. B. den Buchstaben „A“ als Buchstaben „B“, den Buchstaben „B“ als „274“, den Buchstaben „C“ als „ABC“ und so weiter! Dies hindert Sie jedoch nicht daran, eine geschriebene Fremdsprache zu verstehen. Auf diese Weise erstellen Sie Ihre eigene Version einer Fremdsprache. Wenn Sie jedoch mit einem Muttersprachler einer Fremdsprache kommunizieren möchten, können Sie sich gegenseitig nicht verstehen. Dies geschieht beispielsweise, wenn Sie eine Fremdsprache mithilfe von Lehrbüchern und Tutorials lernen, in denen die Phonetik einer Fremdsprache durch die Laute Ihrer Muttersprache näherungsweise beschrieben wird.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Ist es möglich, die Muskeln nur mental zu trainieren? Warum glauben Sie, dass man auf diese Weise lernen kann, fremde Sprache nach Gehör (Bewegung des Trommelfells) zu verstehen? Oder eine Fremdsprache lernen (Bewegung der Lippen- und Zungenmuskulatur)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Eine echte „Fremdsprache“ bedeutet, eine „Fremdsprache“ zu hören und notwendigerweise eine „Fremdsprache“ zu sehen. Wenn Sie nur fremde Sprache hören, aber nicht den vollständigen Kontext sehen, wissen Sie nicht genau, was los ist. Man soll aus dem Buch alles erraten, aber es ist unmöglich, alles zu beschreiben. Dies wirft das Problem auf, wie man aus mehreren Optionen die richtige Übersetzung für ein Fremdwort auswählen kann.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Wenn Sie eine Fremdsprache durch Fernsehserien mit Untertiteln in einer Fremdsprache lernen, dann lernen Sie tatsächlich zwei verschiedene Fremdsprachen gleichzeitig – eine geschriebene Sprache und eine gesprochene Sprache. Und weil das visuelle System des Menschen zehnmal leistungsfähiger ist als das auditorische System, erinnern Sie sich an ein Fremdwort als Bild aus mehreren fremden Buchstaben, und das Hörwort wird durch dieses Bild unterdrückt. Daher ist es sehr einfach, das Lesen in einer Fremdsprache zu lernen, und es ist unmöglich, das Hören von Fernsehserien in einer Fremdsprache zu lernen.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Welche Fremdwörter Sie jetzt auswendig lernen sollten, welche Wörter später und welche Wörter Sie niemals auswendig lernen sollten.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Das Schwierigste beim Erlernen einer Fremdsprache ist der Wortschatz. Fast alle Fremdwörter, die Sie sich zu merken versucht haben, vergessen Sie nach einer Weile. Der Grund dafür ist ganz einfach: Die wichtigste Superkraft des Gehirns ist das Vergessen. Auch Ihre Muttersprache gerät ständig in Vergessenheit und wird neu generiert, weil Sie ständig in Ihrer Muttersprache zuhören, sprechen und denken. Das heißt, je weniger Sie in Ihrer Mutter- oder Fremdsprache zuhören, sprechen und denken, desto kleiner ist Ihr Wortschatz.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Es ist unmöglich, sich beim ersten Mal ein Fremdwort zu merken! Jeder Versuch, sich ein Fremdwort zu merken (Zeitaufwand ca. 5-30 Sekunden pro Wort) oder wenn Sie dieses Fremdwort in Filmen oder Texten hören (weniger als eine Sekunde pro Wort), verlängert die „Speicherzeit“ des Wortes in Ihrem Gedächtnis.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Der erste Versuch, sich ein Fremdwort zu merken – die „Speicherdauer“ eines Fremdworts in Ihrem Gedächtnis beträgt etwa 15 Minuten (siehe Wikipedia „Ebbinghaus-Kurve“).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Der zweite Versuch, sich ein Fremdwort zu merken oder das erste Erkennen eines Fremdworts in einem Film oder Text. 1 Stunde.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Dritter Versuch, sich ein Fremdwort zu merken oder zweites Erkennen eines Fremdworts in einem Film oder Text. 8 Stunden.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Der vierte Versuch, sich ein Fremdwort zu merken oder das dritte Erkennen eines Fremdworts in einem Film oder Text. 24 Stunden.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Achten Sie auf den Unterschied, wie lange es dauert, sich ein Fremdwort zu merken, und wie lange es dauert, dieses Fremdwort einmal zu wiederholen. Der Unterschied beträgt das Hundertfache, aber die Wirkung ist die gleiche!!! Um keine Zeit mit dem Auswendiglernen von Fremdwörtern zu verschwenden, sollten Sie daher Ihren Wortschatz ständig überprüfen. Was gibt es Schöneres als Fernsehnachrichtensender, die 100–300 Wörter pro Minute für Sie wiederholen?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Warum sind Karten mit Fremdwörtern nutzlos? Nehmen wir an, Sie möchten sich das Fremdwort „Papaya“ merken. Jeden Tag liest und hört man tausend Fremdwörter. Die Häufigkeit dieses Wortes im Text beträgt einmal pro 20.000 Wörter, das heißt, Sie werden dieses Wort alle drei Wochen einmal sehen und dieses Wort nach 15 Minuten vergessen. Wie viele solcher Wörter hast du? Fast alles...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Deshalb umfasst Ihr Wortschatz nach vielen Jahren des Erlernens einer Fremdsprache mehrere Dutzend Wörter. Wenn Sie jedoch mehrere Stunden am Tag Fernsehsender mit einer Geschwindigkeit von 100 bis 200 Wörtern pro Minute ansehen, können Sie sich an so seltene Wörter wie „Papaya“ erinnern.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Es stellt sich heraus, dass jedes Wort seine eigene Geschwindigkeit hat, wenn man sich dieses Wort merken kann. Wenn Ihre Hörverständnisgeschwindigkeit geringer ist, werden Sie dieses Wort definitiv vergessen.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">So lernen Sie ein Fremdwort richtig und schnell.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Sie möchten sich beispielsweise das Fremdwort „Vogel“ merken. In Ihrer Muttersprache klingt dieses Fremdwort ungefähr wie „Baum“, „rot“, „Rad“. „Vogel“ und „Baum“ sind keine ausreichenden Optionen, um sich das Wort zu merken. Noch ein Versuch. Es scheint Ihnen, dass dieses Fremdwort ungefähr wie die Wörter „Arbeit“ und „Huhn“ in Ihrer Muttersprache klingt. „Huhn“ ist eine großartige Möglichkeit, sich ein Fremdwort zu merken.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Es ist, als würden Sie keine Fremdsprache lernen, sondern Ihre Muttersprache durch Synonyme erweitern. Und wenn Sie dann Ihre innere Frequenz ändern, wechseln Sie von Ihrer Muttersprache zu einer Fremdsprache, genauso wie Sie von Ihrer Muttersprache zu einer obszönen Sprache wechseln.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Wie würden Sie die Frage „ha ha ha“ beantworten? (Häufigkeit einer bestimmten Fremdsprache)? Ich denke, Ihre Antwort wäre „la la la“.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammatik hindert Sie daran, eine Fremdsprache zu lernen.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Sie müssen die Fremdsprache selbstständig analysieren und sich jede „grammatikalische Regel“ als ein Wort merken. Ganz wichtig, es sollte keine Grammatik geben: Adjektive, Substantive, fünfundzwanzigste Passivform der Zukunftsform. Wenn Sie das Wort „Arbeit“ als Verb definieren, überladen Sie sich mit unnötigen Informationen, die Sie am Erlernen einer Fremdsprache hindern. Ihr Ziel ist es nicht, sich eine grammatikalische Regel zu merken, sondern so lange zu üben, bis sie völlig automatisch funktioniert, wie in Ihrer Muttersprache.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammatik ist eine Pseudowissenschaft. Steht beispielsweise in der Umgangssprache häufig die Zahl „5“ nach der Zahl „26“, dann handelt es sich um eine grammatikalische Regel. Steht nach der Zahl „26“ eine weitere Zahl, handelt es sich um eine Ausnahme bzw. um eine Redewendung. Daher beschreibt die Grammatik nur 5-10 % der gesprochenen Sprache. Das heißt, Grammatik ist Mathematik, die aus zwanzig bis dreißig Ziffern (a, m, s...) besteht, aber hier ist zwei mal zwei nicht gleich vier.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Wenn das Undenkbare passiert und Sie sich die gesamte Grammatik merken, können Sie nicht mit Muttersprachlern kommunizieren. Haben Sie gesehen, wie langsam Menschen mit Grammatikbüchern sprechen? Dies liegt daran, dass ihre Gehirnprozessoren mit grammatikalischen Regeln überlastet sind. Warum reden diese Leute später ohne Pause? Denn sie automatisieren nach und nach die Grammatik einer Fremdsprache. „Rappen“, „Reimen“, „MCing“. „La-la-la.“ Warum die ganze Mathematik einer Fremdsprache auswendig lernen? Sie können sofort mit dem Reimen beginnen und die Komplexität der Grammatikregeln schrittweise steigern.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Lernen Sie jeweils nur eine Fremdsprache.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Sei nicht gierig! Lernen Sie nicht zwei oder mehr Fremdsprachen gleichzeitig, sonst lernen Sie keine Sprache. Beispiel:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Wenn Sie zwei Fremdsprachen nacheinander lernen, verbringen Sie sechs Monate mit jeder Fremdsprache.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Wenn Sie zwei Fremdsprachen gleichzeitig lernen, verbringen Sie 2 Jahre damit. Wenn Sie zwei Fremdsprachen gleichzeitig lernen, verbringen Sie 2 Jahre damit (die Anzahl der gleichzeitig gelernten Fremdsprachen hoch zwei).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Jeden Tag sollten 5-10 Unterrichtsstunden à 10-5 Minuten stattfinden.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Insgesamt sollte die Unterrichtsdauer täglich eine Stunde oder mehr betragen! Halten Sie Mindestabstände zwischen den Unterrichtsstunden ein. Je länger die Pause zwischen den Unterrichtsstunden ist, desto mehr Fremdwörter werden vergessen (siehe Wikipedia „Ebbinghaus-Kurve“). 10 Lektionen à 5 Minuten sind besser als 5 Lektionen à 10 Minuten. Je länger der Unterricht, desto schlechter Ihre Produktivität... Begrenzen Sie die Unterrichtsdauer auf nicht mehr als 10-15 Minuten. Wenn Sie das Zeitlimit überschritten haben, brechen Sie unbedingt den Unterricht ab und gehen Sie essen, entspannen und spielen. Die Mindestdauer des Unterrichts ist nicht begrenzt, gehen Sie beispielsweise auf die Toilette und schauen Sie dort gleichzeitig Ihre Lieblingsfernsehserie. Beispiel:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Einmal pro Woche haben Sie eine zweistündige Unterrichtsstunde in einer Fremdsprache. Nehmen wir an, Sie haben in einer Lektion 100 Wörter auswendig gelernt. Die Ebbinghaus-Kurve schätzt, dass Sie sich nach einer Woche an etwa 10–20 Wörter erinnern können. Aber aufgrund Ihres Versuchs, sich zu viele Fremdwörter auf einmal zu merken, und einer sehr langen Unterrichtsstunde werden Sie sich nur 0-5 Wörter merken können.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Sie haben jeden Tag fünf Lektionen à fünf Minuten. Sie lernen täglich 15 neue Fremdwörter auswendig und wiederholen Fremdwörter aus früheren Lektionen. So werden Sie sich innerhalb einer Woche 100 Fremdwörter merken.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Alle Fremdsprachen haben den gleichen Schwierigkeitsgrad.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ein weiterer fantastischer Effekt meiner Methode ist, dass alle Fremdsprachen den gleichen Schwierigkeitsgrad haben. Chinesisch = Englisch = Russisch = Türkisch und so weiter. Versuchen wir zu berechnen:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Die Anzahl der Wörter ist in allen Fremdsprachen nahezu gleich.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Die Komplexität europäischer und asiatischer Sprachen ist nahezu gleich.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Meiner Erfahrung nach lernen ungebildete Menschen Fremdsprachen schneller.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Was macht östliche Sprachen schwieriger als andere Sprachen? Schreiben! In europäischen Sprachen hat jeder Laut seinen eigenen Buchstaben und im Chinesischen hat jedes Wort seinen eigenen Charakter, der tausendmal komplexer ist. Selbst beim Erlernen „einfacher“ europäischer Sprachen wird das Hörverstehen durch das Lesen in einer Fremdsprache völlig unterdrückt; Wenn man Chinesisch lernt, wird alles zum Albtraum ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Wie ist es möglich, eine Fremdsprache zu sprechen, die Fremdsprache aber nicht nach Gehör zu verstehen?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Haben Sie gehört, wie ungewöhnlich Menschen sprechen, die gehörlos geboren wurden? Obwohl sie jede Bewegung ihrer Zunge, Lippen und Atmung kontrollieren, um die „richtige“ Aussprache jedes Tons, Buchstabens und Wortes zu gewährleisten. Aber sie haben die Rede nie gehört! Versuchen Sie daher nicht, eine Fremdsprache zu sprechen, bevor Sie diese Fremdsprache nicht nach Gehör verstehen können. Dumme Menschen schaffen mit grammatikalischen Formeln ein Paradoxon, wenn eine Person eine Fremdsprache „sprechen“ kann, aber fremde Sprache nicht nach Gehör versteht.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Braucht man in einer Fremdsprache wirklich eine korrekte Aussprache? Wenn ja, dann hören und sprechen Sie viel in einer Fremdsprache und Ihr Gehirn wird Ihre Aussprache optimieren. Warum sprechen Sie Ihre Muttersprache ohne Akzent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Bücher laut vorzulesen, um die Aussprache in einer Fremdsprache zu verbessern, ist langweilig.  Und Lieder sind die beste Option! Ich habe mich für Rap entschieden, um die Aussprache zu üben. Je lauter desto besser. Sie müssen nicht viele Lieder auswendig lernen. Sie müssen sich nur ein oder zwei Lieder in einer Fremdsprache merken, denn wir trainieren unsere Zunge und Lippen, die Phoneme einer Fremdsprache auszusprechen.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Warum muss man jemanden sehen, der eine Fremdsprache spricht?  Wenn Sie die Bewegungen des Sprechers sehen, ist es für Sie einfacher, seine Rede zu verstehen. Wenn Sie später versuchen, eine Fremdsprache zu sprechen, werden Sie diese Bewegungen des Sprechers unbewusst wiederholen.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Können Sie einige Phoneme einer Fremdsprache nicht hören oder haben Sie Schwierigkeiten, sie zu hören?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Haben Sie Schwierigkeiten, einige Buchstaben oder Wörter einer Fremdsprache zu hören? Keine Sorge, das wird Sie nicht davon abhalten, eine Fremdsprache zu lernen. Beachten Sie zum Beispiel, wie Sie selbst Ihre Muttersprache verzerren. Studieren Sie keine Phonetik einer Fremdsprache.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Haben Sie ein interessantes Textexperiment gesehen, bei dem alle Buchstaben in Wörtern zufällig sind, mit Ausnahme des ersten und letzten Buchstabens? Aber der Text bleibt trotzdem verständlich! Dies geschieht auch beim Erlernen einer Fremdsprache. Manche Buchstaben einer Fremdsprache hört man sofort, manche Buchstaben beginnt man erst nach ein paar Monaten zu hören.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Einige Sprachen haben mehrere O, wie zum Beispiel Vietnamesisch. Oder mehrere Buchstaben „s“, wie zum Beispiel im Russischen. Wie lässt sich der Unterschied zwischen ihnen erklären? Der einzige Ausweg besteht darin, lange Zeit eine Fremdsprache anzusehen und zu hören.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Möchten Sie lernen, wie Sie Ihr Auto reparieren? Sie müssen Ihr Auto selten reparieren und es dauert lange, es zu lernen. Wenden Sie sich daher lieber an eine Autowerkstatt. Möchten Sie schreiben lernen? Kannst du wenigstens wie eine künstliche Intelligenz schreiben? NEIN..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Welche Fremdsprachenkenntnisse braucht eine Reinigungskraft und Übersetzerin?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Welches Fremdsprachenniveau benötigen Sie? Möchten Sie als Simultandolmetscher in China arbeiten oder durch Frankreich reisen? Vielleicht möchten Sie alle mit Ihrer perfekten Aussprache, einem Wortschatz von 100 Millionen Wörtern, überraschen? Wenn Sie eine Fremdsprache für die alltägliche Kommunikation benötigen, werden Schulung und Unterstützung nicht viel Zeit in Anspruch nehmen.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Wenn Sie für kurze Zeit in Saudi-Arabien oder China arbeiten möchten, warum brauchen Sie dann Arabisch oder Chinesisch? Warum sollten Sie sechs Monate damit verbringen, eine Fremdsprache zu lernen, wenn Sie eine Fremdsprache nur ein Jahr lang brauchen?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Wenn Sie demnächst für längere Zeit ins Ausland gehen, dann trainieren Sie Ihr Hörverständnis fremder Sprache so weit wie möglich. Aktivieren Sie einige Monate vor Ihrer Abreise in ein anderes Land Ihre Fremdsprache.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Wenn Sie in 1-2 Jahren abreisen, dann trainieren Sie auch Ihr Hörverständnis für Fremdsprachen so gut es geht. Und wenn Sie das gewünschte Niveau einer Fremdsprache erreicht haben, müssen Sie die Fremdsprache mithilfe von Fernsehsendern im Gedächtnis behalten (Standby-Modus). Und aktivieren Sie auch einige Monate vor Ihrer Abreise in ein anderes Land Ihre Rede.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Altersgrenze 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Die Behauptung, dass Kinder eine Fremdsprache schneller lernen als Erwachsene, ist Unsinn. Erwachsene analysieren die Grammatik schneller und merken sich Fremdwörter schneller. Ich denke, das ist der Grund, warum Kinder unter 14-15 Jahren keine Fremdsprachen lernen sollten. Kinder verbringen 7–10 Jahre in ihrer muttersprachlichen Umgebung, um das Niveau zu erreichen, das Erwachsene in sechs Monaten erreichen. Wenn Eltern oder Gleichaltrige keine Muttersprachler sind, beherrschen die Kinder keine Fremdsprache. Quälen Sie Ihre Kinder nicht mit Fremdsprachen! Wenn Sie nicht sicher sind, ob Ihre Kinder in einem anderen Land studieren oder arbeiten werden, zwingen Sie sie nicht zum Erlernen einer Fremdsprache.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithmen zum Trainieren von Wortschatz, Grammatik, Hören in einer Fremdsprache und Sprechen in einer Fremdsprache.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Wenn Sie eine Fremdsprache lernen möchten, verwenden Sie keine Filme oder Podcasts, sondern nur Fernsehserien und Anime. Denn jeder Film und jeder Zeichentrickfilm hat sein eigenes, einzigartiges Vokabular. Und man muss sich die gebräuchlichsten Wörter einer Fremdsprache lange anhören, um sich diese Wörter zu merken. Sie haben sich zum Beispiel einen Film über Ärzte angesehen und das Wort „Stethoskop“ in einer Fremdsprache auswendig gelernt. Dann schaut man sich einen Film über Dinosaurier an und das Wort „Stethoskop“ ist vergessen. Dadurch haben Sie 10-30 Sekunden verloren.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nicht alle Fernsehserien eignen sich zum Erlernen einer Fremdsprache. Wenn Sie amerikanisches Englisch lernen, ignorieren Sie alle Fernsehsendungen mit britischen und italienischen Akzenten. Dies entspricht dem Erlernen von 2-3-4 Fremdsprachen gleichzeitig. Zuerst müssen Sie amerikanisches Englisch lernen, dann können Sie problemlos britische und indische Akzente lernen.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Meine Methode verwendet nur einen Untertitel:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Die ersten Untertitel sind die Originaluntertitel, die von einem beliebigen Online-Übersetzer (z. B. automatischer Übersetzung von YouTube) in Ihre Muttersprache übersetzt werden. Der Online-Übersetzer hat manchmal Probleme mit der Grammatik. Aber Online Translator übersetzt Wörter gut und berücksichtigt dabei den allgemeinen Kontext.  Dies erspart uns das Erraten der Übersetzung von Wörtern aus 10 bis 20 Optionen im Wörterbuch. Und vor allem Ihre nutzlosen Versuche, sich alle Übersetzungsmöglichkeiten für ein Fremdwort zu merken. Es ist sehr wichtig, dass die Reihenfolge der übersetzten Wörter im Untertitel nahezu mit der im Originalvideo übereinstimmt. Und vor allem können Sie nicht in einer Fremdsprache lesen: Wörterbücher, Originaluntertitel, Bücher, wenn Sie nicht das Niveau des Hörverständnisses ausländischer Fernsehsender erreicht haben.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Die zweiten Untertitel sind die Originaluntertitel. Nutzen Sie sie beispielsweise für internationale Aufnahmeprüfungen.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Bevor Sie eine Fremdsprache lernen, wählen Sie Fernsehserien mit hoher Dialogdichte. Wenn es sich um eine unbekannte Fernsehserie handelt, schauen Sie sie sich ein wenig in Ihrer Muttersprache an, um die Qualität, Komplexität und Dialogdichte der Fernsehserie zu beurteilen.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Die Tabelle zeigt die Fernsehserien, mit denen ich Englisch gelernt habe. Versuchen Sie, die Anzahl der Übergänge von einfachen Fernsehserien zu komplexen Fernsehkanälen zu reduzieren. Erhöhen Sie jedoch nach und nach den Schwierigkeitsgrad von Fernsehserien, damit es nicht zu viele neue Wörter und Grammatikregeln gibt.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vokabular.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammatik.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Rede.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Einstiegsniveau.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Fernsehserie Alf, Freunde.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Fernsehserie Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Durchschnittliches Niveau.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Fernsehserien American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Serie Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Serie Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Hohes Niveau.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Fernsehserie Die Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Fließendes Hörverstehen von Fernsehsendern.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Wenn Sie keine Serie oder keinen Anime in der gewünschten Fremdsprache gefunden haben, dann verwenden Sie ein beliebiges Video mit Untertiteln (Youtube, Netflix, künstliche Intelligenz).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Es ist nicht nötig, Fernsehserien vom Anfang bis zur allerletzten Staffel anzuschauen oder Fernsehserien vollständig nach Gehör zu verstehen. Sehen Sie sich manchmal komplexere Fernsehserien oder ausländische Fernsehsender an. Wenn Sie die allgemeine Bedeutung der Dialoge verstehen, springen Sie zur nächsten Komplexitätsstufe der Fernsehserie. Beispielsweise beginnt man nach vier Staffeln von „Friends“ den größten Teil des Dialogs in „The Big Bang Theory“ zu verstehen und fängt dann an, sich „The Big Bang Theory“ anzusehen. Und wenn Sie nach fünf Staffeln der Simpsons begonnen haben, die politischen Kommentatoren auf CNN zu verstehen, dann gehen Sie weiter zur höchsten Ebene ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Es war mir zu langweilig, mit Hilfe einer Fernsehserie eine Fremdsprache zu lernen, also schaute ich mir gleichzeitig drei bis fünf gleich komplexe Fernsehserien an und wechselte alle zwei bis fünf Minuten zwischen ihnen. Beispielsweise ist die Fernsehserie „Two and a Half Men“ genauso komplex wie die Fernsehserie „Friends“ und „American Dad“ ist in etwa gleichauf mit „Family Guy“.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Level „Chaos“. Beim Erlernen einer Fremdsprache sind nur die ersten 2-3 Monate schwierig.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Sie sollten die einfachste Fernsehserie zum Erlernen von Fremdsprachen wählen. Auf dieser Ebene verstehen wir nicht, wo sich der Anfang und das Ende von Wörtern in der Fremdsprache befinden. Wenn Sie einen kleinen Dialog in einer Fernsehserie verstehen, schauen Sie sich die Fernsehserie unbedingt weiter an. Sie müssen nicht alle Wörter, die Sie nicht verstehen, im Wörterbuch nachschlagen. Wenn Sie den Dialog nicht verstehen, spulen Sie das Video 1-2-3 Mal zurück. Teilen Sie lange Dialoge in Abschnitte von 1 bis 2 Sekunden auf, z. B. wenn der Schauspieler innehält oder Luft holt. Als nächstes kommt der folgende Algorithmus:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Haben Sie den Dialog nach 1-2-3 Wiederholungen verstanden?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ja. Wir schauen uns weiterhin die TV-Serie an.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nein. Wir folgen dem Algorithmus.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Hören Sie in einer Fremdsprache oft ein unverständliches Wort, das in einer Fremdsprache ein Wort, ein halbes Wort oder mehrere Wörter bildet? Dabei kann es sich um ein Standardwort („table“, „we“, „dirty“, „do“) oder um ein durch eine grammatikalische Regel modifiziertes Wort („greener“, „done“, „mine“) handeln. Merken Sie sich Wörter als Wort, das in einer bestimmten Situation verwendet wird, und nicht als Wort in der Form „unregelmäßiges Verb im Präteritum“.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Der gleiche Fehler passiert hier, wenn Sie sich alle Zahlen gleichzeitig merken. Und wenn Sie versuchen, die Zahl „5“ auszusprechen, müssen Sie von der Zahl „1“ bis zur Zahl „5“ zählen.  Jede Zahl muss separat gespeichert werden; Die Zahlen „0“ und „1“ werden Ihnen im ersten Monat des Erlernens einer Fremdsprache als häufigste Zahlen begegnen, und die Zahl „9“ wird Ihnen ein paar Monate später begegnen. Die Wörter „ich“, „mein“, „Stuhl“, „ich“ sind vier verschiedene Wörter, es ist nicht nötig, sie zu gruppieren.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Wählen Sie nur die gebräuchlichsten Wörter aus, die Sie sich in der Fremdsprache merken möchten. Wenn Sie nach Ihrem ersten Versuch, sich ein Wort in Ihrem Gedächtnis zu merken, innerhalb von 15 Minuten dieses Wort nicht noch einmal in einer Fernsehserie finden, werden Sie dieses Wort vergessen. Nach Ihrem zweiten Versuch, sich ein Wort zu merken, haben Sie etwa eine Stunde Zeit, um diesem Wort in einer Fernsehserie zu begegnen, beim dritten Versuch sind es 8 Stunden, beim vierten Versuch sind es 24 Stunden. Das heißt, dieses Wort sollte in Fernsehserien oft genug vorkommen, damit Sie es nicht vergessen. Wenn das Flugzeug nicht schneller als 180 Kilometer pro Stunde wird, wird es nie starten.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ja. Sie haben bestimmt schon mehrmals ein unbekanntes Wort in einer Fremdsprache gehört. Versuchen Sie, dieses Wort im Untertitel Ihrer Muttersprache zu finden. Wenn Sie nicht sicher sind, ob Sie das richtige Wort in einem Untertitel in Ihrer Muttersprache gefunden haben, überspringen Sie dieses Wort beim nächsten Mal. Wenn Sie sicher sind, hören Sie sich den Teil des Dialogs 1-2-3 Mal an, in dem dieses Wort steht, um dieses Wort gut zu hören und sich daran zu erinnern. Wenn es ein wirklich gebräuchliches Wort in der Fremdsprache ist, dann wird man dieses Wort immer wieder sehen. Nach jeder Begegnung mit diesem Wort erhöht sich die Speicherdauer dieses Wortes in Ihrem Gedächtnis. Achten Sie nicht auf seltene Wörter! Bekämpfen Sie den Drang, sich alle Wörter einer Fremdsprache zu merken, die Sie nicht verstehen! Es nützt nichts, es bringt nichts! Wenn Sie innerhalb von 10 bis 20 Sekunden kein Synonym finden, mit dem Sie sich ein Wort merken können, belassen Sie dieses Wort für das nächste Mal.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nein. Bewegen Sie sich weiter entlang des Algorithmus.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Sie kennen fast alle Wörter einer Fremdsprache, verstehen aber die Dialoge nicht?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ja. Das bedeutet, dass das Problem mit der Grammatik zusammenhängt. Innerhalb von 20-30 Sekunden müssen Sie den Dialog in der Fernsehserie analysieren, welche Fremdwörter und wie diese Wörter eine grammatikalische Regel bilden („Wenn..., dann…“, „Sie hätten…“, „.. wurde gebaut…“). Wenn Sie das Gefühl haben, dass dies zu schwierig für Sie ist, überspringen Sie diesen Dialog das nächste Mal.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Wenn Sie verstehen, welche Fremdwörter die grammatikalische Struktur eines Dialogs bilden, bewerten Sie, wie oft Sie auf diese grammatikalische Regel stoßen („Ich werde“, „Sie werden nicht“). Wenn Sie denken, dass Sie eine solche grammatikalische Konstruktion selten sehen, dann wiederholen Sie diesen Dialog nicht in einer Fernsehserie. Wenn Sie den Eindruck haben, dass Ihnen solche grammatikalischen Ausdrücke oft begegnen, dann hören Sie sich diesen Dialog in der Fernsehserie noch ein paar Mal an. Hören Sie besonders aufmerksam auf die Wörter in der Fremdsprache, die eine grammatikalische Regel bilden, und merken Sie sie sich als ein Wort, als Reim. Zum Beispiel wie die Aussprache Ihrer Telefonnummer. „1, 2, 3, 4, 5“ klingt besser als „5, 6, 2, 2“ oder „56, 22“. Um diese Grammatikregel zu automatisieren, muss man sich „5, 6, 2, 2“ lange anhören. „Er muss“, „Du brauchst, weil“ sind zwei verschiedene Wörter.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nein. Lesen Sie den Untertitel und sehen Sie sich die Fernsehserie weiter an.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Der schwierigste Teil ist vorbei! Wir versuchen, eine Fremdsprache zu sprechen.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Wenn Sie der Meinung sind, dass Sie über ein ausreichendes Niveau verfügen, um einfache Fernsehserien anzusehen, schauen Sie sich einfach 1-2 Stunden am Tag Fernsehserien an, um eine Fremdsprache im Gedächtnis zu behalten. So erreichen Sie innerhalb von 1-2 Jahren ein gewisses Maß an Verständnis für Fernsehsender. Wenn Sie aber schnell das höchste Level erreichen wollen, dann ändern wir den Algorithmus ein wenig.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Sie müssen ständig auf die Wörter in der Fremdsprache hören, die die Grammatik einer Fremdsprache ausmachen. Aus diesem Grund nimmt jedoch die Anzahl der angesehenen Folgen von Fernsehserien ab und daher stoppt das Wachstum Ihres Wortschatzes. Wie kann dieses Problem gelöst werden?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Schauen Sie sich anspruchsvolle Fernsehserien an, um Ihren Wortschatz zu erweitern. Analysieren Sie nicht die Grammatik dieser Fernsehserien; Verbringen Sie 70 % Ihrer Zeit mit diesen Fernsehserien.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Um Grammatik zu lernen, verwenden Sie Fernsehserien mit einer kleinen Anzahl unbekannter Wörter einer Fremdsprache. Merken Sie sich keine Wörter, wenn Sie diese Fernsehserien ansehen. Verbringen Sie 30 % Ihrer Zeit mit diesen Fernsehserien.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Auf diesem Niveau können Sie Ihre Sprache trainieren. Wenn Sie eine Fremdsprache nicht auf dem Niveau verstehen, das Sie sprechen möchten, müssen Sie weiterhin Vokabeln und Grammatik lernen.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Zu Beginn sollten Sie ohne Endungen von Substantiven, Zeitformen und Redewendungen sprechen.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Verwenden Sie nur Wörter und Grammatikregeln, die Sie sich innerhalb der ersten 2-3 Sekunden gemerkt haben!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Benutzen Sie keine Lehrbücher und Wörterbücher!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Machen Sie sich keine Sorgen um die richtige Aussprache!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Sie möchten zum Beispiel den Satz „Sie sollten in den Laden gehen und Milch kaufen“ sagen:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>„Du. Da. Sehr“, ist dein erster Versuch zu sagen. Als nächstes zeigen Sie in Richtung Laden und auf die leeren Milchflaschen.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>„Milch. Du musst“ – Ihr zweiter Versuch in einer Woche.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>„Sie. Verkaufen. Laden. Milch“ – in drei Wochen.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Hier müssen Sie sich keine unbekannten Fremdwörter und Grammatikregeln merken!  Sie müssen versuchen, den Satz mehrmals auszusprechen, dann sagen Sie ihn automatisch.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Glückwunsch! Sie sind jetzt Muttersprachler. Das Hören fremder Sprache und das Sprechen einer Fremdsprache werden von Ihrem Gehirn ohne Beteiligung Ihres Bewusstseins verarbeitet.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Wenn Sie das Niveau schwieriger Fernsehserien erreichen, trennen Sie Fernsehserien nicht nach Grammatik und Fernsehserien nach Vokabeln. Sehen Sie sich Fernsehserien mit maximaler Geschwindigkeit an. Versuchen Sie, weniger Pausen einzulegen, um so viele Fernsehserien wie möglich anzusehen. Aber man muss die meisten Dialoge in einer Fernsehserie verstehen, um Interesse zu wecken. Merken Sie sich alle 2–5 Minuten nur die häufigsten Fremdwörter in Dialogen und analysieren Sie alle 3–10 Minuten die Grammatik unverständlicher Sätze in einer Fernsehserie. Beschleunigen Sie ständig, versuchen Sie, weniger Stopps einzulegen ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Das Hauptproblem bei diesem Level besteht darin, dass Sie sich ständig zum Lernen zwingen müssen. Sie möchten sich entspannen und Fernsehserien schauen, aber das geht nicht. Beim Ansehen von Fernsehserien müssen Sie ständig aufmerksam auf fremde Sprache hören.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Wenn Sie anfangen, komplexe Fernsehserien zu verstehen, schalten Sie manchmal ausländische Nachrichtensender ein. Sind Sie bereit, zur schwierigsten Ebene überzugehen – der Ebene der Fernsehkanäle? Sie sollten die meisten Dialoge auf ausländischen Nachrichtensendern verstehen.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>In den ersten Tagen werden Sie völlig benommen sein, weil Sie ausländische Sprache auf ausländischen Fernsehsendern nicht verstehen. Warte ein bisschen. Die meisten Fremdwörter, die Sie im Fernsehen hören und die Sie nicht verstehen, kennen Sie eigentlich schon. Nach einer Weile werden Sie das Gefühl haben, dass Sie begonnen haben, es zu verstehen. Der Algorithmus für Fernsehsender ist derselbe wie der Algorithmus für komplexe Fernsehserien. Schauen Sie einfach keine langsamen oder schwierigen Fernsehsender wie „Discovery Channel“, „Sport“ oder „News World India“.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Der Fremdsprachenunterricht ist abgeschlossen.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Mathematischer Beweis meiner Methode, Fremdsprachen zu lernen.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Lernen Sie jeweils nur eine Fremdsprache.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Lernen Sie keine Fremdsprache für längere Zeit.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Lernen Sie jeden Tag eine Fremdsprache.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Gelbe Linien sind vergessene Wörter. Je weniger Sie eine Fremdsprache lernen, desto größer ist die Steigung der Kurve, desto mehr Fremdwörter vergessen Sie (die Dauer einer Fremdsprachenstunde beträgt 2 Stunden, 1 Stunde und 30 Minuten).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Die rote durchgezogene Linie ist Ihr Ziel, in 100 Tagen 1000 Wörter zu lernen.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Grün gestrichelte Linie – Unterrichtsdauer 1 Stunde pro Tag; 1000 Wörter in 150 Tagen auswendig lernen (rote durchgezogene Linie + gelbe Linie 1 Stunde).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Blaue gepunktete Linie – Unterrichtsdauer beträgt 0,5 Stunden pro Tag; 1000 Wörter in 400 Tagen auswendig lernen (rote durchgezogene Linie + gelbe Linie 30 Minuten).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Anwendungen</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Bewerbungen des Autors zum Unterrichten des Hörverstehens und des Sprechens in einer beliebigen Fremdsprache.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android-Anwendung zum Üben des Sprechens in einer Fremdsprache.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mehr zur Bewerbung</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Die Hauptprobleme beim Lernen</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Zu viele unnötige Worte. Wenn Sie mit dem Lernen beginnen, müssen Sie nur die 100–300 häufigsten Wörter hören und verwenden. Aber im normalen Leben hört man die gesamte Fremdsprache auf einmal. Aus diesem Grund lernt man langsam. 70–80 % der Wörter werden zu Beginn nicht benötigt – sie beeinträchtigen das Merken wichtiger Wörter. Unsere Anwendung entfernt unnötige Wörter aus der Fremdsprache.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Es ist schwierig, interessante Texte zu finden. Es ist schwierig, Bücher und Websites in der Sprache zu finden, die Sie lernen. In dieser Anwendung können Sie alle Bücher und Websites anhören. Sie können sogar in einer dritten Sprache verfasst sein, die Sie überhaupt nicht beherrschen.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Praktisch für das Training unterwegs. Sprechen lässt sich am besten beim Gehen oder auf dem Weg zur Arbeit üben. Um den Blick auf den Bildschirm zu vermeiden, können Sie die Anwendung über Tasten an Ihrem Kopfhörer, Telefon, Bluetooth-Maus, Fernbedienung oder Joystick steuern.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Vorbereitung auf die Arbeit</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Wählen Sie die Wörterbuchgröße aus. Geben Sie an, wie viele Wörter Sie trainieren möchten. Zum Beispiel 100–300 Wörter. Stellen Sie sicher, dass die KI-Übersetzung aktiviert ist. Ohne sie funktioniert ein normaler Übersetzer (Google oder Bing), der den Text nicht vereinfachen kann.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Wählen Sie die Phrasenlänge aus. Geben Sie die minimale und maximale Anzahl an Wörtern an, die die Anwendung gleichzeitig lesen soll. Zunächst ist es besser, 2-5 Wörter (oder Hieroglyphen) auszuwählen.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Wählen Sie Sprachen aus. Geben Sie Ihre Muttersprache und die Fremdsprache an, die Sie studieren.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Richten Sie Kontrollen ein. Weisen Sie Wischbewegungen oder Tasten auf Ihrem Telefon und Ihren Kopfhörern zwei Aktionen zu: Sprechen Sie den aktuellen Satz in einer Fremdsprache aus; Fahren Sie mit dem nächsten Satz fort und sprechen Sie ihn in Ihrer Muttersprache aus (dies ist die beste Übungsmethode).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Wie man trainiert</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klicken Sie auf eine beliebige Stelle im Text einer Website oder in einem Buch. Die App liest den ersten Satz in Ihrer Muttersprache vor.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Versuchen Sie, diesen Satz in der Sprache, die Sie lernen, laut auszusprechen.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klicken Sie auf die Schaltfläche, um diesen Satz in einer Fremdsprache zu hören. Vergleichen Sie Ihre Option mit der Option der KI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klicken Sie auf die Schaltfläche „Weiter“. Die App liest den nächsten Satz in Ihrer Muttersprache vor.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Anwendungsfunktionen</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Öffnet Websites in Registerkarten und Dateien vom Gerät (FB2, EPUB, DOCX, TXT und Archive).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Liest Texte in Mutter- und Fremdsprachen mit unterschiedlicher Geschwindigkeit. Sie können die Sprache einer Fremdsprache verlangsamen, um sie besser zu verstehen.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Übersetzt Text durch integrierte Übersetzer oder durch KI Ihrer Wahl.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Unterstützt mit OpenAI kompatible Dienste: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Arbeitet im Hintergrund. Sie können den Bildschirm ausschalten, das Lesen und die Textverwaltung werden fortgesetzt.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Unterstützt die Steuerung aller Tasten: am Telefon, Bluetooth-Maus, Fernbedienung oder Tastatur.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome-Erweiterung zum Üben des Hörverstehens von Fremdsprachen.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mehr zur Bewerbung</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Die Hauptprobleme beim Sprachenlernen</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Zu Beginn des Trainings sollte eine Person nur die 100–300 häufigsten Wörter hören. Aber in der gewöhnlichen Sprache werden alle Wörter einer Fremdsprache gehört. Aus diesem Grund ist das Lernen sehr langsam. Zu Beginn werden 70–80 % der Wörter nicht benötigt. Sie beeinträchtigen nur das Erinnern an die wichtigsten Wörter. Daher entfernt unsere Anwendung unnötige Wörter aus der Sprache.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Es gibt Lehrvideos, in denen nur einfache Wörter gehört werden. Aber sie sind sehr langweilig und die Leute geben das Lernen auf. Zu den fünf beliebtesten Sprachen der Welt finden Sie immer noch interessante Lehrvideos. Für andere Sprachen ist dies nahezu unmöglich. Aber die Leute wollen Sprachen aus jeder Art von Video lernen, etwa aus denen, die sie jeden Tag ansehen.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Vorbereitung</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Wählen Sie die Wörterbuchgröße aus. Geben Sie an, wie viele Wörter Sie trainieren möchten. Zum Beispiel 100 bis 300 Wörter.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktivieren Sie die KI-Übersetzung. Das ist ein Muss. Ohne KI funktionieren normale Übersetzungen und Sprachausgabe von Google oder Bing.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Wählen Sie Sprachen aus. Bitte geben Sie Ihre Muttersprache und die Sprache an, die Sie studieren.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Legen Sie den Rückspulschritt fest. Wählen Sie die Rückspul- und Vorlaufzeit. Für Anfänger ist 1 Sekunde die beste Option.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Wie man trainiert</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klicken Sie auf eine beliebige Stelle im Text einer Website oder in einem Buch. Die App liest den ersten Satz in Ihrer Muttersprache vor.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Versuchen Sie, diesen Satz in der Sprache, die Sie lernen, laut auszusprechen.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klicken Sie auf die Schaltfläche, um diesen Satz in einer Fremdsprache zu hören. Vergleichen Sie Ihre Option mit der Option der KI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klicken Sie auf die Schaltfläche „Weiter“. Die App liest den nächsten Satz in Ihrer Muttersprache vor.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Unterstützung</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Das Buch und die Website sind kostenlos. Wenn Ihnen die Methode geholfen hat, erzählen Sie anderen davon oder schreiben Sie dem Autor.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buch</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">„Wie man in 4 Monaten Muttersprachler einer Fremdsprache wird“</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontakte</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Website-Sprache</h2>"
+    }
+  }
+}

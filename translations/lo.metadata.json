@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "lo",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"ຕາຕະລາງເວລາສໍາລັບການຈື່ຈໍາແລະລືມຄໍາສັບຕ່າງໆ\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"lo\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>ວິທີການກາຍເປັນເຈົ້າຂອງພາສາຕ່າງປະເທດໃນ 4 ເດືອນ - Maximov Alexander</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"ປື້ມບັນທຶກ Maximov Alexander: ວິທີການໄວຂອງການຮຽນຮູ້ພາສາຕ່າງປະເທດ. ບົດທັງຫມົດຢູ່ໃນຫນ້າດຽວ.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"ວິທີການກາຍເປັນເຈົ້າຂອງພາສາຕ່າງປະເທດໃນ 4 ເດືອນ\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"ວິທີການໄວຂອງການຮຽນຮູ້ພາສາຕ່າງປະເທດ: ທໍາອິດ, ຄວາມເຂົ້າໃຈການຟັງ, ໂດຍບໍ່ມີການ cramming ໄວຍາກອນ. ສໍາເລັດປື້ມອອນໄລນ໌.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/lo/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"ປື້ມປົກຫຸ້ມຂອງ: ວິທີການກາຍເປັນເຈົ້າຂອງພາສາຕ່າງປະເທດໃນ 4 ເດືອນ\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"ວິທີການກາຍເປັນເຈົ້າຂອງພາສາຕ່າງປະເທດໃນ 4 ເດືອນ\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"ວິທີການໄວຂອງການຮຽນຮູ້ພາສາຕ່າງປະເທດ: ທໍາອິດ, ຄວາມເຂົ້າໃຈການຟັງ, ໂດຍບໍ່ມີການ cramming ໄວຍາກອນ. ສໍາເລັດປື້ມອອນໄລນ໌.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"ປື້ມປົກຫຸ້ມຂອງ: ວິທີການກາຍເປັນເຈົ້າຂອງພາສາຕ່າງປະເທດໃນ 4 ເດືອນ\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"ວິທີການກາຍເປັນເຈົ້າຂອງພາສາຕ່າງປະເທດໃນ 4 ເດືອນ\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"lo\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/lo/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"ວິທີການໄວຂອງການຮຽນຮູ້ພາສາຕ່າງປະເທດ: ທໍາອິດ, ຄວາມເຂົ້າໃຈການຟັງ, ໂດຍບໍ່ມີການ cramming ໄວຍາກອນ. ສໍາເລັດປື້ມອອນໄລນ໌.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"ພາກສ່ວນຂອງເວັບໄຊ\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"ສະຫຼັບຮູບແບບສີສັນແຈ້ງ ແລະ ມືດ\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">ພາສາຂອງເວັບໄຊ</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">ພາສາຂອງເວັບໄຊ</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>HTML, CSS ແລະ JavaScript ໂດຍບໍ່ມີຫ້ອງສະຫມຸດພາຍນອກ</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"lo\",\"loadError\":\"ໂຫຼດຕົວໜັງສືບໍ່ສຳເລັດ: ກວດເບິ່ງໄຟລ໌ຂໍ້ມູນ.\",\"themeToDark\":\"ເປີດໃຊ້ຮູບແບບສີສັນມືດ\",\"themeToLight\":\"ເປີດໃຊ້ຮູບແບບສີສັນແຈ້ງ\"};</script>"
+    }
+  ]
+}

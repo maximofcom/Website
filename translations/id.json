@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "id",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Pergi ke bab buku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikasi</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Mendukung</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Bagaimana menjadi penutur asli bahasa asing dalam 4 bulan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Metode tercepat untuk belajar bahasa asing.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ide utama dari metode ini adalah untuk dengan cepat mencapai pemahaman aural saluran televisi, memahami makna umum, tanpa menganalisis detailnya. Keseluruhan buku ada di bawah: klik salah satu bab untuk meluaskannya.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Membaca buku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplikasi Penulis</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Dukung penulisnya</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Metode tercepat untuk belajar bahasa asing.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ide utama metode saya adalah dengan cepat mencapai pemahaman aural saluran televisi, memahami makna umum, tanpa memahami detailnya. Anda tidak belajar bahasa asing, Anda menjadi penutur asli bahasa asing. Saluran televisi memiliki kecepatan tinggi dan kepadatan bahasa lisan yang tinggi, yang memungkinkan Anda mencapai tata bahasa dan kosa kata yang maksimal. Pada tingkat ini, bahasa asing dipelihara dan dikembangkan dengan mudah. Dan tujuan Anda adalah mencapai level ini, jika tidak, belajar bahasa asing akan memakan waktu lama.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Langkah selanjutnya adalah menonton serial TV, film, dan acara TV sebanyak mungkin setiap hari, mencoba memahami detail bahasa asing. Dalam enam bulan Anda akan memahami hingga 80 persen pembicaraan asing.  Dalam beberapa tahun lagi, Anda akan memahami hingga 95 persen bahasa asing. Setelah memahami saluran TV asing secara langsung, akan mudah untuk belajar membaca, menulis, dan berbicara bahasa asing.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Jangan membaca buku atau subtitle dalam bahasa asing jika Anda tidak memahami bahasa asing tersebut secara langsung.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Buku, subtitle adalah bahasa lisan yang diubah dari sistem pendengaran ke sistem visual. Ini seperti mengubah bau dan rasa menjadi teks: \"Pisang adalah kentang dan gula.\" Bahasa tertulis merupakan salah satu cara untuk memadatkan dan mentransmisikan bahasa lisan, sehingga mempelajari bahasa asing dengan cara ini tidak mungkin dilakukan. Misalnya, bandingkan ukuran dialog kecil dalam film yang Anda simpan sebagai file video, file audio, dan file teks. Perbedaan antara file-file ini ribuan kali lipat - apakah menurut Anda ini adalah informasi yang tidak perlu?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Misalnya kalimat “Apa yang kamu lakukan hari ini?” adalah satu-satunya cara Anda dapat menulisnya. Dalam bahasa lisan, frasa ini memiliki ribuan pengucapan. Hal ini tergantung pada karakteristik penutur asli:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Bahasa asli</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Tempat tinggal</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Status sosial</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Cacat bicara, penyakit</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Seseorang dibatasi oleh spektrum bahasa ibunya, yaitu ia berbicara dan mendengar pada frekuensi suara tertentu. Oleh karena itu, hanya pada frekuensi tersebut dia dapat mendengar bahasa asing dan berbicara bahasa asing.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistik mereduksi bahasa lisan yang tak ada habisnya menjadi sejumlah kecil kata dan aturan tata bahasa. Pada saat yang sama, linguistik secara khusus memperumit bahasa tertulis, yang semakin menjauhkan kita dari bahasa lisan aslinya.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Apa itu tulisan hieroglif? Ini adalah saat ejaan sebuah kata dan transkripsinya berbeda satu sama lain. Dan ternyata bahasa Inggris dan Arab juga sebagian tulisannya bersifat hieroglif, seperti halnya bahasa Cina. Bagaimana mungkin belajar bahasa asing dengan cara ini?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Anda dapat membaca huruf asing sesuka Anda, seperti huruf \"A\" sebagai huruf \"B\", huruf \"B\" sebagai \"274\", huruf \"C\" sebagai huruf \"ABC\" dan seterusnya! Namun hal ini tidak akan menghalangi Anda untuk memahami bahasa asing tertulis. Dengan cara ini, Anda membuat bahasa asing versi Anda sendiri, tetapi jika Anda ingin berkomunikasi dengan penutur asli bahasa asing, Anda tidak akan dapat memahami satu sama lain. Hal ini terjadi, misalnya, jika Anda belajar bahasa asing dengan bantuan buku teks, tutorial, di mana fonetik bahasa asing kira-kira dijelaskan oleh bunyi bahasa ibu Anda.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Mungkinkah melatih otot Anda hanya secara mental? Menurut Anda mengapa dengan cara ini Anda bisa belajar memahami bahasa asing dengan telinga (gerakan gendang telinga). Atau belajar berbicara bahasa asing (gerakan otot bibir dan lidah)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Bahasa asing” yang sebenarnya berarti mendengar “bahasa asing” dan tentu saja melihat “bahasa asing”. Jika Anda hanya mendengarkan pidato asing, tetapi tidak melihat konteks lengkapnya, Anda tidak tahu persis apa yang sedang terjadi. Anda seharusnya menebak semuanya dari buku, tetapi tidak mungkin menjelaskan semuanya. Hal ini menimbulkan masalah bagaimana memilih terjemahan yang benar untuk kata asing dari beberapa pilihan.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jika Anda belajar bahasa asing melalui serial televisi dengan subtitle bahasa asing, sebenarnya Anda sedang mempelajari dua bahasa asing yang berbeda secara bersamaan - bahasa tertulis dan bahasa lisan. Dan karena sistem visual manusia sepuluh kali lebih kuat daripada sistem pendengaran, Anda mengingat kata asing sebagai gambar beberapa huruf asing, dan kata audio ditekan oleh gambar ini. Oleh karena itu, sangat mudah untuk belajar membaca dalam bahasa asing, dan tidak mungkin belajar mendengarkan serial televisi dalam bahasa asing.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kata asing mana yang harus kamu hafal sekarang, kata mana yang nanti, dan kata mana yang tidak boleh kamu hafal.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Hal tersulit dalam mempelajari bahasa asing adalah kosakata. Hampir semua kata asing yang coba Anda ingat, lama kelamaan Anda lupa. Alasannya sangat sederhana, kekuatan super utama otak adalah melupakan. Bahasa ibu Anda juga terus-menerus dilupakan dan diperbarui karena Anda terus-menerus mendengarkan, berbicara, dan berpikir dalam bahasa ibu Anda. Artinya, semakin sedikit Anda mendengarkan, berbicara, dan berpikir dalam bahasa ibu atau bahasa asing, semakin sedikit kosakata Anda.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Tidak mungkin mengingat kata asing untuk pertama kalinya! Setiap upaya yang Anda lakukan untuk mengingat kata asing (waktu yang dihabiskan kira-kira 5-30 detik per kata) atau jika Anda mendengar kata asing tersebut di film atau teks (kurang dari satu detik per kata) meningkatkan “waktu penyimpanan” kata tersebut dalam ingatan Anda.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Upaya pertama untuk mengingat kata asing - “kehidupan penyimpanan” kata asing dalam ingatan Anda adalah sekitar 15 menit (lihat Wikipedia “Kurva Ebbinghaus”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Upaya kedua untuk mengingat kata asing atau pengenalan pertama kata asing dalam film atau teks.. 1 jam.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Upaya ketiga mengingat kata asing atau pengenalan kedua kata asing dalam film atau teks.. 8 jam.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Upaya keempat mengingat kata asing atau pengenalan kata asing ketiga dalam film atau teks.. 24 jam.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Perhatikan perbedaan berapa lama waktu yang dibutuhkan untuk mengingat satu kata asing dan berapa lama untuk mengulang satu kata asing tersebut. Bedanya 100 kali lipat, tapi efeknya sama!!! Oleh karena itu, agar tidak membuang waktu menghafal kata-kata asing, Anda harus selalu meninjau kembali kosakata Anda. Apa yang lebih baik daripada saluran berita TV yang mengulang 100-300 kata per menit untuk Anda?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Mengapa kartu dengan kata-kata asing tidak berguna? Katakanlah Anda ingin mengingat kata asing “pepaya”. Setiap hari Anda membaca dan mendengar seribu kata asing. Frekuensi kata ini dalam teks adalah sekali per 20.000 kata, artinya Anda akan melihat kata ini setiap tiga minggu sekali dan akan melupakan kata ini setelah 15 menit. Berapa banyak kata-kata seperti itu yang Anda miliki? Hampir semuanya...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Itulah sebabnya, setelah bertahun-tahun mempelajari bahasa asing, kosakata Anda hanya berjumlah beberapa lusin kata. Namun jika Anda menonton saluran televisi dengan kecepatan 100-200 kata per menit selama beberapa jam sehari, maka Anda akan mengingat kata-kata langka seperti “pepaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ternyata setiap kata memiliki kecepatannya masing-masing ketika Anda bisa menghafal kata tersebut. Jika kecepatan pemahaman mendengarkan Anda lebih rendah, Anda pasti akan melupakan kata ini.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Cara mempelajari kata asing dengan benar dan cepat.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Misalnya, Anda ingin mengingat kata asing “burung”. Dalam bahasa ibu Anda, kata asing ini kira-kira terdengar seperti “pohon”, “merah”, “roda”. \"Burung\" dan \"pohon\" bukanlah pilihan yang cukup baik untuk menghafal kata tersebut. Sekali lagi coba. Tampaknya bagi Anda kata asing ini terdengar seperti kata “kerja”, “ayam” dalam bahasa ibu Anda. \"Ayam\" adalah pilihan bagus untuk menghafal kata asing.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ini seperti Anda tidak belajar bahasa asing, tetapi Anda mengembangkan bahasa ibu Anda dengan sinonim. Dan kemudian dengan mengubah frekuensi internal Anda, Anda beralih dari bahasa ibu Anda ke bahasa asing, sama seperti Anda beralih dari bahasa ibu Anda ke bahasa cabul.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Bagaimana Anda menjawab pertanyaan “ha ha ha?” (frekuensi bahasa asing tertentu)? Saya pikir jawaban Anda adalah “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Tata bahasa menghalangi Anda belajar bahasa asing.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Anda harus menganalisis ucapan asing secara mandiri dan menghafal setiap “aturan tata bahasa” sebagai satu kata. Sangat penting, tidak boleh ada tata bahasa: kata sifat, kata benda, bentuk pasif kedua puluh lima dari bentuk masa depan. Saat Anda mendefinisikan kata “bekerja” sebagai kata kerja, Anda membebani diri Anda dengan informasi yang tidak perlu sehingga menghalangi Anda untuk belajar bahasa asing. Tujuan Anda bukanlah menghafal aturan tata bahasa, namun berlatih hingga menjadi sepenuhnya otomatis, seperti dalam bahasa lisan ibu Anda.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Tata bahasa adalah ilmu semu. Misalnya, jika dalam percakapan sehari-hari angka “5” sering ditemukan setelah angka “26”, maka ini adalah aturan tata bahasa. Jika angka lain muncul setelah angka \"26\", maka ini merupakan pengecualian atau idiom. Oleh karena itu, tata bahasa hanya menjelaskan 5-10% bahasa lisan. Artinya, tata bahasa adalah matematika, yang terdiri dari dua puluh hingga tiga puluh digit (a, m, s...), tetapi di sini dua kali dua tidak sama dengan empat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Jika hal yang tidak terpikirkan terjadi dan Anda mengingat semua tata bahasanya, maka Anda tidak akan dapat berkomunikasi dengan penutur asli. Pernahkah Anda melihat betapa lambatnya orang berbicara menggunakan buku tata bahasa? Hal ini karena otak mereka dibebani dengan aturan tata bahasa. Mengapa orang-orang ini kemudian berbicara tanpa jeda? Karena mereka secara bertahap mengotomatiskan tata bahasa bahasa asing. \"Rapping\" \"Berima\" “MCing.” “La-la-la.” Mengapa menghafal semua matematika bahasa asing. Anda dapat langsung mulai berima, secara bertahap meningkatkan kompleksitas aturan tata bahasa.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Pelajari hanya satu bahasa asing dalam satu waktu.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Jangan serakah! Jangan belajar dua atau lebih bahasa asing secara bersamaan, jika tidak, Anda tidak akan belajar bahasa apa pun. Contoh:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Jika Anda mempelajari dua bahasa asing secara berurutan, Anda akan menghabiskan waktu enam bulan untuk setiap bahasa asing.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Jika Anda mempelajari dua bahasa asing sekaligus, Anda akan menghabiskan waktu 2 tahun untuk itu. Jika Anda mempelajari dua bahasa asing sekaligus, maka Anda akan menghabiskan waktu 2 tahun untuk mempelajarinya (jumlah bahasa asing yang dipelajari secara bersamaan dipangkatkan dua).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Setiap hari harus ada 5-10 pelajaran 10-5 menit.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Secara total, durasi kelas harus satu jam atau lebih setiap hari! Mencapai interval minimum antar pelajaran. Semakin lama jeda antar kelas, semakin banyak kata asing yang terlupakan (lihat Wikipedia “Kurva Ebbinghaus”). 10 pelajaran yang masing-masing berdurasi 5 menit lebih baik daripada 5 pelajaran yang masing-masing berdurasi 10 menit. Semakin lama pelajarannya, semakin buruk produktivitasnya... Batasi durasi pelajaran tidak lebih dari 10-15 menit. Jika Anda telah melampaui batas waktu, pastikan untuk menghentikan pelajaran dan pergi makan, bersantai, dan bermain. Durasi minimal pelajaran tidak dibatasi, misalnya ke toilet dan menonton serial TV favorit di sana secara bersamaan. Contoh:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Anda mendapat pelajaran dua jam bahasa asing seminggu sekali. Katakanlah Anda menghafal 100 kata dalam satu pelajaran. Kurva Ebbinghaus memperkirakan setelah seminggu Anda akan mampu mengingat sekitar 10-20 kata. Namun karena usaha Anda menghafal terlalu banyak kata asing dalam satu waktu dan pelajaran yang sangat lama, Anda hanya akan mampu mengingat 0-5 kata.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Anda memiliki lima pelajaran lima menit setiap hari. Anda menghafal 15 kata asing baru setiap hari dan mengulangi kata asing dari pelajaran sebelumnya. Jadi, dalam seminggu Anda akan mengingat 100 kata asing.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Semua bahasa asing mempunyai kesulitan yang sama.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Efek luar biasa lainnya dari metode saya adalah semua bahasa asing memiliki kesulitan yang sama. Cina = Inggris = Rusia = Turki dan seterusnya. Mari kita coba menghitung:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Jumlah kata dalam semua bahasa asing hampir sama.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kompleksitas bahasa Eropa dan Asia hampir sama.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Menurut pengalaman saya, orang yang tidak berpendidikan belajar bahasa asing lebih cepat.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Apa yang membuat bahasa Timur lebih sulit dibandingkan bahasa lainnya? Menulis! Dalam bahasa-bahasa Eropa, setiap bunyi memiliki hurufnya sendiri, dan dalam bahasa Cina, setiap kata memiliki karakternya sendiri, yang ribuan kali lebih rumit. Bahkan ketika mempelajari bahasa-bahasa Eropa yang “mudah”, membaca dalam bahasa asing sepenuhnya menekan pemahaman mendengarkan; ketika belajar bahasa Mandarin, semuanya berubah menjadi mimpi buruk...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Bagaimana mungkin berbicara bahasa asing, tetapi tidak memahami bahasa asing secara langsung?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Pernahkah Anda mendengar betapa anehnya cara bicara orang yang terlahir tuli? Meskipun mereka mengontrol setiap gerakan lidah, bibir, pernapasan untuk pengucapan yang “benar” dari setiap suara, huruf, kata. Namun mereka tidak pernah mendengar pidatonya! Oleh karena itu, jangan mencoba berbicara bahasa asing sebelum Anda dapat memahami bahasa asing tersebut secara langsung. Orang bodoh menciptakan paradoks dengan menggunakan rumus tata bahasa, ketika seseorang dapat “berbicara” bahasa asing, tetapi tidak memahami ucapan asing secara langsung.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Apakah Anda benar-benar membutuhkan pengucapan yang benar dalam bahasa asing? Jika ya, maka banyak-banyaklah mendengarkan dan berbicara dalam bahasa asing dan otak Anda akan menyesuaikan pengucapan Anda. Mengapa Anda berbicara dalam bahasa ibu Anda tanpa aksen?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Membaca buku dengan suara keras untuk meningkatkan pengucapan Anda dalam bahasa asing memang membosankan.  Dan lagu adalah pilihan terbaik! Saya memilih rap untuk melatih pengucapan. Semakin keras semakin baik. Anda tidak perlu menghafal banyak lagu. Anda hanya perlu menghafal satu atau dua lagu bahasa asing, karena kita melatih lidah dan bibir kita untuk mengucapkan fonem-fonem bahasa asing.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Mengapa Anda perlu melihat seseorang berbicara bahasa asing?  Ketika Anda melihat gerak-gerik pembicara, Anda akan lebih mudah memahami pembicaraannya. Nantinya, ketika Anda mencoba berbicara bahasa asing, tanpa sadar Anda akan mengulangi gerakan-gerakan pembicara tersebut.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Tidak dapat mendengar atau kesulitan mendengar beberapa fonem bahasa asing?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Apakah Anda kesulitan mendengar beberapa huruf atau kata dalam bahasa asing? Jangan khawatir, hal ini tidak akan menghentikan Anda untuk belajar bahasa asing. Perhatikan, misalnya, bagaimana Anda sendiri mendistorsi bahasa ibu Anda. Jangan mempelajari fonetik bahasa asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Pernahkah Anda melihat eksperimen menarik dengan teks yang semua huruf dalam kata-katanya acak, kecuali huruf pertama dan terakhir? Namun teksnya masih dapat dimengerti! Hal ini juga terjadi ketika belajar bahasa asing. Beberapa huruf dalam bahasa asing langsung Anda dengar, beberapa huruf baru Anda dengar setelah beberapa bulan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Beberapa bahasa memiliki banyak huruf o, seperti bahasa Vietnam. Atau beberapa huruf \"s\", misalnya dalam bahasa Rusia. Bagaimana menjelaskan perbedaan di antara keduanya? Satu-satunya jalan keluar adalah dengan menonton dan mendengarkan bahasa asing dalam waktu lama.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Apakah Anda ingin belajar cara memperbaiki mobil Anda? Anda jarang perlu memperbaiki mobil Anda, dan butuh waktu lama untuk mempelajarinya. Oleh karena itu, Anda lebih memilih untuk menghubungi bengkel mobil. Apakah Anda ingin belajar menulis? Bisakah Anda setidaknya menulis seperti kecerdasan buatan? TIDAK..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Tingkat bahasa asing apa yang dibutuhkan oleh petugas kebersihan dan penerjemah?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Tingkat bahasa asing apa yang Anda butuhkan? Apakah Anda ingin bekerja sebagai penerjemah simultan di Tiongkok atau berkeliling Prancis? Mungkin Anda ingin mengejutkan semua orang dengan pengucapan sempurna Anda, kosakata 100 juta kata? Jika Anda membutuhkan bahasa asing untuk komunikasi sehari-hari, maka pelatihan dan dukungan tidak akan menyita banyak waktu Anda.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Jika Anda ingin bekerja di Arab Saudi atau China untuk waktu yang singkat, mengapa Anda membutuhkan bahasa Arab atau China? Mengapa Anda menghabiskan enam bulan belajar bahasa asing jika Anda hanya membutuhkan bahasa asing untuk satu tahun?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Jika Anda akan segera bepergian ke luar negeri dalam waktu yang lama, maka latih pemahaman pendengaran Anda terhadap pidato asing sebanyak mungkin. Beberapa bulan sebelum berangkat ke negara lain, aktifkan pidato asing Anda.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Jika Anda akan berangkat dalam 1-2 tahun, maka latih juga pemahaman pendengaran Anda tentang pidato asing sebanyak mungkin. Dan ketika Anda mencapai tingkat bahasa asing yang diinginkan, maka Anda harus menyimpan bahasa asing tersebut dalam memori dengan bantuan saluran TV (mode standby). Dan juga, beberapa bulan sebelum berangkat ke negara lain, aktifkan pidato Anda.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Batas usia 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Pernyataan bahwa anak-anak belajar bahasa asing lebih cepat dibandingkan orang dewasa adalah omong kosong belaka. Orang dewasa menganalisis tata bahasa lebih cepat dan menghafal kata-kata asing lebih cepat. Saya rasa inilah mengapa anak-anak di bawah usia 14-15 tahun tidak boleh belajar bahasa asing. Anak-anak menghabiskan 7-10 tahun di lingkungan bahasa ibu mereka untuk mencapai tingkat yang dicapai orang dewasa dalam enam bulan. Jika orang tua atau teman sebayanya bukan penutur asli, maka anak tidak akan menguasai bahasa asing. Jangan siksa anak Anda dengan bahasa asing! Jika Anda tidak yakin anak Anda akan belajar atau bekerja di negara lain, maka jangan memaksa mereka untuk belajar bahasa asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritma untuk melatih kosa kata, tata bahasa, mendengarkan bahasa asing dan berbicara dalam bahasa asing.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kalau mau belajar bahasa asing jangan pakai film, podcast, pakai serial TV saja, anime. Karena setiap film, kartun mempunyai kosakata uniknya masing-masing. Dan Anda harus mendengarkan kata-kata paling umum dalam bahasa asing dalam waktu lama untuk mengingat kata-kata ini. Misalnya, Anda menonton film tentang dokter dan hafal kata “stetoskop” dalam bahasa asing. Kemudian Anda menonton film tentang dinosaurus, dan kata “stetoskop” terlupakan. Alhasil, Anda kehilangan 10-30 detik.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Tidak semua serial TV cocok untuk belajar bahasa asing. Jika Anda belajar bahasa Inggris Amerika, abaikan semua acara TV dengan aksen Inggris dan Italia. Ini sama saja dengan belajar 2-3-4 bahasa asing sekaligus. Pertama, Anda perlu belajar bahasa Inggris Amerika, lalu Anda dapat dengan mudah mempelajari aksen Inggris dan India.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Metode saya hanya menggunakan satu subtitle:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Subtitel pertama adalah subtitel asli, yang diterjemahkan oleh Penerjemah Online mana pun (misalnya, terjemahan otomatis dari YouTube) ke dalam bahasa ibu Anda. Penerjemah Online terkadang memiliki masalah dengan tata bahasa. Namun Penerjemah Online mampu menerjemahkan kata dengan baik, dengan mempertimbangkan konteks umum.  Ini menyelamatkan kita dari menebak-nebak terjemahan kata dari 10-20 pilihan di kamus. Dan terutama upaya Anda yang tidak berguna untuk mengingat semua pilihan terjemahan untuk kata asing. Sangat penting bahwa urutan kata yang diterjemahkan dalam subtitle hampir sama dengan video aslinya. Dan yang terpenting, Anda tidak bisa membaca dalam bahasa asing: kamus, subtitle asli, buku, jika Anda belum mencapai tingkat pemahaman mendengarkan saluran televisi asing.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Subtitle kedua adalah subtitle asli. Gunakan, misalnya, untuk ujian masuk internasional.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sebelum belajar bahasa asing, pilihlah serial televisi dengan kepadatan dialog yang tinggi. Jika itu adalah serial TV yang tidak dikenal, tontonlah sedikit dalam bahasa ibu Anda untuk mengevaluasi kualitas, kompleksitas, dan kepadatan dialog dalam serial TV tersebut.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabel tersebut menunjukkan serial TV yang saya gunakan untuk belajar bahasa Inggris. Cobalah untuk mengurangi jumlah transisi dari serial televisi sederhana ke saluran televisi yang kompleks. Namun secara bertahap tingkatkan kesulitan serial TV agar tidak terlalu banyak kata dan aturan tata bahasa baru.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Kosakata.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Tata bahasa.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Pidato.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Tingkat masuk.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serial TV Alf, Teman.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serial TV Alf dan Teman.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Tingkat rata-rata.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serial TV Ayah Amerika, Pria Keluarga, Bagaimana Aku Bertemu Ibumu.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri Dua Setengah Pria.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri Dua Setengah Pria.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Tingkat tinggi.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serial TV The Simpsons, Teori Big Bang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Pemahaman mendengarkan saluran televisi dengan lancar.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Jika Anda belum menemukan serial atau anime dalam bahasa asing yang diinginkan, gunakan video apa pun dengan subtitle (Youtube, Netflix, kecerdasan buatan).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Tidak perlu menonton serial televisi dari awal hingga musim terakhir, atau memahami serial televisi secara langsung. Terkadang menonton serial televisi yang lebih kompleks atau saluran TV asing; jika Anda memahami arti umum dari dialog-dialog tersebut, maka lompatlah ke tingkat kerumitan serial televisi berikutnya. Misalnya, setelah empat musim Friends, Anda mulai memahami sebagian besar dialog dalam The Big Bang Theory, lalu langsung menonton The Big Bang Theory. Dan jika, setelah lima musim The Simpsons, Anda mulai memahami komentator politik di CNN, lanjutkan ke level tertinggi...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Saya bosan belajar bahasa asing dengan bantuan satu serial televisi, jadi saya menonton 3-5 serial televisi dengan kompleksitas yang sama secara bersamaan, berganti-ganti setiap 2-5 menit. Misalnya, serial televisi “Two and a Half Men” memiliki kompleksitas yang sama dengan serial televisi “Friends”, dan “American Dad” kira-kira sama dengan “Family Guy”.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Tingkat \"Kekacauan\". Dalam belajar bahasa asing hanya 2-3 bulan pertama saja yang sulit.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Anda sebaiknya memilih serial TV yang paling mudah untuk dipelajari bahasa asing. Pada tingkat ini kita belum memahami di mana awal dan akhir kata dalam bahasa asing. Jika Anda memahami sedikit dialog dalam sebuah serial televisi, maka pastikan untuk terus menonton serial televisi tersebut, tidak perlu mencari semua kata yang tidak Anda mengerti di kamus. Jika Anda tidak memahami dialognya, putar ulang videonya 1-2-3 kali. Bagilah dialog panjang menjadi segmen berdurasi 1-2 detik, misalnya saat aktor berhenti sejenak atau menarik napas. Berikutnya adalah algoritma berikut:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Apakah Anda memahami dialog setelah pengulangan 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ya. Kami terus menonton serial TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Tidak. Kami mengikuti algoritme.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Apakah anda sering mendengar suatu kata yang tidak dapat dipahami dalam bahasa asing yang membentuk satu kata atau setengah kata atau beberapa kata dalam bahasa asing? Ini bisa berupa kata standar (\"tabel\", \"kami\", \"kotor\", \"lakukan\") atau kata yang dimodifikasi oleh aturan tata bahasa (\"lebih hijau\", \"selesai\", \"milikku\"). Hafalkan kata-kata sebagai kata yang digunakan dalam situasi tertentu, dan bukan sebagai kata dalam bentuk “kata kerja bentuk lampau tidak beraturan”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kesalahan yang sama terjadi di sini ketika Anda menghafal semua angka secara bersamaan. Dan ketika Anda mencoba mengucapkan angka “5”, Anda terpaksa menghitung dari angka “1” hingga angka “5”.  Setiap nomor harus dihafal secara terpisah; Anda akan menemukan angka “0” dan “1” di bulan pertama belajar bahasa asing sebagai angka yang paling umum, dan angka “9” akan Anda temukan beberapa bulan kemudian. Kata “aku”, “milikku”, “kursi”, “aku” adalah empat kata yang berbeda, tidak perlu dikelompokkan.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pilih hanya kata-kata yang paling umum untuk dihafal dalam pidato asing. Setelah upaya pertama Anda mengingat sebuah kata dalam ingatan Anda, jika dalam waktu 15 menit Anda tidak menemukan kata ini lagi di serial televisi, maka Anda akan melupakan kata ini. Setelah upaya kedua Anda mengingat sebuah kata, Anda akan memiliki waktu sekitar 1 jam untuk menemukan kata tersebut dalam serial TV, upaya ketiga adalah 8 jam, upaya keempat adalah 24 jam. Artinya, kata ini harus cukup sering muncul dalam serial televisi sehingga Anda tidak akan melupakan kata tersebut. Jika pesawat tidak menambah kecepatan di atas 180 kilometer per jam, maka pesawat tidak akan pernah lepas landas.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ya. Anda pasti pernah mendengar beberapa kata yang tidak dikenal dalam bahasa asing beberapa kali. Cobalah untuk menemukan kata ini dalam subtitle dalam bahasa ibu Anda. Jika Anda tidak yakin telah menemukan kata yang benar dalam subtitle dalam bahasa ibu Anda, lewati kata itu di lain waktu. Jika sudah yakin, maka dengarkan 1-2-3 kali bagian dialog dimana kata tersebut berada agar dapat mendengar dan mengingat kata tersebut dengan baik. Jika ini adalah kata yang sangat umum dalam bahasa asing, Anda akan melihat kata ini berulang kali. Setelah setiap perjumpaan dengan kata ini, masa penyimpanan kata ini di memori Anda akan bertambah. Jangan memperhatikan kata-kata langka! Lawan keinginan untuk menghafal semua kata dalam bahasa asing yang tidak Anda mengerti! Tidak ada gunanya! Jika Anda tidak dapat menemukan sinonim untuk mengingat sebuah kata dalam 10-20 detik, tinggalkan kata ini untuk lain waktu.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Tidak. Lanjutkan algoritmanya.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Anda tahu hampir semua kata dalam bahasa asing, tetapi Anda tidak memahami dialognya?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ya. Artinya masalahnya terkait dengan tata bahasa. Dalam waktu 20-30 detik Anda perlu menganalisis dialog dalam serial televisi tersebut, kata-kata asing apa dan bagaimana kata-kata tersebut membentuk aturan tata bahasa (“Jika.., maka..”, “Mereka seharusnya memiliki..”, “.. dibangun..”). Jika Anda merasa ini terlalu sulit bagi Anda, lewati dialog ini lain kali.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Jika Anda memahami kata asing mana yang membentuk struktur tata bahasa sebuah dialog, evaluasi seberapa sering Anda menemukan aturan tata bahasa ini (“Saya akan”, “Anda tidak akan”). Jika Anda merasa jarang melihat konstruksi gramatikal seperti itu, maka jangan ulangi dialog ini dalam serial televisi. Jika Anda merasa sering menjumpai ungkapan gramatikal seperti itu, maka dengarkanlah dialog dalam serial televisi ini beberapa kali lagi. Dengarkan baik-baik kata-kata dalam bahasa asing yang membentuk aturan tata bahasa, dan ingatlah kata-kata itu sebagai satu kata, sebuah sajak. Misalnya seperti pengucapan nomor telepon Anda. \"1, 2, 3, 4, 5\" terdengar lebih baik daripada \"5, 6, 2, 2\" atau \"56, 22\". Anda harus mendengarkan \"5, 6, 2, 2\" dalam waktu lama untuk mengotomatiskan aturan tata bahasa ini. “Dia harus”, “Kamu perlu karena” adalah dua kata yang berbeda.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Tidak. Baca subtitlenya dan lanjutkan menonton serial TVnya.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Bagian tersulit telah berakhir! Kami mencoba berbicara bahasa asing.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Jika Anda merasa memiliki level yang cukup untuk menonton serial TV sederhana, maka tonton saja serial TV selama 1-2 jam sehari untuk mengingat bahasa asing dalam ingatan Anda. Dengan demikian, dalam 1-2 tahun, Anda akan mencapai tingkat pemahaman tentang saluran televisi. Namun jika ingin cepat mencapai level tertinggi, maka mari kita ubah sedikit algoritmanya.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Anda harus terus-menerus mendengarkan kata-kata dalam pidato asing yang membentuk tata bahasa asing. Namun karena itu, jumlah episode serial televisi yang ditonton berkurang, sehingga pertumbuhan kosa kata Anda terhenti. Bagaimana cara mengatasi masalah ini?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Tonton serial TV yang menantang untuk menambah kosakata Anda; Jangan menganalisis tata bahasa dalam serial TV ini; Habiskan 70% waktu Anda untuk menonton serial TV ini.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Untuk mempelajari tata bahasa, gunakan serial televisi dengan sejumlah kecil kata yang tidak diketahui dalam bahasa asing; jangan menghafal kata-kata saat menonton serial televisi tersebut; Habiskan 30% waktu Anda untuk serial TV ini.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Pada level ini Anda dapat melatih pidato Anda. Jika Anda tidak memahami bahasa asing pada tingkat yang Anda inginkan, Anda perlu terus mempelajari kosakata dan tata bahasa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Pada awalnya Anda harus berbicara tanpa akhiran kata benda, bentuk kata kerja, idiom.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gunakan hanya kata-kata dan aturan tata bahasa yang Anda ingat dalam 2-3 detik pertama!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Jangan gunakan buku teks dan kamus!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Jangan khawatir tentang pengucapan yang benar!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Misalnya, Anda ingin mengucapkan kalimat “Kamu harus pergi ke toko dan membeli susu”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Kamu. Di sana. Sangat\" adalah upaya pertamamu untuk mengatakannya. Selanjutnya, Anda menunjuk ke arah toko dan ke arah botol susu yang kosong.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Susu. Kamu harus” - percobaan kedua dalam seminggu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Kamu. Jual. Belanja. Susu\" - dalam tiga minggu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Tidak perlu menghafal kata-kata asing dan aturan tata bahasa yang tidak diketahui di sini!  Anda perlu mencoba mengucapkan kalimat tersebut beberapa kali, maka Anda akan mengucapkannya secara otomatis.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Selamat! Anda sekarang adalah penutur asli. Mendengarkan pidato asing dan berbicara bahasa asing diproses oleh otak Anda tanpa partisipasi pikiran sadar Anda.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Ketika Anda mencapai level serial TV yang sulit, Anda tidak memisahkan serial TV untuk tata bahasa dan serial TV untuk kosa kata. Tonton serial TV dengan kecepatan maksimal, usahakan untuk mengurangi jeda untuk menonton serial TV sebanyak mungkin. Namun Anda harus memahami sebagian besar dialog dalam sebuah serial TV agar tertarik. Hafalkan hanya kata-kata asing yang paling sering muncul dalam dialog setiap 2-5 menit dan analisis tata bahasa kalimat-kalimat yang tidak dapat dipahami dalam serial televisi setiap 3-10 menit. Percepat terus-menerus, cobalah berhenti lebih sedikit...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Masalah utama dengan level ini adalah Anda harus terus-menerus memaksakan diri untuk belajar. Anda ingin bersantai dan menonton serial TV, tetapi Anda tidak bisa melakukannya. Anda harus selalu mendengarkan dengan cermat pembicaraan asing saat menonton serial televisi.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Saat Anda mulai memahami serial televisi yang rumit, terkadang nyalakan saluran berita asing. Apakah Anda siap untuk melanjutkan ke level tersulit - level saluran TV? Anda harus memahami sebagian besar dialog di saluran berita asing.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Beberapa hari pertama Anda akan pingsan karena Anda tidak mengerti bahasa asing di saluran TV asing. Tunggu sebentar. Sebagian besar kata-kata asing yang tidak Anda pahami yang Anda dengar di TV sebenarnya sudah Anda ketahui. Setelah beberapa saat Anda akan merasa bahwa Anda sudah mulai mengerti. Algoritma saluran TV sama dengan algoritma serial televisi kompleks. Hanya saja, jangan menonton saluran TV yang lambat atau sulit, seperti “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Pembelajaran bahasa asing selesai.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Bukti matematis metode saya belajar bahasa asing.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Pelajari hanya satu bahasa asing dalam satu waktu.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Jangan belajar bahasa asing dalam waktu lama.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Belajar bahasa asing setiap hari.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Garis kuning adalah kata-kata yang terlupakan. Semakin sedikit Anda belajar bahasa asing, semakin besar kemiringan kurvanya, semakin banyak kata asing yang Anda lupakan (durasi pelajaran bahasa asing adalah 2 jam, 1 jam 30 menit).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Garis merah solid adalah tujuan Anda mempelajari 1000 kata dalam 100 hari.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Garis putus-putus hijau - durasi pelajaran 1 jam setiap hari; menghafal 1000 kata dalam 150 hari (garis merah solid + garis kuning 1 jam).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Garis putus-putus biru - durasi pelajaran 0,5 jam setiap hari; menghafal 1000 kata dalam 400 hari (garis merah solid + garis kuning 30 menit).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikasi</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplikasi penulis untuk mengajarkan pemahaman mendengarkan dan berbicara dalam bahasa asing apa pun.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikasi Android untuk berlatih berbicara dalam bahasa asing.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Lebih lanjut tentang aplikasi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Masalah utama dalam pembelajaran</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Terlalu banyak kata-kata yang tidak diperlukan. Saat Anda mulai belajar, Anda hanya perlu mendengar dan menggunakan 100–300 kata yang paling umum. Namun dalam kehidupan sehari-hari, Anda mendengar seluruh bahasa asing sekaligus. Karena itu, Anda belajar dengan lambat. 70–80% kata-kata tidak diperlukan di awal - kata-kata tersebut mengganggu mengingat kata-kata penting. Aplikasi kami menghilangkan kata-kata yang tidak perlu dari ucapan asing.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Sulit menemukan teks yang menarik. Sulit untuk menemukan buku dan situs web dalam bahasa yang Anda pelajari. Dalam aplikasi ini Anda dapat mendengarkan buku dan situs apa pun. Bahkan bisa ditulis dalam bahasa ketiga yang tidak Anda ketahui sama sekali.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Nyaman untuk dilatih saat bepergian. Cara terbaik untuk berlatih berbicara adalah sambil berjalan atau dalam perjalanan ke tempat kerja. Untuk menghindari melihat layar, Anda dapat mengontrol aplikasi menggunakan tombol pada headphone, ponsel, mouse Bluetooth, remote control, atau joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Mempersiapkan pekerjaan</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pilih ukuran kamus. Tunjukkan berapa banyak kata yang ingin Anda latih. Misalnya, 100–300 kata. Pastikan untuk mengaktifkan terjemahan AI. Tanpa itu, penerjemah biasa (Google atau Bing) akan berfungsi, yang tidak tahu cara menyederhanakan teks.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pilih panjang frasa. Tentukan kata minimum dan maksimum yang akan dibaca aplikasi dalam satu waktu. Untuk memulainya, lebih baik memilih 2-5 kata (atau hieroglif).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pilih bahasa. Tunjukkan bahasa ibu Anda dan bahasa asing yang Anda pelajari.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Siapkan kontrol. Tetapkan gesekan atau tombol di ponsel dan headphone Anda untuk dua tindakan: menyuarakan frasa saat ini dalam bahasa asing; lanjutkan ke frasa berikutnya dan ucapkan dalam bahasa ibu Anda (ini adalah cara terbaik untuk berlatih).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Bagaimana cara melatih</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik di mana saja pada teks di situs web atau buku. Aplikasi ini akan membacakan frasa pertama dalam bahasa ibu Anda.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Coba ucapkan kalimat ini dengan lantang dalam bahasa yang Anda pelajari.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol untuk mendengarkan frasa ini dalam bahasa asing. Bandingkan pilihan Anda dengan pilihan AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol berikutnya. Aplikasi ini akan membacakan frasa berikutnya dalam bahasa ibu Anda.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Fitur aplikasi</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Membuka situs di tab dan file dari perangkat (FB2, EPUB, DOCX, TXT dan arsip).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Membaca teks dalam bahasa asli dan bahasa asing dengan kecepatan berbeda. Anda dapat memperlambat ucapan bahasa asing untuk memahaminya dengan lebih baik.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Menerjemahkan teks melalui penerjemah bawaan atau melalui AI pilihan Anda.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Mendukung layanan yang kompatibel dengan OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Bekerja di latar belakang. Anda dapat mematikan layar, membaca dan manajemen teks akan dilanjutkan.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Mendukung kontrol tombol apa pun: di ponsel, mouse Bluetooth, remote control, atau keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ekstensi Chrome untuk melatih pemahaman mendengarkan pidato asing.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Lebih lanjut tentang aplikasi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Masalah utama dalam belajar bahasa</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Pada awal pelatihan, seseorang seharusnya hanya mendengar 100–300 kata yang paling umum. Namun dalam percakapan biasa semua kata dalam bahasa asing terdengar. Karena itu, pembelajaran menjadi sangat lambat. Pada awalnya, 70–80% kata-kata tidak diperlukan. Mereka hanya mengganggu mengingat kata-kata utama. Oleh karena itu, aplikasi kami menghilangkan kata-kata yang tidak perlu dari ucapan.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ada video pendidikan yang hanya mendengarkan kata-kata sederhana. Tapi itu sangat membosankan, dan orang-orang berhenti belajar. Anda masih dapat menemukan video edukasi menarik untuk lima bahasa terpopuler di dunia. Untuk bahasa lain hal ini hampir mustahil. Namun orang-orang ingin belajar bahasa dari video apa pun, seperti yang mereka tonton setiap hari.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Persiapan</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pilih ukuran kamus. Tunjukkan berapa banyak kata yang ingin Anda latih. Misalnya dari 100 hingga 300 kata.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktifkan terjemahan AI. Ini adalah suatu keharusan. Tanpa AI, terjemahan reguler dan akting suara dari Google atau Bing akan berfungsi.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pilih bahasa. Harap tunjukkan bahasa ibu Anda dan bahasa yang Anda pelajari.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Atur langkah mundur. Pilih waktu mundur dan maju. Untuk pemula, pilihan terbaik adalah 1 detik.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Bagaimana cara melatih</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik di mana saja pada teks di situs web atau buku. Aplikasi ini akan membacakan frasa pertama dalam bahasa ibu Anda.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Coba ucapkan kalimat ini dengan lantang dalam bahasa yang Anda pelajari.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol untuk mendengarkan frasa ini dalam bahasa asing. Bandingkan pilihan Anda dengan pilihan AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol berikutnya. Aplikasi ini akan membacakan frasa berikutnya dalam bahasa ibu Anda.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Mendukung</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku dan situs webnya gratis. Jika metode ini membantu Anda, beri tahu orang lain tentang hal itu atau tulis surat kepada penulisnya.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Cara menjadi penutur asli bahasa asing dalam 4 bulan”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Bahasa situs</h2>"
+    }
+  }
+}

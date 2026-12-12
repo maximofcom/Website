@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "zh-CN",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">前往书籍章节</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">书</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">应用领域</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">支持</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">如何在4个月内成为外语母语者</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">学习外语最快的方法。</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">该方法的主要思想是快速实现对电视频道的听觉理解，理解大意，而不分析细节。整本书如下：点击某一章即可展开。</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">读一本书</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">作者的申请</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">支持作者</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">书</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">学习外语最快的方法。</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>我的方法的主要思想是快速实现对电视频道的听觉理解，理解大意，而不理解细节。你不是学习外语，而是成为外语的母语人士。电视频道具有高速度和高密度的口语，这将使您获得最大的语法和词汇量。在这个水平上，一门外语的维护和发展是毫不费力的。而你的目标就是达到这个水平，否则学习外语将永远花费时间。<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>接下来就是每天尽可能多地观看电视剧、电影、电视节目，试图理解外语讲话的细节。六个月内您将理解高达 80% 的外语语音。  再过几年，你就能听懂95%的外语。通过耳朵听懂外国电视频道后，学习读、写和说外语就会很容易。</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">如果您听不懂外语，请勿阅读外语书籍或字幕。</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>书籍、字幕是口语从听觉系统转换到视觉系统的过程。这就像将气味和味道转化为文字：“香蕉是土豆和糖。”书面语言是口语的压缩和传播方式之一，所以用这种方式学习外语是不可能的。例如，比较保存为视频文件、音频文件和文本文件的电影中的小对话的大小。这些文件之间的差异是数千倍——您认为这是不必要的信息吗？<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>例如，“你今天在做什么？”这句话。这是你可以写它的唯一方法。在口语中，这个短语有数千种发音。这取决于母语者的特征：</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>母语</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>居住地</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>社会地位</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>言语缺陷、疾病</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>一个人受到母语频谱的限制，也就是说，他在某些声音频率下说话和听到。因此，只有在这些频率下，他才能听到外语和说外语。</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>语言学将无穷无尽的口语简化为少量的单词和语法规则。与此同时，语言学特别使书面语言变得复杂，这使我们离原始的口语更远。</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>什么是象形文字？这是指单词的拼写及其转录彼此不同的情况。事实证明，英语和阿拉伯语也有一部分是象形文字，就像汉语一样。怎么可能这样学外语呢？<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>你可以随心所欲地读外文字母，比如字母“A”读成字母“B”，字母“B”读成“274”，字母“C”读成“ABC”等等！但这不会妨碍您理解书面外语。通过这种方式，你创建了自己的外语版本，但如果你想与外语母语者交流，你将无法理解对方。例如，如果您在教科书、教程的帮助下学习外语，就会发生这种情况，其中外语的语音大约是通过您的母语的声音来描述的。</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>只靠精神力量可以锻炼肌肉吗？为什么你认为通过这种方式你可以学会用耳朵（耳膜的运动）来理解外语。或者学习说外语（嘴唇和舌头的肌肉运动）？</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>真正的“外语”意味着听到“外语”，必然看到“外语”。如果你只听外来言论，而没有看到完整的上下文，那么你就不知道到底发生了什么。你应该从书中猜测一切，但不可能描述一切。这就提出了如何从多个选项中为外来词选择正确的翻译的问题。</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>如果你通过外语字幕的电视剧来学习外语，那么实际上你是在同时学习两种不同的外语——书面语和口语。而且因为人类的视觉系统比听觉系统强大十倍，你把一个外来词记住为几个外来字母的图片，而音频词则被这张图片抑制了。因此，学会阅读外语是很容易的，而学会听外语电视剧却是不可能的。<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">哪些外来词现在应该背，哪些外来词以后应该背，哪些外来词永远不应该背。</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>学习外语最困难的就是词汇。几乎所有你试图记住的外来词都会在一段时间后忘记。原因很简单，大脑的主要超能力就是遗忘。你的母语也会不断被遗忘和再生，因为你不断地用母语听、说和思考。也就是说，你用母语或外语听、说和思考的次数越少，你的词汇量就越小。<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>第一次记住外来词是不可能的！你每次尝试记住一个外来词（每个词花费大约 5-30 秒的时间），或者如果你在电影或文本中听到这个外来词（每个词不到一秒），都会增加该词在你记忆中的“存储时间”。<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>第一次尝试记住一个外来词——一个外来词在你记忆中的“存储寿命”大约是15分钟（参见维基百科“艾宾浩斯曲线”。）</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li></li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li></li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>第四次尝试记住外来词或第三次识别电影或文本中的外来词......24小时。</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>为什么带有外来词的卡片没有用？假设您想记住外来词“木瓜”。每天你读和听到一千个外语单词。这个单词在文本中出现的频率是每20000个单词一次，也就是说，你每三周就会看到这个单词一次，15分钟后就会忘记这个单词。这样的词你有几个？几乎所有的东西...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p></p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p><mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">如何正确、快速地学习外来单词。</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p></p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>这就好像你不是在学习外语，而是在用同义词扩展你的母语。然后通过改变你的内部频率，你从母语切换到外语，就像你从母语切换到淫秽语言一样。</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p></p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">语法会阻碍你学习外语。</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark></p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">一次只学习一门外语。</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p><mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li></li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li></li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\"></span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark></p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>您每周有一次两小时的外语课。假设您在一节课中记住了 100 个单词。艾宾浩斯曲线估计，一周后您将能够回忆起大约 10-20 个单词。但由于你试图一次记住太多的外来单词，并且一节课很长，你只能记住0-5个单词。</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>您每天有五节课，每次五分钟。您每天记住 15 个新外语单词，并重复之前课程中的外语单词。这样，一周内你就能记住 100 个外来单词。</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">所有外语都有同样的难度。</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>我的方法的另一个奇妙的效果是所有外语都具有相同的难度。中文=英语=俄语=土耳其语等等。我们来尝试计算一下：</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li></li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li></li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li></li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>是什么让东方语言比其他语言更难？写作！在欧洲语言中，每个声音都有自己的字母，而在中文中，每个单词都有自己的字符，这要复杂一千倍。即使在学习“简单”的欧洲语言时，外语阅读也会完全抑制听力理解；当学习中文的时候，这一切都变成了一场噩梦......</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\"></span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>您是否听说过先天聋哑人说话的异常情况？尽管他们控制着舌头、嘴唇、呼吸的每一个动作，以确保每个声音、字母、单词的“正确”发音。但他们从未听过演讲！因此，在你能用耳朵听懂外语之前，不要尝试说外语。愚蠢的人用语法公式创造了一个悖论，即一个人可以“说”外语，但听不懂外语。<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark><mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark><mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p></p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\"></span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p></p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>有些语言有多个o，例如越南语。或者几个字母“s”，例如俄语。如何解释它们之间的区别？唯一的出路就是长期看、听外语。</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>您想学习如何修理您的汽车吗？你很少需要修车，而且需要很长时间才能学会。因此，您更愿意联系汽车维修店。你想学习写作吗？你至少能像人工智能一样写作吗？不..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">清洁工和翻译需要什么水平的外语？</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>您需要什么水平的外语？您想在中国担任同声传译员还是环游法国？也许你想用你完美的发音、一亿单词的词汇量给大家带来惊喜？如果您需要外语进行日常交流，那么培训和支持不会花费您太多时间。<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>如果你想在沙特阿拉伯或中国短期工作，那为什么需要阿拉伯语或中文呢？如果你只需要一年的外语，为什么要花六个月的时间学习外语呢？</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>如果你即将长期出国，那么尽可能地训练你的外语听力。在前往另一个国家之前的几个月，启动你的外语演讲。</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p></p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">年龄限制 14 岁以上。</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">用于训练词汇、语法、外语听力和外语口语的算法。</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>并不是所有的电视剧都适合学习外语。如果您正在学习美式英语，请忽略所有带有英国和意大利口音的电视节目。这和同时学习2-3-4门外语是一样的。首先你需要学习美式英语，然后你可以轻松学习英国和印度口音。<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p></p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li></li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>第二个字幕是原来的字幕。例如，将它们用于国际入学考试。</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p></p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th></th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th></th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>演讲。</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>入门级。</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>电视剧《阿尔夫》、《老友记》。</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>电视剧《阿尔夫和朋友们》。</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>平均水平。</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td></td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>系列《好汉两个半》。</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>系列《好汉两个半》。</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>高级。</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>电视剧《辛普森一家》、《生活大爆炸》。</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>流利地听力理解电视频道。</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>如果您还没有找到所需外语的系列或动漫，请使用任何带字幕的视频（Youtube、Netflix、人工智能）。</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>没有必要从头到尾看电视剧，也没有必要通过耳朵完全理解电视剧。有时看比较复杂的电视剧或外国电视频道；如果您理解对话的一般含义，则可以跳到电视剧的下一个复杂级别。例如，在《老友记》第四季之后，你开始理解《生活大爆炸》中的大部分对话，然后跳到观看《生活大爆炸》。如果在看完《辛普森一家》第五季之后，您已经开始了解 CNN 的政治评论员，那么就可以向最高级别迈进……</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>我厌倦了通过一部电视剧来学习外语，所以我同时观看了3-5部同等复杂程度的电视剧，每2-5分钟切换一次。例如，电视剧《好汉两个半》的复杂度与电视剧《老友记》相同，《美国爸爸》的复杂度大约等于《恶搞之家》。</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">等级“混沌”。学习外语，只有前2-3个月是困难的。</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p></p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p></p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li></li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>不，我们遵循算法。</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2.您是否经常在外语中听到一个听不懂的单词在外语中组成一个词或半个词或几个词？这可以是标准单词（“table”、“we”、“dirty”、“do”）或通过语法规则修改的单词（“greener”、“done”、“mine”）。将单词作为在特定情况下使用的单词来记忆，而不是作为“不规则过去时动词”形式的单词来记忆。</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p></p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>只选择最常用的外语单词来记忆。当你第一次尝试记住一个单词后，如果15分钟内你没有在电视剧中再次遇到这个单词，那么你就会忘记这个单词。当你第二次尝试记住一个单词后，你将有大约1小时的时间在电视剧中遇到这个单词，第三次尝试是8小时，第四次尝试是24小时。也就是说，这个词应该在电视剧中经常出现，这样你就不会忘记这个词。如果飞机的速度不能超过每小时 180 公里，它就永远不会起飞。</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>是的。您肯定多次在外语中听到过一些不认识的单词。尝试在您的母语的副标题中找到这个单词。如果您不确定是否在母语字幕中找到了正确的单词，请下次跳过该单词。如果你确定，那么就听这个单词所在的对话部分1-2-3遍，以便很好地听到并记住这个单词。如果它是一个在外语中非常常见的词，那么你会一次又一次地看到这个词。每次遇到这个词后，这个词在你记忆中的存储期限就会增加。不要注意生僻字！抵制记住所有你不懂的外语单词的冲动！没啥用啊！如果你在10-20秒内找不到同义词来记住某个单词，那么就把这个单词留到下次再记住。</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>不，沿着算法进一步前进。</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. 你几乎认识所有的外语单词，但你听不懂对话？</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>是的。这意味着问题与语法有关。在20-30秒内，你需要分析电视剧中的对话，有哪些外来词以及这些词如何形成语法规则（“如果..，那么..”，“他们应该有..”，“..被建造了..”）。如果你觉得这对你来说太难了，那么下次就跳过这个对话。</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>如果您了解哪些外来词构成对话的语法结构，请评估您遇到此语法规则的频率（“我会”，“你不会”）。如果你认为你很少看到这样的语法结构，那么就不要在电视剧中重复这个对话。如果你觉得你经常遇到这样的语法表达，那就多听几遍电视剧中的这段对话。特别仔细地听外语中构成语法规则的单词，并将它们作为一个单词、一个韵律来记住。例如，比如您的电话号码的发音。 “1, 2, 3, 4, 5”听起来比“5, 6, 2, 2”或“56, 22”更好。你必须长时间听“5,6,2,2”才能自动化这个语法规则。 “他必须”和“你需要，因为”是两个不同的词。<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li></li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">最难的部分已经过去了！我们正在尝试说一门外语。</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>如果你认为自己有足够的水平看简单的电视剧，那么每天看1-2个小时的电视剧就可以保持外语的记忆。这样，在1-2年内，你就会达到对电视频道的了解程度。但如果你想快速达到最高水平，那么我们就稍微改变一下算法。</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>你必须不断地听构成外语语法的外语单词。但正因为如此，观看的电视剧集数减少了，词汇量的增长也就停止了。如何解决这个问题呢？</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>观看具有挑战性的电视剧以增加词汇量；不要分析这些电视剧中的语法； 70%的时间都花在这些电视剧上。</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>学习语法，可以利用带有少量外语生词的电视剧；看这些电视剧时不要背单词；花30%的时间看这些电视剧。</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>一开始你说话时应该没有名词、动词时态、习语的结尾。</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li></li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li></li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>不用担心发音是否正确！</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p></p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li></li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li></li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>“你。卖。商店。牛奶”——三周内。</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>在这里无需记忆陌生的外来单词和语法规则！  你需要尝试多次说出这个短语，然后你就会自动说出它。</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">恭喜！您现在是母语人士了。听外语和说外语都是由你的大脑处理的，没有你的意识的参与。</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>当你到了困难电视剧的水平时，你不会把电视剧的语法和电视剧的词汇分开。以最快的速度看电视剧，尽量少停顿，看尽可能多的电视剧。但你必须理解电视剧中的大部分对话才会感兴趣。每2-5分钟只记住对话中最常见的外来词，每3-10分钟分析一次电视剧中难以理解的句子的语法。不断加速，尽量少停车……</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>这个级别的主要问题是你必须不断强迫自己学习。你想放松一下看电视剧，但你做不到。看电视剧时一定要经常仔细听外国讲话。</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>当你开始理解复杂的电视剧时，有时会打开外国新闻频道。您准备好进入最困难的关卡——电视频道关卡了吗？你应该能听懂国外新闻频道的大部分对话。</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p></p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>外语学习完成。</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">我学习外语方法的数学证明。</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li></li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li></li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li></li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>黄线是被遗忘的单词。你学外语越少，曲线斜率越大，你忘记的外语单词就越多（外语课时长为2小时、1小时30分钟）。</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li></li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li></li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li></li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">应用领域</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">作者用于教授任何外语听力理解和口语的应用程序。</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">用于练习外语口语的 Android 应用程序。</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>有关应用程序的更多信息</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>学习中存在的主要问题</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>太多不必要的话。当你开始学习时，你只需要听到并使用 100-300 个最常用的单词。但在日常生活中，你会立即听到整个外语。正因为如此，你学得慢。 70-80% 的单词一开始是不需要的——它们会干扰记忆重要单词。我们的应用程序删除了外语演讲中不必要的单词。</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>很难找到有趣的文本。很难找到您正在学习的语言的书籍和网站。在此应用程序中，您可以收听任何书籍和网站。它们甚至可以用您根本不懂的第三种语言编写。</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>方便在旅途中训练。练习演讲的最佳方法是在走路或上班的路上。为了避免看屏幕，您可以使用耳机、手机、蓝牙鼠标、遥控器或操纵杆上的按钮来控制应用程序。</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>准备工作</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>选择词典大小。表明您想要训练多少个单词。例如，100-300 个单词。一定要开启AI翻译。没有它，常规翻译器（Google 或 Bing）也可以工作，但它不知道如何简化文本。</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li></li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>选择语言。注明您的母语和您正在学习的外语。</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>设置控件。在手机和耳机上分配滑动或按钮以执行两个操作：用外语说出当前短语；继续下一个短语并用您的母语发音（这是最好的练习方法）。</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>如何训练</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>单击网站或书中文本的任意位置。该应用程序将以您的母语阅读第一个短语。</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>尝试用您正在学习的语言大声说出这个短语。</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>单击该按钮可收听该短语的外语版本。将您的选项与人工智能的选项进行比较。</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li></li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>应用特点</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li></li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>以不同的速度阅读母语和外语文本。您可以放慢外语讲话的速度以更好地理解它。</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li></li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>支持与OpenAI兼容的服务：OpenAI、Claude、Gemini、Grok、Groq、OpenRouter。</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>在后台工作。您可以关闭屏幕，阅读和文本管理将继续。</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li></li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">用于练习外语听力理解的 Chrome 扩展程序。</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary></summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4></h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>在训练开始时，一个人应该只听到 100-300 个最常见的单词。但在日常讲话中，所有外语单词都会被听到。正因为如此，学习速度非常慢。一开始，70-80% 的单词是不需要的。它们只会干扰记忆主要单词。因此，我们的应用程序从语音中删除了不必要的单词。</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p></p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4></h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>选择词典大小。表明您想要训练多少个单词。例如，100到300个字。</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li></li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>选择语言。请注明您的母语和您正在学习的语言。</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>设置快退步骤。选择快退和快进时间。对于初学者来说，最好的选择是 1 秒。</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>如何训练</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>单击网站或书中文本的任意位置。该应用程序将以您的母语阅读第一个短语。</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>尝试用您正在学习的语言大声说出这个短语。</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>单击该按钮可收听该短语的外语版本。将您的选项与人工智能的选项进行比较。</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li></li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">支持</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">这本书和网站都是免费的。如果该方法对您有帮助，请告诉其他人或写信给作者。</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">书</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\"></p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">联系方式</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">网站语言</h2>"
+    }
+  }
+}

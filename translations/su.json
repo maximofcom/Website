@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "su",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Buka bab buku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikasi</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Ngarojong</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kumaha janten panyatur asli basa asing dina 4 bulan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Metodeu panggancangna diajar basa asing.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Gagasan utama metodeu nyaéta pikeun gancang ngahontal pamahaman aural saluran televisi, ngartos hartos umum, tanpa nganalisa detil. Sakabéh buku ieu di handap: klik dina bab pikeun ngalegaan eta.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Maca buku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplikasi Pangarang</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Ngarojong pangarang</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Metodeu panggancangna diajar basa asing.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Gagasan utama metode kuring nyaéta pikeun gancang ngahontal pamahaman aural saluran televisi, ngartos hartos umum, tanpa ngartos detil. Anjeun henteu diajar basa asing, anjeun janten panyatur asli tina basa asing. Saluran televisi gaduh kecepatan tinggi sareng dénsitas tinggi tina basa lisan, anu bakal ngamungkinkeun anjeun ngahontal grammar sareng kosakata maksimal. Dina tingkat ieu, basa asing dijaga sareng dikembangkeun sacara gampang. Sareng tujuan anjeun pikeun ngahontal tingkat ieu, upami henteu diajar basa asing bakal salamina.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Léngkah satuluyna nyaéta lalajo saloba séri TV, pilem, jeung acara TV sabisa-bisa unggal poé, nyobaan ngarti wincik pidato asing. Dina genep bulan anjeun bakal ngarti nepi ka 80 persén ucapan asing.  Dina sababaraha taun deui, anjeun bakal ngarti nepi ka 95 persén ucapan asing. Saatos ngartos saluran TV asing ku ceuli, bakal gampang diajar maca, nyerat sareng nyarios basa asing.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Entong maca buku atanapi subjudul dina basa asing upami anjeun henteu ngartos basa asing ku ceuli.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Buku, subjudul mangrupikeun basa lisan anu dirobih tina sistem auditory kana sistem visual. Éta sapertos ngarobih bau sareng rasa kana téks: \"Pisang nyaéta kentang sareng gula.\" Basa tulisan mangrupa salah sahiji cara pikeun ngompres jeung ngirimkeun basa lisan, ku kituna diajar basa asing ku cara ieu mustahil. Contona, bandingkeun ukuran dialog leutik dina pilem anu anjeun simpen salaku file video, file audio, sareng file téks. Beda antara file ieu rébuan kali - anjeun pikir ieu téh informasi teu perlu?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Contona, frasa \"Naon anu anjeun lakukeun dinten ayeuna?\" mangrupa hiji-hijina cara anjeun bisa nulis eta. Dina basa lisan, frasa ieu ngagaduhan rébuan lafal. Éta gumantung kana karakteristik panyatur asli:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Basa indung</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Tempat cicing</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Status sosial</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Cacad ucapan, panyakit</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Hiji jalma diwatesan ku spéktrum basa indungna, nyaéta, anjeunna nyarios sareng nguping dina frékuénsi sora anu tangtu. Sasuai, ngan dina frékuénsi ieu anjeunna tiasa ngadangu basa asing tur nyarita basa asing.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistik ngurangan basa lisan sajajalan ka sajumlah leutik kecap jeung aturan gramatikal. Dina waktu nu sarua, linguistik husus complicates basa tulisan, nu ngalir urang malah leuwih jauh ti basa lisan aslina.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Naon tulisan hieroglyphic? Ieu nalika éjahan kecap sareng transkripsina béda-béda. Jeung tétéla yén Inggris jeung Arab ogé sabagian tulisan hieroglyphic, kawas basa Cina. Kumaha carana diajar basa asing ku cara ieu?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Anjeun tiasa maca hurup asing anu anjeun resep, sapertos hurup \"A\" salaku hurup \"B\", hurup \"B\" salaku \"274\", hurup \"C\" janten \"ABC\" sareng saterasna! Tapi ieu moal nyegah anjeun ngartos basa asing anu ditulis. Ku cara kieu, anjeun nyiptakeun versi anjeun sorangan tina basa asing, tapi upami anjeun hoyong komunikasi sareng panyatur asli tina basa asing, anjeun moal tiasa ngartos masing-masing. Ieu kajadian, contona, lamun diajar basa asing kalayan bantuan buku ajar, tutorials, dimana fonétik basa asing digambarkeun ku sora basa asli Anjeun.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Naha mungkin ngalatih otot anjeun ngan ukur mental? Naha saur anjeun yén ku cara kieu anjeun tiasa diajar ngartos ucapan asing ku ceuli (gerakan eardrums). Atawa diajar nyarita basa asing (gerakan otot biwir jeung létah)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>\"Basa Asing\" nyata hartina ngadangu \"basa asing\" jeung kudu ningali \"basa asing\". Upami anjeun ngan ukur ngadangukeun pidato asing, tapi henteu ningali kontéks lengkep, maka anjeun henteu terang naon anu lumangsung. Anjeun kedah nebak sadayana tina buku, tapi mustahil pikeun ngajelaskeun sadayana. Ieu raises masalah kumaha carana milih tarjamahan bener pikeun kecap asing tina sababaraha pilihan.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Upami anjeun diajar basa asing ngalangkungan séri televisi kalayan terjemahan dina basa asing, maka kanyataanna, anjeun diajar dua basa asing anu béda dina waktos anu sami - basa tulisan sareng basa lisan. Sareng kusabab sistem visual manusa sapuluh kali langkung kuat tibatan sistem auditory, anjeun émut kecap asing salaku gambar sababaraha hurup asing, sareng kecap audio diteken ku gambar ieu. Ku alatan éta, gampang pisan diajar maca dina basa asing, sarta mustahil pikeun diajar ngadangukeun serial televisi dina basa asing.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kecap asing mana anu anjeun kedah ngapalkeun ayeuna, kecap mana anu engke, sareng kecap mana anu anjeun teu kedah diapalkeun.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Hal anu paling hese nalika diajar basa asing nyaéta kosakata. Ampir kabéh kecap asing nu Anjeun coba inget, anjeun poho sanggeus sababaraha waktu. Alesan pikeun ieu basajan pisan, adidaya utama otak nyaéta pikeun mopohokeun. Basa asli anjeun ogé terus-terusan dipohokeun sareng dibangkitkeun deui kusabab anjeun teras-terasan ngadangukeun, nyarios sareng mikir dina basa asli anjeun. Nyaéta, kirang anjeun ngadangukeun, nyarios sareng mikir dina basa asli atanapi asing anjeun, langkung alit kosakata anjeun.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Mustahil pikeun nginget kecap asing pertama kalina! Saban usaha anjeun pikeun nginget kecap asing (waktos nyéépkeun kirang langkung 5-30 detik per kecap) atanapi upami anjeun ngupingkeun kecap asing ieu dina pilem atanapi téks (kirang ti sadetik per kecap) ningkatkeun \"waktos neundeun\" kecap dina mémori anjeun.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Usaha munggaran pikeun nginget kecap asing - \"nyimpen kahirupan\" kecap asing dina mémori anjeun sakitar 15 menit (tingali Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Usaha kadua pikeun nginget kecap asing atawa pangakuan mimiti kecap asing dina film atawa téks.. 1 jam.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Usaha katilu pikeun nginget kecap asing atanapi pangakuan kadua kecap asing dina pilem atanapi téks.. 8 jam.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Usaha kaopat pikeun nginget kecap asing atanapi pangakuan katilu kecap asing dina pilem atanapi téks.. 24 jam.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Nengetan bédana dina sabaraha lila waktu nu diperlukeun pikeun nginget hiji kecap asing na sabaraha lila waktu nu diperlukeun pikeun ngulang kecap asing ieu sakali. Beda 100 kali, tapi efekna sarua!!! Ku alatan éta, pikeun henteu miceunan waktos ngapalkeun kecap asing, anjeun kedah teras-terasan marios kosakata anjeun. Naon anu langkung saé tibatan saluran warta TV anu ngulang 100-300 kecap per menit pikeun anjeun?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Naha kartu nganggo kecap asing henteu aya gunana? Anggap urang hayang apal kana kecap asing \"pepaya\". Unggal dinten anjeun maca sareng ngadangu sarébu kecap asing. Frékuénsi kecap ieu dina téks nyaéta sakali per 20.000 kecap, nyaéta, anjeun bakal ningali kecap ieu sakali unggal tilu minggu sareng bakal mopohokeun kecap ieu saatos 15 menit. Sabaraha kecap sapertos anjeun gaduh? Ampir sadayana...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Éta pisan sababna naha, sanggeus sababaraha taun diajar basa asing, kosakata anjeun sababaraha belasan kecap. Tapi upami anjeun ningali saluran televisi dina laju 100-200 kecap per menit sababaraha jam sadinten, teras anjeun tiasa émut kecap-kecap anu jarang sapertos \"pepaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Tétéla unggal kecap boga speed sorangan mun anjeun bisa ngapalkeun kecap ieu. Lamun laju pamahaman déngékeun anjeun leuwih handap, mangka anjeun pasti bakal poho kecap ieu.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kumaha diajar kecap asing anu leres sareng gancang.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Contona, rék apal kana kecap asing \"manuk\". Dina basa asli anjeun, kecap asing ieu kasarna hurung kawas \"tangkal\", \"beureum\", \"roda\". \"Manuk\" sareng \"tangkal\" sanés pilihan anu saé pikeun ngapalkeun kecap. Hiji deui cobian. Saur anjeun yén kecap asing ieu kirang langkung sapertos kecap \"karya\", \"hayam\" dina basa asli anjeun. \"Hayam\" mangrupikeun pilihan anu saé pikeun ngapalkeun kecap asing.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Saolah-olah anjeun henteu diajar basa asing, tapi anjeun ngalegaan basa asli anjeun nganggo sinonim. Teras ku cara ngarobah frekuensi internal anjeun, anjeun ngalih tina basa asli anjeun ka basa asing, sapertos anjeun ngalih tina basa asli anjeun ka basa anu teu sopan.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kumaha anjeun ngajawab patarosan \"ha ha ha?\" (frékuénsi basa asing tangtu)? Jigana jawaban anjeun bakal \"la la la\".</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammar nyegah anjeun diajar basa asing.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Anjeun kedah sacara mandiri nganalisis ucapan asing sareng ngapalkeun unggal \"aturan gramatikal\" salaku hiji kecap. Kacida pentingna, teu kudu aya grammar: kecap sipat, kecap barang, dua puluh kalima bentuk pasip tina tense hareup. Lamun anjeun ngartikeun kecap \"karya\" salaku verba a, anjeun overload diri ku informasi teu perlu nu nyegah anjeun diajar basa asing. Tujuan anjeun sanés pikeun ngapalkeun aturan gramatikal, tapi pikeun latihan dugi ka janten otomatis, sapertos dina basa asli anjeun.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar mangrupikeun pseudoscience. Contona, upami dina ucapan sapopoe angka \"5\" mindeng kapanggih sanggeus angka \"26\", lajeng ieu téh aturan gramatikal. Lamun nomer sejen lumangsung sanggeus angka \"26\", éta iwal atawa idiom. Ku alatan éta, grammar ngajelaskeun ukur 5-10% tina basa lisan. Hartina, grammar nyaéta matematika, anu diwangun ku dua puluh nepi ka tilu puluh digit (a, m, s...), tapi di dieu dua kali dua henteu sarua jeung opat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Lamun unthinkable kajadian jeung anjeun apal kana sagala grammar, mangka anjeun moal bisa komunikasi jeung speaker asli. Naha anjeun ningali kumaha lambat jalma nyarios nganggo buku grammar? Ieu kusabab prosesor otak maranéhanana overloaded ku aturan gramatikal. Naha jalma-jalma ieu engké nyarios tanpa jeda? Kusabab aranjeunna laun-laun ngajadikeun otomatis grammar tina basa asing. \"Rapping\" \"Rhyming\" \"MCing\". \"La-la-la.\" Naha ngapalkeun sadayana matematika tina basa asing. Anjeun tiasa langsung ngamimitian rhyming, laun-laun ningkatkeun pajeulitna aturan tata basa.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Diajar ngan hiji basa asing dina hiji waktu.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Tong sarakah! Entong diajar dua atanapi langkung basa asing dina waktos anu sami, upami henteu, anjeun moal diajar basa naon waé. conto:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Upami anjeun diajar dua basa asing sacara berurutan, anjeun bakal nyéépkeun genep bulan pikeun unggal basa asing.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Upami anjeun diajar dua basa asing dina waktos anu sami, anjeun bakal nyéépkeun 2 taun ka dinya. Upami anjeun diajar dua basa asing dina waktos anu sami, maka anjeun bakal nyéépkeun 2 taun ka dinya (jumlah basa asing anu diajar sakaligus dina kakawasaan dua).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Saban poé kudu aya 5-10 palajaran 10-5 menit.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Dina total, durasi kelas kedah sajam atanapi langkung unggal dinten! Ngahontal interval minimum antara palajaran. Beuki lila jeda antara kelas, beuki loba kecap asing poho (tingali Wikipedia \"Ebbinghaus Kurva\"). 10 pelajaran masing-masing 5 menit langkung saé tibatan 5 pelajaran masing-masing 10 menit. Beuki lila palajaran, beuki goréng produktivitas anjeun... Batasi durasi palajaran teu leuwih ti 10-15 menit. Lamun geus ngaleuwihan wates waktu, pastikeun pikeun ngeureunkeun palajaran sarta balik dahar, bersantai, sarta maénkeun. Durasi minimum palajaran henteu diwatesan, contona, angkat ka jamban sareng nonton séri TV karesep anjeun di dinya dina waktos anu sami. conto:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Anjeun gaduh palajaran dua jam dina basa asing saminggu sakali. Anggap anjeun ngapalkeun 100 kecap dina hiji pelajaran. The Ebbinghaus Curve ngira-ngira yén sanggeus saminggu anjeun bakal bisa ngelingan ngeunaan 10-20 kecap. Tapi kusabab usaha anjeun ngapalkeun seueur teuing kecap asing dina hiji waktos sareng palajaran anu panjang pisan, anjeun ngan ukur tiasa nginget 0-5 kecap.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Anjeun gaduh lima palajaran lima menit unggal dinten. Anjeun ngapalkeun 15 kecap asing anyar sadinten sareng ngulang kecap asing tina pelajaran sateuacana. Ku kituna, dina saminggu anjeun bakal apal 100 kecap asing.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Sadaya basa asing gaduh kasusah anu sami.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Pangaruh anu luar biasa tina metode kuring nyaéta yén sadaya basa asing ngagaduhan kasusah anu sami. Cina = Inggris = Rusia = Turki jeung saterusna. Hayu urang coba ngitung:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Jumlah kecap dina sakabéh basa asing ampir sarua.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Pajeulitna basa Éropa sareng Asia ampir sami.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Dina pangalaman kuring, jalma anu henteu berpendidikan diajar basa asing langkung gancang.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Naon anu ngajadikeun basa Wétan langkung hese tibatan basa sanés? Nulis! Dina basa Éropa, unggal sora boga hurup sorangan, sarta dina basa Cina, unggal kecap boga karakter sorangan, nu sarébu kali leuwih kompleks. Malah nalika diajar basa Éropa \"gampang\", maca dina basa asing sagemblengna suppresses pamahaman dengekeun; Nalika diajar basa Cina, éta sadayana janten ngimpina ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kumaha tiasa nyarios basa asing, tapi henteu ngartos basa asing ku ceuli?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Dupi anjeun uninga kumaha unusually jalma anu dilahirkeun pireu nyarita? Sanajan aranjeunna ngadalikeun unggal gerakan létah maranéhna, biwir, engapan pikeun \"bener\" ngucapkeun unggal sora, hurup, kecap. Tapi aranjeunna henteu kantos nguping pidato! Ku alatan éta, ulah nyoba nyarita basa asing saméméh anjeun bisa ngarti basa asing ieu ku ceuli. Jalma bodo nyieun paradoks ngagunakeun rumus gramatikal, nalika hiji jalma bisa \"nyarita\" basa asing, tapi teu ngarti ucapan asing ku ceuli.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Naha anjeun leres-leres peryogi lafal anu leres dina basa asing? Upami enya, teras ngadangukeun sareng seueur nyarios dina basa asing sareng uteuk anjeun bakal nyetél lafal anjeun. Naha anjeun nyarios basa asli anjeun tanpa aksen?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Maca buku nyaring pikeun ningkatkeun lafal anjeun dina basa asing anu pikaboseneun.  Sareng lagu mangrupikeun pilihan pangsaéna! Kuring milih rap pikeun latihan ngucapkeun. The louder nu hadé. Anjeun teu kedah ngapalkeun seueur lagu. Anjeun ngan ukur kedah ngapalkeun hiji atanapi dua lagu dina basa asing, sabab urang ngalatih létah sareng biwir pikeun ngucapkeun fonem tina basa asing.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Naha anjeun kedah ningali batur nyarios basa asing?  Lamun ningali gerak-gerik panyatur, leuwih gampang pikeun ngarti kana omonganana. Engké, nalika anjeun nyobian nyarios basa asing, anjeun teu sadar bakal ngulang gerakan panyatur ieu.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Teu tiasa ngadangu atanapi sesah nguping sababaraha fonem tina basa asing?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Naha anjeun sesah ngadangu sababaraha hurup atanapi kecap tina basa asing? Tong hariwang, ieu moal nyegah anjeun diajar basa asing. Perhatikeun, contona, kumaha anjeun sorangan nyimpangkeun basa asli anjeun. Ulah diajar fonétik basa asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Naha anjeun ningali ékspérimén anu pikaresepeun sareng téks dimana sadaya hurup dina kecap acak, kecuali hurup anu munggaran sareng terakhir? Tapi téks masih tetep kaharti! Ieu ogé lumangsung nalika diajar basa asing. Sababaraha hurup tina basa asing anjeun langsung ngadangu, sababaraha hurup anjeun ngawitan ngadangu ngan sanggeus sababaraha bulan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Sababaraha basa gaduh sababaraha o, sapertos Vietnam. Atawa sababaraha hurup \"s\", misalna dina Rusia. Kumaha ngajelaskeun bédana antara aranjeunna? Hiji-hijina jalan kaluar nyaéta nonton sareng ngadangukeun basa asing kanggo waktos anu lami.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Naha anjeun hoyong diajar kumaha carana ngalereskeun mobil anjeun? Anjeun jarang kedah ngalereskeun mobil anjeun, sareng peryogi waktos anu lami pikeun diajar. Ku alatan éta, anjeun resep ngahubungan hiji bengkel mobil. Naha anjeun hoyong diajar nyerat? Naha anjeun sahenteuna tiasa nyerat sapertos intelijen buatan? Henteu..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Naon tingkat basa asing anu diperyogikeun ku tukang bersih sareng penerjemah?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Naon tingkat basa asing anu anjeun peryogikeun? Naha anjeun badé damel salaku juru basa sakaligus di Cina atanapi ngarambat di Perancis? Panginten anjeun hoyong kaget sadayana kalayan lafal anu sampurna, kosakata 100 juta kecap? Upami anjeun peryogi basa asing pikeun komunikasi sapopoé, maka latihan sareng dukungan moal nyandak anjeun seueur waktos.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Upami anjeun hoyong damel di Arab Saudi atanapi Cina kanggo waktos anu pondok, naha anjeun peryogi Arab atanapi Cina? Naha anjeun bakal nyéépkeun genep bulan diajar basa asing upami anjeun ngan ukur peryogi basa asing salami sataun?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Upami anjeun badé angkat ka luar negeri pikeun waktos anu lami, teras latih pamahaman déngékeun anjeun ngeunaan pidato asing sabisa-bisa. Sababaraha bulan sateuacan angkat ka nagara sanés, aktipkeun pidato asing anjeun.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Upami anjeun badé angkat dina 1-2 taun, teras ogé ngalatih pamahaman déngékeun anjeun ngeunaan pidato asing saloba mungkin. Sareng nalika anjeun ngahontal tingkat anu dipikahoyong tina basa asing, maka anjeun kedah ngajaga basa asing dina mémori kalayan bantosan saluran TV (mode sayaga). Sareng ogé, sababaraha bulan sateuacan angkat ka nagara sanés, aktipkeun pidato anjeun.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">wates umur 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Klaim yén barudak diajar basa asing leuwih gancang batan déwasa téh omong kosong. Déwasa nganalisa tatabasa langkung gancang sareng ngapalkeun kecap asing langkung gancang. Jigana ieu naha barudak di handapeun 14-15 taun teu kudu diajar basa asing. Barudak méakkeun 7-10 taun di lingkungan basa asli maranéhanana pikeun ngahontal tingkat nu sawawa ngahontal dina genep bulan. Lamun kolot atawa sasama lain panyatur asli, mangka barudak moal nyaho basa asing. Tong nyiksa barudak ku basa deungeun! Upami anjeun henteu yakin yén budak anjeun badé diajar atanapi damel di nagara sanés, maka ulah maksa aranjeunna diajar basa asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritma pikeun ngalatih kosakata, tata basa, ngadangukeun dina basa asing sareng nyarios dina basa asing.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Upami anjeun hoyong diajar basa asing, ulah nganggo pilem, podcast, ngan ukur nganggo serial TV, anime. Kusabab unggal pilem, kartun boga kosakata unik sorangan. Sareng anjeun kedah ngupingkeun kecap-kecap anu paling umum tina basa asing pikeun waktos anu lami pikeun nginget kecap-kecap ieu. Contona, anjeun lalajo pilem ngeunaan dokter jeung apal kecap \"stétoskop\" dina basa asing. Satuluyna anjeun lalajo pilem ngeunaan dinosaurus, sarta kecap \"stetoskop\" poho. Hasilna, anjeun leungit 10-30 detik.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Henteu sadayana séri TV cocog pikeun diajar basa asing. Upami anjeun diajar basa Inggris Amérika, teras malire sadaya acara TV nganggo aksen Inggris sareng Italia. Ieu sami sareng diajar 2-3-4 basa asing dina waktos anu sami. Mimiti anjeun kedah diajar basa Inggris Amérika, teras anjeun tiasa gampang diajar aksen Inggris sareng India.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Métode kuring ngan ukur nganggo hiji subjudul:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Tarjamahan kahiji nyaéta tarjamahan asli, anu ditarjamahkeun ku Panarjamah Online (contona, tarjamahan otomatis tina YouTube) kana basa asli anjeun. The Panarjamah Online kadang boga masalah jeung tata basa. Tapi Panarjamah Online ngalakukeun tarjamahan kecap anu saé, kalayan merhatikeun kontéks umum.  Ieu ngaheéat urang tina guessing tarjamahan kecap tina 10-20 pilihan dina kamus. Sareng khususna usaha anjeun anu teu aya gunana pikeun nginget sadaya pilihan tarjamahan pikeun kecap asing. Penting pisan yén urutan kecap anu ditarjamahkeun dina subjudul ampir sami sareng dina pidéo asli. Sareng anu paling penting, anjeun moal tiasa maca dina basa asing: kamus, terjemahan asli, buku, upami anjeun henteu acan ngahontal tingkat pamahaman ngadangukeun saluran televisi asing.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Subjudul kadua mangrupa subjudul asli. Paké aranjeunna, contona, pikeun ujian lawang internasional.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sateuacan diajar basa asing, pilih séri televisi kalayan dénsitas dialog anu luhur. Upami éta séri TV anu teu dipikanyaho, teras tonton sakedik dina basa asli anjeun pikeun ngévaluasi kualitas, pajeulitna sareng dénsitas dialog dina séri TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>tabél nembongkeun serial TV nu kuring dipaké pikeun diajar basa Inggris. Coba ngurangan jumlah transisi tina serial tipi basajan ka saluran televisi kompléks. Tapi laun-laun ningkatkeun kasusah tina séri TV supados henteu seueur teuing kecap sareng aturan tata basa énggal.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Kekecapan.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Tata basa.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Biantara.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Tingkat asup.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>séri TV Alf, Babaturan.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>séri TV Alf jeung Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Tingkat rata.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Séri TV Amérika Pa, Kulawarga Guy, Kumaha Kuring Papanggih Ibu Anjeun.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>séri Dua jeung Satengah Lalaki.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>séri Dua jeung Satengah Lalaki.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Tingkat luhur.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Séri TV The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Pamahaman dengekeun lancar tina saluran televisi.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Upami anjeun teu acan mendakan séri atanapi anime dina basa asing anu dipikahoyong, teras paké pidéo naon waé anu gaduh subtitle (Youtube, Netflix, intelijen buatan).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Teu perlu lalajo serial televisi ti mimiti nepi ka usum kamari pisan, atawa pinuh ngartos serial televisi ku ceuli. Kadang-kadang lalajo serial televisi leuwih kompleks atawa saluran TV asing; Upami anjeun ngartos kana harti umum tina dialog, teras luncat ka tingkat pajeulitna séri televisi. Contona, sanggeus opat musim Babaturan, anjeun mimiti ngarti lolobana dialog dina The Big Bang Theory, teras luncat ka nonton The Big Bang Theory. Sareng upami, saatos lima musim The Simpsons, anjeun parantos ngartos komentator politik dina CNN, teras teraskeun ka tingkat anu paling luhur ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Kuring bosen diajar basa asing kalayan bantosan hiji séri televisi, janten kuring sakaligus ningali 3-5 séri televisi anu pajeulitna sami, ngagentos antara aranjeunna unggal 2-5 menit. Salaku conto, séri televisi \"Dua sareng Satengah Lalaki\" sami dina pajeulitna sareng séri televisi \"Friends\", sareng \"American Dad\" kirang langkung sami sareng \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Tingkat \"Rusuh\". Dina diajar basa asing, ngan 2-3 bulan kahiji anu hese.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Anjeun kedah milih séri TV anu paling gampang pikeun diajar basa asing. Dina tingkat ieu, urang teu ngarti dimana awal jeung ahir kecap dina ucapan asing. Upami anjeun ngartos sakedik dialog dina séri televisi, teras pastikeun pikeun neraskeun ningali séri televisi, henteu kedah milarian sadaya kecap anu anjeun henteu ngartos dina kamus. Upami anjeun henteu ngartos dialogna, teras mundurkeun pidéo 1-2-3 kali. Bagikeun dialog panjang kana 1-2 ruas detik, sapertos dimana aktor ngareureuhkeun atanapi nyandak napas. Salajengna nyaéta algoritma di handap ieu:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Naha hidep ngarti kana dialog sanggeus 1-2-3 ulangan?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Sumuhun. Urang neruskeun lalajo serial TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>No Urang nuturkeun algoritma.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Naha hidep mindeng ngadéngé kecap anu teu kaharti dina biantara deungeun anu ngawangun hiji kecap atawa satengah kecap atawa sababaraha kecap dina biantara deungeun? Ieu bisa mangrupa kecap baku (\"méja\", \"urang\", \"kotor\", \"ngalakukeun\") atawa kecap anu dirobah ku aturan gramatikal (\"greener\", \"réngsé\", \"tambang\"). Ngapalkeun kecap salaku kecap anu dianggo dina kaayaan anu khusus, sareng sanés salaku kecap dina bentuk \"kata kerja tegang anu teu teratur\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kasalahan anu sami lumangsung di dieu nalika anjeun ngapalkeun sadaya nomer dina waktos anu sami. Sareng nalika anjeun nyobian ngucapkeun nomer \"5\", anjeun kedah ngitung tina nomer \"1\" dugi ka nomer \"5\".  Unggal nomer kudu diapalkeun sacara misah; Anjeun bakal mendakan nomer \"0\" sareng \"1\" dina bulan kahiji diajar basa asing salaku nomer anu paling umum, sareng nomer \"9\" bakal mendakan anjeun sababaraha bulan ka hareup. Kecap \"abdi\", \"abdi\", \"korsi\", \"kuring\" opat kecap anu béda, teu kudu dikelompokeun.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pilih ngan ukur kecap anu paling umum pikeun diapalkeun dina pidato asing. Saatos usaha munggaran anjeun pikeun nginget kecap dina mémori anjeun, upami dina 15 menit anjeun henteu mendakan kecap ieu dina séri televisi deui, maka anjeun bakal hilap kecap ieu. Saatos usaha kadua anjeun pikeun nginget kecap, anjeun bakal gaduh kirang langkung 1 jam pikeun mendakan kecap ieu dina séri TV, usaha katilu nyaéta 8 jam, usaha kaopat nyaéta 24 jam. Nyaéta, kecap ieu kedah sering muncul dina séri televisi anu anjeun moal hilap kecap ieu. Lamun pesawat teu nyokot speed di luhur 180 kilométer per jam, éta moal lepas landas.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Sumuhun. Anjeun pasti geus kadéngé sababaraha kecap nu teu dipikanyaho dina ucapan asing sababaraha kali. Coba milarian kecap ieu dina subjudul dina basa asli anjeun. Upami anjeun henteu yakin yén anjeun parantos mendakan kecap anu leres dina subjudul dina basa asli anjeun, teras skip kecap éta waktos salajengna. Upami anjeun yakin, teras ngadangukeun bagian tina dialog 1-2-3 kali dimana kecap ieu lokasina supados ngadangu sareng nginget kecap ieu ogé. Upami éta mangrupikeun kecap anu umum dina ucapan asing, maka anjeun bakal ningali kecap ieu deui sareng deui. Saatos unggal patepungan sareng kecap ieu, waktos neundeun kecap ieu dina mémori anjeun bakal ningkat. Ulah nengetan kecap langka! Ngalawan pangjurung pikeun ngapalkeun sakabéh kecap dina basa asing nu teu ngarti! Henteu aya guna na! Upami anjeun teu tiasa mendakan sinonim pikeun nginget kecap dina 10-20 detik, teras tinggalkeun kecap ieu kanggo waktos salajengna.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>No Pindahkeun salajengna sapanjang algoritma.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Anjeun terang ampir kabéh kecap dina basa asing, tapi anjeun teu ngarti dialog?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Sumuhun. Hartina masalahna aya patalina jeung tata basa. Dina 20-30 detik anjeun kudu nganalisis dialog dina séri televisi, naon kecap asing na kumaha kecap ieu ngabentuk aturan gramatikal ( \"Lamun .., lajeng ..\", \"Éta kudu ..\", \".. diwangun ..\"). Upami anjeun ngarasa yén ieu hésé teuing pikeun anjeun, teras skip dialog ieu waktos salajengna.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Upami anjeun ngartos kecap asing mana anu ngawangun struktur gramatikal dialog, evaluasi sabaraha sering anjeun mendakan aturan gramatikal ieu (\"Kuring bakal,\" \"Anjeun moal\"). Upami anjeun pikir anjeun jarang ningali konstruksi gramatikal sapertos kitu, maka ulah ngulang dialog ieu dina séri televisi. Upami sigana anjeun sering mendakan ungkapan gramatikal sapertos kitu, teras ngadangukeun dialog ieu dina séri televisi sababaraha kali deui. Dengekeun utamana taliti kana kecap dina ucapan asing nu ngawangun aturan gramatikal, sarta inget aranjeunna salaku hiji kecap, rhyme a. Contona, kawas ngucapkeun nomer telepon Anjeun. \"1, 2, 3, 4, 5\" disada hadé ti \"5, 6, 2, 2\" atawa \"56, 22\". Anjeun kudu ngadengekeun \"5, 6, 2, 2\" lila pikeun ngajadikeun otomatis aturan grammar ieu. \"Anjeunna kedah\", \"Anjeun peryogi sabab\" dua kecap anu béda.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>No. Baca subjudulna terus lalajo serial TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Bagian anu paling hese parantos réngsé! Kami nyobian nyarios basa asing.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Upami anjeun nganggap yén anjeun gaduh tingkat anu cekap pikeun nonton séri TV anu sederhana, teras nonton séri TV salami 1-2 jam sadinten pikeun ngajaga basa asing dina mémori anjeun. Janten, dina 1-2 taun, anjeun bakal ngahontal tingkat pamahaman saluran televisi. Tapi upami anjeun hoyong gancang ngahontal tingkat anu pangluhurna, hayu urang robih sakedik algoritma.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Anjeun kedah teras-terasan ngadangukeun kecap-kecap dina pidato asing anu ngawangun grammar tina basa asing. Tapi kusabab ieu, jumlah épisode séri televisi anu diawaskeun turun, sareng ku kituna kamekaran kosakata anjeun lirén. Kumaha carana ngajawab masalah ieu?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Tonton séri TV anu nangtang pikeun ningkatkeun kosakata anjeun; Tong nganalisis tata basa dina séri TV ieu; Méakkeun 70% waktos anjeun dina séri TV ieu.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Pikeun diajar grammar, paké séri televisi kalayan sajumlah leutik kecap anu teu dipikanyaho tina basa asing; ulah ngapalkeun kecap nalika ningali séri televisi ieu; Méakkeun 30% waktos anjeun dina séri TV ieu.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Dina tingkat ieu anjeun tiasa ngalatih pidato anjeun. Upami anjeun henteu ngartos basa asing dina tingkat anu anjeun hoyong nyarios, anjeun kedah teras-terasan diajar kosakata sareng tata basa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Dina awal anjeun kudu nyarita tanpa tungtung kecap barang, tenses verba, idiom.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Anggo ngan ukur kecap sareng aturan tata basa anu anjeun émut dina 2-3 detik munggaran!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ulah make buku teks jeung kamus!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Tong hariwang ngeunaan lafal anu leres!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Salaku conto, anjeun badé nyarios frasa \"Anjeun kedah angkat ka toko sareng mésér susu\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Anjeun. Aya. pisan \"mangrupakeun usaha munggaran anjeun ngomong. Salajengna, anjeun nunjuk ka arah toko jeung ka arah botol kosong susu.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Susu. Anjeun kedah \"- usaha kadua anjeun dina saminggu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Anjeun. Ngajual. Toko. Susu \"- dina tilu minggu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Henteu kedah ngapalkeun kecap asing sareng aturan tata basa anu teu dipikanyaho di dieu!  Anjeun kedah nyobian ngucapkeun frasa sababaraha kali, teras anjeun bakal nyarios sacara otomatis.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Wilujeng! Anjeun ayeuna mangrupikeun spiker asli. Ngadangukeun pidato asing sareng nyarios basa asing diolah ku uteuk anjeun tanpa partisipasi pikiran sadar anjeun.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Nalika anjeun dugi ka tingkat séri TV anu hese, anjeun henteu misahkeun séri TV pikeun tata basa sareng séri TV pikeun kosakata. Lalajo serial TV dina laju maksimum, coba ngareureuhkeun saeutik pikeun lalajo serial TV saloba mungkin. Tapi anjeun kudu ngarti lolobana dialog dina serial TV jadi kabetot. Ngapalkeun ngan ukur kecap asing anu paling sering dina dialog unggal 2-5 menit sareng analisa grammar kalimat anu teu kaharti dina séri televisi unggal 3-10 menit. Terus nyepetkeun, cobian sakedik eureun...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Masalah utama dina tingkat ieu nyaéta anjeun kedah terus-terusan maksakeun diri pikeun diajar. Anjeun hoyong bersantai sareng nonton séri TV, tapi anjeun henteu tiasa ngalakukeun éta. Anjeun kedah teras-terasan ngadangukeun pidato asing nalika ningali séri televisi.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Nalika anjeun mimiti ngartos séri televisi anu rumit, sakapeung hurungkeun saluran warta asing. Naha anjeun siap pikeun ngaléngkah ka tingkat anu paling hese - tingkat saluran TV? Anjeun kedah ngartos seueur dialog dina saluran warta asing.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Sababaraha poé kahiji anjeun bakal stupor alatan kanyataan yén anjeun teu ngarti ucapan asing dina saluran TV asing. Antosan sakedap. Seuseueurna kecap asing anu anjeun henteu ngartos anu anjeun denge dina TV mangrupikeun kecap anu anjeun parantos terang. Sanggeus sababaraha waktu anjeun bakal ngarasa yén anjeun geus mimiti ngarti. Algoritma pikeun saluran TV sami sareng algoritma pikeun séri televisi kompléks. Ngan ulah ningali saluran TV anu lambat atanapi sesah, sapertos \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Pangajaran basa asing parantos réngsé.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Buktina matematis tina cara kuring diajar basa asing.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Diajar ngan hiji basa asing dina hiji waktu.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Tong lila diajar basa asing.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Diajar basa asing unggal dinten.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Garis konéng nyaéta kecap anu hilap. Kurang anjeun diajar basa asing, langkung ageung lamping kurva, langkung seueur kecap asing anu anjeun hilap (durasi palajaran basa asing 2 jam, 1 jam sareng 30 menit).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Garis padet beureum mangrupikeun tujuan anjeun pikeun diajar 1000 kecap dina 100 dinten.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Garis titik héjo - durasi palajaran 1 jam unggal dinten; ngapalkeun 1000 kecap dina 150 dinten (garis padet beureum + garis konéng 1 jam).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Garis dotted biru - durasi palajaran nyaéta 0,5 jam unggal dinten; ngapalkeun 1000 kecap dina 400 dinten (garis padet beureum + garis konéng 30 menit).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikasi</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplikasi pangarang pikeun ngajarkeun pamahaman ngadangukeun sareng nyarios dina basa asing.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikasi Android pikeun latihan nyarios dina basa asing.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Langkung seueur ngeunaan aplikasi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Masalah utama dina diajar</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Loba teuing kecap nu teu perlu. Nalika anjeun mimiti diajar, anjeun ngan ukur kedah ngadangu sareng nganggo 100-300 kecap anu paling umum. Tapi dina kahirupan biasa, anjeun ngadangu sakabéh basa asing sakaligus. Kusabab ieu, anjeun diajar lalaunan. 70–80% kecap henteu diperyogikeun di mimiti - aranjeunna ngaganggu nginget kecap penting. Aplikasi kami ngaleungitkeun kecap-kecap anu teu dipikabutuh tina ucapan asing.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Hésé milarian téks anu pikaresepeun. Hésé milarian buku sareng situs wéb dina basa anu anjeun pelajari. Dina aplikasi ieu anjeun tiasa ngadangukeun buku sareng situs naon waé. Éta malah tiasa ditulis dina basa katilu anu anjeun henteu terang pisan.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Merenah pikeun ngalatih dina lebet. Cara anu pangsaéna pikeun latihan pidato nyaéta nalika leumpang atanapi nuju damel. Pikeun ngahindarkeun ningali layar, anjeun tiasa ngontrol aplikasi nganggo tombol dina headphone, telepon, mouse Bluetooth, kadali jauh atanapi joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Nyiapkeun pikeun digawé</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pilih ukuran kamus. Tunjukkeun sabaraha kecap anu anjeun hoyong ngalatih. Contona, 100–300 kecap. Pastikeun pikeun ngaktipkeun tarjamahan AI. Tanpa éta, penerjemah biasa (Google atanapi Bing) bakal tiasa dianggo, anu henteu terang kumaha nyederhanakeun téks.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pilih panjangna frasa. Sebutkeun kecap minimum sareng maksimum anu bakal dibaca ku aplikasi dina hiji waktos. Pikeun mimitian ku, eta leuwih hade milih 2-5 kecap (atawa hiéroglif).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pilih basa. Tunjukkeun basa asli anjeun sareng basa asing anu anjeun pelajari.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Nyetél kadali. Netepkeun gesek atanapi tombol dina telepon sareng headphone anjeun pikeun dua tindakan: sorakeun frasa ayeuna dina basa asing; ngaléngkah ka frase salajengna jeung sora dina basa indung anjeun (ieu cara pangalusna pikeun latihan).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kumaha ngalatih</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Pencét dimana waé dina téks dina halaman wéb atanapi dina buku. Aplikasi bakal maca frasa munggaran dina basa asli anjeun.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Coba sebutkeun frasa ieu sacara tarik dina basa anu anjeun pelajari.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Pencét tombol pikeun ngadangukeun frasa ieu dina basa asing. Bandingkeun pilihan anjeun sareng pilihan AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol salajengna. Aplikasi bakal maca frasa salajengna dina basa asli anjeun.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Fitur aplikasi</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Muka situs dina tab sareng file tina alat (FB2, EPUB, DOCX, TXT sareng arsip).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Maca téks dina basa asli sareng asing dina laju anu béda. Anjeun tiasa ngalambatkeun turun ucapan asing pikeun ngarti eta hadé.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Narjamahkeun téks ngaliwatan penerjemah anu diwangun atanapi ngalangkungan AI anu anjeun pikahoyong.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Ngarojong jasa anu cocog sareng OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Gawéna di tukang. Anjeun tiasa mareuman layar, maca sareng manajemén téks bakal diteruskeun.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Ngarojong kadali sagala tombol: dina telepon, mouse Bluetooth, kadali jauh atawa keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ekstensi Chrome pikeun latihan pamahaman dengekeun ucapan asing.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Langkung seueur ngeunaan aplikasi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Masalah utama dina diajar basa</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Dina awal latihan, hiji jalma kudu ngadéngé ukur 100-300 kecap paling umum. Tapi dina ucapan biasa kadéngé sagala kecap tina basa asing. Kusabab ieu, diajar lambat pisan. Dina awalna, 70-80% kecap henteu diperyogikeun. Aranjeunna ukur ngaganggu nginget kecap utama. Ku alatan éta, aplikasi urang miceun kecap-kecap anu teu perlu tina ucapan.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Aya pidéo atikan anu ngan ukur kadéngé kecap-kecap basajan. Tapi maranéhna pisan boring, sarta jalma kaluar diajar. Anjeun masih tiasa mendakan pidéo atikan anu pikaresepeun pikeun lima basa anu pang populerna di dunya. Pikeun basa séjén ieu ampir teu mungkin. Tapi jalma-jalma hoyong diajar basa tina sagala jinis pidéo, sapertos anu aranjeunna tonton unggal dinten.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Persiapan</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pilih ukuran kamus. Tunjukkeun sabaraha kecap anu anjeun hoyong ngalatih. Contona, tina 100 nepi ka 300 kecap.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktipkeun tarjamahan AI. Ieu téh kudu. Tanpa AI, tarjamahan biasa sareng akting sora ti Google atanapi Bing bakal jalan.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pilih basa. Punten nunjukkeun basa asli anjeun sareng basa anu anjeun pelajari.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Atur léngkah mundur. Pilih waktos mundur sareng teraskeun. Pikeun pamula, pilihan pangsaéna nyaéta 1 detik.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kumaha ngalatih</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Pencét dimana waé dina téks dina halaman wéb atanapi dina buku. Aplikasi bakal maca frasa munggaran dina basa asli anjeun.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Coba sebutkeun frasa ieu sacara tarik dina basa anu anjeun pelajari.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Pencét tombol pikeun ngadangukeun frasa ieu dina basa asing. Bandingkeun pilihan anjeun sareng pilihan AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol salajengna. Aplikasi bakal maca frasa salajengna dina basa asli anjeun.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Ngarojong</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku sareng halaman wéb gratis. Lamun métode mantuan Anjeun, ngabejaan batur ngeunaan eta atawa nulis ka panulis.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Kumaha janten panyatur asli basa asing dina 4 bulan\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Basa situs</h2>"
+    }
+  }
+}

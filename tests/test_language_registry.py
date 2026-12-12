@@ -25,6 +25,18 @@ class LanguageRegistryTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 load_registry(path)
 
+    def test_region_and_script_codes(self):
+        registry = load_registry()
+        registry["languages"] = [item for item in registry["languages"]
+                                 if item["code"] not in ("zh-CN", "zh-TW", "pa-Arab")]
+        for code in ("zh-CN", "zh-TW", "pa-Arab"):
+            registry["languages"].append({"code": code, "name": code, "dir": code + "/"})
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "languages.json"
+            path.write_text(json.dumps(registry), encoding="utf-8")
+            loaded = load_registry(path)
+        self.assertIn('hreflang="zh-CN"', seo_links(loaded, "en"))
+
 
 if __name__ == "__main__":
     unittest.main()

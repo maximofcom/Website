@@ -751,26 +751,6 @@
       "hash": "24ae6d37cbecf479",
       "body": "<p class=\"section-lead\">The book and website are free. If the method helped you, tell others about it or write to the author.</p>"
     },
-    "support-card1-title": {
-      "hash": "bb2b96c720d0a318",
-      "body": "<h3 class=\"card-title\">Tell your friends</h3>"
-    },
-    "support-card1-text": {
-      "hash": "4a70c8caebd65959",
-      "body": "<p class=\"card-text\">Share the book with someone who wants to learn a foreign language.</p>"
-    },
-    "support-card2-title": {
-      "hash": "38e9a540783066cf",
-      "body": "<h3 class=\"card-title\">Contact the author</h3>"
-    },
-    "support-card2-text": {
-      "hash": "b871225bddab088c",
-      "body": "<p class=\"card-text\">Questions, feedback and other ways to help.</p>"
-    },
-    "support-btn-contact": {
-      "hash": "86f4d9a055578531",
-      "body": "<a class=\"btn\" href=\"mailto:maximof.com@gmail.com\">Write to the author</a>"
-    },
     "footer-book-title": {
       "hash": "dbf132de1b6d8efc",
       "body": "<h2 class=\"footer-title\">Book</h2>"

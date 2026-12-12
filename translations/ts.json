@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ts",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Yana eka tindzima ta buku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Swikombelo</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Nseketelo</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Ndlela yo va muvulavuri wa tindzimi ta matiko mambe endzhaku ka 4 wa tinhweti</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ndlela yo hatlisa swinene yo dyondza tindzimi ta matiko mambe.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Miehleketo leyikulu ya ndlela leyi i ku hatlisa ku fikelela ku twisisa loku twalaka ka tichannel ta thelevhixini, ku twisisa nhlamuselo yo angarhela, handle ko xopaxopa vuxokoxoko. Buku hinkwayo yi le hansi: tinya eka ndzima leswaku u yi andlala.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Hlaya buku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Swikombelo swa Mutsari</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Seketela mutsari</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ndlela yo hatlisa swinene yo dyondza tindzimi ta matiko mambe.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Miehleketo leyikulu ya ndlela ya mina i ku hatlisa ndzi fikelela ku twisisa loku twalaka ka tichannel ta thelevhixini, ku twisisa nhlamuselo yo angarhela, handle ko twisisa vuxokoxoko. A wu dyondzeli ririmi rimbe, u hundzuka muvulavuri wa ririmi ra rikwavo. Tichanele ta thelevhixini ti na rivilo lerikulu na ku tala ka ririmi leri vulavuriwaka, leswi nga ta ku pfumelela ku fikelela ririmi lerikulu na ntivomarito. Eka xiyimo lexi, ririmi ra matiko mambe ra hlayisiwa no hluvukisiwa handle ka matshalatshala. Naswona xikongomelo xa wena i ku fikelela xiyimo lexi, handle ka sweswo ku dyondza ririmi rimbe swi ta teka hilaha ku nga heriki.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Goza leri landzelaka i ku hlalela minxaxamelo yo tala ya TV, tifilimi ni minongonoko ya TV siku ni siku, u ringeta ku twisisa vuxokoxoko bya mavulavulelo ya matiko mambe. Endzhaku ka tin’hweti ta tsevu u ta twisisa ku fika eka 80 wa tiphesente ta mavulavulelo ya matiko mambe.  Endzhaku ka malembe ma nga ri mangani, u ta twisisa ku fika eka 95 wa tiphesente ta mavulavulelo ya matiko mambe. Endzhaku ko twisisa tichannel ta TV ta matiko mambe hi tindleve, swi ta olova ku dyondza ku hlaya, ku tsala na ku vulavula ririmi ra matiko mambe.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">U nga hlayi tibuku kumbe swihloko leswi nga ehansi hi ririmi rimbe loko u nga ri twisisi ririmi rimbe hi ndleve.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Tibuku, swihloko-ntsongo i ririmi leri vulavuriwaka leri hundzuriweke ku suka eka fambiselo ra ku twa ku ya eka fambiselo ra swivono. Swi fana na ku hundzula ku nun'hwela na nantswo ku va tsalwa: \"Banana i matamatisi na chukele.\" Ririmi ro tsala i yin’wana ya tindlela to tshikelela na ku hundzisela ririmi leri vulavuriwaka, hikwalaho ku dyondza ririmi rimbe hi ndlela leyi a swi koteki. Hi xikombiso, pimanisa vukulu bya mbulavurisano lowutsongo eka filimi leyi u yi hlayiseke tanihi fayili ya vhidiyo, fayili ya mpfumawulo ni fayili ya tsalwa. Ku hambana exikarhi ka tifayela leti i magidi ya minkarhi - xana u ehleketa leswaku leswi i mahungu lama nga lavekiki?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Hi xikombiso, xiga lexi nge “Xana u endla yini namuntlha?” hi yona ntsena ndlela leyi u nga yi tsalaka ha yona. Eka ririmi leri vulavuriwaka, xiga lexi xi ni mavitanelo ya magidi. Swi ya hi swihlawulekisi swa muvulavuri wa ririmi ra rikwavo:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Ririmi ra rikwavo</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Ndhawu yo tshama eka yona</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Xiyimo xa ntshamisano</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Ku tsandzeka ku vulavula, mavabyi</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Munhu u pimiwile hi spectrum ya ririmi ra rikwavo, hi leswaku, u vulavula na ku twa hi mimpfumawulo yo karhi. Hi ku ya hi leswi, i eka mikarhi leyi ntsena laha a nga twaka tindzimi ta matiko mambe ni ku vulavula tindzimi timbe.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Vutivi bya tindzimi byi hunguta ririmi leri vulavuriwaka leri nga heriki ku ya eka nhlayo yitsongo ya marito na milawu ya ririmi. Hi nkarhi lowu fanaka, ntivo-ririmi hi ku kongoma wu rharhanganisa ririmi leri tsariweke, leswi hi susaka swinene ni ririmi ro sungula leri vulavuriwaka.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Xana ku tsala hi hieroglyphic i yini? Hi loko mapeletelo ya rito na matsalelo ya rona swi hambana na swin’wana. Naswona swi kumeka leswaku Xinghezi na Xiarabu na swona hi xiphemu xa matsalelo ya hieroglyphic, ku fana na ririmi ra Xichayina. Xana swi kotekisa ku yini ku dyondza ririmi rimbe hi ndlela leyi?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>U nga hlaya maletere ya matiko mambe hilaha u lavaka hakona, ku fana na letere ra \"A\" tanihi letere ra \"B\", letere ra \"B\" tanihi \"274\", letere ra \"C\" tanihi \"ABC\" na swin'wana! Kambe leswi a swi nge ku siveli ku twisisa ririmi rimbe leri tsariweke. Hi ndlela leyi, u tiendlela vuhundzuluxeri bya wena bya ririmi rimbe, kambe loko u lava ku vulavurisana na muvulavuri wa rixaka ra ririmi rimbe, a mi nge swi koti ku twisisana. Leswi swi humelela, xikombiso, loko u dyondza ririmi rimbe hi ku pfuniwa hi tibuku ta dyondzo, tidyondzo, laha fonetiki ya ririmi rimbe yi hlamuseriwaka hi xiringaniso hi mimpfumawulo ya ririmi ra rikwavo.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Xana swa koteka ku letela misiha ya wena emianakanyweni ntsena? Ha yini u ehleketa leswaku hi ndlela leyi u nga dyondza ku twisisa mbulavulo wa matiko mambe hi ndleve (ku famba-famba ka swirhabyani swa tindleve). Kumbe u dyondza ku vulavula ririmi rimbe (ku famba-famba ka misiha ya milomu ni ririmi)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Ririmi ra matiko mambe” ra xiviri swi vula ku twa “ririmi ra matiko mambe” naswona hi ku kongoma u vona “ririmi ra matiko mambe”. Loko u yingisela ntsena mbulavulo wa matiko mambe, kambe u nga voni mongo lowu heleleke, kutani a wu swi tivi kahle leswaku ku humelela yini. U fanele u ringanyeta hinkwaswo ku suka ebukwini, kambe a swi koteki ku hlamusela hinkwaswo. Leswi swi tlakusa xiphiqo xa ndlela yo hlawula vuhundzuluxeri lebyi faneleke bya rito ra matiko mambe eka swihlawulekisi swo hlayanyana.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Loko u dyondza ririmi ra matiko mambe hi ku tirhisa nongonoko wa thelevhixini lowu nga na swihloko swa le hansi hi ririmi ra matiko mambe, kutani entiyisweni, u dyondza tindzimi timbirhi to hambana ta matiko mambe hi nkarhi wun’we - ririmi leri tsariweke na ririmi leri vulavuriwaka. Naswona hikuva fambiselo ra ku vona ra munhu ri ni matimba lama phindhiweke ka khume ku tlula fambiselo ra ku twa, u tsundzuka rito ra matiko mambe tanihi xifaniso xa maletere yo hlayanyana ya matiko mambe, naswona rito leri yingiseriwaka ri tshikileriwa hi xifaniso lexi. Hikwalaho, swa olova swinene ku dyondza ku hlaya hi ririmi rimbe, naswona a swi koteki ku dyondza ku yingisela mintlango ya thelevhixini hi ririmi rimbe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Hi wahi marito ya matiko mambe lawa u faneleke u ma nhlokohata sweswi, hi wahi marito endzhakunyana ni leswaku hi wahi marito lawa u nga fanelangiki u ma nhlokohata.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Nchumu wo tika swinene loko u dyondza ririmi rimbe i ntivomarito. Kwalomu ka marito hinkwawo ya matiko mambe lawa u ringeteke ku ma tsundzuka, u ma rivala endzhaku ka nkarhinyana. Xivangelo xa leswi xi olovile swinene, matimba lamakulu ya byongo i ku rivala. Ririmi ra wena ra rikwavo na rona ri tshama ri ri karhi ri rivariwa no pfuxetiwa hikuva u tshama u ri karhi u yingisela, u vulavula na ku ehleketa hi ririmi ra rikwavo. Hi leswaku, loko u yingisela katsongo, u vulavula na ku ehleketa hi ririmi ra rikwavo kumbe ra matiko mambe, ntivomarito wa wena wu va wutsongo.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>A swi koteki ku tsundzuka rito ra matiko mambe ro sungula! Matshalatshala man’wana na man’wana lawa u ma endlaka ku tsundzuka rito ra matiko mambe (nkarhi lowu hetiwaka kwalomu ka 5-30 wa tisekoni hi rito) kumbe loko u twa rito leri ra matiko mambe eka tifilimi kumbe matsalwa (ehansi ka sekoni hi rito) swi engetela “nkarhi wo hlayisa” wa rito emiehleketweni ya wena.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ku ringeta ko sungula ku tsundzuka rito ra matiko mambe - “vutomi bya vuhlayiselo” bya rito ra matiko mambe emiehleketweni ya wena i kwalomu ka 15 wa timinete (languta eka Wikipedia “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Ku ringeta ka vumbirhi ku tsundzuka rito ra matiko mambe kumbe ku lemuka ro sungula ka rito ra matiko mambe eka filimi kumbe tsalwa.. 1 wa awara.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Ku ringeta ka vunharhu ku tsundzuka rito ra matiko mambe kumbe ku lemuka ka vumbirhi ka rito ra matiko mambe eka filimi kumbe tsalwa.. 8 wa tiawara.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ku ringeta ka vumune ku tsundzuka rito ra matiko mambe kumbe ku lemuka ka vunharhu ka rito ra matiko mambe eka filimi kumbe tsalwa.. 24 wa tiawara.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Nyikela nyingiso eka ku hambana ka leswaku swi teka nkarhi wo tanihi kwihi ku tsundzuka rito rin’we ra matiko mambe ni leswaku swi teka nkarhi wo tanihi kwihi ku phindha rito leri ra matiko mambe kan’we. Ku hambana ka kona i 100 times, kambe effect ya kona ya fana!!! Hikwalaho, leswaku u nga tlangi hi nkarhi u nhlokohata marito ya matiko mambe, u fanele u tshamela ku pfuxeta ntivomarito wa wena. I yini lexi nga antswa ku tlula tichannel ta mahungu ta TV leti phindha-phindha marito ya 100-300 hi minete eka wena?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Ha yini makhadi lama nga ni marito ya matiko mambe ma nga pfuni nchumu? A hi nge u lava ku tsundzuka rito ra matiko mambe \"papaya\". Siku rin’wana ni rin’wana u hlaya ni ku twa gidi ra marito ya matiko mambe. Ku tala ka rito leri eka tsalwa i kan’we eka marito ya 20,000, hi leswaku, u ta vona rito leri kan’we endzhaku ka mavhiki manharhu naswona u ta rivala rito leri endzhaku ka timinete ta 15. Xana u ni marito mangani yo tano? Kwalomu ka hinkwaswo...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Hi yona mhaka leyi, endzhaku ka malembe yo tala u ri karhi u dyondza ririmi rimbe, ntivomarito wa wena wu va marito ya khume-mbirhi. Kambe loko u hlalela tichannel ta thelevhixini hi rivilo ra 100-200 wa marito hi minete kuringana tiawara to hlaya hi siku, kutani unga tsundzuka marito lawa yanga tolovelekangiki yofana na “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ku kumeka leswaku rito rin’wana ni rin’wana ri ni rivilo ra rona loko u kota ku nhlokohata rito leri. Loko rivilo ra wena ro twisisa ku yingisela ri ri ehansi, kutani hakunene u ta rivala rito leri.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Ndlela yo dyondza rito ra matiko mambe hi ndlela leyinene na hi ku hatlisa.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Xikombiso, u lava ku tsundzuka rito ra matiko mambe \"xinyenyana\". Hi ririmi ra ka n’wina, rito leri ra matiko mambe hi xitalo ri twala ku fana na “murhi”, “wo tshwuka”, “vhilwa”. \"Xinyenyana\" na \"murhi\" a hi swihlawulekisi leswinene ku ringana ku nhlokohata rito. Ringeta rin’we rin’wana. Swi vonaka eka wena leswaku rito leri ra matiko mambe ri twala ku fana na marito ya “ntirho”, “huku” hi ririmi ra rikwavo. \"Nkuku\" i ndlela leyinene yo nhlokohata rito ra matiko mambe.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Swi fana na loko u nga dyondzeli ririmi rimbe, kambe u ndlandlamuxa ririmi ra rikwavo hi marito lama fanaka. Kutani hi ku cinca mpfumawulo wa wena wa le ndzeni, u cinca ku suka eka ririmi ra rikwavo u ya eka ririmi rimbe, tanihi leswi u cincaka ku suka eka ririmi ra rikwavo u ya eka ririmi ra manyala.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Xana u nga xi hlamula njhani xivutiso lexi nge “ha ha ha?” (frequency of a certain foreign language)? I think your answer would be “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammar yi ku sivela ku dyondza ririmi rimbe.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>U fanele ku xopaxopa mavulavulelo ya matiko mambe hi ku tiyimela naswona u nhlokohata “nawu wun’wana ni wun’wana wa ririmi” tanihi rito rin’we. Xa nkoka swinene, a ku fanelanga ku va na ririmi: swihlawulekisi, maviti, xivumbeko xa makume mbirhi ntlhanu xa xiendliwa xa nkarhi lowu taka. Loko u hlamusela rito leri nge “tirha” tanihi riendli, u tikarhata ngopfu hi rungula leri nga lavekiki leri ku sivelaka ku dyondza ririmi rimbe. Xikongomelo xa wena a hi ku nhlokohata nawu wa ririmi, kambe i ku titoloveta ku kondza wu va lowu tiendlekelaka hi ku helela, tanihi le ka ririmi ra rikwavo leri vulavuriwaka.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar i sayense ya mavunwa. Hi xikombiso, loko eka mbulavulo wa ririmi nomboro ya “5” hakanyingi yi kumeka endzhaku ka nomboro ya “26,” kutani lowu i nawu wa ririmi. Loko nomboro yin'wana yi humelela endzhaku ka nomboro ya \"26\", kutani leyi i xihlawuhlawu kumbe xivulavulelo. Hikwalaho, ririmi ri hlamusela ntsena 5-10% wa ririmi leri vulavuriwaka. Hi leswaku, ririmi i tinhlayo, leti vumbiwaka hi tidijithali ta makume mbirhi ku ya eka makume nharhu (a, m, s...), kambe laha kambirhi kambirhi a swi ringani na mune.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Loko ku humelela leswi nga ehleketiwiki naswona u tsundzuka ririmi hinkwaro, kutani a wu nge swi koti ku vulavurisana ni vavulavuri va ririmi ra rikwavo. Xana u swi vonile ndlela leyi vanhu va vulavulaka hi ku nonoka ha yona hi ku tirhisa tibuku ta ririmi? Leswi swi vangiwa hileswi ti- processor ta byongo bya tona ti rhwalekaka ngopfu hi milawu ya ririmi. Ha yini endzhakunyana vanhu lava va vulavula va nga yimi? Hikuva hakatsongo-tsongo va endla leswaku ririmi ra ririmi rimbe ri tirha hi ku tirhisa michini. \"Ku rheta\" \"Ku rhurhumela\" “Ku MC.” “La-la-la.” Ha yini u nhlokohata tinhlayo hinkwato ta ririmi rimbe. U nga sungula ku rhurhumela hi ku hatlisa, hakatsongo-tsongo u engetela ku rharhangana ka milawu ya ririmi.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Dyondza ririmi rin’we ntsena ra matiko mambe hi nkarhi wun’we.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>U nga vi na makwanga! U nga dyondzeli tindzimi timbirhi kumbe ku tlula ta matiko mambe hi nkarhi wun’we, handle ka sweswo a wu nge dyondzeli ririmi rihi na rihi. Xikombiso:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Loko u dyondza tindzimi timbirhi ta matiko mambe hi ku landzelelana, u ta heta tin’hweti ta tsevu eka ririmi rin’wana ni rin’wana ra matiko mambe.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Loko u dyondza tindzimi timbirhi ta matiko mambe hi nkarhi wun’we, u ta heta malembe ya 2 eka yona. Loko u dyondza tindzimi timbirhi ta matiko mambe hi nkarhi wun’we, kutani u ta heta malembe ya 2 eka yona (nhlayo ya tindzimi ta matiko mambe leti dyondziweke hi nkarhi wun’we ku ya hi matimba ya timbirhi).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Siku rin’wana na rin’wana ku fanele ku va na 5-10 wa tidyondzo ta 10-5 wa timinete.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Hi ku angarhela, nkarhi wa titlilasi wu fanele wu va awara kumbe ku tlula siku rin’wana ni rin’wana! Fikelela nkarhi wa le hansi exikarhi ka tidyondzo. Loko ku yimanyana exikarhi ka titlilasi nkarhi wo leha, marito ya matiko mambe ya rivariwa (vona Wikipedia “Ebbinghaus Curve”). Tidyondzo ta 10 ta timinete ta 5 ha yin’we ya antswa ku tlula tidyondzo ta 5 ta timinete ta khume ha yin’we. Loko tidyondzo ti lehe, vuhumelerisi bya wena byi biha... Pima nkarhi wa dyondzo ku nga hundzi 10-15 wa timinete. Loko u hundzile nkarhi lowu vekiweke, tiyiseka leswaku u yimisa dyondzo ivi u ya dya, u wisa ni ku tlanga. Nkarhi lowutsongo wa dyondzo a wu pimiwi, hi xikombiso, nghena exihambukelweni u ya hlalela nongonoko wa TV lowu u wu tsakelaka kwalaho hi nkarhi wun’we. Xikombiso:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>U ni dyondzo ya tiawara timbirhi hi ririmi rimbe kan’we hi vhiki. A hi nge u nhlokohate marito ya 100 eka dyondzo yin’we. Ebbinghaus Curve yi ringanyeta leswaku endzhaku ka vhiki u ta kota ku tsundzuka kwalomu ka 10-20 wa marito. Kambe hikwalaho ka ku ringeta ka wena ku nhlokohata marito yo tala ya matiko mambe hi nkarhi wun’we na dyondzo yo leha swinene, u ta kota ku tsundzuka marito ya 0-5 ntsena.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>U ni tidyondzo ta ntlhanu ta timinete ta ntlhanu siku rin’wana ni rin’wana. U nhlokohata marito ya 15 lamantshwa ya matiko mambe hi siku naswona u phindha marito ya matiko mambe lama humaka eka tidyondzo leti hundzeke. Xisweswo, ku nga si hela vhiki u ta tsundzuka marito ya 100 ya matiko mambe.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Tindzimi hinkwato ta matiko mambe ti ni xiphiqo lexi fanaka.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Vuyelo byin’wana byo hlamarisa bya endlelo ra mina hileswaku tindzimi hinkwato ta matiko mambe ti na xiphiqo lexi fanaka. Xichayina = Xinghezi = Xirhaxiya = Xiturkey na swin’wana. A hi ringeteni ku hlayela:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Nhlayo ya marito eka tindzimi hinkwato ta matiko mambe yi lava ku fana.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ku rharhangana ka tindzimi ta le Yuropa ni ta le Asia ku lava ku fana.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Hi ntokoto wa mina, vanhu lava nga dyondzekangiki va dyondza tindzimi timbe hi ku hatlisa.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>I yini lexi endlaka leswaku tindzimi ta le Vuxeni ti tika ku tlula tindzimi tin’wana? Ku tsala! Eka tindzimi ta le Yuropa, mpfumawulo wun’wana ni wun’wana wu ni maletere ya wona, naswona hi Xichayina, rito rin’wana ni rin’wana ri ni xihlawulekisi xa rona, lexi rharhanganeke ku tlula gidi. Hambi loko u dyondza tindzimi ta le Yuropa leti “olovaka,” ku hlaya hi ririmi rimbe swi tshikilela hi ku helela ku twisisa ka ku yingisela; loko u dyondza Xichayina, hinkwaswo swi hundzuka norho wo biha...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Xana swi kotekisa ku yini ku vulavula ririmi rimbe, kambe u nga twisisi ririmi ra matiko mambe hi ndleve?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Xana u yi twile ndlela leyi vanhu lava velekiweke va nga twi va vulavula ha yona hi ndlela leyi nga tolovelekangiki? Hambileswi va lawulaka ku famba-famba kun’wana ni kun’wana ka ririmi ra vona, milomu, ku hefemula eka mavitanelo lama “lulameke” ya mpfumawulo wun’wana ni wun’wana, letere, rito. Kambe a va si tshama va yi twa nkulumo yoleyo! Hikwalaho, u nga ringeti ku vulavula ririmi rimbe u nga si twisisa ririmi leri ra matiko mambe hi ndleve. Vanhu va swiphukuphuku va tumbuluxa paradox hi ku tirhisa tifomula ta ririmi, loko munhu a kota ku “vulavula” ririmi rimbe, kambe a nga twisisi mbulavulo wa matiko mambe hi ndleve.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Xana hakunene u lava mavitanelo lamanene hi ririmi rimbe? Loko ku ri ina, kutani yingisela u tlhela u vulavula ngopfu hi ririmi rimbe kutani byongo bya wena byi ta tune mavitanelo ya wena. Ha yini u vulavula ririmi ra rikwavo u nga ri na accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ku hlaya tibuku hi rito leri tlakukeke leswaku u antswisa mavitanelo ya wena hi ririmi rimbe swa borha.  Naswona tinsimu i ndlela leyinene ngopfu! Ndzi hlawule vuyimbeleri bya rap leswaku ndzi titoloveta ku vitana mavitanelo. Loko ri twala ngopfu swa antswa. A swi bohi leswaku u nhlokohata tinsimu to tala. U lava ntsena ku nhlokohata risimu rin’we kumbe timbirhi hi ririmi ra rimbe, hikuva hi letela ririmi na milomu ya hina ku vitana tifonimi ta ririmi rimbe.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Ha yini u fanele u vona munhu a vulavula ririmi rimbe?  Loko u vona ku famba-famba ka xivulavuri, swa ku olovela ku twisisa mavulavulelo ya xona. Endzhaku, loko u ringeta ku vulavula ririmi rimbe, u ta phindha-phindha ku famba-famba loku ka xivulavuri handle ko swi xiya.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">A wu swi koti ku twa kumbe ku va na xiphiqo xo twa tifonimi tin’wana ta ririmi ra rimbe?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Xana swa ku tikela ku twa maletere kumbe marito man’wana ya ririmi rimbe? U nga vileli, leswi a swi nge ku siveli ku dyondza ririmi rimbe. Hi xikombiso, xiya ndlela leyi wena hi wexe u soholotaka ririmi ra rikwavo. U nga dyondzeli fonetiki ya ririmi rimbe.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Xana u vone ku ringeta loku tsakisaka ka matsalwa laha maletere hinkwawo lama nga eka marito ya nga hlelekangiki, handle ka maletere yo sungula ni yo hetelela? Kambe tsalwa ra ha ri leri twisisekaka! Leswi swi tlhela swi humelela loko u dyondza ririmi rimbe. Maletere man’wana ya ririmi rimbe u ma twa hi ku hatlisa, maletere man’wana u sungula ku ma twa endzhaku ka tin’hweti ti nga ri tingani ntsena.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Tindzimi tin’wana ti ni ti- o to tala, to tanihi Xivietnam. Kumbe maletere yo hlayanyana \"s\", tanihi xikombiso eka Xirhaxiya. Xana hi nga ku hlamusela njhani ku hambana exikarhi ka vona? Ndlela yin’we ntsena yo huma i ku hlalela ni ku yingisela ririmi rimbe nkarhi wo leha.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Xana u nga tsakela ku dyondza ndlela yo lunghisa movha wa wena? A hi kanyingi u lavaka ku lunghisa movha wa wena, naswona swi teka nkarhi wo leha ku dyondza. Hikwalaho, u tsakela ku tihlanganisa ni vhengele ro lunghisa timovha. Xana u lava ku dyondza ku tsala? Xana u nga tsala ku fana ni vutlhari byo endliwa? E-e..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Xana mubasisi na muhundzuluxeri u lava xiyimo xihi xa ririmi ra matiko mambe?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Xana u lava levele yihi ya ririmi ra matiko mambe? Xana u lava ku tirha tanihi mutoloki wa nkarhi wun’we eChayina kumbe ku famba-famba eFurwa? Kumbexana u lava ku hlamarisa vanhu hinkwavo hi mavitanelo ya wena lama hetisekeke, ntivomarito wa marito ya 100 wa timiliyoni? Loko u lava ririmi rimbe eka ku vulavurisana ka siku na siku, kutani ndzetelo na nseketelo a swi nge ku teki nkarhi wo tala.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Loko u lava ku tirha eSaudi Arabia kumbe eChayina nkarhinyana, kutani ha yini u lava Xiarabu kumbe Xichayina? Ha yini u nga heta tin’hweti ta tsevu u ri karhi u dyondza ririmi rimbe loko u lava ririmi rimbe ntsena ku ringana lembe rin’we?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Loko ku nga ri khale u ta ya ematikweni mambe nkarhi wo leha, kutani letela ku twisisa ka wena ka ku yingisela ka mavulavulelo ya matiko mambe hilaha swi nga kotekaka hakona. Tin’hweti ti nga ri tingani u nga si suka u ya etikweni rin’wana, endla leswaku mbulavulo wa wena wa matiko mambe wu tirha.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Loko u ta famba endzhaku ka malembe ya 1-2, kutani u tlhela u letela ku twisisa ka wena ka ku yingisela ka mbulavulo wa matiko mambe hilaha swi nga kotekaka hakona. Naswona loko u fika eka xiyimo lexi lavekaka xa ririmi rimbe, kutani u fanele ku hlayisa ririmi ra matiko mambe eka memori hi ku pfuniwa hi tichannel ta TV (standby mode). Naswona nakambe, tin’hweti ti nga ri tingani u nga si suka u ya etikweni rin’wana, endla leswaku nkulumo ya wena yi tirha.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Xipimelo xa malembe 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Ku vula leswaku vana va dyondza ririmi rimbe hi ku hatlisa ku tlula vanhu lavakulu i vuhunguki. Vanhu lavakulu va kambisisa ririmi hi ku hatlisa naswona va nhlokohata marito ya matiko mambe hi ku hatlisa. Ndzi ehleketa leswaku leswi hi swona swi endlaka leswaku vana lava nga ehansi ka malembe ya 14-15 va nga fanelanga ku dyondza tindzimi ta matiko mambe. Vana va heta malembe ya 7-10 eka ndzhawu ya ririmi ra rikwavo ku fikelela xiyimo lexi vanhu lavakulu va xi fikelelaka eka tinhweti ta tsevu. Loko vatswari kumbe tintangha ti nga ri vavulavuri va rikwavo, kutani vana a va nge ri tivi ririmi rimbe. U nga xanisi vana va wena hi tindzimi ta matiko mambe! Loko u nga tiyiseki leswaku vana va wena va ta dyondza kumbe ku tirha etikweni rin’wana, kutani u nga va sindzisi ku dyondza ririmi rimbe.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Tialgorithm to letela ntivomarito, ririmi, ku yingisela hi ririmi rimbe na ku vulavula hi ririmi rimbe.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Loko u lava ku dyondza ririmi rimbe, u nga tirhisi tifilimi, ti-podcast, tirhisa ntsena ti-TV series, ti-anime. Hikuva filimi yin’wana ni yin’wana, khathuni yi ni ntivomarito wa yona wo hlawuleka. Naswona u fanele ku yingisela marito lama tolovelekeke swinene ya ririmi rimbe nkarhi wo leha leswaku u ta tsundzuka marito lawa. Hi xikombiso, u hlalele filimi leyi vulavulaka hi madokodela ivi u nhlokohata rito leri nge “stethoscope” hi ririmi rimbe. Kutani u hlalela filimi leyi vulavulaka hi ti- dinosaur, naswona rito leri nge “stethoscope” ra rivariwa. Hikwalaho ka sweswo, u lahlekeriwe hi 10-30 wa tisekoni.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>A hi minxaxamelo hinkwayo ya TV leyi faneleke ku dyondza ririmi rimbe. Loko u dyondza Xinghezi xa le Amerika, kutani honisa minongonoko hinkwayo ya TV leyi nga ni swivulavulelo swa le Britain ni swa Xintariyana. Leswi swi fana na ku dyondza tindzimi ta 2-3-4 ta matiko mambe hi nkarhi wun’we. Xo sungula u fanele u dyondza Xinghezi xa le Amerika, kutani u nga dyondza hi ku olova ti- accent ta le Britain ni ta Maindiya.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Ndlela ya mina yi tirhisa xihloko xin’we ntsena lexitsongo:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Swihloko-ntsongo swo sungula i swihloko-ntsongo swa masungulo, leswi hundzuluxeriwaka hi Muhundzuluxeri wihi na wihi wa le ka Inthanete (xikombiso, vuhundzuluxeri bya otomatiki ku suka eka YouTube) eka ririmi ra wena ra rikwavo. Muhundzuluxeri wa le ka Inthanete minkarhi yin’wana u ni swiphiqo swa ririmi. Kambe Online Translator yi endla vuhundzuluxeri lebyinene bya marito, yi tekela enhlokweni mongo hi ku angarhela.  Leswi swi hi ponisa eka ku ringanyeta vuhundzuluxi bya marito ku suka eka 10-20 wa swihlawulekisi eka xihlamusela-marito. Naswona ngopfu-ngopfu matshalatshala ya wena lama nga pfuniki nchumu yo tsundzuka tindlela hinkwato ta vuhundzuluxeri bya rito ra matiko mambe. I swa nkoka swinene leswaku ku landzelelana ka marito lama hundzuluxeriweke eka xihloko lexitsongo ku lava ku fana ni le ka vhidiyo yo sungula. Naswona xa nkoka swinene, a wu nge swi koti ku hlaya hi ririmi ra matiko mambe: swihlamusela-marito, swihloko-ntsongo swa masungulo, tibuku, loko u nga si fika eka xiyimo xa ku twisisa ku yingisela ka tichannel ta thelevhixini ta matiko mambe.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Switlhokovetselo swa vumbirhi i swihloko swa le hansi swa masungulo. Ti tirhise, hi xikombiso, eka swikambelo swo nghena swa matiko hinkwawo.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Loko u nga si dyondza ririmi rimbe, hlawula nongonoko wa thelevhixini lowu nga ni mbulavurisano lowukulu. Loko ku ri nongonoko wa TV lowu nga tiviwiki, kutani wu hlalele nyana hi ririmi ra rikwavo ku kambela khwalithi, ku rharhangana na ku tsindziyela ka mbulavurisano eka nongonoko wa TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tafula ri kombisa nongonoko wa TV lowu ndzi wu tirhiseke ku dyondza Xinghezi. Ringeta ku hunguta nhlayo ya ku cinca ku suka eka minxaxamelo yo olova ya thelevhixini ku ya eka tichannel ta thelevhixini leti rharhanganeke. Kambe hakatsongo-tsongo engetela ku tika ka mintlango ya TV leswaku ku nga vi na marito lamantshwa ni milawu ya ririmi yo tala ngopfu.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Ntivovutivi.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Ntivo-ririmi.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Mbulavulo.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Level yo nghena.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Nxaxamelo wa TV Alf, Vanghana.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Nxaxamelo wa TV Alf na Vanghana.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Xiyimo xa le xikarhi.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Nxaxamelo wa TV Tatana wa le Amerika, Mufana wa Ndyangu, Ndlela leyi ndzi hlanganeke na manana wa wena ha yona.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Vavanuna va Vumbirhi na Hafu.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Vavanuna va Vumbirhi na Hafu.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Xiyimo xa le henhla.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Nxaxamelo wa TV wa The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Ku twisisa ku yingisela hi ku rhelela ka tichannel ta thelevhixini.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Loko u nga si kuma nongonoko kumbe anime hi ririmi ra matiko mambe leri u ri lavaka, kutani tirhisa vhidiyo yihi na yihi leyi nga na swihloko leswi nga ehansi (Youtube, Netflix, vutlhari byo endliwa).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>A swi bohi ku hlalela minxaxamelo ya thelevhixini ku sukela eku sunguleni ku fikela eka nguva yo hetelela swinene, kumbe ku twisisa hi ku helela minxaxamelo ya thelevhixini hi ndleve. Minkarhi yin’wana hlalela minxaxamelo ya thelevhixini leyi rharhanganeke swinene kumbe tichannel ta TV ta matiko mambe; loko u twisisa nhlamuselo yo angarhela ya mimbulavurisano, kutani tlula eka xiyimo lexi landzelaka xa ku rharhangana ka nongonoko wa thelevhixini. Xikombiso, endzhaku ka tinguva ta mune ta Vanghana, u sungula ku twisisa mbulavurisano wo tala eka The Big Bang Theory, kutani u tlula u hlalela The Big Bang Theory. Naswona loko, endzhaku ka tinguva ta ntlhanu ta The Simpsons, u sungurile ku twisisa vaxopaxopi va tipolitiki eka CNN, kutani yana emahlweni eka xiyimo xa le henhla...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>A ndzi borhekile ku dyondza ririmi rimbe hi ku pfuniwa hi nongonoko wun’we wa thelevhixini, kutani hi nkarhi wun’we ndzi hlalele minxaxamelo ya thelevhixini ya 3-5 leyi rharhanganeke hi ku ringana, ndzi cinca-cinca exikarhi ka yona endzhaku ka timinete tin’wana ni tin’wana ta 2-5. Hi xikombiso, nongonoko wa thelevhixini lowu nge “Vavanuna vambirhi na Hafu” wu ringana hi ku rharhangana ni nongonoko wa thelevhixini lowu nge “Vanghana,” naswona “Tatana wa le Amerika” wu ringana ni “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Xiyimo xa \"Mphikizano\". Eku dyondzeni ka ririmi rimbe, i tinhweti ta 2-3 to sungula ntsena ta tika.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>U fanele u hlawula nongonoko wa TV lowu olovaka ku dyondza tindzimi timbe. Eka xiyimo lexi, a hi swi twisisi leswaku masungulo na makumu ya marito eka mbulavulo wa matiko mambe ma kwihi. Loko u twisisa mbulavurisano wutsongo eka nongonoko wa thelevhixini, kutani tiyiseka leswaku u ya emahlweni u hlalela nongonoko wa thelevhixini, a swi bohi ku languta marito hinkwawo lawa u nga ma twisisiki eka xihlamusela-marito. Loko u nga twisisi mbulavurisano, kutani tlherisela vhidiyo endzhaku ka 1-2-3. Avanyisa mimbulavurisano yo leha hi swiyenge swa 1-2 wa tisekoni, ku fana na laha mutlangi a yimaka nyana kumbe a hefemulaka kona. Lexi landzelaka i algorithm leyi landzelaka:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Xana u twisisile mbulavurisano endzhaku ka ku phindha-phindha ka 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ina. Hi ya emahlweni hi hlalela nongonoko wa TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>No. Hi landzelela algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Xana u tala ku twa rito leri nga twisisekiki eka mbulavulo wa matiko mambe leri vumbaka rito kumbe hafu ya rito kumbe marito yo hlayanyana eka mbulavulo wa matiko mambe? Leri ri nga va rito ra ntolovelo (\"tafula\", \"hina\", \"thyaka\", \"endla\") kumbe rito leri cinciwaka hi nawu wa ririmi (\"rihlaza\", \"ku endliwe\", \"mina\"). Nhlokohata marito tanihi rito leri tirhisiwaka eka xiyimo xo karhi, naswona ku nga ri tanihi rito eka xivumbeko xa “riendli ra nkarhi lowu hundzeke leri nga tshamisekangiki.”</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Xihoxo lexi fanaka xa humelela laha loko u nhlokohata tinomboro hinkwato hi nkarhi wun’we. Futhi loko u ringeta ku vula nomboro ya \"5\", u boheka ku hlaya ku suka eka nomboro ya \"1\" ku ya eka nomboro ya \"5\".  Nomboro yin’wana ni yin’wana yi fanele yi nhlokohata hi ku hambana; u ta hlangana na tinomboro ta “0” na “1” eka n’hweti yo sungula yo dyondza ririmi rimbe tanihi tinomboro leti tolovelekeke ngopfu, naswona nomboro ya “9” yi ta hlangana na wena endzhaku ka tin’hweti ti nga ri tingani. Marito ya “mina”, “ya ​​mina”, “xitulu”, “mina” i marito ya mune yo hambana, a ku na xilaveko xo ma hlengeleta.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Hlawula ntsena marito lama tolovelekeke swinene yo nhlokohata eka mavulavulelo ya matiko mambe. Endzhaku ka matshalatshala ya wena yo sungula yo tsundzuka rito emianakanyweni ya wena, loko ku nga si hela timinete ta 15 u nga ha tlhelanga u hlangana na rito leri eka nongonoko wa thelevhixini, kutani u ta rivala rito leri. Endzhaku ka matshalatshala ya wena ya vumbirhi yo tsundzuka rito, u ta va na kwalomu ka awara yin’we ku hlangana na rito leri eka nongonoko wa TV, matshalatshala ya vunharhu i tiawara ta 8, matshalatshala ya vumune i tiawara ta 24. Hi leswaku, rito leri ri fanele ku humelela eka minxaxamelo ya thelevhixini ko tala lerova u nga ri rivali rito leri. Loko xihaha-mpfhuka lexi xi nga teki rivilo leri tlulaka 180 wa tikhilomitara hi awara, a xi nge pfuki xi suke.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ina. Hakunene u twe rito rin’wana leri nga tiviwiki eka mbulavulo wa matiko mambe minkarhi yo hlayanyana. Ringeta ku kuma rito leri eka xihloko lexi nga ehansi ka ririmi ra rikwavo. Loko u nga tiyiseki leswaku u kume rito leri faneleke eka xitlhokovetselo lexi nga ehansi ka ririmi ra rikwavo, kutani tlula rito rero nkarhi lowu taka. Loko u tiyisile, kutani yingisela xiphemu xa mbulavurisano minkarhi ya 1-2-3 laha rito leri ri kumekaka kona leswaku u ta twa no tsundzuka rito leri kahle. Loko ku ri rito leri tolovelekeke hakunene eka mavulavulelo ya matiko mambe, kutani u ta vona rito leri hi ku phindha-phindha. Endzhaku ka ku hlangana kun’wana ni kun’wana ni rito leri, nkarhi wo hlayisa rito leri emianakanyweni ya wena wu ta engeteleka. U nga nyiki nyingiso eka marito lama nga tolovelekangiki! Lwisana ni ku navela ku nhlokohata marito hinkwawo ya ririmi rimbe lawa u nga ma twisisiki! A swi pfuni nchumu! Loko u nga kumi xihlawulekisi xo tsundzuka rito ku nga si hela 10-20 wa tisekoni, kutani siya rito leri eka nkarhi lowu taka.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>No. Famba emahlweni hi algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. U tiva kwalomu ka marito hinkwawo ya ririmi rimbe, kambe a wu twisisi mimbulavurisano?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ina. Leswi swi vula leswaku xiphiqo lexi xi fambelana na ririmi. Ku nga si hela 20-30 wa tisekoni u fanele ku xopaxopa mbulavurisano eka nongonoko wa thelevhixini, leswaku i marito wahi ya matiko mambe na leswaku marito lawa ya vumba njhani nawu wa ririmi (“Loko.., kutani..”, “Va fanele va ri na..”, “.. va akiwile..”). Loko u vona onge leswi swa ku tikela ngopfu, kutani tlula mbulavurisano lowu nkarhi lowu taka.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Loko u twisisa leswaku hi wahi marito ya matiko mambe lama vumbaka xivumbeko xa ririmi xa mbulavurisano, kambisisa leswaku u hlangana kangani na nawu lowu wa ririmi (“I will,” “you won’t”). Loko u ehleketa leswaku a wu tali ku vona ku akiwa ko tano ka ririmi, kutani u nga phindhi mbulavurisano lowu eka nongonoko wa thelevhixini. Loko swi vonaka eka wena leswaku u tala ku hlangana ni swivulavulelo swo tano swa ririmi, kutani yingisela mbulavurisano lowu eka nongonoko wa thelevhixini minkarhi yin’wana yi nga ri yingani. Yingisela ngopfu-ngopfu hi vukheta marito lama nga eka mbulavulo wa matiko mambe lama vumbaka nawu wa ririmi, naswona ma tsundzuka tanihi rito rin’we, rito ra xivulwa. Hi xikombiso, ku fana ni mavitanelo ya nomboro ya wena ya riqingho. \"1, 2, 3, 4, 5\" yi twala ku antswa ku tlula \"5, 6, 2, 2\" kumbe \"56, 22.\" U fanele ku yingisela \"5, 6, 2, 2\" nkarhi wo leha ku otomatiki nawu lowu wa ririmi. “U fanele”, “U lava hikuva” i marito mambirhi yo hambana.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Doo, hlaya nhloko-mhaka leyi nga ehansi ka yona ivi u ya emahlweni u hlalela nongonoko wa TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Xiphemu xo tika swinene xi herile! Hi ringeta ku vulavula ririmi rimbe.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Loko u ehleketa leswaku u na level leyi ringaneke yo hlalela ti TV series to olova, kutani hlalela ntsena ti TV series for 1-2 hours hi siku ku hlayisa ririmi ra matiko mambe eka memory ya wena. Xisweswo, ku nga si hela malembe ya 1-2, u ta fikelela mpimo wo twisisa tichannel ta thelevhixini. Kambe loko u lava ku hatlisa u fikelela xiyimo xa le henhla, kutani a hi cinceni algorithm katsongo.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>U fanele ku tshama u ri karhi u yingisela marito eka mbulavulo wa matiko mambe lama vumbaka ririmi ra ririmi rimbe. Kambe hikwalaho ka leswi, nhlayo ya swiphemu swa minxaxamelo ya thelevhixini leyi hlaleriwaka ya hunguteka, naswona hikwalaho ku kula ka ntivomarito wa wena ku yima. Xana xiphiqo lexi xi nga xi tlhantlha njhani?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Hlalela minxaxamelo ya TV leyi tlhontlhaka leswaku u engetela ntivomarito wa wena; U nga kambisisi ririmi eka swiyenge leswi swa TV; Tirhisa 70% wa nkarhi wa wena eka ti TV series leti.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Leswaku u dyondza ririmi, tirhisa nxaxamelo wa thelevhixini lowu nga ni marito ma nga ri mangani lama nga tiviwiki ya ririmi rimbe; u nga nhlokohati marito loko u hlalela minxaxamelo leyi ya thelevhixini; Tirhisa 30% wa nkarhi wa wena eka ti TV series leti.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Eka xiyimo lexi u nga letela mbulavulo wa wena. Loko u nga twisisi ririmi rimbe eka xiyimo lexi u lavaka ku xi vulavula, u ta boheka ku ya emahlweni u dyondza ntivomarito na ririmi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Eku sunguleni u fanele ku vulavula u nga ri na makumu ya maviti, minkarhi ya maendli, swivulavulelo.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Tirhisa ntsena marito na milawu ya ririmi leyi u yi tsundzukeke eka tisekoni to sungula ta 2-3!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>U nga tirhisi tibuku ta dyondzo ni swihlamusela-marito!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>U nga vileli hi mavitanelo lamanene!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Hi xikombiso, u lava ku vula xiga lexi nge “U fanele u ya exitolo u ya xava masi”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Wena. Kwalaho. Swinene” i matshalatshala ya wena yo sungula ku vula. Endzhaku ka sweswo, u kombetela eka tlhelo ra xitolo ni le ka mabodlhela ya masi lama nga riki na nchumu.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Masi. U fanele” - matshalatshala ya wena ya vumbirhi endzhaku ka vhiki.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Wena. Xavisa. Vhengele. Masi\" - endzhaku ka mavhiki manharhu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>A swi bohi ku nhlokohata marito ya matiko mambe lama nga tiviwiki ni milawu ya ririmi laha!  U fanele u ringeta ku vula xiga lexi minkarhi yo hlayanyana, kutani u ta xi vula hi ku tisungulela.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Ha ku hoyozela! Sweswi u muvulavuri wa ririmi ra rikwavo. Ku yingisela mavulavulelo ya matiko mambe na ku vulavula ririmi rimbe swi endliwa hi byongo bya wena handle ko nghenelela ka miehleketo ya wena leyi nga na vutivi.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Loko u fika eka xiyimo xa ti TV series to tika, a wu hambanisi TV series hi grammar na TV series hi ntivomarito. Languta minxaxamelo ya TV hi rivilo lerikulu, ringeta ku yimanyana leswaku u hlalela minxaxamelo yo tala ya TV hilaha u nga kotaka hakona. Kambe u fanele u twisisa mbulavurisano wo tala eka nongonoko wa TV leswaku u tsakela. Nhlokohata ntsena marito ya matiko mambe lama talaka ku tirhisiwa eka mimbulavurisano endzhaku ka timinete tin’wana na tin’wana ta 2-5 naswona u xopaxopa ririmi ra swivulwa leswi nga twisisekiki eka nongonoko wa thelevhixini endzhaku ka timinete tin’wana na tin’wana ta 3-10. Ku tshama u ri karhi u hatlisa, ringeta ku endla swimakiwa swi nga ri swingani...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Xiphiqo lexikulu xa level leyi hileswaku u fanele ku tshama u ri karhi u ti sindzisa ku dyondza. U lava ku wisa u hlalela mintlango ya TV, kambe a wu nge swi koti ku endla sweswo. U fanele u tshamela ku yingisela hi vukheta mavulavulelo ya matiko mambe loko u hlalela mintlango ya thelevhixini.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Loko u sungula ku twisisa minxaxamelo ya thelevhixini leyi rharhanganeke, minkarhi yin’wana pfula tichannel ta mahungu ta matiko mambe. Xana u lunghekele ku ya emahlweni eka xiyimo xo tika swinene - xiyimo xa tichannel ta TV? U fanele ku twisisa vunyingi bya mbulavurisano eka tichannel ta mahungu ta matiko mambe.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Masiku yo sungula u ta va u ri eka xivundza hikwalaho ka leswi u nga twisisiki mbulavulo wa matiko mambe eka tichannel ta TV ta matiko mambe. Yimela nyana. Vunyingi bya marito ya matiko mambe lawa u nga ma twisisiki lawa u ma twaka eka TV i lawa entiyisweni se u ma tivaka. Endzhaku ka nkarhinyana u ta twa onge u sungule ku twisisa. Algorithm ya tichannel ta TV yi fana na algorithm ya ti series ta thelevhixini leti rharhanganeke. Ntsena u nga hlaleli tichannel ta TV leti nonokaka kumbe to tika, to fana na “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Ku dyondza ririmi rimbe ku hetisiwile.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Vumbhoni bya tinhlayo bya ndlela ya mina yo dyondza tindzimi ta matiko mambe.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Dyondza ririmi rin’we ntsena ra matiko mambe hi nkarhi wun’we.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>U nga dyondzi ririmi rimbe nkarhi wo leha.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Dyondza ririmi rimbe siku na siku.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Mitila yo tshwuka i marito lama rivariweke. Loko u dyondza ririmi rimbe katsongo, ku rhelela ka curve ku va kukulu, u rivala marito yo tala ya matiko mambe (nkarhi wa dyondzo ya ririmi rimbe i tiawara timbirhi, awara yin’we na timinete ta 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Layini yo tshwuka yo tiya i xikongomelo xa wena xo dyondza marito ya 1000 hi masiku ya 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Layini ya rihlaza ya mathonsi - nkarhi wa dyondzo awara yin’we siku rin’wana na rin’wana; ku nhlokohata marito ya 1000 hi masiku ya 150 (layini yo tshwuka yo tiya + layini yo tshwuka 1 wa awara).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Layini ya mathonsi ya wasi - nkarhi wa dyondzo i 0.5 wa tiawara siku rin’wana na rin’wana; ku nhlokohata marito ya 1000 hi masiku ya 400 (layini yo tshwuka yo tiya + layini yo tshwuka 30 wa timinete).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Swikombelo</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Swikombelo swa mutsari swo dyondzisa ku twisisa ku yingisela na ku vulavula hi ririmi rihi na rihi ra matiko mambe.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android application yo titoloveta ku vulavula hi ririmi rimbe.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Swin’wana hi xikombelo</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Swiphiqo leswikulu eku dyondzeni</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Marito yo tala ngopfu lama nga lavekiki. Loko u sungula ku dyondza, u lava ntsena ku twa no tirhisa marito ya 100–300 lama tolovelekeke swinene. Kambe evuton’wini lebyi tolovelekeke, u twa ririmi rimbe hinkwaro hi nkarhi wun’we. Hikwalaho ka leswi, u dyondza hakatsongo-tsongo. 70–80% wa marito a ma laveki eku sunguleni - ya kavanyeta ku tsundzuka marito ya nkoka. Xikombelo xa hina xi susa marito lama nga lavekiki eka mbulavulo wa matiko mambe.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Swa tika ku kuma matsalwa lama tsakisaka. Swa tika ku kuma tibuku na tiwebsite hi ririmi leri u ri dyondzaka. Eka xitirhisiwa lexi u nga yingisela tibuku tihi na tihi na tisayiti. Swi nga ha tsariwa hambi ku ri hi ririmi ra vunharhu leri u nga ri tiviki nikatsongo.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Swi olova ku titoloveta loko u ri eku fambeni. Ndlela leyinene yo titoloveta ku vulavula i loko u ri karhi u famba kumbe u ri endleleni yo ya entirhweni. Ku papalata ku languta eka xikirini, u nga lawula xitirhisiwa hi ku tirhisa swikomba-nkarhi eka ti-headphone ta wena, riqingho, mbeva ya Bluetooth, vulawuri bya le kule kumbe joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Ku lunghiselela ntirho</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Hlawula mpimo wa xihlamusela-marito. Kombisa leswaku u lava ku letela marito mangani. Xikombiso, 100–300 wa marito. Tiyiseka leswaku u pfula vuhundzuluxeri bya AI. Handle ka yona, muhundzuluxeri wa nkarhi na nkarhi (Google kumbe Bing) u ta tirha, loyi a nga tiviki ku olovisa tsalwa.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Hlawula ku leha ka xivulwa. Boxa marito ya le hansi na ya le henhla lawa xitirhisiwa xi nga ta ma hlaya hi nkarhi wun’we. Ku sungula, swa antswa ku hlawula marito ya 2-5 (kumbe ti hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Hlawula tindzimi. Kombisa ririmi ra rikwavo ni ririmi rimbe leri u ri dyondzaka.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Seta swilawuri. Avela swiwipa kumbe swikomba-nkarhi eka riqingho ra wena na ti-headphone eka swiendlo swimbirhi: vulavula hi rito ra xiga xa sweswi hi ririmi rimbe; yana emahlweni eka xivulwa lexi landzelaka u xi vula hi ririmi ra rikwavo (leyi i ndlela ya kahle yo titoloveta).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ndlela yo leteriwa</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Click kun’wana na kun’wana eka tsalwa eka website kumbe eka buku. App yi ta hlaya xiga xo sungula hi ririmi ra rikwavo.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Ringeta ku vula xiga lexi hi rito leri tlakukeke hi ririmi leri u ri dyondzaka.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Click button ku twa xiga lexi hi ririmi rimbe. Fanisa xihlawuhlawu xa wena na xihlawuhlawu xa AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Click button leyi landzelaka. App yi ta hlaya xiga lexi landzelaka hi ririmi ra rikwavo.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Swihlawulekisi swa xitirhisiwa</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Ku pfula tisayiti eka tithebhu na tifayela ku suka eka xitirhisiwa (FB2, EPUB, DOCX, TXT na ti-archive).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Ku hlaya matsalwa hi tindzimi ta xintu na tindzimi ta matiko mambe hi rivilo ro hambana. U nga hunguta rivilo ra mavulavulelo ya matiko mambe leswaku u ma twisisa ku antswa.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Ku hundzuluxela matsalwa hi ku tirhisa vahundzuluxeri lava akiweke endzeni kumbe hi ku tirhisa AI leyi u yi hlawulaka.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Yi seketela vukorhokeri lebyi fambelanaka na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Swi tirha endzhaku. U nga tima xikirini, ku hlaya na vulawuri bya matsalwa swi ta ya emahlweni.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Yi seketela vulawuri bya swikomba-nkarhi swihi na swihi: eka riqingho, mbeva ya Bluetooth, vulawuri bya le kule kumbe khibhodi.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome extension yo titoloveta ku yingisela ku twisisa ka mbulavulo wa matiko mambe.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Swin’wana hi xikombelo</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Swiphiqo leswikulu eku dyondzeni ka tindzimi</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Eku sunguleni ka ndzetelo, munhu u fanele ku twa ntsena marito ya 100–300 lama tolovelekeke swinene. Kambe eka mavulavulelo lama tolovelekeke marito hinkwawo ya ririmi rimbe ma twiwa. Hikwalaho ka leswi, ku dyondza ku nonoka swinene. Eku sunguleni, 70–80% wa marito a ma laveki. Ma kavanyeta ntsena ku tsundzuka marito-nkulu. Hikwalaho, ku tirhisiwa ka hina ku susa marito lama nga lavekiki eka mbulavulo.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ku ni tivhidiyo leti dyondzisaka laha ku twiwaka marito yo olova ntsena. Kambe swa borha swinene, naswona vanhu va tshika ku dyondza. U nga ha kuma tivhidiyo leti tsakisaka leti dyondzisaka ta tindzimi ta ntlhanu leti dumeke swinene emisaveni. Eka tindzimi tin’wana leswi swi lava ku va swi nga koteki. Kambe vanhu va lava ku dyondza tindzimi eka vhidiyo ya muxaka wihi na wihi, yo tanihi leti va ti hlalelaka siku ni siku.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Malulamiselo</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Hlawula mpimo wa xihlamusela-marito. Kombisa leswaku u lava ku letela marito mangani. Hi xikombiso, ku sukela eka 100 ku ya eka 300 wa marito.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Endla leswaku vuhundzuluxeri bya AI byi tirha. Leswi i swa nkoka. Handle ka AI, vuhundzuluxi bya nkarhi na nkarhi na ku tlanga hi rito ku suka eka Google kumbe Bing swi ta tirha.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Hlawula tindzimi. Hi kombela u kombisa ririmi ra rikwavo ni ririmi leri u ri dyondzaka.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Seta goza ra ku tlhelela endzhaku. Hlawula nkarhi wa ku tlhelela endzhaku na ku ya emahlweni. Eka lava sungulaka, ndlela leyinene i 1 second.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ndlela yo leteriwa</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Click kun’wana na kun’wana eka tsalwa eka website kumbe eka buku. App yi ta hlaya xiga xo sungula hi ririmi ra rikwavo.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Ringeta ku vula xiga lexi hi rito leri tlakukeke hi ririmi leri u ri dyondzaka.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Click button ku twa xiga lexi hi ririmi rimbe. Fanisa xihlawuhlawu xa wena na xihlawuhlawu xa AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Click button leyi landzelaka. App yi ta hlaya xiga lexi landzelaka hi ririmi ra rikwavo.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Nseketelo</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku na webusayiti i swa mahala. Loko ndlela leyi yi ku pfunile, byela van’wana hi mhaka leyi kutani u tsalela mutsari.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Ndlela yo va muvulavuri wa rixaka wa tindzimi timbe endzhaku ka tin’hweti ta 4”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Swihlanganisi</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Ririmi ra sayiti</h2>"
+    }
+  }
+}

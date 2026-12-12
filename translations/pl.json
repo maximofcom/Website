@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "pl",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Przejdź do rozdziałów książki</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Książka</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikacje</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Wsparcie</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Jak zostać native speakerem języków obcych w 4 miesiące</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Najszybsza metoda nauki języków obcych.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Główną ideą tej metody jest szybkie osiągnięcie słuchowego zrozumienia kanałów telewizyjnych, zrozumienie ogólnego znaczenia, bez analizowania szczegółów. Cała książka znajduje się poniżej: kliknij rozdział, aby go rozwinąć.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Przeczytaj książkę</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplikacje autorskie</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Wspieraj autora</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Książka</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Najszybsza metoda nauki języków obcych.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Główną ideą mojej metody jest szybkie osiągnięcie słuchowego zrozumienia kanałów telewizyjnych, zrozumienie ogólnego znaczenia, bez zrozumienia szczegółów. Nie uczysz się języka obcego, stajesz się native speakerem języka obcego. Kanały telewizyjne charakteryzują się dużą szybkością i dużą gęstością języka mówionego, co pozwoli Ci osiągnąć maksimum gramatyki i słownictwa. Na tym poziomie język obcy jest utrzymywany i rozwijany bez wysiłku. A Twoim celem jest osiągnięcie tego poziomu, w przeciwnym razie nauka języka obcego będzie trwała wiecznie.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Następnym krokiem jest codzienne oglądanie jak największej liczby seriali, filmów i programów telewizyjnych, próbując zrozumieć szczegóły mowy obcojęzycznej. W ciągu sześciu miesięcy zrozumiesz do 80 procent mowy obcojęzycznej.  Za kilka lat zrozumiesz nawet 95 procent mowy obcojęzycznej. Po zrozumieniu ze słuchu zagranicznych kanałów telewizyjnych łatwo będzie nauczyć się czytać, pisać i mówić w obcym języku.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Nie czytaj książek ani napisów w języku obcym, jeśli nie rozumiesz języka obcego ze słuchu.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Książki, napisy to język mówiony konwertowany z układu słuchowego na system wizualny. To jakby zamienić zapach i smak na tekst: „Banan to ziemniaki i cukier”. Język pisany jest jednym ze sposobów kompresji i transmisji języka mówionego, dlatego nauka języka obcego w ten sposób jest niemożliwa. Porównaj na przykład rozmiary małego dialogu w filmie zapisanym jako plik wideo, plik audio i plik tekstowy. Różnica między tymi plikami jest tysiąckrotna - czy uważasz, że to zbędna informacja?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Na przykład zdanie „Co dzisiaj robisz?” to jedyny sposób, w jaki możesz to napisać. W języku mówionym to wyrażenie ma tysiące wymów. To zależy od cech native speakera:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Język ojczysty</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Miejsce zamieszkania</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Status społeczny</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Wady mowy, choroby</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Osoba jest ograniczona spektrum swojego języka ojczystego, to znaczy mówi i słyszy na określonych częstotliwościach dźwięku. W związku z tym tylko na tych częstotliwościach może słyszeć języki obce i mówić w językach obcych.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingwistyka redukuje nieskończony język mówiony do niewielkiej liczby słów i reguł gramatycznych. Jednocześnie lingwistyka specyficznie komplikuje język pisany, co jeszcze bardziej oddala nas od oryginalnego języka mówionego.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Co to jest pismo hieroglificzne? Dzieje się tak wtedy, gdy pisownia słowa i jego transkrypcja różnią się od siebie. Okazuje się, że angielski i arabski również są częściowo pismem hieroglificznym, podobnie jak język chiński. Jak w ten sposób można nauczyć się języka obcego?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Możesz czytać obce litery, jak chcesz, na przykład literę „A” jako literę „B”, literę „B” jako „274”, literę „C” jako „ABC” i tak dalej! Ale to nie przeszkodzi ci w zrozumieniu pisanego języka obcego. Tworzysz w ten sposób własną wersję języka obcego, ale jeśli chcesz porozumieć się z native speakerem języka obcego, nie będziesz w stanie się zrozumieć. Dzieje się tak na przykład, jeśli uczysz się języka obcego za pomocą podręczników, tutoriali, gdzie fonetyka języka obcego jest w przybliżeniu opisana dźwiękami Twojego języka ojczystego.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Czy można trenować mięśnie wyłącznie mentalnie? Jak myślisz, dlaczego w ten sposób można nauczyć się rozumieć mowę obcą ze słuchu (ruchy błon bębenkowych). Albo nauczyć się mówić w obcym języku (ruch mięśni warg i języka)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Prawdziwy „język obcy” oznacza słyszenie „języka obcego” i koniecznie zobaczenie „języka obcego”. Jeśli słuchasz tylko wypowiedzi obcych, ale nie widzisz pełnego kontekstu, to nie wiesz dokładnie, co się dzieje. Z książki należy się domyślić wszystkiego, ale nie da się wszystkiego opisać. Rodzi to problem wyboru spośród kilku opcji prawidłowego tłumaczenia obcego słowa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jeśli uczysz się języka obcego poprzez seriale telewizyjne z napisami w języku obcym, to tak naprawdę uczysz się dwóch różnych języków obcych jednocześnie – języka pisanego i języka mówionego. A ponieważ ludzki układ wzrokowy jest dziesięć razy silniejszy od układu słuchowego, obce słowo pamiętasz jako obraz kilku obcych liter, a słowo dźwiękowe jest tłumione przez ten obraz. Dlatego bardzo łatwo jest nauczyć się czytać w języku obcym, a słuchania seriali telewizyjnych w języku obcym jest niemożliwe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Które obce słowa powinieneś zapamiętać teraz, które później, a jakich nigdy.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Najtrudniejszą rzeczą w nauce języka obcego jest słownictwo. Prawie wszystkie obce słowa, które próbowałeś zapamiętać, po pewnym czasie zapominasz. Powód tego jest bardzo prosty, główną supermocą mózgu jest zapominanie. Twój język ojczysty jest również stale zapominany i odnawiany, ponieważ stale słuchasz, mówisz i myślisz w swoim ojczystym języku. Oznacza to, że im mniej słuchasz, mówisz i myślisz w swoim ojczystym lub obcym języku, tym mniejsze jest Twoje słownictwo.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Niemożliwe jest zapamiętanie obcego słowa za pierwszym razem! Każda próba zapamiętania obcego słowa (czas spędzony około 5-30 sekund na słowo) lub jeśli usłyszysz to obce słowo w filmach lub tekstach (mniej niż sekunda na słowo) zwiększa „czas przechowywania” słowa w Twojej pamięci.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Pierwsza próba zapamiętania obcego słowa - „czas przechowywania” obcego słowa w pamięci wynosi około 15 minut (patrz Wikipedia „Krzywa Ebbinghausa”).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Druga próba zapamiętania obcego słowa lub pierwsze rozpoznanie obcego słowa w filmie lub tekście.. 1 godzina.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Trzecia próba zapamiętania obcego słowa lub drugie rozpoznanie obcego słowa w filmie lub tekście.. 8 godzin.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Czwarta próba zapamiętania obcego słowa lub trzecie rozpoznanie obcego słowa w filmie lub tekście.. 24 godziny.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Zwróć uwagę na różnicę w czasie zapamiętania jednego obcego słowa i tym, ile czasu zajmuje jednokrotne powtórzenie tego obcego słowa. Różnica 100 razy, ale efekt ten sam!!! Dlatego, aby nie tracić czasu na zapamiętywanie obcych słów, należy stale sprawdzać swoje słownictwo. Co może być dla Ciebie lepszego niż telewizyjne kanały informacyjne, które powtarzają 100–300 słów na minutę?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Dlaczego karty z obcymi słowami są bezużyteczne? Załóżmy, że chcesz zapamiętać obce słowo „papaja”. Codziennie czytasz i słyszysz tysiąc obcych słów. Częstotliwość tego słowa w tekście wynosi raz na 20 000 słów, co oznacza, że ​​zobaczysz to słowo raz na trzy tygodnie i zapomnisz je po 15 minutach. Ile masz takich słów? Prawie wszystko...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Dlatego po wielu latach nauki języka obcego Twoje słownictwo to kilkadziesiąt słów. Ale jeśli oglądasz kanały telewizyjne z prędkością 100-200 słów na minutę przez kilka godzin dziennie, możesz zapamiętać tak rzadkie słowa, jak „papaja”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Okazuje się, że każde słowo ma swoją własną prędkość, jeśli potrafisz je zapamiętać. Jeśli Twoja szybkość rozumienia ze słuchu jest niższa, na pewno zapomnisz to słowo.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Jak poprawnie i szybko nauczyć się obcego słowa.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Na przykład chcesz zapamiętać obce słowo „ptak”. W Twoim ojczystym języku to obce słowo brzmi z grubsza jak „drzewo”, „czerwony”, „koło”. „Ptak” i „drzewo” nie są wystarczająco dobrymi opcjami zapamiętywania tego słowa. Jeszcze jedna próba. Wydaje ci się, że to obce słowo brzmi w przybliżeniu jak słowa „praca”, „kurczak” w twoim ojczystym języku. „Kurczak” to świetna opcja na zapamiętywanie obcego słowa.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>To tak, jakbyś nie uczył się języka obcego, ale poszerzał swój język ojczysty o synonimy. A potem, zmieniając swoją częstotliwość wewnętrzną, przełączasz się z języka ojczystego na język obcy, tak jak przełączasz się z języka ojczystego na język wulgarny.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Jak odpowiedziałbyś na pytanie „ha ha ha?” (częstotliwość określonego języka obcego)? Myślę, że twoja odpowiedź brzmiałaby „la la la”.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramatyka uniemożliwia naukę języka obcego.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Musisz samodzielnie przeanalizować mowę obcą i zapamiętać każdą „regułę gramatyczną” jako jedno słowo. Bardzo ważne, nie powinno być gramatyki: przymiotników, rzeczowników, dwudziestej piątej formy biernej czasu przyszłego. Definiując słowo „praca” jako czasownik, obciążasz się niepotrzebnymi informacjami, które uniemożliwiają Ci naukę języka obcego. Twoim celem nie jest zapamiętywanie reguły gramatycznej, ale ćwiczenie, aż stanie się to całkowicie automatyczne, jak w Twoim ojczystym języku mówionym.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramatyka jest pseudonauką. Na przykład, jeśli w mowie potocznej liczba „5” często występuje po liczbie „26”, jest to reguła gramatyczna. Jeśli po liczbie „26” występuje inna liczba, jest to wyjątek lub idiom. Dlatego gramatyka opisuje tylko 5-10% języka mówionego. Oznacza to, że gramatyka to matematyka, która składa się z dwudziestu do trzydziestu cyfr (a, m, s...), ale tutaj dwa razy dwa nie równa się cztery.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Jeśli stanie się coś nie do pomyślenia i zapamiętasz całą gramatykę, nie będziesz w stanie porozumieć się z native speakerami. Czy widziałeś, jak wolno ludzie mówią, korzystając z podręczników do gramatyki? Dzieje się tak dlatego, że ich procesory mózgowe są przeciążone regułami gramatycznymi. Dlaczego ci ludzie później mówią bez przerwy? Ponieważ stopniowo automatyzują gramatykę języka obcego. „Rapping” „Rymowanie” „MCing”. „La-la-la.” Po co zapamiętywać całą matematykę języka obcego. Możesz od razu zacząć rymować, stopniowo zwiększając złożoność zasad gramatycznych.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Ucz się tylko jednego języka obcego na raz.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Nie bądź chciwy! Nie ucz się dwóch lub więcej języków obcych jednocześnie, bo inaczej nie nauczysz się żadnego języka. Przykład:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Jeśli będziesz uczyć się dwóch języków obcych po kolei, na każdym z nich spędzisz sześć miesięcy.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Jeśli uczysz się dwóch języków obcych jednocześnie, spędzisz na tym 2 lata. Jeśli uczysz się dwóch języków obcych jednocześnie, to spędzisz na tym 2 lata (liczba języków obcych nauczanych jednocześnie do potęgi dwóch).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Codziennie powinno być 5-10 lekcji po 10-5 minut.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>W sumie czas trwania zajęć powinien wynosić godzinę lub więcej każdego dnia! Osiągnij minimalne odstępy między lekcjami. Im dłuższa przerwa między zajęciami, tym więcej obcych słów zostaje zapomnianych (patrz Wikipedia „Krzywa Ebbinghausa”). 10 lekcji po 5 minut każda jest lepszych niż 5 lekcji po 10 minut każda. Im dłuższe lekcje, tym gorsza produktywność... Ogranicz czas trwania lekcji do nie więcej niż 10-15 minut. Jeżeli przekroczyłeś limit czasu, pamiętaj o przerwaniu lekcji i zjedzeniu posiłku, zrelaksowaniu się i zabawie. Minimalny czas trwania lekcji nie jest ograniczony, możesz np. iść do toalety i jednocześnie oglądać tam swój ulubiony serial. Przykład:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Raz w tygodniu masz dwugodzinną lekcję języka obcego. Załóżmy, że podczas jednej lekcji zapamiętałeś 100 słów. Krzywa Ebbinghausa szacuje, że po tygodniu będziesz w stanie zapamiętać około 10-20 słów. Jednak ze względu na próbę zapamiętania zbyt wielu obcych słów na raz i bardzo długą lekcję, będziesz w stanie zapamiętać tylko 0-5 słów.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Masz pięć lekcji po pięć minut każdego dnia. Zapamiętujesz 15 nowych obcych słów dziennie i powtarzasz obce słowa z poprzednich lekcji. Dzięki temu w ciągu tygodnia zapamiętasz 100 obcych słów.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Wszystkie języki obce mają tę samą trudność.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Kolejnym fantastycznym efektem mojej metody jest to, że wszystkie języki obce mają tę samą trudność. Chiński = angielski = rosyjski = turecki i tak dalej. Spróbujmy obliczyć:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Liczba słów we wszystkich językach obcych jest prawie taka sama.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Złożoność języków europejskich i azjatyckich jest prawie taka sama.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Z mojego doświadczenia wynika, że ​​osoby niewykształcone szybciej uczą się języków obcych.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Co sprawia, że ​​języki wschodnie są trudniejsze niż inne języki? Pismo! W językach europejskich każdy dźwięk ma swoją literę, a w języku chińskim każde słowo ma swój własny charakter, który jest tysiąc razy bardziej złożony. Nawet podczas nauki „łatwych” języków europejskich czytanie w języku obcym całkowicie tłumi rozumienie ze słuchu; podczas nauki chińskiego wszystko zamienia się w koszmar...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Jak można mówić w obcym języku, ale nie rozumieć języka obcego ze słuchu?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Czy słyszałeś, jak niezwykle mówią osoby głuche od urodzenia? Chociaż kontrolują każdy ruch języka, warg, oddechu, aby „poprawnie” wymówić każdy dźwięk, literę, słowo. Ale oni nigdy nie słyszeli tej przemowy! Dlatego nie próbuj mówić w obcym języku, zanim nie zrozumiesz tego języka obcego ze słuchu. Głupi ludzie tworzą paradoks za pomocą formuł gramatycznych, gdy ktoś potrafi „mówić” w obcym języku, ale nie rozumie obcej mowy ze słuchu.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Czy naprawdę potrzebujesz poprawnej wymowy w obcym języku? Jeśli tak, to słuchaj i mów dużo w obcym języku, a Twój mózg dostroi Twoją wymowę. Dlaczego mówisz w swoim ojczystym języku bez akcentu?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Czytanie książek na głos w celu poprawy wymowy w języku obcym jest nudne.  A piosenki są najlepszą opcją! Wybrałem rap, żeby ćwiczyć wymowę. Im głośniej, tym lepiej. Nie musisz zapamiętywać wielu piosenek. Wystarczy zapamiętać jedną lub dwie piosenki w języku obcym, ponieważ ćwiczymy nasz język i usta w wymowie fonemów języka obcego.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Dlaczego potrzebujesz spotkania z osobą mówiącą w obcym języku?  Kiedy widzisz ruchy mówiącego, łatwiej jest ci zrozumieć jego mowę. Później, próbując mówić w obcym języku, nieświadomie będziesz powtarzać te ruchy mówiącego.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Nie słyszysz lub masz trudności ze słyszeniem niektórych fonemów języka obcego?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Czy masz trudności ze słyszeniem niektórych liter lub słów w obcym języku? Nie martw się, nie przeszkodzi Ci to w nauce języka obcego. Zwróć na przykład uwagę, jak sam zniekształcasz swój język ojczysty. Nie ucz się fonetyki języka obcego.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Czy widziałeś ciekawy eksperyment z tekstem, w którym wszystkie litery w słowach są losowe, z wyjątkiem pierwszej i ostatniej litery? Ale tekst nadal pozostaje zrozumiały! Dzieje się tak również podczas nauki języka obcego. Niektóre litery w obcym języku słyszysz od razu, inne dopiero po kilku miesiącach.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Niektóre języki mają wiele o, na przykład wietnamski. Lub kilka liter „s”, jak na przykład w języku rosyjskim. Jak wyjaśnić różnicę między nimi? Jedynym wyjściem jest długie oglądanie i słuchanie języka obcego.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Chcesz dowiedzieć się jak naprawić swój samochód? Rzadko trzeba naprawiać samochód, a nauka zajmuje dużo czasu. Dlatego wolisz skontaktować się z warsztatem samochodowym. Chcesz nauczyć się pisać? Umiesz chociaż pisać jak sztuczna inteligencja? NIE..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Na jakim poziomie znajomości języka obcego potrzebuje sprzątaczka i tłumacz?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Na jakim poziomie języka obcego potrzebujesz? Chcesz pracować jako tłumacz symultaniczny w Chinach lub podróżować po Francji? Może chcesz zaskoczyć wszystkich swoją doskonałą wymową, słownictwem liczącym 100 milionów słów? Jeśli potrzebujesz języka obcego do codziennej komunikacji, to szkolenia i wsparcie nie zajmą Ci dużo czasu.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Jeśli chcesz pracować w Arabii Saudyjskiej lub Chinach przez krótki okres czasu, to dlaczego potrzebujesz języka arabskiego lub chińskiego? Po co miałbyś spędzać sześć miesięcy na nauce języka obcego, skoro potrzebujesz języka obcego tylko na rok?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Jeśli wkrótce wybierasz się na dłuższy wyjazd za granicę, ćwicz rozumienie ze słuchu mowy obcej tak bardzo, jak to możliwe. Na kilka miesięcy przed wyjazdem do innego kraju aktywuj mowę zagraniczną.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Jeśli zamierzasz wyjechać za 1-2 lata, ćwicz także w miarę możliwości rozumienie ze słuchu mowy obcej. A kiedy osiągniesz pożądany poziom języka obcego, musisz utrzymać język obcy w pamięci za pomocą kanałów telewizyjnych (tryb gotowości). A także na kilka miesięcy przed wyjazdem do innego kraju aktywuj swoją mowę.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limit wieku 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Twierdzenie, że dzieci uczą się języka obcego szybciej niż dorośli, jest bzdurą. Dorośli szybciej analizują gramatykę i szybciej zapamiętują obce słowa. Myślę, że właśnie dlatego dzieci poniżej 14-15 roku życia nie powinny uczyć się języków obcych. Dzieci spędzają 7–10 lat w swoim środowisku języka ojczystego, aby osiągnąć poziom, który dorośli osiągają w ciągu sześciu miesięcy. Jeśli rodzice lub rówieśnicy nie są rodzimymi użytkownikami języka, wówczas dzieci nie będą znać języka obcego. Nie męczcie swoich dzieci językami obcymi! Jeśli nie masz pewności, czy Twoje dzieci będą studiować lub pracować w innym kraju, nie zmuszaj ich do nauki języka obcego.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorytmy do nauki słownictwa, gramatyki, słuchania w języku obcym i mówienia w języku obcym.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jeśli chcesz nauczyć się języka obcego, nie korzystaj z filmów, podcastów, korzystaj tylko z seriali, anime. Ponieważ każdy film, kreskówka ma swoje własne, unikalne słownictwo. A żeby zapamiętać te słowa, trzeba długo słuchać najpopularniejszych słów w obcym języku. Na przykład obejrzałeś film o lekarzach i zapamiętałeś słowo „stetoskop” w obcym języku. Potem oglądasz film o dinozaurach i zapominasz o słowie „stetoskop”. W rezultacie straciłeś 10-30 sekund.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nie wszystkie seriale nadają się do nauki języka obcego. Jeśli uczysz się amerykańskiego angielskiego, zignoruj ​​wszystkie programy telewizyjne z brytyjskimi i włoskimi akcentami. To to samo, co nauka 2-3-4 języków obcych jednocześnie. Najpierw musisz nauczyć się amerykańskiego angielskiego, a potem możesz łatwo nauczyć się akcentów brytyjskich i indyjskich.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Moja metoda wykorzystuje tylko jeden podtytuł:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Pierwsze napisy to oryginalne napisy, które są tłumaczone przez dowolnego tłumacza internetowego (na przykład automatyczne tłumaczenie z YouTube) na Twój język ojczysty. Tłumacz online czasami ma problemy z gramatyką. Ale Online Translator robi dobre tłumaczenie słów, biorąc pod uwagę ogólny kontekst.  Dzięki temu nie musimy zgadywać tłumaczenia słów z 10-20 opcji w słowniku. A zwłaszcza twoje bezużyteczne próby zapamiętania wszystkich opcji tłumaczenia obcego słowa. Bardzo ważne jest, aby kolejność przetłumaczonych słów w napisach była prawie taka sama jak w oryginalnym filmie. A co najważniejsze, nie możesz czytać w języku obcym: słowników, oryginalnych napisów, książek, jeśli nie osiągnąłeś poziomu rozumienia ze słuchu zagranicznych kanałów telewizyjnych.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Drugie napisy są napisami oryginalnymi. Wykorzystaj je np. przy międzynarodowych egzaminach wstępnych.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Przed nauką języka obcego wybierz seriale telewizyjne o dużej gęstości dialogów. Jeśli jest to nieznany serial telewizyjny, obejrzyj go trochę w swoim ojczystym języku, aby ocenić jakość, złożoność i gęstość dialogów w serialu.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabela pokazuje seriale, z których uczyłam się języka angielskiego. Spróbuj zmniejszyć liczbę przejść od prostych seriali telewizyjnych do złożonych kanałów telewizyjnych. Ale stopniowo zwiększaj trudność seriali telewizyjnych, aby nie było zbyt wielu nowych słów i zasad gramatycznych.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Słownictwo.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatyka.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Przemówienie.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Poziom wejścia.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serial telewizyjny Alf, przyjaciele.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serial telewizyjny Alf i przyjaciele.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Średni poziom.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Seriale telewizyjne Amerykański tata, Family Guy, Jak poznałem waszą matkę.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serii Dwóch i pół.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serii Dwóch i pół.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Wysoki poziom.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Seriale telewizyjne Simpsonowie, Teoria wielkiego podrywu.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Płynne rozumienie ze słuchu kanałów telewizyjnych.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Jeśli nie znalazłeś serialu lub anime w wybranym języku obcym, użyj dowolnego filmu z napisami (Youtube, Netflix, sztuczna inteligencja).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Nie trzeba oglądać seriali od początku aż do ostatniego sezonu ani w pełni rozumieć seriale ze słuchu. Czasami oglądaj bardziej złożone seriale telewizyjne lub zagraniczne kanały telewizyjne; jeśli rozumiesz ogólny sens dialogów, przejdź na wyższy poziom złożoności serialu telewizyjnego. Na przykład po czterech sezonach „Przyjaciół” zaczynasz rozumieć większość dialogów z „Teorii wielkiego podrywu”, a następnie od razu przechodzisz do oglądania „Teorii wielkiego podrywu”. A jeśli po pięciu sezonach „Simpsonów” zaczniecie rozumieć komentatorów politycznych w CNN, to przejdźcie na najwyższy szczebel…</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Znudziło mi się uczenie języka obcego za pomocą jednego serialu, więc jednocześnie oglądałem 3-5 seriali o jednakowym stopniu trudności, przełączając się między nimi co 2-5 minut. Na przykład serial telewizyjny „Dwóch i pół” ma taką samą złożoność jak serial telewizyjny „Przyjaciele”, a „Amerykański tata” jest w przybliżeniu równy „Family Guy”.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Poziom „Chaos”. W nauce języka obcego tylko pierwsze 2-3 miesiące są trudne.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Powinieneś wybrać najłatwiejszy serial do nauki języków obcych. Na tym poziomie nie rozumiemy, gdzie znajduje się początek i koniec słów w mowie obcej. Jeśli rozumiesz krótki dialog w serialu telewizyjnym, kontynuuj oglądanie serialu, nie musisz sprawdzać w słowniku wszystkich słów, których nie rozumiesz. Jeśli nie rozumiesz dialogu, przewiń wideo 1-2-3 razy. Podziel długie dialogi na 1–2-sekundowe segmenty, np. w których aktor robi pauzę lub bierze oddech. Dalej jest następujący algorytm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Czy zrozumiałeś dialog po 1-2-3 powtórzeniach?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Tak. Kontynuujemy oglądanie serialu.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nie. Postępujemy zgodnie z algorytmem.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Czy często słyszysz niezrozumiałe słowo w mowie obcej, które tworzy słowo, pół słowa lub kilka słów w mowie obcej? Może to być słowo standardowe („stół”, „my”, „brudne”, „zrób”) lub słowo zmodyfikowane przez regułę gramatyczną („bardziej ekologiczne”, „zrobione”, „moje”). Zapamiętuj słowa jako słowa użyte w konkretnej sytuacji, a nie jako słowo w formie „czasownika w czasie przeszłym nieregularnym”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ten sam błąd popełnia się, gdy zapamiętujesz wszystkie liczby na raz. A kiedy spróbujesz powiedzieć liczbę „5”, zmuszony jesteś liczyć od cyfry „1” do cyfry „5”.  Każdą liczbę należy zapamiętać osobno; cyfry „0” i „1” spotkasz w pierwszym miesiącu nauki języka obcego jako najczęstsze liczby, a cyfrę „9” spotkasz kilka miesięcy później. Słowa „ja”, „mój”, „krzesło”, „ja” to cztery różne słowa, nie ma potrzeby ich grupować.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Wybierz tylko najpopularniejsze słowa do zapamiętania w mowie obcej. Jeżeli po pierwszej próbie zapamiętania jakiegoś słowa w ciągu 15 minut nie natkniesz się już na to słowo w serialu telewizyjnym, to zapomnisz to słowo. Po drugiej próbie zapamiętania słowa będziesz miał około 1 godziny na spotkanie tego słowa w serialu telewizyjnym, trzecia próba to 8 godzin, czwarta próba to 24 godziny. Oznacza to, że to słowo powinno pojawiać się w serialach telewizyjnych na tyle często, że nie zapomnisz tego słowa. Jeżeli samolot nie nabierze prędkości powyżej 180 kilometrów na godzinę, to nigdy nie wystartuje.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Tak. Na pewno kilka razy słyszałeś jakieś nieznane słowo w mowie obcojęzycznej. Spróbuj znaleźć to słowo w napisach w swoim ojczystym języku. Jeśli nie masz pewności, czy znalazłeś właściwe słowo w napisach w swoim ojczystym języku, następnym razem pomiń to słowo. Jeśli jesteś pewien, wysłuchaj 1-2-3 razy części dialogu, w której znajduje się to słowo, aby dobrze je usłyszeć i zapamiętać. Jeśli jest to naprawdę popularne słowo w mowie obcej, będziesz je widzieć wielokrotnie. Po każdym spotkaniu z tym słowem, czas przechowywania tego słowa w Twojej pamięci będzie się wydłużał. Nie zwracaj uwagi na rzadkie słowa! Zwalcz potrzebę zapamiętywania wszystkich słów w obcym języku, których nie rozumiesz! To nie ma sensu! Jeśli w ciągu 10–20 sekund nie znajdziesz synonimu umożliwiającego zapamiętanie słowa, zostaw to słowo na następny raz.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nie. Przejdź dalej w algorytmie.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Znasz prawie wszystkie słowa w obcym języku, ale nie rozumiesz dialogów?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Tak. Oznacza to, że problem jest związany z gramatyką. W ciągu 20-30 sekund musisz przeanalizować dialog w serialu, jakie obce słowa i jak te słowa tworzą regułę gramatyczną („Jeśli…, to…”, „Powinni mieć..”, „..zbudowano..”). Jeśli czujesz, że jest to dla Ciebie za trudne, następnym razem pomiń ten dialog.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Jeśli rozumiesz, które obce słowa tworzą strukturę gramatyczną dialogu, oceń, jak często spotykasz się z tą regułą gramatyczną („ja zrobię”, „nie zrobisz”). Jeśli uważasz, że rzadko spotykasz taką konstrukcję gramatyczną, nie powtarzaj tego dialogu w serialu telewizyjnym. Jeśli wydaje Ci się, że często spotykasz się z takimi wyrażeniami gramatycznymi, to posłuchaj tego dialogu w serialu jeszcze kilka razy. Słuchaj szczególnie uważnie słów w mowie obcej, które tworzą regułę gramatyczną i zapamiętaj je jako jedno słowo, rym. Na przykład wymowa Twojego numeru telefonu. „1, 2, 3, 4, 5” brzmi lepiej niż „5, 6, 2, 2” lub „56, 22”. Trzeba długo słuchać „5, 6, 2, 2”, żeby zautomatyzować tę regułę gramatyczną. „Musi”, „Potrzebujesz, ponieważ” to dwa różne słowa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nie. Przeczytaj napisy i kontynuuj oglądanie serialu.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Najtrudniejsza część już za nami! Próbujemy mówić w obcym języku.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Jeśli uważasz, że masz wystarczający poziom, aby oglądać proste seriale, to po prostu oglądaj seriale przez 1-2 godziny dziennie, aby zachować w pamięci język obcy. W ten sposób w ciągu 1-2 lat osiągniesz poziom zrozumienia kanałów telewizyjnych. Jeśli jednak chcesz szybko osiągnąć najwyższy poziom, zmieńmy trochę algorytm.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Musisz stale słuchać słów w mowie obcej, które składają się na gramatykę języka obcego. Ale z tego powodu liczba oglądanych odcinków seriali telewizyjnych maleje, a zatem zatrzymuje się rozwój słownictwa. Jak rozwiązać ten problem?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Oglądaj wymagające seriale telewizyjne, aby poszerzyć swoje słownictwo; Nie analizuj gramatyki w tych serialach; Spędzaj 70% swojego czasu na tych serialach telewizyjnych.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Do nauki gramatyki wykorzystuj seriale telewizyjne z niewielką liczbą nieznanych słów w języku obcym; nie zapamiętuj słów podczas oglądania tych seriali telewizyjnych; Spędzaj 30% swojego czasu na tych serialach telewizyjnych.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Na tym poziomie możesz ćwiczyć mowę. Jeśli nie rozumiesz języka obcego na poziomie, na którym chcesz mówić, będziesz musiał kontynuować naukę słownictwa i gramatyki.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Na początku należy mówić bez końcówek rzeczowników, czasów czasownikowych, idiomów.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Używaj tylko słów i zasad gramatycznych, które zapamiętałeś w ciągu pierwszych 2-3 sekund!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Nie korzystaj z podręczników i słowników!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Nie martw się o poprawną wymowę!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Na przykład chcesz powiedzieć zdanie „Powinieneś iść do sklepu i kupić mleko”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>„Ty. Tam. Bardzo” to Twoja pierwsza próba powiedzenia. Następnie wskazujesz w stronę sklepu i w kierunku pustych butelek po mleku.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>„Mleko. Musisz” – druga próba w ciągu tygodnia.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>„Ty. Sprzedaj. Kupuj. Mleko” – za trzy tygodnie.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Tutaj nie musisz zapamiętywać nieznanych obcych słów i zasad gramatycznych!  Musisz spróbować wypowiedzieć to zdanie kilka razy, a wtedy powiesz je automatycznie.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Gratulacje! Jesteś teraz native speakerem. Słuchanie mowy obcej i mówienie w języku obcym przetwarzane są przez Twój mózg bez udziału świadomego umysłu.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kiedy dojdziesz do poziomu trudnych seriali, nie oddzielasz seriali pod względem gramatyki i seriali pod względem słownictwa. Oglądaj seriale z maksymalną prędkością, staraj się robić mniej pauz, aby obejrzeć jak najwięcej seriali. Ale żeby być zainteresowanym, trzeba zrozumieć większość dialogów w serialu telewizyjnym. Zapamiętuj tylko najczęściej występujące obce słowa w dialogach co 2-5 minut i analizuj gramatykę niezrozumiałych zdań w serialu co 3-10 minut. Stale przyspieszaj, staraj się robić mniej przystanków...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Głównym problemem tego poziomu jest to, że musisz ciągle zmuszać się do nauki. Chcesz się zrelaksować i oglądać seriale, ale nie możesz tego zrobić. Podczas oglądania seriali telewizyjnych należy stale uważnie słuchać mowy obcej.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kiedy zaczniesz rozumieć złożone seriale telewizyjne, czasami włącz zagraniczne kanały informacyjne. Czy jesteś gotowy, aby przejść do najtrudniejszego poziomu - poziomu kanałów telewizyjnych? Powinieneś rozumieć większość dialogów w zagranicznych kanałach informacyjnych.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Przez pierwsze kilka dni będziesz w osłupieniu, bo nie rozumiesz obcej mowy w zagranicznych kanałach telewizyjnych. Poczekaj trochę. Większość obcych słów, których nie rozumiesz, a które słyszysz w telewizji, to te, które już znasz. Po chwili poczujesz, że zacząłeś rozumieć. Algorytm dla kanałów telewizyjnych jest taki sam, jak algorytm dla złożonych seriali telewizyjnych. Po prostu nie oglądaj wolnych i trudnych kanałów telewizyjnych, takich jak „Discovery Channel”, „Sport”, „News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Nauka języków obcych dobiegła końca.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematyczny dowód mojej metody nauki języków obcych.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Ucz się tylko jednego języka obcego na raz.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Nie ucz się języka obcego zbyt długo.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Ucz się języka obcego każdego dnia.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Żółte linie to zapomniane słowa. Im mniej uczysz się języka obcego, tym większe nachylenie krzywej, tym więcej obcych słów zapominasz (czas trwania lekcji języka obcego to 2 godziny, 1 godzina i 30 minut).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Czerwona linia ciągła to Twój cel, aby nauczyć się 1000 słów w 100 dni.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Linia przerywana zielona – czas zajęć 1 godzina dziennie; zapamiętanie 1000 słów w 150 dni (czerwona linia ciągła + żółta linia 1 godzina).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Niebieska linia przerywana – czas trwania zajęć wynosi 0,5 godziny dziennie; zapamiętanie 1000 słów w 400 dni (czerwona linia ciągła + żółta linia 30 minut).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikacje</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Autorskie aplikacje do nauki rozumienia ze słuchu i mówienia w dowolnym języku obcym.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikacja na Androida do ćwiczenia mówienia w języku obcym.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Więcej o aplikacji</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Główne problemy w nauce</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Za dużo niepotrzebnych słów. Kiedy zaczynasz się uczyć, wystarczy, że usłyszysz i użyjesz 100–300 najpopularniejszych słów. Ale w zwykłym życiu słyszysz cały język obcy na raz. Z tego powodu uczysz się powoli. 70–80% słów nie jest na początku potrzebnych – przeszkadzają w zapamiętywaniu ważnych słów. Nasza aplikacja usuwa niepotrzebne słowa z mowy obcej.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Trudno znaleźć ciekawe teksty. Trudno jest znaleźć książki i strony internetowe w języku, którego się uczysz. W tej aplikacji możesz słuchać dowolnych książek i stron. Mogą być nawet napisane w trzecim języku, którego w ogóle nie znasz.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Wygodny do treningu w podróży. Najlepszym sposobem na ćwiczenie mowy jest spacer lub droga do pracy. Aby nie patrzeć na ekran, możesz sterować aplikacją za pomocą przycisków na słuchawkach, telefonie, myszy Bluetooth, pilocie lub joysticku.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Przygotowanie do pracy</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Wybierz rozmiar słownika. Wskaż, ile słów chcesz trenować. Na przykład 100–300 słów. Pamiętaj, aby włączyć tłumaczenie AI. Bez tego poradzi sobie zwykły tłumacz (Google lub Bing), który nie wie jak uprościć tekst.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Wybierz długość frazy. Określ minimalną i maksymalną liczbę słów, które aplikacja będzie czytać jednocześnie. Na początek lepiej wybrać 2-5 słów (lub hieroglifów).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Wybierz języki. Podaj swój język ojczysty i język obcy, którego się uczysz.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Skonfiguruj elementy sterujące. Przypisz przeciągnięcia lub przyciski na telefonie i słuchawkach do dwóch akcji: wypowiedz bieżącą frazę w obcym języku; przejdź do następnej frazy i wypowiedz ją w swoim ojczystym języku (to najlepszy sposób na ćwiczenie).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Jak trenować</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kliknij dowolne miejsce w tekście na stronie internetowej lub w książce. Aplikacja odczyta pierwszą frazę w Twoim języku ojczystym.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Spróbuj powiedzieć to zdanie na głos w języku, którego się uczysz.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kliknij przycisk, aby usłyszeć to zdanie w języku obcym. Porównaj swoją opcję z opcją AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kliknij przycisk Dalej. Aplikacja przeczyta następną frazę w Twoim języku ojczystym.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Funkcje aplikacji</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Otwiera strony w zakładkach i plikach z urządzenia (FB2, EPUB, DOCX, TXT i archiwa).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Czyta tekst w językach ojczystych i obcych z różną szybkością. Możesz spowolnić mowę obcą, aby lepiej ją zrozumieć.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Tłumaczy tekst za pomocą wbudowanych tłumaczy lub wybranej przez Ciebie sztucznej inteligencji.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Obsługuje usługi kompatybilne z OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Działa w tle. Możesz wyłączyć ekran, czytanie i zarządzanie tekstem będzie kontynuowane.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Obsługuje sterowanie dowolnymi przyciskami: w telefonie, myszce Bluetooth, pilocie lub klawiaturze.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Rozszerzenie do przeglądarki Chrome umożliwiające ćwiczenie rozumienia ze słuchu mowy obcej.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Więcej o aplikacji</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Główne problemy w nauce języków</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Na początku szkolenia osoba powinna usłyszeć tylko 100–300 najczęściej używanych słów. Ale w zwykłej mowie słychać wszystkie słowa języka obcego. Z tego powodu nauka jest bardzo powolna. Na początku 70–80% słów nie jest potrzebnych. Przeszkadzają jedynie w zapamiętywaniu głównych słów. Dlatego nasza aplikacja usuwa niepotrzebne słowa z mowy.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Istnieją filmy edukacyjne, w których słychać tylko proste słowa. Ale są bardzo nudne i ludzie przestają się uczyć. Nadal można znaleźć ciekawe filmy edukacyjne dotyczące pięciu najpopularniejszych języków na świecie. W przypadku innych języków jest to prawie niemożliwe. Ale ludzie chcą uczyć się języków z dowolnego rodzaju filmów, na przykład tych, które oglądają codziennie.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Przygotowanie</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Wybierz rozmiar słownika. Wskaż, ile słów chcesz trenować. Na przykład od 100 do 300 słów.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Włącz tłumaczenie AI. To konieczność. Bez sztucznej inteligencji zadziałają zwykłe tłumaczenia i głosy z Google lub Bing.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Wybierz języki. Proszę podać swój język ojczysty i język, którego się uczysz.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ustaw krok przewijania. Wybierz czas przewijania do tyłu i do przodu. Dla początkujących najlepszą opcją jest 1 sekunda.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Jak trenować</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kliknij dowolne miejsce w tekście na stronie internetowej lub w książce. Aplikacja odczyta pierwszą frazę w Twoim języku ojczystym.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Spróbuj powiedzieć to zdanie na głos w języku, którego się uczysz.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kliknij przycisk, aby usłyszeć to zdanie w języku obcym. Porównaj swoją opcję z opcją AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kliknij przycisk Dalej. Aplikacja przeczyta następną frazę w Twoim języku ojczystym.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Wsparcie</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Książka i strona internetowa są bezpłatne. Jeśli metoda Ci pomogła, powiedz o niej innym lub napisz do autora.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Książka</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">„Jak zostać native speakerem języków obcych w 4 miesiące”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Łączność</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Język witryny</h2>"
+    }
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "gn",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Eho umi kapítulo oĩvape lívrope</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Aranduka</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplicaciones rehegua</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Pytyvõ</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Mba’éichapa ikatu oiko chugui ñe’ẽ teete 4 jasy rire</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Pe tape pya’eve oñemoarandu haguã pytagua ñe’ẽ.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Pe idea principal método rehegua ha’e pya’e ojehupyty haĝua peteĩ entendimiento aural umi canal de televisión rehegua, oñentende haĝua pe significado general, oñeanalisa’ỹre umi detalle. Pe lívro kompletoite oĩ koʼápe: eñemboja peteĩ kapítulore rembotuichave hag̃ua.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Emoñe’ẽ peteĩ aranduka</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Haihára Aplicaciones rehegua</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Oipytyvõ haihárape</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Aranduka</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Pe tape pya’eve oñemoarandu haguã pytagua ñe’ẽ.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Pe idea principal che método rehegua ha’e pya’e ahupyty peteĩ entendimiento aural umi canal de televisión rehegua, antende pe significado general, antende’ỹre umi detalle. Nde nereaprendei peteĩ ñe’ẽ pytagua, oiko ndehegui peteĩ ñe’ẽ pytagua ñe’ẽtee. Umi canal de televisión oguereko ñe’ẽ oñeñe’ẽva pya’e ha densidad yvate, upéva rupive ikatu ojehupyty máximo ñe’ẽtekuaa ha ñe’ẽryru. Ko nivel-pe oñeñangareko ha oñemoakãrapu’ã peteĩ ñe’ẽ pytagua oñeha’ã’ỹre. Ha ne rembipota ha’e reguahẽ ko nivel-pe, ndaupéichairamo reaprende peteĩ ñe’ẽ pytagua ogueraha tapiaite ĝuarã.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Pe mba’e oúva ha’e jahecha heta serie de TV, película ha programa de TV ikatúva ára ha ára, ñañeha’ãvo ñantende umi detalle ñe’ẽ pytaguáva rehegua. Seis mése rire rentende porãta 80 por ciento peve umi ñeʼẽ pytaguápe.  Mbovymi áño rire, rentende porãta 95 por ciento peve umi ñe’ẽ ambue tetãmegua. Ñantende rire apysa rupive umi canal de TV pytaguáva, ndahasyivéima ñaaprende haguã ñamoñe’ẽ, jahai ha ñañe’ẽ peteĩ ñe’ẽ pytaguáva.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ani relee aranduka térã subtítulo ambue ñe’ẽme nerentendeporãiramo apysa rupive pe ñe’ẽ pytagua.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Aranduka, subtítulo haꞌehína ñeꞌe oñeñeꞌeva oñembohasáva sistema auditivo-gui sistema visual-pe. Ha'ete ku oñemoambuéva hyakuã ha sabor texto-pe: \"Plátano ha'e papa ha asuka\". Ñe’ẽ jehaipyre ha’e peteĩ tape oñembohysýi ha oñembohasa hag̃ua ñe’ẽ oñeñe’ẽva, upévare ndaikatúi oñemoarandu peteĩ ñe’ẽ pytagua péicha. Techapyrã, embojoja peteĩ diálogo michĩva tuichakue peteĩ pelíkulape reñongatúva peteĩ archivo vídeo, peteĩ archivo audio ha peteĩ archivo de texto ramo. Pe joavy ko’ã archivo apytépe ha’e miles de veces - ¿peimo’ã piko kóva ha’eha marandu natekotevẽiva?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Por ehémplo, pe fráse “¿Mbaʼépa rejapo ko árape?”. ha’e pe tape añoite ikatúva rehai. Ñe’ẽ oñeñe’ẽvape, ko ñe’ẽjoaju oguereko miles de pronunciación. Odepende umi mba’e ojehechaukáva pe oñe’ẽva ñe’ẽtee rehe:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Ñe’ẽ tee</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Moõpa oikoha</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Estado social rehegua</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Ñe’ẽ vai, mba’asy</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Peteĩ tapicha ojejoko pe espectro iñe’ẽ teépe, he’iséva oñe’ẽ ha ohenduha ciertas frecuencias de sonido-pe. Upéicha rupi, ko’ã frecuencia-pe añoite ikatu ohendu pytagua ñe’ẽ ha oñe’ẽ pytagua ñe’ẽ.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Ñe’ẽkuaaty omboguejy ñe’ẽ oñeñe’ẽva opa’ỹva mbovymi ñe’ẽ ha ñe’ẽtekuaa regla-pe. Upe jave avei, lingüística ombohape específicamente pe ñe’ẽ ojehaíva, upéva ñanemomombyrýve pe ñe’ẽ oñeñe’ẽva’ekue ypykuégui.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Mba’épa pe jehai jeroglífico. Péva ha’e peteĩ ñe’ẽ ortografía ha itranscripción ojoavy jave ojuehegui. Ha ojekuaa inglés ha árabe ha’eha avei en parte jehai jeroglífico, chino ñe’ẽicha. Mbaʼéichapa ikatu ñaaprende peteĩ idióma pytagua péicha?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Ikatu relee tai pytagua reipotaháicha, taha'e tai \"A\" tai \"B\" ramo, tai \"B\" \"274\" ramo, tai \"C\" \"ABC\" ramo ha mba'e! Péro upéva ndojokomoʼãi rentende hag̃ua peteĩ idióma extranhéro ojehaíva. Péicha rejapo nde versión tee peteĩ ñe’ẽ pytagua rehegua, ha katu reñemongetaséramo peteĩ oñe’ẽva tetã ambuegua ndive, ndaikatumo’ãi reñontende. Péva ojehu, techapyrãramo, reikuaa ramo peteĩ ñe’ẽ pytagua aranduka mbo’epyrã, mbo’epy pytyvõ rupive, upépe oñemombe’u aproximadamente peteĩ ñe’ẽ pytagua fonética ne ñe’ẽ teépe ryapu rupive.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>¿Ikatu piko rembokatupyry nde múskulokuéra mentalmente añónte? Mba'ére piko nde ere péicha ikatuha reaprende rentende haguã pytagua ñe'ẽ apysa rupive (movimiento de los tímpanos). Térã ñaaprende ñañeʼẽ hag̃ua peteĩ idióma extranhéro (momýi umi múskulo ñande juru ha ñande juru rehegua)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Peteĩ “ñe’ẽ pytagua” añetegua he’ise ñahendu peteĩ “ñe’ẽ pytagua” ha katuete jahecha peteĩ “ñe’ẽ pytagua”. Rehendúramo pytagua ñe’ẽnte, ha katu nderehechái pe contexto completo, upéicharõ ndereikuaái añetehápe mba’épa oiko. Readivina vaʼerã opa mbaʼe pe lívrogui, péro ndaikatúi remombeʼu opa mbaʼe. Péva omoheñói problema mba'éichapa ojeporavóta traducción correcta peteî ñe'ê extranjero-pe guarã heta opción-gui.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Reikuaa ramo peteĩ ñe’ẽ pytagua serie de televisión rupive oguerekóva subtítulo peteĩ ñe’ẽ ambuépe, upéicharõ añetehápe, reaprende hína mokõi ñe’ẽ pytagua iñambuéva peteĩ jave - peteĩ ñe’ẽ ojehaíva ha peteĩ ñe’ẽ oñeñe’ẽva. Ha yvypóra sistema visual ipu’akavégui diez veces sistema auditivo-gui, nemandu’a peteĩ ñe’ẽ pytaguáre ha’eha peteĩ ta’anga heta tai pytaguáva rehegua, ha pe ñe’ẽ audio oñembogue ko ta’ãnga rupive. Upévare ndahasyiete ñaaprende hag̃ua ñamoñeʼẽ hag̃ua peteĩ idióma ambuépe, ha ndaikatúi ñaaprende ñahendu hag̃ua umi série de téle peteĩ idióma ambuépe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Mba’e ñe’ẽ pytagua reñapytĩva’erã ko’áĝa, mba’e ñe’ẽpa upe rire ha mba’e ñe’ẽpa araka’eve nereñapytĩriva’erã de memória.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Pe mba’e hasyvéva ñaaprende jave ambue ñe’ẽ ha’e ñe’ẽryru. Haimete opa umi ñe’ẽ pytagua reñeha’ãva’ekue nemandu’a, reñembyesarái sapy’ami rire. Pe mba’érepa péva ha’e simpleiterei, pe superpoder principal cerebro-pe ha’e ñanderesarái haĝua. Avei ne ñe’ẽ teete ojeheja rei ha oñembopyahu meme, rehendu, reñe’ẽ ha repensa meme rupi ne ñe’ẽ teépe. Upéva he’ise, sa’ive rehendu, reñe’ẽ ha repensa ne ñe’ẽ teépe térã pytaguápe, michĩve ne ñe’ẽryru.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>¡Ndaikatúi ñanemandu’a peteĩ ñe’ẽ pytaguáre primera vez! Opaite ñeha’ã rejapóva nemandu’a hag̃ua peteĩ ñe’ẽ pytaguáre (aravo ojeporúva haimete 5-30 segundo peteĩ ñe’ẽme) térã rehendu ramo ko ñe’ẽ pytagua ta’angambyrýpe térã jehaipyre (mbovyve peteĩ segundo peteĩ ñe’ẽme) ombohetave “tiempo de almacenamiento” ñe’ẽ rehegua ne mandu’ápe.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Peteĩha ñeha’ã nemandu’a hag̃ua peteĩ ñe’ẽ pytaguáre - peteĩ ñe’ẽ pytagua “ñeñongatu rekove” ne mandu’ápe ha’e 15 aravo’i rupi (emaña Wikipedia “Ebbinghaus Curve”-pe).)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Mokõiha ñeha’ã ñanemandu’a haguã peteĩ ñe’ẽ pytaguáre térã peteĩha jehechakuaa peteĩ ñe’ẽ pytaguáva peteĩ película térã jehaipyrépe.. 1 aravo.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Mbohapyha ñeha’ã ñanemandu’a peteĩ ñe’ẽ pytaguáre térã mokõiha jehechakuaa peteĩ ñe’ẽ pytaguáva peteĩ película térã jehaipyrépe.. 8 aravo.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Irundyha ñeha’ã ñanemandu’a haguã peteĩ ñe’ẽ pytaguáre térã mbohapyha jehechakuaa peteĩ ñe’ẽ pytagua peteĩ película térã jehaipyrépe.. 24 aravo.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Eñatendékena mbaʼéichapa idiferénte mboy tiémpopa ohasa ñanemanduʼa hag̃ua peteĩ palávra pytaguáre ha mboy tiémpopa ohasa jarrepeti hag̃ua peteĩ jey ko palávra pytaguáva. Pe diferencia ha'e 100 veces, pero pe efecto ha'e peteîcha!!! Upévare, ani hag̃ua reperdé nde tiémpo reaprende hag̃ua de memória umi palávra extranhéro, rehesaʼỹijo meme vaʼerã ne palávra. Mba’épa ikatu iporãve umi canal de noticias de TV-gui orrepetíva 100-300 ñe’ẽ por minuto ndéve ĝuarã?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Mbaʼérepa ndovaléi mbaʼeverã umi tarhéta orekóva palávra pytagua? Ñamoĩ chupe nemandu'aseha pe ñe'ẽ pytagua \"papaya\" rehe. Ára ha ára remoñe’ẽ ha rehendu mil ñe’ẽ pytagua. Ko ñe’ẽ jepivegua jehaipyrépe ha’e peteĩ jey 20.000 ñe’ẽgui, upéva he’ise rehecháta ko ñe’ẽ peteĩ jey mbohapy arapokõindýpe ha hesaráita ko ñe’ẽgui 15 minuto rire. Mboy ñe’ẽ piko peichagua reguereko? Haimete opa mba'e...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Upévare, heta áño restudia rire peteĩ idióma pytagua, ne ñeʼẽryru haʼe heta docena de palávra. Péro rehecháramo umi kanál de téle 100-200 palávra por minútope heta óra al día, upéicharõ ikatu nemanduʼa umi palávra ndahetáivare, por ehémplo “papa”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ojekuaa káda ñe’ẽ oguerekoha ipya’e ikatúramo reaprende de memoria ko ñe’ẽ. Oiméramo nde velocidad comprensión de escucha imbovyvéramo, upéicharõ katuete reñembyesarái ko ñe’ẽgui.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Mba’éichapa ikatu jaikuaa hekopete ha pya’e peteĩ ñe’ẽ pytagua.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Techapyrã, nemandu'ase ñe'ẽ pytagua \"guyra\" rehe. Nde ñe’ẽ teépe, ko ñe’ẽ pytagua ipu asy “yvyra”, “pytã”, “ruéda”-icha. \"Guyra\" ha \"yvyramáta\" ndaha'éi opción iporãva ojegueromandu'a haguã ñe'ẽ. Peteĩ ñeha’ãve. Ha’ete ndéve ko ñe’ẽ pytagua ipu aproximadamente umi ñe’ẽ “tembiapo”, “pollo” nde ñe’ẽ teépe. \"Pollo\" ha'e peteî opción tuichaitereíva ojememorávo peteî ñe'ê pytaguáva.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ha’ete ku ndereaprendeiva peteĩ ñe’ẽ pytagua, ha katu rembotuichave ne ñe’ẽ tee umi sinónimo reheve. Ha upéi remoambuévo nde frecuencia interna, reñemoambue ne ñe’ẽ teégui peteĩ ñe’ẽ pytaguápe, reñemoambueháicha ne ñe’ẽ teépe peteĩ ñe’ẽ ky’ápe.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Mba’éichapa rembohováita pe porandu “ha ha ha?” (frecuencia peteĩ ñe’ẽ pytagua rehegua)? Che aimo’ã pene ñembohovái ha’étaha “la la la”.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ñe’ẽtekuaa ojoko ndéve reaprende haĝua peteĩ ñe’ẽ pytagua.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Rehesa’ỹijova’erã ijeheguiete ñe’ẽ pytaguáva ha reñongatu de memoria peteĩteĩ “regla gramática” peteĩ ñe’ẽicha. Tuicha mba’e, ndaipóri va’erã ñe’ẽtekuaa: ñe’ẽtéva, tero, veinticinco forma pasiva tiempo oútava rehegua. Redefini jave pe ñe’ẽ “mba’apo” ñe’ẽtéva ramo, rekargaiterei marandu natekotevẽiva reheve, ojokóva ndéve reaprende haĝua peteĩ ñe’ẽ pytagua. Nde meta ndaha’éi reaprende de memoria peteĩ regla gramatical, ha katu reñe’ensaya oiko peve chugui completamente automático, nde lenguaje nativo-peguáicha.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ñe’ẽtekuaa ha’e peteĩ ciencia gua’u. Techapyrã, ñe’ẽñe’ẽme ojejuhúramo jepi papapy “5” papapy “26” rire, upéicharõ kóva ha’e peteĩ regla gramatical. Oiko ramo ambue papapy papapy \"26\" rire, upéicharamo kóva haꞌehína peteĩ excepción térã peteĩ idioma. Upévare ñe’ẽtekuaa omombe’u 5-10%-nte ñe’ẽ oñeñe’ẽvagui. Upéva he’ise ñe’ẽtekuaa ha’e matemática, oguerekóva veinte guive treinta dígito peve (a, m, s...), ha katu ko’ápe mokõi jey mokõi ndojoguái irundy.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Oiko ramo pe oñeimo’ã’ỹva ha nemandu’a opaite ñe’ẽtekuaa rehe, upéicharõ ndaikatumo’ãi reñemongeta umi oñe’ẽva nativo ndive. Rehechámapa mbaʼéichapa oñeʼẽ mbeguekatu umi hénte oipurúvo umi lívro oñeʼẽva ñeʼẽtekuaa rehe? Péva ojehu umi procesador cerebral orekóva ojekargaiterei rupi umi regla gramatical rehe. ¿Mbaʼérepa koʼã hénte oñeʼẽ upe rire opytaʼỹre? Pórke mbeguekatúpe oautomatisa ohóvo hikuái peteĩ idióma pytagua ñeʼẽtekuaa. \"Rapping\" \"Rimado\" “MCing rehegua.” “La-la-la”. Mba’ére piko ñamemorisa opaite matemática peteĩ ñe’ẽ pytaguáva rehegua. Ikatu reñepyrũ reñe’rima pya’e, mbeguekatúpe rembohetavévo umi regla ñe’ẽtekuaa rehegua.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Eaprende peteĩ idióma pytaguánte peteĩ jeýpe.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>¡Ani reñembotavy! Ani reaprende mokõi térã hetave ñe’ẽ pytagua peteĩ jave, ndaha’éiramo upéicha nereaprendemo’ãi mba’eveichagua ñe’ẽ. Tembiecharã:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Reaprende ramo mokõi ñe’ẽ pytagua peteĩteĩ, rehasáta seis mese peteĩteĩ ñe’ẽ pytaguápe.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Restudiáramo mokõi idióma extranhéro al mismo tiémpo, rehasáta 2 áño hese. Reestudiáramo mokõi ñe’ẽ pytagua peteĩ jave, upéicharõ rehasáta 2 ary hese (mboy ñe’ẽ pytagua oñemoarandu simultáneamente mokõi pu’aka peve).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Ára ha ára oîva’erâ 5-10 mbo’epy 10-5 minuto pukukue.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>En total, umi clase ipukukue ha’eva’erã peteĩ aravo térã hetave káda día! Ojehupyty intervalo mínimo mbo’epy apytépe. Ipukuvévo pausa clase apytépe, hetave ñe’ẽ pytagua ojehejarei (ehecha Wikipedia “Curva Ebbinghaus”). Iporãve 10 mbo'epy oguerekóva 5 minuto petettet, 5 mbo'epy oguerekóvagui 10 minuto petettet. Ipukuvévo umi mbo’epy, ivaive nde productividad... Elimitá pe mbo’epy pukukue ani haĝua ohasa 10-15 minuto. Oiméramo rehasáma pe tiémpo, katuete rejoko pe leksión ha tereho rekaru, repytuʼu ha reñembosarái. Pe mbo’epy ipukukue mínimo ndaha’éi limitado, techapyrã, tereho inodoro-pe ha ehecha upépe serie de TV nde rehayhuvéva upépe al mismo tiempo. Tembiecharã:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Reguereko peteĩ mboʼepy dos óra peteĩ idióma extranhérope una ves káda semána. Ñamoĩ chupe reaprende hague de memória 100 palávra peteĩ leksiónpe. Pe Curva Ebbinghaus oestima peteĩ arapokõindy rire ikatúta nemandu’a 10-20 ñe’ẽ rupi. Ha katu reñeha’ãgui reaprende de memoria hetaiterei ñe’ẽ pytagua peteĩ jeýpe ha peteĩ mbo’epy ipukuetereígui, ikatúta nemandu’a 0-5 ñe’ẽre añoite.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Reguereko cinco mbo’epy cinco minuto káda día. Reaprende de memoria 15 ñe’ẽ pytagua pyahu peteĩ árape ha rerrepeti umi ñe’ẽ pytagua mbo’epy yma guarégui. Péicha, peteî arapokõindýpe nemandu'áta 100 ñe'ê pytaguáva rehe.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Mayma ñe’ẽ pytagua oguereko peteĩchagua apañuãi.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ambue efecto fantástico che método rehegua ha’e opa ñe’ẽ pytagua oguerekoha peteĩchagua apañuãi. Chino = Inglés = Ruso = Turco ha upéicha. Ñañeha'ã jakalkula:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Haimete peteĩchaite umi ñe’ẽ oĩva opaite pytagua ñe’ẽme.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Haimete peteĩchaite umi ñe’ẽ Europa ha Asia pegua ikomplikadoha.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Che experiencia-pe, umi tapicha noñemoaranduiva’ekue oaprende pya’eve umi idioma extranjero.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Mbaʼépa hasyve umi idióma orientálpe umi ótro idiómagui? Ohaihína! Európa ñe’ẽme, peteĩteĩ tyapu oguereko ikuatia tee, ha chino-pe, peteĩteĩ ñe’ẽ oguereko ikarakter, mil vése ikomplikadovéva. Ojestudia jave jepe umi ñe’ẽ europeo “ndahasýiva”, omoñe’ẽvo peteĩ ñe’ẽ ambuépe omboguepaite pe comprensión ohendúva; oaprende jave chino, opa mba’e oñekonverti peteĩ pesadilla-pe...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Mba’éicha piko ikatu oñeñe’ẽ peteĩ ñe’ẽ pytagua, ha katu nañantendeporãi pe ñe’ẽ pytagua apysápe?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>¿Rehendúmapa mbaʼéichapa oñeʼẽ jepi umi hénte onase vaʼekue ohenduʼỹva? Jepémo ocontrola hikuái opa ñemomýi iñe’ẽ, ijuru, orrespira haĝua pe pronunciación “correcta” opa tyapu, tai, ñe’ẽ rehegua. Péro haʼekuéra arakaʼeve nohendúi pe diskúrso! Upévare, ani reñeha’ã reñe’ẽ ambue ñe’ẽme ikatu mboyve rentende ko pytagua ñe’ẽ apysápe. Umi tapicha itavyva omoheñói peteĩ paradoja oiporúvo fórmula gramatical, peteĩ tapicha ikatu jave “oñe’ẽ” peteĩ ñe’ẽ pytaguápe, ha katu noñandúi pytagua ñe’ẽ apysápe.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>¿Añetehápe piko reikotevẽ oñepronunsia porã peteĩ idióma extranhérope? Oiméramo si, upéicharõ ehendu ha eñeʼẽ heta ótro idiómape ha ne apytuʼũ osintonisáta ne pronunsia. Mba’ére piko reñe’ẽ nde ñe’ẽ teépe acento’ỹre?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Relee hatã umi lívro ikatu hag̃uáicha repronunsia porãve peteĩ idióma ótrope, chembojeguaru.  Ha umi purahéi ha’e pe opción iporãvéva! Aiporavo rap a’ensaya haĝua pronunciación. Hatãvévo iporãve. Natekotevẽi reaprende de memória heta purahéi. Tekotevẽnte reaprende de memoria peteĩ térã mokõi purahéi peteĩ ñe’ẽ ambuépe, ñambokatupyry haguére ñane ñe’ẽ ha ñande juru ñapronunsia haĝua umi fonema peteĩ ñe’ẽ pytaguápe.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Mbaʼérepa tekotevẽ rehecha peteĩ oñeʼẽva ótro idióma?  Rehechávo mbaʼéichapa pe diskursánte omýi, ndahasýi ndéve rentende hag̃ua iñeʼẽ. Upe rire, reñeha’ãvo reñe’ẽ ambue ñe’ẽme, reikuaa’ỹre rerrepeti ko’ã mba’e oñemomýiva pe oñe’ẽva.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ndaikatúi ohendu térã hasy ohendu haguã algunos fonemas peteĩ ñe'ẽ pytaguáva rehegua?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ijetuʼúpa ndéve rehendu hag̃ua unos kuánto létra térã palávra oĩva ótro idiómape? Ani rejepy'apy, péva ndojokomo'ãi reaprende haguã ambue ñe'ẽ. Por ehémplo, ehechakuaa mbaʼéichapa nde voi redestorsiona ne idióma tee. Ani restudia fonética peteĩ ñe’ẽ pytagua rehegua.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>¿Rehechámapa peteĩ experimento interesante texto rehegua opaite tai oĩva ñe’ẽme ha’ehápe aleatorio, ndaha’éiramo umi tai peteĩha ha ipahaitéva? ¡Péro pe téxto opyta gueteri oñentende hag̃ua! Péva oiko avei oñemoarandu jave pytagua ñe’ẽ. Oĩ tai peteĩ ñe’ẽ ambuegua rehendu pya’e, oĩ tai reñepyrũva rehendu mbovymi jasy riremínte.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Oĩ ñe'ẽ oguerekóva heta o, ha'eháicha vietnami. Térã heta tai \"s\", techapyrãramo ruso-pe. Mbaʼéichapa ikatu ñamyesakã mbaʼéichapa idiferénte umíva? Peteĩ mbaʼénte jasẽ hag̃ua haʼe hína jahecha ha ñahendu are peteĩ idióma pytaguáva.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>¿Reaprendese mbaʼéichapa ikatu remyatyrõ nde áuto? Saʼi tekotevẽ remyatyrõ nde áuto, ha heta tiémpo reaprende hag̃ua. Upévare reñeʼẽ porãve peteĩ lugár oñemyatyrõhápe umi áuto. Reaprendese piko rehai hag̃ua? ¿Ikatu piko por lo menos rehai peteĩ inteligencia artificial-icha? Nahániri..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Mba’e nivel de idioma extranjero-pa oikotevẽ peteĩ ipotĩvéva ha traductor.</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Mba’e nivel de lenguaje extranjero-pa reikotevẽ. ¿Remba’apose intérprete simultáneo ramo China-pe térã reho Francia jerére? Ikatu piko resorprendese opavavepe nde pronunciación perfecta reheve, peteĩ vocabulario orekóva 100 millones de palabras? Oiméramo reikotevẽ peteĩ ñe’ẽ pytagua reñemongeta hag̃ua ára ha ára, upéicharõ pe ñembokatupyry ha pytyvõ ndoguerahamo’ãi heta tiempo.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Remba’aposéramo Arabia Saudita térã China-pe mbykymi, upéicharõ mba’ére piko reikotevẽ árabe térã chino? Mbaʼére piko rehasáta seis mése reaprende hag̃ua peteĩ idióma extranhéro reikotevẽramo peteĩ áñonte peteĩ idióma extranhéro?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Oiméramo pya’e rehota are tetã ambuére, upéicharõ embokatupyry ikatuháicha ne comprensión ohendúva ñe’ẽ pytaguáva rehegua. Unos kuánto mése reho mboyve ótro tetãme, eactiva ne discurso extranjero.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Oiméramo resẽta 1-2 áño rire, upéicharõ avei embokatupyry ikatuháicha ne comprensión ohendúva ñe’ẽ pytaguáva rehegua. Ha reguahẽvo peteĩ ñe’ẽ pytagua nivel reipotávape, upéicharõ reñongatuva’erã pe ñe’ẽ pytagua mandu’ápe umi canal de TV pytyvõ rupive (modo de espera). Ha avei, unos meses reho mboyve ambue tetãme, eactiva nde discurso.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Límite de edad 14+ ary.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Pe heʼíva umi mitã oaprende pyaʼeveha peteĩ idióma extranhéro umi kakuaágui, ndahaʼéi mbaʼeve. Umi kakuaáva ohesa’ỹijo pya’eve ñe’ẽtekuaa ha pya’eve ogueraha iñakãme umi ñe’ẽ pytagua. Che aimo’ã péva ha’eha mba’érepa mitã ndohupytýiva 14-15 ary ndoaprendeiva’erãha pytagua ñe’ẽ. Mitãnguéra ohasa 7-10 ary iñe'ẽ teépe ohupyty haguã nivel ohupytýva umi kakuaáva seis meses-pe. Tuvakuéra térã ikompañerokuéra ndahaʼéiramo oñeʼẽva nativo, upéicharõ umi mitã ndoikuaái vaʼerã peteĩ idióma extranhéro. Ani rembohasa asy ne membykuérape pytagua ñe'ẽme! Ndereikóiramo segúro ne membykuéra ostudia térã ombaʼapotaha ótro tetãme, upéicharõ ani remboliga chupekuéra oaprende hag̃ua peteĩ idióma ótro.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmo oñembokatupyry hagua ñe’ẽryru, ñe’ẽtekuaa, oñehendu haguã peteĩ ñe’ẽ ambuépe ha oñeñe’ẽ haguã peteĩ ñe’ẽ ambuépe.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Reikuaaséramo peteĩ ñe’ẽ pytagua, ani reiporu pelíkula, podcast, eipuru serie de TV, anime añoite. Pórke opa pelíkula, caricatura oreko iñeʼẽryru ijojahaʼỹva. Ha are guivéma rehenduvaʼerã umi palávra ojepuruvéva peteĩ idióma pytaguápe, ikatu hag̃uáicha nemanduʼa koʼã palávra. Por ehémplo, rehecha peteĩ pelíkula oñeʼẽva umi doktórre ha reaprende de memória pe palávra “estetoscopio” peteĩ idióma ótrope. Upéi rehecha peteĩ pelíkula oñeʼẽva umi dinosauriore, ha pe palávra “estetoscopio” opyta tesaráipe. Upéicha rupi, reperdékuri 10-30 segúndo.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Naentéroi umi série de téle oĩ porã ñaaprende hag̃ua peteĩ idióma extranhéro. Oiméramo reaprende hína inglés americano, upéicharõ emboyke opaite programa de TV orekóva acento británico ha italiano. Péva ojoguaite oñemoarandu jave 2-3-4 pytagua ñe’ẽ peteĩ jave. Ñepyrũrã tekotevẽ reaprende inglés americano, upéi ikatu reikuaa fácilmente umi acento británico ha indio.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Che método oipuru peteĩ subtítulo añoite:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Umi subtítulo peteĩha ha’e umi subtítulo original, ombohasáva oimeraẽ Traductor en Línea (techapyrã, ñembohasa ijeheguiete YouTube-gui) ne ñe’ẽ teépe. Pe Traductor en Línea sapyʼánte oreko provléma ñeʼẽtekuaa rehegua. Ha katu Traductor en Línea ojapo peteĩ traducción porã ñe’ẽ rehegua, oguerekóva en cuenta pe contexto general.  Péicha ñandesalva ani haguã adivina ñe'ẽ ñembohasa 10-20 opción diccionario-pe. Ha koʼýte umi ñehaʼã inútil nemanduʼa hag̃ua entéro umi opsión de traduksiónre peteĩ palávra pytaguávape g̃uarã. Iñimportanteterei ningo pe órden orekóva umi palávra ojetradusíva pe subtítulope haimete ojogua pe vidéo orihinálpe. Ha iñimportantevéva, ndaikatúi remoñe’ẽ peteĩ ñe’ẽ pytaguápe: ñe’ẽryru, subtítulo original, aranduka, nereguahẽiramo pe nivel de comprensión ohendúva umi canal de televisión pytaguávape.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Umi mokõiha subtítulo ha’e umi subtítulo original. Eipuru umíva, techapyrãramo, umi exámen de ingreso internacional-pe g̃uarã.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Eikuaa mboyve peteĩ ñe’ẽ pytagua, eiporavo serie de televisión orekóva densidad de diálogo yvate. Oiméramo ha’e peteĩ serie de TV ojekuaa’ỹva, upéicharõ ehechami ne ñe’ẽ teépe eevalua haĝua mba’éichapa iporã, complejidad ha densidad ñomongeta serie de TV-pe.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Pe mesa-pe ojehechauka umi serie de TV aiporuva’ekue aikuaa haĝua inglés. Eñeha’ã emboguejy pe número de transición serie de televisión simple-gui umi canal de televisión complejo-pe. Péro mbeguekatúpe ijetuʼuve umi série de téle ani hag̃ua oĩ hetaiterei palávra pyahu ha umi rrégla de gramátika.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Ñe'ẽndy.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Ñe’ẽtekuaa rehegua.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Eñe'ẽ.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Nivel de entrada rehegua.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serie de TV Alf, Angirûnguéra.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serie de TV Alf ha angirũnguéra.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Nivel promedio rehegua.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serie de TV Papá Americano, Chico Familiar, Mba'éichapa aikuaa nde sy.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Mokõi Kuimba’e ha Media.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Mokõi Kuimba’e ha Media.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Nivel yvate.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serie de TV Los Simpsons, Pe Teoría del Big Bang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Comprensión ohendu porãva umi canal de televisión rehegua.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Nderejuhúiramo peteĩ serie térã anime ñe’ẽ pytagua reipotávape, upéicharõ eipuru oimeraẽ video orekóva subtítulo (Youtube, Netflix, inteligencia artificial).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Natekotevẽi ojehecha serie de televisión iñepyrũ guive pe temporada paha peve, térã oñentende porã umi serie de televisión apysa rupive. Sapy’ánte ohecha serie de televisión complejavéva térã canal de TV extranjero; pentende ramo pe significado general umi diálogo rehegua, upéicharõ pejupi ambue nivel de complejidad serie de televisión-pe. Techapyrã, irundy temporada rire Amigos-pe, reñepyrũ rentende la mayoría umi diálogo oĩva The Big Bang Theory-pe, upéi rejupíta rehecha haĝua The Big Bang Theory. Ha oiméramo, cinco temporada rire The Simpsons-pe, peñepyrũma pentende umi comentarista político CNN-pe, upéicharõ pehasa pe nivel ijyvatevévape...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Che aburrido a’aprende haĝua peteĩ idioma extranjero peteĩ serie de televisión pytyvõ rupive, upévare simultáneamente ahecha 3-5 serie de televisión de complejidad joja, añemoambue ijapytepekuéra cada 2-5 minuto. Techapyrã, serie de televisión “Dos hombres y medio” ojoja complejidad-pe serie de televisión “Amigos” ndive, ha “Papá Americano” ojoja haimete “Chico Familiar” ndive.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivel \"Chaos\" rehegua. Oñe’aprende jave peteĩ ñe’ẽ pytagua, umi 2-3 jasy tenondegua añoite hasy.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Reiporavovaʼerã pe série de téle ndahasyivéva reaprende hag̃ua umi idióma extranhéro. Ko nivel-pe, nañantendeporãi moõpa oĩ ñe’ẽ ñepyrũ ha ipaha ñe’ẽ pytaguápe. Rentende ramo peteĩ ñomongeta michĩmi peteĩ serie de televisión-pe, upéicharõ eñeha’ã esegui ehecha pe serie de televisión, natekotevẽi reheka opa ñe’ẽ nerentendeiva’ekue ñe’ẽryrúpe. Nderentendeporãiramo pe diálogo, upéicharõ embojere jey pe vidéo 1-2-3 vése. Emboja o umi diálogo ipukúva 1-2 segundo segmento-pe, taha e moõpa opyta térã orrespira actor. Upe rire oĩ ko’ã algoritmo:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Reikuaa porãpa pe ñomongeta ojejapo jey rire 1-2-3.</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Heẽ. Rosegi rohecha pe série de téle.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nahániri, jasegi pe algoritmo.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Rehendúpa jepi peteĩ ñe’ẽ oñentende’ỹva peteĩ ñe’ẽ pytaguápe omoheñóiva peteĩ ñe’ẽ térã ñe’ẽ mbyte térã heta ñe’ẽ peteĩ ñe’ẽ pytaguápe. Kóva ikatu ha'e peteĩ ñe'ẽ jepivegua (\"mesa\", \"ñande\", \"ky'a\", \"jajapo\") térã peteĩ ñe'ẽ oñemoambuéva peteĩ regla gramatical rupive (\"verdevéva\", \"ojejapóva\", \"chemba'e\"). Eñatendéke umi ñe’ẽ peteĩ ñe’ẽ ojeporúvaicha peteĩ situación específica-pe, ha ndaha’éi peteĩ ñe’ẽicha “verbo tiempo pasado irregular”-pe.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Peteĩchagua javy oiko ko’ápe reñapytĩramo de memória opaite papapy peteĩ jave. Ha reñeha'ãvo ere papapy \"5\", ojeobliga reipapa haguã papapy \"1\" guive papapy \"5\" peve.  Káda papapy oñeñongatuva’erã de memoria por separado; rejuhúta papapy “0” ha “1” jasy peteĩháme reaprende jave peteĩ ñe’ẽ pytagua papapy ojepuruvéva ramo, ha papapy “9” ojuhúta ndéve peteĩ par de jasy rire. Umi ñe’ẽ “che”, “che”, “apyka”, “che” ha’e irundy ñe’ẽ iñambuéva, natekotevẽi oñemboaty.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Eiporavo umi ñe’ẽ ojepuruvéva añoite reñongatu hag̃ua de memória ñe’ẽ pytaguápe. Reñeha’ã rire peteĩha nemandu’a peteĩ ñe’ẽ ne mandu’ápe, 15 minuto-pe nderejuhúiramo jey ko ñe’ẽ peteĩ serie de televisión-pe, upéicharõ reñembyesaráita ko ñe’ẽgui. Mokõiha ñeha’ã rire nemandu’a peteĩ ñe’ẽ rehe, reguerekóta 1 aravo rupi rejuhúvo ko ñe’ẽ peteĩ serie de TV-pe, mbohapyha ñeha’ã ha’e 8 aravo, irundyha ñeha’ã ha’e 24 aravo. Upéva he’ise, ko ñe’ẽ osẽva’erãha umi serie de televisión-pe py’ỹi ani haĝua nderesarái ko ñe’ẽgui. Pe aviõ ndohupytýiramo velocidad 180 kilómetro por hora ári, araka’eve ndodespegamo’ãi.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Heẽ. Katuete heta jey rehendu peteĩ ñe’ẽ ojekuaa’ỹva ñe’ẽ pytaguápe. Eñeha’ã eheka ko ñe’ẽ subtítulope ne ñe’ẽ teépe. Ndereikóiramo segúro rejuhúma hague pe palávra oĩ porãva peteĩ subtítulope ne idióma teépe, upéicharõ esalta upe palávra ótra ves. Oiméramo reime seguro, upéicharõ ehendu 1-2-3 jey pe parte ñomongetahápe oĩháme ko ñe’ẽ ikatu hağuáicha rehendu ha nemandu’a porã ko ñe’ẽre. Ha’éramo peteĩ ñe’ẽ añetehápe ojeporúva pytagua ñe’ẽme, upéicharõ rehecháta ko ñe’ẽ jey jey. Káda jejuhu rire ko ñe’ẽ ndive, oñembohetavéta ko ñe’ẽ ñeñongatuha ne mandu’ápe. ¡Ani reñatende umi palávra ndahetáivare! ! ¡Ndaipóri mba'everã! Ndaikatúiramo rejuhu peteĩ ñe’ẽjoaju nemandu’a hag̃ua peteĩ ñe’ẽre 10-20 aravo’i ryepýpe, upéicharõ eheja ko ñe’ẽ ambue jey g̃uarã.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nahániri.Eñemongu’e mombyryve algoritmo rupive.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Haimete opaite ñe’ẽ oĩva pytagua ñe’ẽme reikuaa, ha katu nerentendeporãi umi ñomongeta?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Heẽ. Péva he’ise pe apañuãi ojoajuha ñe’ẽtekuaa ndive. 20-30 segundo ryepýpe tekotevẽ oñehesa’ỹijo ñomongeta oĩva serie de televisión-pe, mba’e ñe’ẽ pytagua ha mba’éichapa ko’ã ñe’ẽ omoheñói peteĩ regla gramatical (“Si.., upéicharõ..”, “Oguerekova’erãmo’ã hikuái..”, “.. oñemopu’ãkuri..”). Reñandu ramo hasyetereiha ndéve kóva, upéicharõ esalta ko ñomongeta ambue jey.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Reikuaa porãramo mba’e ñe’ẽ pytagua omoheñói estructura gramatical peteĩ ñomongeta rehegua, eevalua mboy jeypa rejuhúta ko regla gramatical (“Che ajapóta”, “nderejuhúi”). Oiméramo repensa sa’i rehechaha peichagua construcción gramatical, upéicharõ ani rerrepeti ko diálogo peteĩ serie de televisión-pe. Ha’etéramo ndéve rejuhúva jepi ko’ãichagua expresión gramatical, upéicharõ ehendu ko diálogo serie de televisión-pe mbovymi jey. Ehendu porã koʼýte umi palávra oĩva pytagua ñeʼẽme omoheñóiva peteĩ regla gramatical, ha nemanduʼa hesekuéra peteĩ palávraicha, peteĩ rima. Por ehémplo, ojepronunsiaháicha nde teléfono número. \"1, 2, 3, 4, 5\" ipu porãve \"5, 6, 2, 2\" térã \"56, 22\"-gui. Are rehenduva'erã \"5, 6, 2, 2\" remboguata hag̃ua ko regla ñe'ẽtekuaa rehegua. “Ha’e tekotevẽ”, “Reikotevẽ porque” ha’e mokõi ñe’ẽ iñambuéva.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nahániri, elee pe subtítulo ha esegi ehecha pe série de téle.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">¡Opa pe párte hasyvéva! Ñañeha’ã hína ñañe’ẽ ambue ñe’ẽme.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Reimo’ãramo reguerekoha suficiente nivel rehecha haĝua serie de TV simple, upéicharõ ehechánte serie de TV 1-2 aravo al día remantene haĝua peteĩ idioma extranjero ne memoria-pe. Péicha 1-2 arýpe, reguahëta peteî nivel de entendimiento canal de televisión rehe. Ha katu pyaꞌete reguahẽséramo nivel ijyvatevévape, upéicharõ ñamoambue michĩmi algoritmo.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Rehendu memeva’erã umi ñe’ẽ oĩva pytagua ñe’ẽme omoheñóiva ñe’ẽtekuaa peteĩ ñe’ẽ pytaguápe. Péro upévare oguejy umi episodio ojehechavaʼekue umi série de télepe, ha upévare opyta pe ne vocabulario okakuaa. Mbaʼéichapa ikatu ñasolusiona ko provléma?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Ehecha serie de TV ijetu’úva rembohetave haĝua ne ñe’ẽryru; Ani rehesa’ỹijo ñe’ẽtekuaa ko’ã serie de TV-pe; Ehasa 70% nde tiempo ko'ã serie de TV-pe.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Oñemoarandu hagua ñe’ẽtekuaa, ojepuruva’erã serie de televisión oguerekóva mbovymi ñe’ẽ ojekuaa’ỹva peteĩ ñe’ẽ pytagua; ani reaprende de memoria ñe’ẽ rehecha jave ko’ã serie de televisión; Ehasa 30% nde tiempo ko'ã serie de TV-pe.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ko nivel-pe ikatu rembokatupyry ne ñe’ẽ. Ndereikuaaporãiramo pytagua ñe’ẽ pe nivel reñe’ẽsévape, tekotevẽta reaprende meme ñe’ẽ ha ñe’ẽtekuaa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Ñepyrũrã reñe’ẽva’erã tero, ñe’ẽtéva, ñe’ẽjoaju paha’ỹre.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>¡Eipuru ñe’ẽ ha ñe’ẽtekuaa regla nemandu’ava’ekue añoite umi 2-3 segundo tenondeguápe!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>¡Ani reiporu aranduka ha ñe’ẽryru!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>¡Ani rejepy'apy pe pronunciación correcta rehe!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Por ehémplo, erese pe fráse “Reho vaʼerã pe tienda-pe ha rejogua kamby”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Nde. Upépe. Tuichaiterei” ha'e nde ñeha'ã peteĩha ere haguã. Upe rire, reapunta pe tenda gotyo ha umi kamby botella nandi gotyo.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Kamby. Rejapova'erã” - nde mokõiha ñeha'ã peteĩ arapokõindýpe.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Nde. Revende. Ejogua. Kamby\" - mbohapy arapokõindýpe.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>¡Natekotevẽi ñamemorisa ko’ápe ñe’ẽ pytagua ojekuaa’ỹva ha ñe’ẽtekuaa regla!  Tekotevẽ reñehaʼã heta vése ere pe fráse, upéi ere ijeheguiete.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Vy'apavê! Ko’áĝa nde ha’e peteĩ ñe’ẽ tee. Pehendu ñe’ẽ pytagua ha oñeñe’ẽvo peteĩ ñe’ẽ pytagua oñemboguata pene apytu’ũ rupive pene apytu’ũ consciente oparticipa’ỹre.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Reguahẽvo pe nivel de serie de TV hasývape, ndapeseparái serie de TV ñe’ẽtekuaa rehegua ha serie de TV ñe’ẽryru rehegua. Ehecha serie de TV máxima velocidad-pe, eñeha’ã epytu’u sa’ive rehecha haĝua heta serie de TV ikatuháicha. Péro rentendevaʼerã la majoría umi diálogo oĩva peteĩ série de télepe reñeinteresa hag̃ua. Ñañamindu’u ñane akãme umi ñe’ẽ pytagua ojepuruvéva añoite ñomongetahápe káda 2-5 minuto ha ñahesa’ỹijo ñe’ẽtekuaa ñe’ẽjoaju oñentende’ỹva peteĩ serie de televisión-pe káda 3-10 minuto. Eñembopya'e meme, eñeha'ã ejapo sa'ive parada...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Pe problema principal ko nivel rehegua ha’e peñemboliga memeva’erãha pe’aprende haĝua. Repytuʼuse ha rehechase umi série de téle, péro ndaikatúi rejapo upéva. Rehendu porã meme vaʼerã umi diskúrso extranhéro rehecha jave umi série de téle.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Reñepyrũvo rentende umi serie de televisión compleja, sapy’ánte emboguejy umi canal de noticias extranjero. ¿Eimemapa listo rehasa haĝua pe nivel hasyvévape - pe nivel de canales de TV? Reikuaava’erã hetave ñomongeta canal de noticias extranjero-pe.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Umi ára iñepyrûháme reimeva'erã peteî estupor-pe péva napentendeigui ñe'ê pytaguáva canal de TV extranjero-pe. Eha’arõmi. La majoría umi palávra pytagua nerentendeiva ha rehendúva télepe haʼe hína umi añetehápe reikuaámava. Sapyʼami rire reñandúta reñepyrũmaha rentende. Pe algoritmo canal de TV-pe g̃uarã ojoguaite pe algoritmo serie de televisión compleja-pe g̃uarã ndive. Anínte rehecha umi canal de TV mbegue térã hasýva, ha’eháicha “Discovery Channel”, “Deporte”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Oñemohu’ãma pytagua ñe’ẽ ñembo’e.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Prueba matemática che método aikuaa haĝua pytagua ñe’ẽ.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Eaprende peteĩ idióma pytaguánte peteĩ jeýpe.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ani are guivéma restudia peteĩ idióma pytagua.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Eaprende peteĩ ñe’ẽ pytagua ára ha ára.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Línea hovy ha’e ñe’ẽ tesaráipe. Sa’ive restudia jave peteĩ ñe’ẽ pytagua, tuichavéta pe pendiente curva rehegua, hetave ñe’ẽ pytagua reñembyesarái (peteĩ mbo’epy pytagua mbo’epy pukukue ha’e 2 aravo, 1 aravo ha 30 minuto).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Pe línea sólida pytã ha’e nde meta reikuaa haĝua 1000 ñe’ẽ 100 árape.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Línea punteada verde - mbo’epy pukukue 1 aravo’i ára ha ára; oñemotenondévo de memoria 1000 ñe’ẽ 150 ára pukukue (línea sólida pytã + línea hovy 1 aravo’i).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Línea punteada hovy - mbo’epy pukukue ha’e 0,5 aravo ára ha ára; oñememorávo 1000 ñe’ẽ 400 ára pukukue (línea sólida pytã + línea hovy 30 minuto).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplicaciones rehegua</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplicaciones autores ombo'e haguã comprensión ohendúva ha oñe'êva oimeraêva ñe'ê ambuépe.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplicación Android oñembokatupyry haguã oñe'êvo ambue ñe'ême.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Hetave mba’e pe aplicación rehegua</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Umi problema principal oîva aprendizaje-pe</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Hetaiterei ñe’ẽ natekotevẽiva. Reñepyrũvo reaprende, tekotevẽnte rehendu ha reiporu umi 100–300 ñe’ẽ ojepuruvéva. Péro pe vida ordinaria-pe, rehendu peteĩ jeýpe pe idióma pytagua kompletoite. Upévare reaprende mbeguekatu. 70–80% ñe’ẽ noñeikotevẽi oñepyrũvo - ojoko ñanemandu’a hag̃ua ñe’ẽ iñimportánteva rehe. Ñande aplicación oipe’a ñe’ẽ natekotevẽiva ñe’ẽ pytaguágui.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Hasy jajuhu hag̃ua umi téxto iñinteresánteva. Hasy jajuhu hag̃ua aranduka ha página web pe ñe’ẽ ñaaprendévape. Ko aplicación-pe ikatu rehendu oimeraẽ aranduka ha tenda. Ikatu voi ojehai mbohapýha ñe’ẽme nde reikuaa’ỹva mba’eveichavérõ.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Conveniente oñeentrena haguã ojeho jave. Iporãvéva ñañembokatupyry hag̃ua ñañeʼẽ haʼe hína jaguata jave térã jaha jave ñambaʼapo jave. Ani hag̃ua remaña pantalla rehe, ikatu econtrola pe aplicación reiporúvo umi botón oĩva nde auricular, teléfono, mouse Bluetooth, mando a distancia térã joystick-pe.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Oñembosako’ívo tembiaporã</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Eiporavo ñe’ẽryru tuichakue. Ehechauka mboy ñe’ẽpa rembokatupyryse. Techapyrã, 100–300 ñe’ẽ. Katuete emboguejy AI ñembohasa. Hese’ỹre omba’apóta peteĩ ñe’ẽasahára jepivegua (Google térã Bing), ndoikuaáiva mba’éichapa ombohapeve jehaipyre.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Eiporavo ñe’ẽjoaju pukukue. Emombe’u ñe’ẽ michĩvéva ha tuichavéva pe aplicación omoñe’ẽtava peteĩ jeýpe. Ñañepyrũrã, iporãve jaiporavo 2-5 ñe’ẽ (térã jeroglífico).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Eiporavo ñe’ẽnguéra. Ehechauka ne ñe’ẽ teépe ha ambue ñe’ẽ restudiáva.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Oñemohenda umi control. Emohenda umi swipe térã botón nde teléfono ha auricular-pe mokõi tembiaporãme: eñe’ẽ ñe’ẽjoaju ko’ag̃agua peteĩ ñe’ẽ ambuépe; ehasa pe ñe’ẽjoaju oúvape ha eñe’ẽ ne ñe’ẽ teépe (péva ha’e pe tape iporãvéva reñembokatupyry hag̃ua).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Mba’éichapa oñembokatupyry</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Emboguejy oimeraẽ hendápe pe téxto oĩva peteĩ sítio de Internétpe térã peteĩ lívrope. Pe app omoñe’ẽta pe ñe’ẽjoaju peteĩha ne ñe’ẽ teépe.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Eñehaʼã ere hatã ko fráse pe idióma reaprendévape.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Emboguejy pe botón rehendu hag̃ua ko ñe’ẽjoaju ambue ñe’ẽme. Embojoja nde opción AI opción ndive.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Emboguejy pe botón oúva. Pe app omoñe’ẽta pe ñe’ẽjoaju oúva ne ñe’ẽ teépe.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Umi mba’ekuaarã aplicación rehegua</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Oipeꞌa umi tenda oĩva ficha ha archivo-pe tembipuru guive (FB2, EPUB, DOCX, TXT ha archivo).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Omoñe’ẽ jehaipyre ñe’ẽ tee ha pytaguápe iñambuéva velocidad-pe. Ikatu rembovevýi ñe’ẽ pytaguáva rentende porãve hag̃ua.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Ombohasa jehaipyre umi traductor incorporado rupive térã AI reiporavóva rupive.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Oipytyvõ umi servicio ojoajúva OpenAI ndive: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Omba’apo tapykue gotyo. Ikatu embogue pantalla, moñe’ẽrã ha jehaipyre jesareko oñemotenondéta.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Oipytyvõ control oimeraẽva botón rehegua: teléfono-pe, mouse Bluetooth-pe, control remoto térã teclado-pe.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome extensión oñembokatupyry haguã comprensión ohendúva ñe’ẽ pytaguáva rehegua.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Hetave mba’e pe aplicación rehegua</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Umi apañuãi tenondegua oñemoarandu haguã ñe’ẽ</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Oñepyrũvo oñembokatupyry, peteĩ tapicha ohenduva’erã umi 100–300 ñe’ẽ ojepuruvéva añoite. Péro ñeʼẽ jepiguápe oñehendupaite umi ñeʼẽ oĩva pytaguápe. Péva rupi, mbeguekatueterei oñemoarandu. Ñepyrũrã, 70–80% ñe’ẽ noñeikotevẽi. Haʼekuéra ointerferi mante ñanemanduʼa hag̃ua umi palávra prinsipálre. Upévare, ñande aplicación oipe’a ñe’ẽ natekotevẽiva ñe’ẽgui.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Oĩ umi vidéo oporohekomboʼéva oñehenduhápe umi palávra isensíllova añoite. Péro haʼekuéra ningo aburridoiterei, ha umi hénte oheja ostudia. Ikatu gueteri rejuhu umi vidéo iñinteresánteva ñanemboʼéva umi cinco idióma ojeguerohoryvévape g̃uarã ko múndope. Ambue ñe’ẽme g̃uarã haimete ndaikatúi ojejapo upéva. Péro umi hénte oaprendese umi idióma oimeraẽichagua vidéogui, por ehémplo umi ohecháva káda día.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Ñembosako'i</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Eiporavo ñe’ẽryru tuichakue. Ehechauka mboy ñe’ẽpa rembokatupyryse. Techapyrã, 100 guive 300 ñe’ẽme.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Emboguata AI ñembohasa. Kóva ha’e peteĩ mba’e tekotevẽva. AI’ỹre, omba’apóta ñembohasa jepivegua ha ñe’ẽ rupive Google térã Bing-gui.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Eiporavo ñe’ẽnguéra. Emombeʼu porãkena ne idióma ha mbaʼe idiómapa restudia hína.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Emohenda pe paso rebobinado rehegua. Eiporavo pe tiempo de rebobina ha tenonde gotyo. Umi oñepyrũvape g̃uarã, pe opción iporãvéva ha’e 1 segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Mba’éichapa oñembokatupyry</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Emboguejy oimeraẽ hendápe pe téxto oĩva peteĩ sítio de Internétpe térã peteĩ lívrope. Pe app omoñe’ẽta pe ñe’ẽjoaju peteĩha ne ñe’ẽ teépe.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Eñehaʼã ere hatã ko fráse pe idióma reaprendévape.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Emboguejy pe botón rehendu hag̃ua ko ñe’ẽjoaju ambue ñe’ẽme. Embojoja nde opción AI opción ndive.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Emboguejy pe botón oúva. Pe app omoñe’ẽta pe ñe’ẽjoaju oúva ne ñe’ẽ teépe.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Pytyvõ</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Pe aranduka ha página web ndojehepyme’ẽi. Pe método nepytyvõramo, emombe’u ambue tapichápe térã ehai pe ohaívape.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Aranduka</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Mba’éichapa ikatu oiko ñandehegui ñe’ẽ pytagua 4 jasy rire”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Umi contacto rehegua</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Sitio ñe’ẽ</h2>"
+    }
+  }
+}

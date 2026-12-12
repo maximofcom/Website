@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "te",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"పదాలను గుర్తుంచుకోవడానికి మరియు మర్చిపోవడానికి టైమ్‌టేబుల్\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"te\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>4 నెలల్లో విదేశీ భాషల మాతృభాషగా ఎలా మారాలి - మాక్సిమోవ్ అలెగ్జాండర్</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"బుక్ మాక్సిమోవ్ అలెగ్జాండర్: విదేశీ భాషలను నేర్చుకునే శీఘ్ర పద్ధతి. ఒక పేజీలో అన్ని అధ్యాయాలు.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"4 నెలల్లో విదేశీ భాషల మాతృభాషగా ఎలా మారాలి\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"విదేశీ భాషలను నేర్చుకునే శీఘ్ర పద్ధతి: మొదటిది, వ్యాకరణాన్ని క్రామ్ చేయకుండా గ్రహణశక్తిని వినడం. ఆన్‌లైన్‌లో పుస్తకాన్ని పూర్తి చేయండి.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/te/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"బుక్ కవర్: 4 నెలల్లో విదేశీ భాషల మాతృభాషగా ఎలా మారాలి\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"4 నెలల్లో విదేశీ భాషల మాతృభాషగా ఎలా మారాలి\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"విదేశీ భాషలను నేర్చుకునే శీఘ్ర పద్ధతి: మొదటిది, వ్యాకరణాన్ని క్రామ్ చేయకుండా గ్రహణశక్తిని వినడం. ఆన్‌లైన్‌లో పుస్తకాన్ని పూర్తి చేయండి.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"బుక్ కవర్: 4 నెలల్లో విదేశీ భాషల మాతృభాషగా ఎలా మారాలి\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"4 నెలల్లో విదేశీ భాషల మాతృభాషగా ఎలా మారాలి\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"te\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/te/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"విదేశీ భాషలను నేర్చుకునే శీఘ్ర పద్ధతి: మొదటిది, వ్యాకరణాన్ని క్రామ్ చేయకుండా గ్రహణశక్తిని వినడం. ఆన్‌లైన్‌లో పుస్తకాన్ని పూర్తి చేయండి.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"సైట్ విభాగాలు\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"కాంతి మరియు చీకటి థీమ్‌ను మార్చండి\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">సైట్ భాష</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">సైట్ భాష</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>బాహ్య లైబ్రరీలు లేకుండా HTML, CSS మరియు JavaScript</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"te\",\"loadError\":\"పుస్తక వచనాన్ని లోడ్ చేయడంలో విఫలమైంది: డేటా ఫైల్‌ను తనిఖీ చేయండి.\",\"themeToDark\":\"చీకటి థీమ్‌ను ప్రారంభించండి\",\"themeToLight\":\"లైట్ థీమ్‌ని ప్రారంభించండి\"};</script>"
+    }
+  ]
+}

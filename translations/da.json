@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "da",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Gå til bogkapitler</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Bog</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ansøgninger</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Støtte</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Sådan bliver du fremmedsprog som modersmål på 4 måneder</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Den hurtigste metode til at lære fremmedsprog.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Hovedideen med metoden er hurtigt at opnå en auditiv forståelse af tv-kanaler, forstå den generelle betydning uden at analysere detaljerne. Hele bogen er nedenfor: klik på et kapitel for at udvide det.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Læs en bog</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Forfatterens ansøgninger</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Støt forfatteren</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Bog</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Den hurtigste metode til at lære fremmedsprog.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Hovedideen med min metode er hurtigt at opnå en lydmæssig forståelse af tv-kanaler, forstå den generelle betydning uden at forstå detaljerne. Du lærer ikke et fremmedsprog, du bliver et fremmedsprog som modersmål. Tv-kanaler har høj hastighed og høj tæthed af talt sprog, som giver dig mulighed for at opnå maksimal grammatik og ordforråd. På dette niveau vedligeholdes og udvikles et fremmedsprog ubesværet. Og dit mål er at nå dette niveau, ellers vil det tage evigheder at lære et fremmedsprog.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Det næste trin er at se så mange tv-serier, film og tv-serier som muligt hver dag og prøve at forstå detaljerne i udenlandsk tale. Om seks måneder vil du forstå op til 80 procent af udenlandsk tale.  Om et par år mere vil du forstå op til 95 procent af udenlandsk tale. Efter at have forstået udenlandske tv-kanaler på gehør, vil det være nemt at lære at læse, skrive og tale et fremmedsprog.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Læs ikke bøger eller undertekster på et fremmedsprog, hvis du ikke forstår fremmedsproget ved gehør.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Bøger, undertekster er talesprog konverteret fra det auditive system til det visuelle system. Det er som at konvertere lugt og smag til tekst: \"Banan er kartofler og sukker.\" Skriftsprog er en af ​​måderne at komprimere og overføre talesprog på, så det er umuligt at lære et fremmedsprog på denne måde. Sammenlign f.eks. størrelsen af ​​en lille dialog i en film, som du har gemt som en videofil, en lydfil og en tekstfil. Forskellen mellem disse filer er tusindvis af gange - tror du, det er unødvendig information?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>For eksempel sætningen \"Hvad laver du i dag?\" er den eneste måde du kan skrive det på. I talesprog har denne sætning tusindvis af udtaler. Det afhænger af egenskaberne for modersmålet:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Modersmål</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Bopæl</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Social status</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Talefejl, sygdomme</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>En person er begrænset af spektret af sit modersmål, det vil sige, han taler og hører ved bestemte lydfrekvenser. Derfor kan han kun ved disse frekvenser høre fremmedsprog og tale fremmedsprog.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingvistik reducerer det endeløse talesprog til et lille antal ord og grammatiske regler. Samtidig komplicerer lingvistik specifikt skriftsproget, hvilket flytter os endnu længere væk fra det oprindelige talesprog.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Hvad er hieroglyfisk skrift? Dette er, når stavningen af ​​et ord og dets transskription adskiller sig fra hinanden. Og det viser sig, at engelsk og arabisk også er delvis hieroglyfisk skrift, ligesom det kinesiske sprog. Hvordan er det muligt at lære et fremmedsprog på denne måde?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Du kan læse udenlandske bogstaver, som du vil, såsom bogstavet \"A\" som bogstavet \"B\", bogstavet \"B\" som \"274\", bogstavet \"C\" som \"ABC\" og så videre! Men dette forhindrer dig ikke i at forstå et skrevet fremmedsprog. På den måde opretter du din egen version af et fremmedsprog, men hvis du vil kommunikere med en fremmedsprogstalende som modersmål, vil I ikke kunne forstå hinanden. Dette sker for eksempel, hvis du lærer et fremmedsprog ved hjælp af lærebøger, tutorials, hvor fonetikken i et fremmedsprog tilnærmelsesvis beskrives af lydene fra dit modersmål.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Er det muligt at træne dine muskler bare mentalt? Hvorfor tror du, at du på denne måde kan lære at forstå fremmed tale ved gehør (bevægelse af trommehinderne). Eller lære at tale et fremmedsprog (bevægelse af læbernes og tungens muskler)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Et rigtigt \"fremmedsprog\" betyder at høre et \"fremmedsprog\" og nødvendigvis se et \"fremmedsprog\". Hvis du kun lytter til udenlandsk tale, men ikke ser den fulde sammenhæng, så ved du ikke præcis, hvad der foregår. Man skal gætte alt fra bogen, men det er umuligt at beskrive alt. Dette rejser problemet med, hvordan man vælger den korrekte oversættelse til et fremmedord blandt flere muligheder.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Hvis du lærer et fremmedsprog gennem tv-serier med undertekster på et fremmedsprog, så lærer du faktisk to forskellige fremmedsprog på samme tid - et skriftsprog og et talesprog. Og fordi det menneskelige visuelle system er ti gange stærkere end det auditive system, husker man et fremmedord som et billede af flere fremmede bogstaver, og lydordet undertrykkes af dette billede. Derfor er det meget nemt at lære at læse på et fremmedsprog, og det er umuligt at lære at lytte til tv-serier på et fremmedsprog.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Hvilke fremmedord skal du huske nu, hvilke ord senere, og hvilke ord du aldrig skal huske.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Det sværeste, når man lærer et fremmedsprog, er ordforråd. Næsten alle de fremmedord, som du forsøgte at huske, glemmer du efter et stykke tid. Grunden til dette er meget enkel, hjernens vigtigste superkraft er at glemme. Dit modersmål bliver også konstant glemt og regenereret, fordi du konstant lytter, taler og tænker på dit modersmål. Det vil sige, at jo mindre du lytter, taler og tænker på dit modersmål eller fremmedsprog, jo mindre er dit ordforråd.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Det er umuligt at huske et fremmedord første gang! Hvert forsøg du gør på at huske et fremmedord (tid brugt ca. 5-30 sekunder pr. ord), eller hvis du hører dette fremmedord i film eller tekster (mindre end et sekund pr. ord), øger ordets \"lagringstid\" i din hukommelse.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Det første forsøg på at huske et fremmedord - \"lagringstiden\" for et fremmedord i din hukommelse er omkring 15 minutter (se Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Andet forsøg på at huske et fremmedord eller den første genkendelse af et fremmedord i en film eller tekst.. 1 time.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Tredje forsøg på at huske et fremmedord eller anden genkendelse af et fremmedord i en film eller tekst.. 8 timer.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Det fjerde forsøg på at huske et fremmedord eller den tredje genkendelse af et fremmedord i en film eller tekst.. 24 timer.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Vær opmærksom på forskellen på, hvor lang tid det tager at huske et fremmedord, og hvor lang tid det tager at gentage dette fremmedord én gang. Forskellen er 100 gange, men effekten er den samme!!! Derfor, for ikke at spilde tid på at huske fremmedord, bør du konstant gennemgå dit ordforråd. Hvad kunne være bedre end tv-nyhedskanaler, der gentager 100-300 ord i minuttet for dig?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Hvorfor er kort med fremmedord ubrugelige? Lad os sige, at du vil huske det fremmede ord \"papaya\". Hver dag læser og hører du tusind fremmedord. Hyppigheden af ​​dette ord i teksten er én gang pr. 20.000 ord, det vil sige, du vil se dette ord en gang hver tredje uge og vil glemme dette ord efter 15 minutter. Hvor mange sådanne ord har du? Næsten alt...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Det er derfor, efter mange års studier af et fremmedsprog, er dit ordforråd flere dusin ord. Men hvis du ser tv-kanaler med en hastighed på 100-200 ord i minuttet i flere timer om dagen, så kan du huske så sjældne ord som \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Det viser sig, at hvert ord har sin egen hastighed, når du kan huske dette ord. Hvis din lytteforståelseshastighed er lavere, vil du helt sikkert glemme dette ord.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Sådan lærer du et fremmedord korrekt og hurtigt.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>For eksempel vil du huske det fremmede ord \"fugl\". På dit modersmål lyder dette fremmedord nogenlunde som \"træ\", \"rødt\", \"hjul\". \"Fugl\" og \"træ\" er ikke gode nok muligheder for at huske ordet udenad. Endnu et forsøg. Det ser ud til, at dette fremmedord lyder omtrent som ordene \"arbejde\", \"kylling\" på dit modersmål. \"Kylling\" er en fantastisk mulighed for at huske et fremmedord.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Det er som om du ikke lærer et fremmedsprog, men du udvider dit modersmål med synonymer. Og så skifter du fra dit modersmål til et fremmedsprog ved at ændre din interne frekvens, ligesom du skifter fra dit modersmål til et uanstændigt sprog.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Hvordan ville du svare på spørgsmålet \"ha ha ha?\" (hyppighed af et bestemt fremmedsprog)? Jeg tror, ​​dit svar ville være \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammatik forhindrer dig i at lære et fremmedsprog.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Du skal selvstændigt analysere fremmed tale og huske hver \"grammatisk regel\" som ét ord. Meget vigtigt, der bør ikke være nogen grammatik: adjektiver, substantiver, femogtyvende passiv form af fremtidig tid. Når du definerer ordet \"arbejde\" som et verbum, overbelaster du dig selv med unødvendig information, der forhindrer dig i at lære et fremmedsprog. Dit mål er ikke at huske en grammatisk regel, men at øve dig, indtil den bliver helt automatisk, som på dit modersmål.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammatik er en pseudovidenskab. For eksempel, hvis tallet \"5\" ofte findes efter tallet \"26\" i daglig tale, så er dette en grammatisk regel. Hvis et andet tal optræder efter tallet \"26\", så er dette en undtagelse eller et formsprog. Derfor beskriver grammatikken kun 5-10% af det talte sprog. Det vil sige, at grammatik er matematik, som består af tyve til tredive cifre (a, m, s...), men her er to gange to ikke lig med fire.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Hvis det utænkelige sker, og du husker al grammatikken, så vil du ikke være i stand til at kommunikere med indfødte. Har du set, hvor langsomt folk taler ved hjælp af grammatikbøger? Dette skyldes, at deres hjerneprocessorer er overbelastede med grammatiske regler. Hvorfor taler disse mennesker senere uden pause? Fordi de gradvist automatiserer grammatikken på et fremmedsprog. \"Rapper\" \"Rimer\" \"MCing.\" \"La-la-la.\" Hvorfor huske al matematik fra et fremmedsprog. Du kan begynde at rime med det samme og gradvist øge kompleksiteten af ​​grammatikreglerne.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Lær kun ét fremmedsprog ad gangen.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Vær ikke grådig! Lær ikke to eller flere fremmedsprog på samme tid, ellers lærer du ikke noget sprog. Eksempel:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Hvis du lærer to fremmedsprog sekventielt, vil du bruge seks måneder på hvert fremmedsprog.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Hvis du studerer to fremmedsprog på samme tid, vil du bruge 2 år på det. Hvis du studerer to fremmedsprog på samme tid, vil du bruge 2 år på det (antallet af fremmedsprog, der studeres samtidigt i kraft af to).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Hver dag skal der være 5-10 lektioner á 10-5 minutter.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>I alt bør varigheden af ​​undervisningen være en time eller mere hver dag! Opnå minimumsintervaller mellem lektionerne. Jo længere pause der er mellem klasserne, jo flere fremmedord glemmes (se Wikipedia \"Ebbinghaus Curve\"). 10 lektioner á 5 minutter hver er bedre end 5 lektioner á 10 minutter hver. Jo længere lektionerne er, jo dårligere er din produktivitet... Begræns lektionens varighed til højst 10-15 minutter. Hvis du har overskredet tidsfristerne, skal du sørge for at stoppe lektionen og gå og spise, slappe af og lege. Minimumsvarigheden af ​​lektionen er ikke begrænset, for eksempel gå på toilettet og se din yndlings tv-serie der på samme tid. Eksempel:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Du har to timers undervisning i et fremmedsprog en gang om ugen. Lad os sige, at du har lært 100 ord udenad i en lektion. Ebbinghaus-kurven anslår, at du efter en uge vil være i stand til at huske omkring 10-20 ord. Men på grund af dit forsøg på at huske for mange fremmedord på én gang og en meget lang lektion, vil du kun kunne huske 0-5 ord.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Du har fem lektioner af fem minutter hver dag. Du husker 15 nye fremmedord om dagen og gentager fremmedord fra tidligere lektioner. Således vil du inden for en uge huske 100 fremmedord.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Alle fremmedsprog har samme vanskeligheder.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>En anden fantastisk effekt af min metode er, at alle fremmedsprog har samme vanskeligheder. Kinesisk = engelsk = russisk = tyrkisk og så videre. Lad os prøve at beregne:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Antallet af ord på alle fremmedsprog er næsten det samme.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kompleksiteten af ​​europæiske og asiatiske sprog er næsten den samme.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Efter min erfaring lærer uuddannede mennesker fremmedsprog hurtigere.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Hvad gør østlige sprog sværere end andre sprog? Skrivning! På europæiske sprog har hver lyd sit eget bogstav, og på kinesisk har hvert ord sin egen karakter, som er tusind gange mere kompleks. Selv når man studerer \"lette\" europæiske sprog, undertrykker læsning på et fremmedsprog fuldstændig lytteforståelsen; når man lærer kinesisk, bliver det hele til et mareridt...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Hvordan er det muligt at tale et fremmedsprog, men ikke forstå fremmedsproget efter gehør?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Har du hørt, hvor usædvanligt mennesker, der er født døve, taler? Selvom de kontrollerer hver bevægelse af deres tunge, læber, vejrtrækning for den \"korrekte\" udtale af hver lyd, bogstav, ord. Men de hørte aldrig talen! Forsøg derfor ikke at tale et fremmedsprog, før du kan forstå dette fremmedsprog ved gehør. Dumme mennesker skaber et paradoks ved hjælp af grammatiske formler, når en person kan \"tale\" et fremmedsprog, men ikke forstår fremmed tale ved gehør.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Har du virkelig brug for korrekt udtale på et fremmedsprog? Hvis ja, så lyt og tal meget på et fremmedsprog, og din hjerne vil tune din udtale. Hvorfor taler du dit modersmål uden accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>At læse bøger højt for at forbedre din udtale på et fremmedsprog er kedeligt.  Og sange er den bedste mulighed! Jeg valgte rap for at øve mig i udtale. Jo højere jo bedre. Du behøver ikke at huske mange sange. Du behøver kun at huske en eller to sange på et fremmedsprog, for vi træner vores tunge og læber til at udtale et fremmedsprogs fonemer.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Hvorfor har du brug for at se nogen tale et fremmedsprog?  Når du ser talerens bevægelser, er det lettere for dig at forstå hans tale. Senere, når du forsøger at tale et fremmedsprog, vil du ubevidst gentage talerens bevægelser.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Kan du ikke høre eller har svært ved at høre nogle fonemer fra et fremmedsprog?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Har du svært ved at høre nogle bogstaver eller ord fra et fremmedsprog? Bare rolig, dette vil ikke forhindre dig i at lære et fremmedsprog. Læg for eksempel mærke til, hvordan du selv forvrænger dit modersmål. Studer ikke fonetik af et fremmedsprog.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Har du set et interessant eksperiment med tekst, hvor alle bogstaver i ord er tilfældige, bortset fra første og sidste bogstav? Men teksten er stadig forståelig! Dette sker også, når man lærer et fremmedsprog. Nogle bogstaver på et fremmedsprog hører du med det samme, nogle bogstaver begynder du først at høre efter et par måneder.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Nogle sprog har flere o'er, såsom vietnamesisk. Eller flere bogstaver \"s\", som for eksempel på russisk. Hvordan forklarer man forskellen mellem dem? Den eneste udvej er at se og lytte til et fremmedsprog i lang tid.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Kunne du tænke dig at lære at reparere din bil? Du behøver sjældent at reparere din bil, og det tager lang tid at lære. Derfor foretrækker du at kontakte et autoværksted. Vil du lære at skrive? Kan du i det mindste skrive som en kunstig intelligens? Ingen..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Hvilket niveau af fremmedsprog har en rengøringsassistent og oversætter brug for?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Hvilket niveau af fremmedsprog har du brug for? Vil du arbejde som simultantolk i Kina eller rejse rundt i Frankrig? Måske vil du overraske alle med din perfekte udtale, et ordforråd på 100 millioner ord? Hvis du har brug for et fremmedsprog til hverdagskommunikation, vil træning og support ikke tage dig meget tid.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Hvis du ønsker at arbejde i Saudi-Arabien eller Kina i en kort periode, hvorfor har du så brug for arabisk eller kinesisk? Hvorfor skulle du bruge seks måneder på at lære et fremmedsprog, hvis du kun har brug for et fremmedsprog i et år?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Hvis du snart skal til udlandet i længere tid, så træne din lytteforståelse af fremmed tale så meget som muligt. Et par måneder før du rejser til et andet land, skal du aktivere din udenlandske tale.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Skal du af sted om 1-2 år, så træne også din lytteforståelse af fremmed tale så meget som muligt. Og når du når det ønskede niveau af et fremmedsprog, så skal du bevare fremmedsproget i hukommelsen ved hjælp af tv-kanaler (standby-tilstand). Og aktivér også din tale et par måneder før du rejser til et andet land.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Aldersgrænse 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Påstanden om, at børn lærer et fremmedsprog hurtigere end voksne, er noget sludder. Voksne analyserer grammatik hurtigere og husker fremmedord hurtigere. Jeg tror, ​​det er grunden til, at børn under 14-15 år ikke bør lære fremmedsprog. Børn tilbringer 7-10 år i deres modersmålsmiljø for at nå det niveau, som voksne når på seks måneder. Hvis forældre eller jævnaldrende ikke har modersmål, vil børn ikke kunne et fremmedsprog. Du må ikke plage dine børn med fremmedsprog! Hvis du ikke er sikker på, at dine børn skal studere eller arbejde i et andet land, så lad være med at tvinge dem til at lære et fremmedsprog.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmer til træning af ordforråd, grammatik, lytning på et fremmedsprog og tale på et fremmedsprog.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Hvis du vil lære et fremmedsprog, så brug ikke film, podcasts, brug kun tv-serier, anime. Fordi hver film, tegneserie har sit eget unikke ordforråd. Og du skal lytte til de mest almindelige ord på et fremmedsprog i lang tid for at huske disse ord. For eksempel så du en film om læger og lærte ordet \"stetoskop\" udenad på et fremmedsprog. Så ser du en film om dinosaurer, og ordet \"stetoskop\" er glemt. Som et resultat tabte du 10-30 sekunder.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ikke alle tv-serier er egnede til at lære et fremmedsprog. Hvis du lærer amerikansk engelsk, så ignorer alle tv-shows med britiske og italienske accenter. Dette er det samme som at lære 2-3-4 fremmedsprog på samme tid. Først skal du lære amerikansk engelsk, derefter kan du nemt lære britiske og indiske accenter.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Min metode bruger kun én undertekst:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>De første undertekster er de originale undertekster, som oversættes af enhver onlineoversætter (f.eks. automatisk oversættelse fra YouTube) til dit modersmål. Onlineoversætteren har nogle gange problemer med grammatik. Men Online Translator laver en god oversættelse af ord under hensyntagen til den generelle kontekst.  Dette sparer os for at gætte oversættelsen af ​​ord fra 10-20 muligheder i ordbogen. Og især dine ubrugelige forsøg på at huske alle oversættelsesmulighederne for et fremmedord. Det er meget vigtigt, at rækkefølgen af ​​de oversatte ord i underteksten er næsten den samme som i den originale video. Og vigtigst af alt kan du ikke læse på et fremmedsprog: ordbøger, originale undertekster, bøger, hvis du ikke har nået niveauet for lytteforståelse for udenlandske tv-kanaler.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>De anden undertekster er de originale undertekster. Brug dem for eksempel til internationale optagelsesprøver.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Inden du lærer et fremmedsprog, skal du vælge tv-serier med en høj tæthed af dialog. Hvis det er en ukendt tv-serie, så se den lidt på dit modersmål for at vurdere kvaliteten, kompleksiteten og tætheden af ​​dialogen i tv-serien.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabellen viser tv-serien, som jeg plejede at lære engelsk. Prøv at reducere antallet af overgange fra simple tv-serier til komplekse tv-kanaler. Men øg gradvist sværhedsgraden af ​​tv-serier, så der ikke kommer for mange nye ord og grammatikregler.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Ordforråd.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammatik.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Tale.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Indgangsniveau.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV-serien Alf, Friends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV-serien Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Gennemsnitligt niveau.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV-serien American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Højt niveau.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV-serien The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Flydende lytteforståelse af tv-kanaler.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Hvis du ikke har fundet en serie eller anime på det ønskede fremmedsprog, så brug enhver video med undertekster (Youtube, Netflix, kunstig intelligens).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Der er ingen grund til at se tv-serier fra begyndelsen til den allersidste sæson, eller at forstå tv-serier fuldt ud efter gehør. Se nogle gange mere komplekse tv-serier eller udenlandske tv-kanaler; hvis du forstår den generelle betydning af dialogerne, så spring til det næste kompleksitetsniveau i tv-serien. For eksempel begynder du efter fire sæsoner af Friends at forstå det meste af dialogen i The Big Bang Theory, og spring derefter til at se The Big Bang Theory. Og hvis du efter fem sæsoner af The Simpsons er begyndt at forstå de politiske kommentatorer på CNN, så gå videre til højeste niveau...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Jeg var træt af at lære et fremmedsprog ved hjælp af en tv-serie, så jeg så samtidig 3-5 tv-serier af lige kompleksitet, og skiftede mellem dem hvert 2.-5. minut. For eksempel er tv-serien \"Two and a Half Men\" den samme i kompleksitet som tv-serien \"Friends\", og \"American Dad\" er omtrent lig med \"Family Guy.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Niveau \"Kaos\". Ved at lære et fremmedsprog er det kun de første 2-3 måneder, der er vanskelige.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Du bør vælge den nemmeste tv-serie til at lære fremmedsprog. På dette niveau forstår vi ikke, hvor begyndelsen og slutningen af ​​ord i fremmed tale er. Hvis du forstår lidt dialog i en tv-serie, så sørg for at fortsætte med at se tv-serien, ingen grund til at slå alle de ord, du ikke forstår, op i ordbogen. Hvis du ikke forstår dialogen, så spol videoen 1-2-3 gange tilbage. Opdel lange dialoger i 1-2 sekunders segmenter, såsom hvor skuespilleren holder pause eller trækker vejret. Dernæst er følgende algoritme:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Forstod du dialogen efter 1-2-3 gentagelser?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ja. Vi fortsætter med at se tv-serien.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nej. Vi følger algoritmen.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Hører du ofte et uforståeligt ord i en fremmed tale, der danner et ord eller et halvt ord eller flere ord i en fremmed tale? Dette kan være et standardord (\"bord\", \"vi\", \"beskidt\", \"gør\") eller et ord, der er modificeret af en grammatisk regel (\"grønnere\", \"færdig\", \"min\"). Lær ord udenad som et ord, der bruges i en specifik situation, og ikke som et ord i formen \"uregelmæssig datid verbum\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Den samme fejl sker her, når du husker alle tallene på samme tid. Og når du forsøger at sige tallet \"5\", er du tvunget til at tælle fra tallet \"1\" til tallet \"5\".  Hvert nummer skal huskes separat; du vil støde på tallene \"0\" og \"1\" i den første måned af at lære et fremmedsprog som de mest almindelige tal, og tallet \"9\" vil støde på dig et par måneder senere. Ordene \"jeg\", \"min\", \"stol\", \"mig\" er fire forskellige ord, der er ingen grund til at gruppere dem.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Vælg kun de mest almindelige ord at huske i fremmed tale. Efter dit første forsøg på at huske et ord i din hukommelse, hvis du inden for 15 minutter ikke støder på dette ord i en tv-serie igen, så vil du glemme dette ord. Efter dit andet forsøg på at huske et ord, vil du have omkring 1 time til at støde på dette ord i en tv-serie, det tredje forsøg er 8 timer, det fjerde forsøg er 24 timer. Det vil sige, at dette ord bør optræde i tv-serier ofte nok til, at du ikke glemmer dette ord. Hvis flyet ikke får fart over 180 kilometer i timen, vil det aldrig lette.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ja. Du har helt sikkert hørt et ukendt ord i fremmed tale flere gange. Prøv at finde dette ord i underteksten på dit modersmål. Hvis du ikke er sikker på, at du har fundet det rigtige ord i en undertekst på dit modersmål, så spring det ord over næste gang. Hvis du er sikker, så lyt til den del af dialogen 1-2-3 gange, hvor dette ord er placeret, for at høre og huske dette ord godt. Hvis det er et rigtigt almindeligt ord i fremmed tale, så vil du se dette ord igen og igen. Efter hvert møde med dette ord vil lagringsperioden for dette ord i din hukommelse øges. Vær ikke opmærksom på sjældne ord! Bekæmp trangen til at huske alle ordene på et fremmedsprog, som du ikke forstår! Det nytter ikke noget! Hvis du ikke kan finde et synonym til at huske et ord inden for 10-20 sekunder, så lad dette ord blive til næste gang.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nej. Flyt længere langs algoritmen.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Du kender næsten alle ordene på et fremmedsprog, men du forstår ikke dialogerne?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ja. Det betyder, at problemet er relateret til grammatik. Inden for 20-30 sekunder skal du analysere dialogen i tv-serien, hvilke fremmedord og hvordan disse ord danner en grammatisk regel (\"Hvis.., så..\", \"De skulle have..\", \".. blev bygget..\"). Hvis du føler, at det er for svært for dig, så spring denne dialog over næste gang.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Hvis du forstår, hvilke fremmedord, der danner den grammatiske struktur i en dialog, skal du vurdere, hvor ofte du støder på denne grammatiske regel (\"jeg vil\", \"du vil ikke\"). Hvis du tror, ​​du sjældent ser sådan en grammatisk konstruktion, så gentag ikke denne dialog i en tv-serie. Hvis det forekommer dig, at du ofte støder på sådanne grammatiske udtryk, så lyt til denne dialog i tv-serien et par gange mere. Lyt særligt omhyggeligt til de ord i fremmed tale, der danner en grammatisk regel, og husk dem som ét ord, et rim. For eksempel som udtalen af ​​dit telefonnummer. \"1, 2, 3, 4, 5\" lyder bedre end \"5, 6, 2, 2\" eller \"56, 22.\" Du skal lytte til \"5, 6, 2, 2\" i lang tid for at automatisere denne grammatikregel. \"Han skal\", \"Du har brug for fordi\" er to forskellige ord.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nej. Læs underteksten og fortsæt med at se tv-serien.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Den sværeste del er forbi! Vi forsøger at tale et fremmedsprog.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Hvis du mener, at du har niveau nok til at se simple tv-serier, så se bare tv-serier 1-2 timer om dagen for at bevare et fremmedsprog i din hukommelse. Således vil du inden for 1-2 år nå et niveau af forståelse for tv-kanaler. Men hvis du hurtigt vil nå det højeste niveau, så lad os ændre algoritmen lidt.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Du skal hele tiden lytte til de ord i fremmed tale, der udgør et fremmedsprogs grammatik. Men på grund af dette falder antallet af sete episoder af tv-serier, og derfor stopper væksten i dit ordforråd. Hvordan løser man dette problem?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Se udfordrende tv-serier for at øge dit ordforråd; Analyser ikke grammatikken i disse tv-serier; Brug 70 % af din tid på disse tv-serier.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>For at studere grammatik, brug tv-serier med et lille antal ukendte ord på et fremmedsprog; husk ikke ord, når du ser disse tv-serier; Brug 30 % af din tid på disse tv-serier.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>På dette niveau kan du træne din tale. Hvis du ikke forstår fremmedsprog på det niveau, du ønsker at tale, bliver du nødt til at fortsætte med at lære ordforråd og grammatik.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>I begyndelsen skal du tale uden endelser af substantiver, verbum, idiomer.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Brug kun ord og grammatikregler, som du huskede inden for de første 2-3 sekunder!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Brug ikke lærebøger og ordbøger!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Du skal ikke bekymre dig om den korrekte udtale!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>For eksempel vil du sige sætningen \"Du skal gå i butikken og købe mælk\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Du. Der. Meget\" er dit første forsøg på at sige. Dernæst peger du i retning af butikken og mod de tomme flasker med mælk.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Mælk. Du skal\" - dit andet forsøg på en uge.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Du. Sælg. Shop. Mælk\" - om tre uger.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ingen grund til at huske ukendte fremmedord og grammatikregler her!  Du skal prøve at sige sætningen flere gange, så siger du den automatisk.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Tillykke! Du er nu en native speaker. At lytte til fremmed tale og tale et fremmedsprog behandles af din hjerne uden deltagelse af dit bevidste sind.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Når man kommer på niveau med svære tv-serier, adskiller man ikke tv-serier for grammatik og tv-serier for ordforråd. Se tv-serier med maksimal hastighed, prøv at holde mindre pause for at se så mange tv-serier som muligt. Men man skal forstå det meste af dialogen i en tv-serie for at være interesseret. Husk kun de hyppigste fremmedord i dialoger hvert 2.-5. minut og analyser grammatikken i uforståelige sætninger i en tv-serie hvert 3.-10. minut. Sæt konstant fart på, prøv at gøre færre stop...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Hovedproblemet med dette niveau er, at du konstant skal tvinge dig selv til at lære. Man vil gerne slappe af og se tv-serier, men det kan man ikke. Du skal hele tiden lytte nøje til fremmed tale, når du ser tv-serier.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Når du begynder at forstå komplekse tv-serier, tænd nogle gange udenlandske nyhedskanaler. Er du klar til at komme videre til det sværeste niveau - niveauet af tv-kanaler? Du bør forstå det meste af dialogen på udenlandske nyhedskanaler.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>De første par dage vil du være i stupor på grund af, at du ikke forstår udenlandsk tale på udenlandske tv-kanaler. Vent lidt. De fleste af de fremmedord, du ikke forstår, som du hører på tv, er dem, du faktisk allerede kender. Efter et stykke tid vil du føle, at du er begyndt at forstå. Algoritmen for tv-kanaler er den samme som algoritmen for komplekse tv-serier. Bare se ikke langsomme eller svære tv-kanaler, såsom \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Indlæring af fremmedsprog er afsluttet.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematisk bevis på min metode til at lære fremmedsprog.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Lær kun ét fremmedsprog ad gangen.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Studer ikke et fremmedsprog i lang tid.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Lær et fremmedsprog hver dag.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Gule streger er glemte ord. Jo mindre du studerer et fremmedsprog, jo større hældning på kurven, jo flere fremmedord glemmer du (varigheden af ​​en fremmedsprogslektion er 2 timer, 1 time og 30 minutter).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Den røde ubrudte linje er dit mål at lære 1000 ord på 100 dage.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Grøn stiplet linje - lektionsvarighed 1 time hver dag; huske 1000 ord på 150 dage (rød ubrudt linje + gul linje 1 time).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Blå stiplet linje - lektionens varighed er 0,5 time hver dag; huske 1000 ord på 400 dage (rød ubrudt linje + gul linje 30 minutter).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ansøgninger</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Forfatterens ansøgninger om undervisning i lytteforståelse og tale på ethvert fremmedsprog.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android-applikation til at øve sig i at tale på et fremmedsprog.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mere om ansøgningen</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>De vigtigste problemer i læring</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>For mange unødvendige ord. Når du begynder at lære, behøver du kun at høre og bruge de 100–300 mest almindelige ord. Men i det almindelige liv hører man hele fremmedsproget på én gang. På grund af dette lærer du langsomt. 70–80 % af ordene er ikke nødvendige i starten - de forstyrrer at huske vigtige ord. Vores applikation fjerner unødvendige ord fra fremmed tale.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Det er svært at finde interessante tekster. Det er svært at finde bøger og hjemmesider på det sprog, du lærer. I denne applikation kan du lytte til alle bøger og websteder. De kan endda være skrevet på et tredje sprog, som du slet ikke kender.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Praktisk at træne på farten. Den bedste måde at øve tale på er, mens du går eller på vej til arbejde. For at undgå at se på skærmen kan du styre applikationen ved hjælp af knapper på dine hovedtelefoner, telefon, Bluetooth-mus, fjernbetjening eller joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Forberedelse til arbejde</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Vælg ordbogens størrelse. Angiv, hvor mange ord du vil træne. For eksempel 100–300 ord. Sørg for at slå AI-oversættelse til. Uden det fungerer en almindelig oversætter (Google eller Bing), som ikke ved, hvordan man forenkler teksten.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Vælg sætningens længde. Angiv minimums- og maksimumsord, som programmet vil læse på én gang. Til at begynde med er det bedre at vælge 2-5 ord (eller hieroglyffer).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Vælg sprog. Angiv dit modersmål og det fremmedsprog, du studerer.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Indstil kontroller. Tildel swipes eller knapper på din telefon og hovedtelefoner til to handlinger: indtal den aktuelle sætning på et fremmedsprog; gå videre til den næste sætning og indtal den på dit modersmål (dette er den bedste måde at øve sig på).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hvordan man træner</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik hvor som helst i teksten på en hjemmeside eller i en bog. Appen læser den første sætning på dit modersmål.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Prøv at sige denne sætning højt på det sprog, du lærer.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik på knappen for at høre denne sætning på et fremmedsprog. Sammenlign din mulighed med AI's mulighed.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik på næste knap. Appen læser den næste sætning på dit modersmål.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Applikationsfunktioner</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Åbner websteder i faner og filer fra enheden (FB2, EPUB, DOCX, TXT og arkiver).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Læser tekst på modersmål og fremmedsprog ved forskellige hastigheder. Du kan bremse fremmed tale for at forstå det bedre.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Oversætter tekst gennem indbyggede oversættere eller gennem AI efter eget valg.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Understøtter tjenester, der er kompatible med OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Fungerer i baggrunden. Du kan slukke for skærmen, læsning og teksthåndtering fortsætter.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Understøtter kontrol af alle knapper: på telefonen, Bluetooth-mus, fjernbetjening eller tastatur.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome-udvidelse til at øve lytteforståelse af fremmed tale.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mere om ansøgningen</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>De største problemer med at lære sprog</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>I begyndelsen af ​​træningen bør en person kun høre de 100-300 mest almindelige ord. Men i almindelig tale høres alle et fremmedsprogs ord. På grund af dette er indlæringen meget langsom. I starten er 70–80 % af ordene ikke nødvendige. De forstyrrer kun at huske hovedordene. Derfor fjerner vores applikation unødvendige ord fra tale.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Der er undervisningsvideoer, hvor der kun høres simple ord. Men de er meget kedelige, og folk holder op med at studere. Du kan stadig finde interessante undervisningsvideoer til de fem mest populære sprog i verden. For andre sprog er dette næsten umuligt. Men folk vil gerne lære sprog fra enhver form for video, såsom dem, de ser hver dag.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Forberedelse</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Vælg ordbogens størrelse. Angiv, hvor mange ord du vil træne. For eksempel fra 100 til 300 ord.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktiver AI-oversættelse. Dette er et must. Uden AI vil almindelig oversættelse og stemmehandling fra Google eller Bing fungere.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Vælg sprog. Angiv venligst dit modersmål og det sprog, du studerer.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Indstil tilbagespolingstrinnet. Vælg tilbage- og frem-tid. For begyndere er den bedste mulighed 1 sekund.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hvordan man træner</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik hvor som helst i teksten på en hjemmeside eller i en bog. Appen læser den første sætning på dit modersmål.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Prøv at sige denne sætning højt på det sprog, du lærer.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik på knappen for at høre denne sætning på et fremmedsprog. Sammenlign din mulighed med AI's mulighed.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik på næste knap. Appen læser den næste sætning på dit modersmål.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Støtte</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Bogen og hjemmesiden er gratis. Hvis metoden hjalp dig, så fortæl andre om den eller skriv til forfatteren.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Bog</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Sådan bliver du fremmedsprog som modersmål på 4 måneder\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontaktpersoner</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Webstedets sprog</h2>"
+    }
+  }
+}

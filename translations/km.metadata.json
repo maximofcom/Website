@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "km",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"តារាងពេលវេលាសម្រាប់ទន្ទេញ និងបំភ្លេចពាក្យ\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"km\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>របៀបក្លាយជាអ្នកនិយាយភាសាបរទេសក្នុងរយៈពេល 4 ខែ - Maximov Alexander</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"សៀវភៅ Maximov Alexander: វិធីសាស្រ្តរហ័សនៃការរៀនភាសាបរទេស។ ជំពូកទាំងអស់នៅលើទំព័រមួយ។\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"របៀបក្លាយជាអ្នកនិយាយភាសាបរទេសក្នុងរយៈពេល 4 ខែ\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"វិធីសាស្រ្តរហ័សនៃការរៀនភាសាបរទេស៖ ទីមួយ ការស្តាប់យល់ ដោយមិនបាច់វេយ្យាករណ៍។ បំពេញសៀវភៅតាមអ៊ីនធឺណិត។\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/km/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"ក្របសៀវភៅ៖ របៀបក្លាយជាអ្នកនិយាយភាសាបរទេសក្នុងរយៈពេល ៤ ខែ\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"របៀបក្លាយជាអ្នកនិយាយភាសាបរទេសក្នុងរយៈពេល 4 ខែ\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"វិធីសាស្រ្តរហ័សនៃការរៀនភាសាបរទេស៖ ទីមួយ ការស្តាប់យល់ ដោយមិនបាច់វេយ្យាករណ៍។ បំពេញសៀវភៅតាមអ៊ីនធឺណិត។\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"ក្របសៀវភៅ៖ របៀបក្លាយជាអ្នកនិយាយភាសាបរទេសក្នុងរយៈពេល ៤ ខែ\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"របៀបក្លាយជាអ្នកនិយាយភាសាបរទេសក្នុងរយៈពេល 4 ខែ\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"km\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/km/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"វិធីសាស្រ្តរហ័សនៃការរៀនភាសាបរទេស៖ ទីមួយ ការស្តាប់យល់ ដោយមិនបាច់វេយ្យាករណ៍។ បំពេញសៀវភៅតាមអ៊ីនធឺណិត។\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"ផ្នែកគេហទំព័រ\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"ប្តូរប្រធានបទពន្លឺ និងងងឹត\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">ភាសាគេហទំព័រ</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">ភាសាគេហទំព័រ</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>HTML, CSS និង JavaScript ដោយគ្មានបណ្ណាល័យខាងក្រៅ</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"km\",\"loadError\":\"បរាជ័យក្នុងការផ្ទុកអត្ថបទសៀវភៅ៖ ពិនិត្យឯកសារទិន្នន័យ។\",\"themeToDark\":\"បើកដំណើរការរចនាប័ទ្មងងឹត\",\"themeToLight\":\"បើករចនាប័ទ្មពន្លឺ\"};</script>"
+    }
+  ]
+}

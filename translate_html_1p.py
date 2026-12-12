@@ -45,6 +45,7 @@ SEGMENT = re.compile(
 )
 TAG = re.compile(r"(<[^>]+>)")
 PAUSE = 5.0
+BACKOFF = (20.0, 40.0, 80.0, 160.0, 300.0)
 
 
 def log(*a):
@@ -95,8 +96,8 @@ def put_translation(fragment, translated):
     return "".join(parts)
 
 
-def translate_one(opener, text, src, dst):
-    """One request for one segment. Returns the translated string."""
+def request_translation(opener, text, src, dst):
+    """One request for one piece of text. Returns the translated string."""
     query = urllib.parse.urlencode(dict(END_PARAMS, sl=src, tl=dst, q=text))
     request = urllib.request.Request(
         END_POINT + "?" + query,
@@ -115,6 +116,25 @@ def translate_one(opener, text, src, dst):
     if isinstance(data, list) and data and isinstance(data[0], list):
         return "".join(seg[0] for seg in data[0] if seg and seg[0])
     return "".join(x for x in data if isinstance(x, str))
+
+
+def translate_one(opener, text, src, dst):
+    """Request one segment, retrying dropped connections and empty answers."""
+    error = None
+    for attempt in range(len(BACKOFF) + 1):
+        if attempt:
+            wait = BACKOFF[attempt - 1]
+            log("  retry %d after %d s: %s" % (attempt, wait, error))
+            time.sleep(wait)
+        try:
+            result = request_translation(opener, text, src, dst).strip()
+        except Exception as exc:  # network, HTTP and JSON failures are retried
+            error = exc
+            continue
+        if result:
+            return result
+        error = "empty translation"
+    raise RuntimeError("translation failed after retries: " + str(error))
 
 
 class Translator:

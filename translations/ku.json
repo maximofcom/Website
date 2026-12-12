@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ku",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Biçe ser beşên pirtûkê</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Pirtûk</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Applications</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Alîkarî</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Meriv çawa di 4 mehan de bibe axaftvanê zimanên biyanî</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Rêbaza herî bilez a fêrbûna zimanên biyanî.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Fikra sereke ya rêbazê ev e ku meriv zû bigihîje têgihiştinek bihîstî ya kanalên televîzyonê, têgihîştina wateya gelemperî, bêyî analîzkirina hûrguliyan. Tevahiya pirtûkê li jêr e: ji bo berfirehkirina beşê li ser bikirtînin.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Pirtûkekê bixwîne</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Serlêdanên Nivîskar</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Piştgiriya nivîskar</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Pirtûk</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Rêbaza herî bilez a fêrbûna zimanên biyanî.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Fikra sereke ya rêbaza min ev e ku ez zû bigihîjim têgihîştina bihîstwerî ya kanalên televîzyonê, têgihîştina wateya gelemperî, bêyî ku hûrguliyan fam bikim. Hûn fêrî zimanekî biyanî nabin, hûn dibin xwediyê zimanê biyanî. Kanalên televîzyonê xwedan leza bilind û ziravbûna zimanê axaftinê ne, ku dihêle hûn rêziman û peyvan herî zêde bi dest bixin. Di vê astê de, zimanekî biyanî bê hewldan tê parastin û pêşxistin. Û armanca we ew e ku hûn bigihîjin vê astê, wekî din hînbûna zimanek biyanî dê her dem bigire.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Pêngava din ev e ku hûn her roj bi qasî ku pêkan rêzefîlm, fîlim û pêşandanên TV-yê temaşe bikin, hewl bidin ku hûrguliyên axaftina biyanî fam bikin. Di şeş mehan de hûn ê ji sedî 80 ji axaftina biyanî fêm bikin.  Di çend salên din de, hûn ê ji sedî 95 ji axaftina biyanî fam bikin. Piştî ku bi guhê kanalên televîzyonê yên biyanî têgihîştin, hînbûna xwendin, nivîsandin û axaftina bi zimanekî biyanî dê hêsan be.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Heger hûn zimanê biyanî bi guhê xwe fêm nekin pirtûk û jêrnivîsên bi zimanekî biyanî nexwînin.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Pirtûk, jêrnivîs zimanê axaftinê ji pergala bihîstinê veguherîne pergala dîtbar. Mîna ku bêhn û tama xwe veguherîne nivîsê: \"Banana kartol û şekir e.\" Zimanê nivîskî yek ji awayên çewisandin û veguheztina zimanê axaftinê ye, lewra fêrbûna zimanekî biyanî bi vî awayî ne mimkûn e. Mînakî, mezinahiyên diyalogek piçûk di fîlimek de ku we wekî pelek vîdyoyê, pelek deng û pelek nivîsê tomar kiriye, bidin ber hev. Cûdahiya van pelan bi hezaran carî ye - hûn difikirin ku ev agahdariya nepêwist e?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Mînak hevoka \"tu îro çi dikî?\" tenê awayê ku hûn dikarin wê binivîsin e. Di zimanê axaftinê de ev hevok bi hezaran bilêvkirinên xwe hene. Ew bi taybetmendiyên axaftvanê zikmakî ve girêdayî ye:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Zimanê zikmakî</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Cihê rûniştinê</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Rewşa civakî</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Kêmasiyên axaftinê, nexweşî</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Mirov ji aliyê spektora zimanê xwe yê zikmakî ve tê sînorkirin, ango bi hin frekansên dengan diaxive û dibihîze. Li gorî vê yekê, tenê di van frekansan de ew dikare zimanên biyanî bibihîze û bi zimanên biyanî biaxive.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Zimannasî zimanê axaftinê yê bêdawî bi hejmareke hindik peyvan û qaîdeyên rêzimanî kêm dike. Di heman demê de zimannasî bi taybetî zimanê nivîskî tevlîhev dike, ev jî me ji zimanê axaftinê yê resen dûrtir dike.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Nivîsandina hieroglifîk çi ye? Ev dema ku rastnivîsîna peyvekê û veguheztina wê ji hev cuda dibe. Û diqewime ku Îngilîzî û Erebî jî bi qismî nivîsandina hieroglifî ne, mîna zimanê Çînî. Çawa dibe ku bi vî awayî fêrbûna zimanek biyanî?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Hûn dikarin herfên biyanî wekî ku hûn dixwazin bixwînin, wekî tîpa \"A\" wekî herfa \"B\", tîpa \"B\" wekî \"274\", tîpa \"C\" wekî \"ABC\" û hwd! Lê ev ê nehêle ku hûn zimanek biyanî ya nivîskî fam bikin. Bi vî awayî, hûn guhertoya xwe ya zimanek biyanî diafirînin, lê heke hûn bixwazin bi axaftvanek xweya zimanek biyanî re têkilî daynin, hûn ê nikaribin hevdu fêm bikin. Ev diqewime, bo nimûne, heke hûn bi alîkariya pirtûkên dersê, fêrbûnên fêrî zimanek biyanî bibin, ku fonetîka zimanek biyanî bi qasî dengên zimanê weya zikmakî tê vegotin.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Ma gengaz e ku meriv masûlkeyên xwe tenê bi derûnî perwerde bike? Çima hûn difikirin ku bi vî awayî hûn dikarin fêr bibin ku axaftina biyanî bi guh (tevgera guhên guh) fêm bikin. An jî fêrî axaftina bi zimanekî biyanî (livîna masûlkeyên lêv û ziman) bibe?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Zimanê biyanî” yê resen tê wateya bihîstina “zimanê biyanî” û pêwîstî dîtina “zimanekî biyanî”. Ger hûn tenê li axaftina biyanî guhdarî bikin, lê naveroka tevahî nabînin, wê hingê hûn bi rastî nizanin ka çi diqewime. Divê hûn ji pirtûkê her tiştî texmîn bikin, lê ne gengaz e ku hûn her tiştî binirxînin. Ev yek pirsgirêka ku meriv ji çend vebijarkan çawa wergera rast ji bo peyvek biyanî hilbijêrin derdixe holê.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ger hûn bi rêzefîlmên televîzyonê bi jêrnivîsên bi zimanek biyanî zimanek biyanî fêr bibin, wê hingê hûn di heman demê de du zimanên biyanî yên cihêreng fêr dibin - zimanek nivîskî û zimanek axaftinê. Û ji ber ku sîstema dîtbarî ya mirov deh qat ji sîstema bihîstinê bi hêztir e, peyva biyanî wek wêneya çend tîpên biyanî tê bîra mirov û peyva dengî bi vê wêneyê tê tepisandin. Ji ber vê yekê fêrbûna xwendina bi zimanekî biyanî pir hêsan e, û ne gengaz e ku meriv fêrî guhdarîkirina rêzefîlmên bi zimanekî biyanî bibe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kîjan peyvên biyanî divê tu niha, kîjan peyvan paşê û kîjan peyvan qet ezber nekî.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Dema fêrbûna zimanekî biyanî tişta herî dijwar peyv e. Hema bêje hemû peyvên biyanî yên ku te hewl da bi bîr bîne, piştî demekê tu ji bîr dikî. Sedema vê yekê pir hêsan e, hêza serekî ya mejî jibîrkirin e. Zimanê we yê zikmakî jî her tim tê jibîrkirin û nûjenkirin ji ber ku hûn bi zimanê xwe yê zikmakî her tim guhdarî dikin, diaxivin û difikirin. Ango bi zimanê xwe yê zikmakî yan biyanî çiqasî kêm guhdarî bike, biaxive û bifikire, ew qas ferhengoka te kêm dibe.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ne mimkûn e ku cara yekem peyva biyanî were bîra xwe! Her hewildana ku hûn dikin ji bo bîrkirina peyveke biyanî (dema ku ji her peyvê re bi qasî 5-30 saniye derbas dibe) an jî heke hûn vê peyva biyanî di fîlm an nivîsan de bibihîzin (ji her peyvê ji saniyeyekê kêmtir) \"dema hilanînê\" ya peyvê di bîra we de zêde dike.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Yekem hewla bîranîna peyvek biyanî - \"jiyana hilanînê\" ya peyvek biyanî di bîra we de bi qasî 15 hûrdem e (li Wikipedia \"Ebbinghaus Curve\" binêre.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Hewldana duwem ji bo bibîranîna peyveke biyanî yan jî yekem naskirina peyveke biyanî di fîlm yan nivîsekê de.. 1 saet.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Hewldana sêyem ji bo bîranîna peyveke biyanî an jî naskirina duyemîn a peyva biyanî di fîlm an nivîsekê de.. 8 saet.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Hewldana çaremîn ji bo bîranîna peyveke biyanî yan jî naskirina sêyem a peyveke biyanî di fîlm yan nivîsekê de.. 24 saet.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Bala xwe bidin ferqa di navbera ku tê bîra peyveke biyanî û çend caran dubarekirina vê peyva biyanî carekê. Cûdahî 100 carî ye, lê bandor heman e!!! Ji ber vê yekê, ji bo ku hûn wextê xwe di ezberkirina peyvên biyanî de winda nekin, divê hûn bi berdewamî ferhenga xwe binirxînin. Çi dikare ji kanalên nûçeyan ên TV-yê yên ku di her deqeyê de 100-300 peyvan dubare dikin ji we re çêtir be?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Çima kartên bi peyvên biyanî bêkêr in? Em bêjin hûn dixwazin peyva biyanî \"papaya\" bînin bîra xwe. Her roj hezar peyvên biyanî dixwînin û dibihîzin. Ferqa vê peyvê di nivîsê de ji 20.000 peyvan carekê ye, ango hûn ê her sê hefteyan carekê vê peyvê bibînin û piştî 15 deqîqeyan dê vê peyvê ji bîr bikin. Çend gotinên te yên wiha hene? Hema hema her tişt ...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Loma jî piştî gelek salan xwendina zimanekî biyanî, ferhenga te bi dehan peyvan e. Lê heke hûn rojê çend demjimêran bi leza 100-200 peyvan di hûrdemê de li kanalên televîzyonê temaşe bikin, wê hingê hûn dikarin peyvên hindik ên wekî \"papaya\" bi bîr bînin.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Dema ku hûn dikarin vê peyvê ezber bikin, derdikeve holê ku her peyv bi leza xwe heye. Ger leza têgihîştina weya bihîstinê kêmtir be, wê hingê hûn ê bê guman vê peyvê ji bîr bikin.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Meriv çawa peyvek biyanî rast û zû fêr dibe.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Bo nimûne, hûn dixwazin peyva biyanî \"çûk\" bi bîr bînin. Di zimanê we yê zikmakî de, ev peyva biyanî bi qasî \"dar\", \"sor\", \"teker\" dixuye. \"Çûk\" û \"dar\" ji bo ezberkirina peyvê vebijarkên têra xwe ne baş in. Yek hewlek din. Ji we re dixuye ku ev peyva biyanî di zimanê we yê zikmakî de bi qasî peyvên \"kar\", \"mirîşk\" dixuye. \"Mîşk\" ji bo ezberkirina peyvek biyanî vebijarkek hêja ye.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Mîna ku tu fêrî zimanekî biyanî nebî, lê tu zimanê xwe yê zikmakî bi hevwateyan berfirehtir dikî. Û paşê bi guheztina frekansa xweya navxweyî, hûn ji zimanê xwe yê zikmakî derbasî zimanekî biyanî dibin, çawa ku hûn ji zimanê xwe yê zikmakî derbasî zimanekî nebaş dibin.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Hûn ê çawa bersiva pirsa \"ha ha ha\" bidin? (frekansa zimanekî biyanî)? Ez difikirim ku bersiva we dê \"la la la\" be.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Rêziman rê li ber fêrbûna zimanekî biyanî digire.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Pêdivî ye ku hûn serbixwe axaftina biyanî analîz bikin û her \"qanûna rêzimanî\" wekî yek peyvê bibîr bînin. Pir girîng e, divê rêziman tune be: rengdêr, navdêr, forma pasîf a bîst û pêncemîn a dema bê. Dema ku hûn peyva \"xebat\"ê wekî lêker pênase dikin, hûn xwe bi agahdariya nepêwist bar dikin ku nahêle hûn fêrî zimanek biyanî bibin. Armanca we ne ezberkirina qaîdeyek rêzimanî ye, lê ew e ku hûn pratîkê bikin heya ku ew bi tevahî otomatîk bibe, wekî di zimanê weya zikmakî de.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Rêziman zanayiyeke sexte ye. Mînakî, heke di axaftina devkî de hejmara \"5\" bi gelemperî piştî hejmara \"26\" tê dîtin, wê hingê ev qaîdeyek rêzimanî ye. Ger jimareyek din li dû hejmara \"26\" be, wê hingê ev îstîsnayek an îdyomek e. Ji ber vê yekê rêziman tenê %5-10ê zimanê axaftinê vedibêje. Yanî rêziman matematîk e, ku ji bîst-sîh reqeman (a, m, s...) pêk tê, lê li vir du car du nabe çar.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ger tiştê ku nayê fikirîn çêbibe û hûn hemî rêziman bi bîr bînin, wê hingê hûn ê nikaribin bi axaftvanên xwemalî re têkilî daynin. We dît ku meriv çiqas hêdî hêdî bi karanîna pirtûkên rêzimanê diaxivin? Ev ji ber ku pêvajoyên mejiyê wan bi qaîdeyên rêzimanî zêde têne barkirin. Çima ev kes paşê bê rawestan diaxivin? Ji ber ku hêdî hêdî rêzimana zimanekî biyanî otomatîk dikin. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Çima hemû matematîka zimanekî biyanî ezber bikin. Hûn dikarin tavilê dest bi qafiye bikin, hêdî hêdî tevliheviya rêzimanan zêde bikin.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Di carekê de tenê zimanekî biyanî fêr bibin.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Xemgîn nebe! Di heman demê de du an çend zimanên biyanî hîn nebin, wekî din hûn ê fêrî tu zimanî nebin. Mînak:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ger hûn du zimanên biyanî li pey hev fêr bibin, hûn ê şeş ​​mehan li ser her zimanê biyanî derbas bikin.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ger hûn di heman demê de du zimanên biyanî bixwînin, hûn ê 2 salan jê re derbas bikin. Ger hûn di heman demê de du zimanên biyanî dixwînin, wê hingê hûn ê 2 salan li ser wê derbas bikin (hejmara zimanên biyanî yên ku di hevdemî de hatine xwendin bi hêza duyan).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Divê her roj 5-10 dersên 10-5 deqeyî bên dayîn.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Bi tevahî, dirêjahiya dersan divê her roj saetek an bêtir be! Di navbera dersan de navberên herî kêm bi dest bixin. Di navbera dersan de rawestana dirêjtir, ew qas peyvên biyanî têne jibîrkirin (li Wîkîpediya \"Kurveya Ebbinghaus\" binêre). 10 dersên her yek ji 5 deqîqeyan ji 5 dersên her yek ji 10 deqîqeyan çêtir in. Ders çiqas dirêj bibin, berhemdariya we ewqas xerabtir dibe... Dema dersê ji 10-15 deqîqeyan zêdetir bisînor bikin. Ger we sînorên demê derbas kir, bê guman dersê rawestînin û biçin xwarinê, rehet bibin û bilîzin. Demjimêra herî kêm a dersê ne tixûbdar e, mînakî, biçin tuwaletê û li wir di heman demê de rêzefîlmên xweya bijare temaşe bikin. Mînak:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Heftê carekê dersa zimanê biyanî ya du saetan heye. Em bêjin ku we di yek dersê de 100 peyvan ezber kir. Ebbinghaus Curve texmîn dike ku piştî hefteyekê hûn ê karibin nêzîkî 10-20 peyvan bînin bîra xwe. Lê ji ber hewildana we ya jiberkirina gelek peyvên biyanî di carekê de û derseke pir dirêj, hûn ê tenê 0-5 peyvan bi bîr bînin.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Hûn her roj pênc dersên pênc deqeyan hene. Hûn rojê 15 peyvên biyanî yên nû ezber dikin û peyvên biyanî yên dersên berê dubare dikin. Bi vî rengî, di nav hefteyekê de hûn ê 100 peyvên biyanî bînin bîra xwe.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Hemî zimanên biyanî xwedî heman zehmetiyê ne.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Bandorek din a fantastîk a rêbaza min ev e ku hemî zimanên biyanî xwedî heman dijwariyê ne. Çînî = Îngilîzî = Rûsî = Tirkî û hwd. Ka em hewl bidin ku hesab bikin:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Hejmara peyvan di hemû zimanên biyanî de hema hema yek e.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Tevliheviya zimanên Ewropî û Asyayî hema hema yek e.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Li gorî ezmûna min, mirovên nexwenda zimanên biyanî zûtir fêr dibin.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Çi zimanên rojhilatî ji zimanên din dijwartir dike? Nivîs! Di zimanên ewropî de her dengek herfa xwe heye û di çînî de jî her peyvek taybetmendiya xwe heye ku hezar carî tevlihevtir e. Tewra dema xwendina zimanên Ewropî yên “hêsan” jî, xwendina bi zimanekî biyanî têgihîştina guhdarîkirinê bi tevahî ditepisîne; dema fêrbûna Çînî, ev hemû dibe kabûsek...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Çawa dibe ku meriv bi zimanekî biyanî biaxive, lê bi guhê zimanê biyanî fêm neke?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ma we bihîstiye ku mirovên ku kerr ji dayik bûne çawa bi rengek neasayî diaxivin? Her çend ew her tevgera ziman, lêv, nefesê ji bo bilêvkirina \"rast\" a her deng, herf, peyvê kontrol dikin. Lê wan qet axaftin nebihîst! Ji ber vê yekê, hewl nekin ku bi zimanek biyanî bipeyivin, berî ku hûn bi guhê vî zimanê biyanî fêm bikin. Mirovên ehmeq bi formulên rêzimanî paradoksekê diafirînin, dema ku mirov dikare bi zimanekî biyanî \"biaxive\", lê bi guhê axaftina biyanî fam neke.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ma bi rastî hewcedariya we bi bilêvkirina rast bi zimanek biyanî heye? Ger erê, wê hingê bi zimanekî biyanî pir guhdarî bikin û biaxivin û mêjiyê we dê bilêvkirina we xweş bike. Çima tu bi zimanê xwe yê zikmakî bê zarava diaxivî?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Xwendina pirtûkan bi dengekî bilind ji bo baştirkirina bilêvkirina xwe bi zimanekî biyanî bêzar e.  Û stran bijareya çêtirîn in! Min rap hilbijart da ku bilêvkirinê bikim. Çiqas bilind be ewçend baştir. Ne hewce ye ku hûn gelek stranan ezber bikin. Tenê lazim e meriv yek an du stranan bi zimanekî biyanî ezber bike, ji ber ku em ziman û lêvên xwe ji bo bilêvkirina fonemên zimanekî biyanî perwerde dikin.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Çima hûn hewce ne ku kesek bi zimanek biyanî biaxivin bibînin?  Dema ku hûn tevgerên axaftvan dibînin, ji we re hêsantir e ku hûn axaftina wî fêm bikin. Dûv re, gava ku hûn hewl bidin ku bi zimanek biyanî biaxivin, hûn ê bêhiş van tevgerên axaftvan dubare bikin.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Hûn nikarin dibihîzin an jî di bihîstina hin fonemên zimanekî biyanî de dijwarî heye?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Di bihîstina hin tîp an peyvên zimanekî biyanî de zehmetiya te heye? Xem meke, ev ê nehêle ku hûn fêrî zimanek biyanî bibin. Bala xwe bidinê, bo nimûne, hûn bi xwe çawa zimanê xwe yê zikmakî berevajî dikin. Fonetîka zimanekî biyanî nexwîne.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>We ceribandinek balkêş a bi nivîsê re dît ku hemî tîpên peyvan tesadufî ne, ji bilî tîpên yekem û paşîn? Lê nivîs hîn jî têgihîştî dimîne! Ev jî dema fêrbûna zimanekî biyanî dibe. Hin tîpên zimanekî biyanî hûn yekser dibihîzin, hin tîpên ku hûn tenê piştî çend mehan dest pê dikin.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Hin ziman gelek o hene, wek Viyetnamî. An jî çend tîp \"s\", wek mînak di rûsî de. Meriv çawa cûdahiya di navbera wan de vedibêje? Yekane rê ew e ku mirov demeke dirêj temaşe û guhdarîkirina zimanekî biyanî bike.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Ma hûn dixwazin fêr bibin ka meriv çawa otomobîla xwe tamîr dike? Hûn kêm kêm hewce ne ku hûn gerîdeya xwe tamîr bikin, û hînbûna wê demek dirêj digire. Ji ber vê yekê, hûn tercîh dikin ku bi dikanek tamîrkirina otomobîlan re têkilî daynin. Ma hûn dixwazin fêrî nivîsandinê bibin? Hûn dikarin bi kêmanî wekî îstîxbarata çêkirî binivîsin? Na..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Paqijker û wergêrek pêdivî bi kîjan astê zimanê biyanî heye?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Çi asta zimanê biyanî ji te re pêwîst e? Ma hûn dixwazin li Chinaînê wekî wergêrek hevdem bixebitin an li dora Fransa rêwîtiyê bikin? Dibe ku hûn dixwazin her kesî bi bilêvkirina xweya bêkêmasî, ferhengek ji 100 mîlyon peyvan re şaş bikin? Ger ji bo danûstendina rojane hewceyê zimanek biyanî be, wê hingê perwerdehî û piştgirî dê ji we re pir wext negire.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ger hûn dixwazin ji bo demek kurt li Erebistana Siûdî an Chinaînê bixebitin, wê hingê çima hûn hewceyê Erebî an Çînî ne? Çima hûn ê şeş ​​mehan bi fêrbûna zimanek biyanî derbas bikin heke hûn tenê salek hewceyê zimanek biyanî ne?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ger hûn ê di demek nêz de ji bo demek dirêj biçin derveyî welêt, wê hingê têgihîştina xweya guhdarî ya axaftina biyanî bi qasî ku gengaz perwerde bikin. Çend meh beriya ku hûn biçin welatekî din, axaftina xwe ya biyanî çalak bikin.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ger hûn ê di nav 1-2 salan de derkevin, wê hingê têgihîştina xweya guhdarî ya axaftina biyanî jî bi qasî ku gengaz perwerde bikin. Û gava ku hûn bigihîjin asta xwestî ya zimanek biyanî, wê hingê divê hûn bi alîkariya kanalên TV-yê (moda standby) zimanê biyanî di bîranînê de biparêzin. Û her weha, çend meh beriya ku hûn biçin welatek din, axaftina xwe çalak bikin.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Sînorê temen 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Îdiaya ku zarok ji mezinan zûtir fêrî zimanê biyanî dibin, bêwate ye. Kesên mezin rêziman zûtir analîz dikin û peyvên biyanî zûtir ji bîr dikin. Li gorî min ji ber vê yekê divê zarokên di bin 14-15 salî de hînî zimanên biyanî nebin. Zarok 7-10 salan di hawîrdora zimanê xwe yê zikmakî de derbas dikin da ku di şeş mehan de bigihîjin asta ku mezin digihîjin. Ger dê û bav an jî hevsalên xwe ne axêver bin, wê demê zarok dê zimanekî biyanî nizanin. Zarokên xwe bi zimanên biyanî ezabê nekin! Heke hûn ne bawer in ku zarokên we diçin welatekî din bixwînin an bixebitin, hingê wan neçar nekin ku fêrî zimanekî biyanî bibin.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorîtmayên perwerdekirina peyv, rêziman, guhdarîkirina bi zimanekî biyanî û axaftina bi zimanekî biyanî.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Heke hûn dixwazin zimanek biyanî hîn bibin, fîlm, podcastan bikar neynin, tenê rêzefîlmên TV, anime bikar bînin. Ji ber ku her fîlm, karîkatur peyveke xwe ya taybet heye. Û ji bo ku hûn van peyvan bînin bîra xwe, divê hûn demek dirêj li peyvên herî gelemperî yên zimanek biyanî guhdarî bikin. Mînak, te li fîlmek li ser doktoran temaşe kir û bi zimanekî biyanî peyva \"stetoskop\" ezber kir. Dûv re hûn fîlimek li ser dînozoran temaşe dikin û peyva \"stetoscope\" tê jibîrkirin. Wekî encamek, we 10-30 saniye winda kir.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Hemî rêzefîlmên televîzyonê ji bo fêrbûna zimanekî biyanî ne guncan in. Ger hûn fêrî Englishngilîzî ya Amerîkî dibin, wê hingê hemî pêşandanên TV-yê bi devokên Brîtanî û Italiantalî paşguh bikin. Ev eynî wek fêrbûna 2-3-4 zimanên biyanî di heman demê de ye. Pêşî hûn hewce ne ku Englishngilîzî ya Amerîkî fêr bibin, paşê hûn dikarin bi hêsanî devokên Brîtanî û Hindî fêr bibin.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Rêbaza min tenê jêrnivîsek bikar tîne:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Binnivîsên yekem jêrnivîsên orîjînal in, ku ji hêla wergêrek serhêl (wek nimûne, wergera otomatîkî ji YouTube) li zimanê weya zikmakî têne wergerandin. Wergêrê Serhêl carinan bi rêzimanê re pirsgirêk hene. Lê Wergerê Serhêl wergerek peyvan baş dike, li gorî naveroka gelemperî.  Ev me ji texmînkirina wergera peyvan ji 10-20 vebijarkên ferhengê rizgar dike. Û bi taybetî jî hewildanên weyên bêkêr ji bo bîranîna hemî vebijarkên wergerê yên peyvek biyanî. Pir girîng e ku rêza peyvên wergerandî yên di binnivîsê de hema hema wekî vîdyoya orjînal be. Û ya herî girîng, hûn nikarin bi zimanek biyanî bixwînin: ferheng, jêrnivîsên orîjînal, pirtûk, heke hûn negihijin asta têgihîştina guhdarî ya kanalên televîzyonê yên biyanî.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Binnivîsên duyemîn binnivîsên orîjînal in. Ji bo azmûnên têketina navneteweyî, wan bikar bînin.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Berî fêrbûna zimanekî biyanî, rêzefîlmên televîzyonê yên bi danûstendinek bilind hilbijêrin. Ger ew rêzefîlmek nenas e, wê hingê hinekî bi zimanê xwe yê zikmakî lê temaşe bikin da ku di rêzefîlmê de kalîte, tevlihevî û ziraviya diyalogê binirxînin.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Di tabloyê de rêzefîlmên televîzyonê yên ku ez fêrî zimanê Îngilîzî bûm nîşan dide. Biceribînin ku hejmara veguheztina ji rêzefîlmên televîzyonê yên hêsan berbi kanalên televîzyonê yên tevlihev kêm bikin. Lê gav bi gav zehmetiya rêzefilmên TVyê zêde bikin da ku peyv û rêzikên rêzimanî yên nû zêde nebin.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Tîpe.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Rêziman.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Axaftin.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Asta destpêkê.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV series Alf, Friends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Rêzefîlm Alf û Heval.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Asta navîn.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Rêzefîlmên TV-yê Bavê Amerîkî, Mêrê Malbatê, Min Çawa Diya Te Met.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>rêze Du û nîv Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>rêze Du û nîv Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Asta bilind.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Rêzefîlmên TV The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Fêmkirina guhdarî ya rind a kanalên televîzyonê.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ger we rêzefîlmek an anime bi zimanê biyanî yê xwestî nedîtibe, wê hingê vîdyoyek bi jêrnivîs (Youtube, Netflix, îstîxbarata çêkirî) bikar bînin.</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ne hewce ye ku meriv rêzefîlmên televîzyonê ji destpêkê heya heyama paşîn temaşe bike, an jî rêzefîlmên televîzyonê bi guh bi tevahî fêm bike. Carinan rêzefîlmên televizyonê yên tevlihevtir an kanalên televîzyonê yên biyanî temaşe bikin; ger hûn wateya giştî ya diyalogan fêm bikin, wê hingê biçin asta din a tevliheviya rêzefîlmên televîzyonê. Mînakî, piştî çar demsalên Friends, hûn dest bi têgihîştina piraniya diyalogên The Big Bang Theory dikin, dûv re diçin temaşekirina The Big Bang Theory. Û heke, piştî pênc demsalên The Simpsons, we dest bi têgihîştina şîrovekarên siyasî yên li ser CNN kir, wê hingê berbi asta herî bilind ve biçin…</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ez ji fêrbûna zimanekî biyanî bi alîkariya rêzefîlmeke televizyonê bêzar bûm, ji ber vê yekê min di heman demê de li 3-5 rêzefilmên televizyonê yên tevlîheviya wekhev temaşe kir, her 2-5 deqeyan carekê di navbera wan de diguherîn. Mînakî, rêzefîlma televîzyonê \"Du û nîv mêr\" bi tevliheviya rêzefîlma \"Friends\" û \"Bavê Amerîkî\" bi qasî \"Family Guy\" wekhev e.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Asta \"Kaos\". Di fêrbûna zimanekî biyanî de, tenê 2-3 mehên pêşîn dijwar in.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Ji bo fêrbûna zimanên biyanî divê hûn rêzefîlma TV ya herî hêsan hilbijêrin. Di vê astê de, em fêm nakin ku di axaftina biyanî de destpêk û dawiya peyvan li ku ye. Ger hûn di rêzefîlmek televîzyonê de diyalogek piçûk fam bikin, wê hingê piştrast bin ku hûn li rêzefîlma televîzyonê temaşe bikin, ne hewce ye ku hemî peyvên ku hûn jê fam nakin di ferhengê de bigerin. Heke hûn ji diyalogê fam nakin, wê hingê vîdyoyê 1-2-3 carî paşde vegerînin. Diyalogên dirêj li beşên 1-2 çirkeyan dabeş bikin, wek mînak cihê ku lîstikvan disekine an bêhna xwe digire. Piştre algorîtmaya jêrîn e:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ma we diyaloga piştî 1-2-3 dubareyan fêm kir?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Erê. Em temaşekirina rêzefîlmên televîzyonê berdewam dikin.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Na. Em algorîtmayê dişopînin.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Hûn gelek caran di axiftineke biyanî de peyveke nefêmkirî dibihîzin ku peyvekê yan nîv peyvekê yan çend peyvan di axiftineke biyanî de pêk tîne? Ev dikare peyvek standard be (\"mase\", \"em\", \"pîs\", \"kir\") an peyvek ku bi qaîdeyek rêzimanî ve hatî guheztin (\"kesk\", \"kirin\", \"min\"). Peyvên wekî peyva ku di rewşek taybetî de tê bikar anîn, û ne wekî peyvek di forma \"lêkera dema borî ya nerêkûpêk\" de bibîr bînin.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Heman xeletî li vir çêdibe dema ku hûn hemî hejmaran di heman demê de ji bîr bikin. Û gava ku hûn hewl didin ku hejmara \"5\" bêjin, hûn neçar dibin ku ji hejmara \"1\" heta hejmara \"5\" bijmêrin.  Pêdivî ye ku her hejmar ji hev cuda were bîranîn; Hûn ê di meha yekem a fêrbûna zimanekî biyanî de bi jimareyên \"0\" û \"1\" re wekî hejmarên herî gelemperî rûbirû bibin, û hejmara \"9\" dê çend meh şûnda bigihîje we. Peyvên “ez”, “min”, “kursî”, “min” çar peyvên cuda ne, ne hewce ye ku wan kom bikin.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Tenê peyvên herî gelemperî hilbijêrin ku di axaftina biyanî de ezber bikin. Piştî hewildana weya yekem a ji bo bîranîna peyvekê di bîra xwe de, ger di nav 15 hûrdeman de hûn careke din di rêzefîlmek televîzyonê de rastî vê peyvê neyê, wê demê hûn ê vê peyvê ji bîr bikin. Piştî hewildana weya duyemîn ji bo bîranîna peyvekê, hûn ê bi qasî 1 demjimêran bi vê peyvê re di rêzefîlmek TV de rûbirû bibin, hewildana sêyemîn 8 demjimêr, hewildana çaremîn 24 demjimêr e. Ango, divê ev peyv di rêzefilmên televîzyonê de pir caran xuya bike ku hûn vê peyvê ji bîr nekin. Ger balafir di saetê de ji 180 kîlometir lezê negire, wê qet rabe.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Erê. Bê guman we çend caran di axaftina biyanî de peyvek nenas bihîstiye. Hewl bidin ku vê peyvê di binnivîsa zimanê xwe yê zikmakî de bibînin. Heke hûn ne bawer in ku we peyva rast di binnivîsek bi zimanê xwe yê zikmakî de dîtiye, wê gavê carek din dev ji wê peyvê berdin. Heger hûn pê bawer in, wê gavê 1-2-3 caran guh bidin beşa diyalogê ku ev peyv tê de ye, da ku hûn vê peyvê baş bibihîzin û bi bîr bînin. Ger ew di axaftina biyanî de bi rastî peyvek hevpar be, wê hingê hûn ê vê peyvê dîsa û dîsa bibînin. Piştî her hevdîtina bi vê peyvê re, dema hilanîna vê peyvê di bîra we de zêde dibe. Guh nede peyvên kêm! Têkoşîna ku hûn hemî peyvên bi zimanek biyanî yên ku hûn jê fam nakin ji bîr bikin şer bikin! Ne feyde ye! Ger hûn nekarin hevwateyekê bibînin ku peyvek di nav 10-20 çirkeyan de bi bîr bîne, wê hingê vê peyvê ji bo cara din bihêle.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Na. Li ser algorîtmayê bêtir bimeşin.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Hûn hema bêje hemû peyvên zimanekî biyanî dizanin, lê hûn ji diyalogan fam nakin?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Erê. Ev tê wê wateyê ku pirsgirêk bi rêzimanê ve girêdayî ye. Di nav 20-30 saniyeyan de hûn hewce ne ku diyaloga di rêzefîlma televîzyonê de analîz bikin, ka kîjan peyvên biyanî û çawa van peyvan qaîdeyek rêzimanî pêk tînin (\"Eger.., wê gavê..\", \"Divê ew hebin..\", \".. ava bû..\"). Ger hûn hîs dikin ku ev ji bo we pir dijwar e, wê hingê vê diyalogê carek din berdin.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ger hûn fêm bikin ka kîjan peyvên biyanî avahiya rêzimanî ya diyalogê pêk tînin, binirxînin ka hûn çend caran bi vê qaîdeya rêzimanî re rûbirû dibin (\"Ez ê\", \"tu ê nekî\"). Ger hûn difikirin ku hûn kêm kêm avahiyek rêzimanî ya weha dibînin, wê hingê vê diyalogê di rêzefîlmek televîzyonê de dubare nekin. Ger ji we re xuya dike ku hûn pir caran rastî biwêjên rêzimanî yên weha tên, wê hingê çend carên din guh bidin vê diyalogê di rêzefîlma televîzyonê de. Bi taybetî bi baldarî li peyvên di axiftina biyanî de ku qaîdeyek rêzimanî pêk tînin, guhdarî bikin û wan wek yek peyv, qafiye bi bîr bînin. Mînakî, wekî bilêvkirina hejmara têlefona we. \"1, 2, 3, 4, 5\" ji \"5, 6, 2, 2\" an \"56, 22\" çêtir deng dide. Pêdivî ye ku hûn demek dirêj li \"5, 6, 2, 2\" guhdarî bikin da ku hûn vê qaîdeya rêzimanê otomatîk bikin. \"Divê\", \"Hûn hewce ne ji ber ku\" du peyvên cûda ne.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Na, jêrnivîsê bixwînin û temaşekirina rêzefîlmê bidomînin.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Beşa herî dijwar qediya! Em hewl didin bi zimanekî biyanî biaxivin.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ger hûn difikirin ku asta we têra temaşekirina rêzefîlmên TV-ya hêsan heye, wê hingê tenê rojê 1-2 demjimêran rêzefîlmên TV-yê temaşe bikin da ku zimanek biyanî di bîra we de bimîne. Bi vî rengî, di nav 1-2 salan de, hûn ê bigihîjin asta têgihîştina kanalên televîzyonê. Lê heke hûn dixwazin zû bigihîjin asta herî bilind, wê hingê werin em algorîtmayê hinekî biguhezînin.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Divê hûn bi berdewamî guh bidin peyvên di axaftina biyanî de ku rêzimanê zimanek biyanî pêk tînin. Lê ji ber vê yekê, hejmara beşên rêzefîlmên televîzyonê yên temaşekirî kêm dibe, û ji ber vê yekê mezinbûna peyva we disekine. Çawa vê pirsgirêkê çareser bike?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Rêzefîlmên TV-ya dijwar temaşe bikin da ku peyva xwe zêde bikin; Di van rêzefîlman de rêzimanê analîz nekin; 70% ji dema xwe li ser van rêzefîlmên TV-yê derbas bikin.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Ji bo xwendina rêzimanê, rêzefîlmên televîzyonê yên bi hejmarek piçûk peyvên nenas ên zimanek biyanî bikar bînin; dema li van rêzefîlmên televîzyonê temaşe dikin peyvan ezber nekin; 30% ji dema xwe li ser van rêzefîlmên TV-yê derbas bikin.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Di vê astê de hûn dikarin axaftina xwe perwerde bikin. Ger hûn di asta ku hûn dixwazin biaxivin de ji zimanê biyanî fêm nakin, hûn ê hewce bikin ku hînbûna peyvan û rêzimanê bidomînin.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Di destpêkê de divê hûn bêyî dawiya navdêran, raweyên lêkeran, îdyoman biaxivin.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Tenê peyv û rêzikên rêzimanê yên ku we di nav 2-3 saniyên pêşîn de bi bîr anîn bikar bînin!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Pirtûk û ferhengan bikar neynin!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Xem neke li ser bilêvkirina rast!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Mînakî, hûn dixwazin hevoka \"Divê hûn biçin dikanê û şîr bikirin\" bibêjin:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Hûn. Li wir. Pir\" hewldana weya yekem e ku hûn bibêjin. Paşê, hûn ber bi dikanê û ber bi şûşeyên vala şîr nîşan didin.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Şir. Divê hûn\" - hewldana weya duyemîn di nav hefteyekê de.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Hûn. Bifroşin. Bikirin. Şîr\" - di sê hefteyan de.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ne hewce ye ku li vir peyvên biyanî yên nenas û qaîdeyên rêzimanê ezber bikin!  Pêdivî ye ku hûn çend caran hewl bidin ku hevokê bibêjin, wê hingê hûn ê bixweber bibêjin.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Pîroz be! Tu niha zimanekî zikmakî yî. Guhdarîkirina axaftina biyanî û axaftina bi zimanekî biyanî ji hêla mêjiyê we ve bêyî tevlêbûna hişê weya hişmendî tê hilanîn.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Dema mirov digihîje asta rêzefîlmên dijwar, rêziman ji bo rêziman û rêzefîlman ji bo peyvsaziyê ji hev naqetîne. Rêzefîlmên TV-yê bi leza herî zêde temaşe bikin, hewl bidin ku hindik rawestin da ku hûn bi qasî ku pêkan rêzikên TV-yê temaşe bikin. Lê divê hûn piraniya diyalogên di rêzefîlmek TV de fêm bikin da ku hûn eleqedar bibin. Di diyalogan de her 2-5 hûrdeman tenê peyvên biyanî yên herî pir caran ezber bikin û her 3-10 deqeyan carekê rêzimana hevokên nefêmkirî di rêzefîlmek televîzyonê de analîz bikin. Bi domdarî bilezînin, hewl bidin ku kêm rawestan bikin ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Pirsgirêka sereke ya vê astê ev e ku divê hûn bi berdewamî zorê bidin xwe ku fêr bibin. Hûn dixwazin rihet bibin û rêzefilmên TV temaşe bikin, lê hûn nikarin wiya bikin. Dema ku hûn rêzefîlmên televîzyonê temaşe dikin divê hûn bi berdewamî bi baldarî guh bidin axaftina biyanî.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Gava ku hûn dest bi têgihîştina rêzefîlmên televîzyonê yên tevlihev dikin, carinan kanalên nûçeyan ên biyanî vekin. Ma hûn amade ne ku biçin asta herî dijwar - asta kanalên TV-yê? Divê hûn piraniya diyalogên li ser kanalên nûçeyan ên biyanî fêm bikin.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Ji ber ku hûn ji axaftinên biyanî yên li ser kanalên televîzyonê yên biyanî fêm nakin, çend rojên pêşîn hûn ê di nav gêjbûnê de bin. hinekî bisekine. Piraniya peyvên biyanî yên ku hûn fêm nakin ku hûn li TV-yê dibihîzin ew in ku hûn bi rastî jî dizanin. Piştî demekê hûn ê hîs bikin ku we dest bi fêmkirinê kiriye. Algorîtmaya kanalên TV-yê wekî algorîtmaya rêzikên televizyonê yên tevlihev e. Tenê li kanalên televîzyonê yên hêdî an dijwar temaşe nekin, wekî \"Kanala Keşfê\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Fêrbûna zimanê biyanî qediya.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Belgeya matematîkî ya rêbaza min a fêrbûna zimanên biyanî.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Di carekê de tenê zimanekî biyanî fêr bibin.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Demek dirêj zimanekî biyanî nexwînin.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Her roj zimanekî biyanî hîn bibin.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Xetên zer peyvên jibîrkirî ne. Tu çiqas hindik li zimanekî biyanî bixwînî, ew qas kevroşk zêde bibe, tu peyvên biyanî jî ji bîr dikî (dema dersa zimanê biyanî 2 saet, 1 saet û 30 deqîqe ye).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Xeta hişk a sor armanca we ye ku hûn di 100 rojan de 1000 peyvan fêr bibin.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Xeta xalîçeya kesk - dirêjahiya dersê her roj 1 saet; ezberkirina 1000 peyvan di 150 rojan de (xêza hişk a sor + xeta zer 1 saet).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Xeta xalî ya şîn - dirêjahiya dersê her roj 0,5 demjimêr e; ezberkirina 1000 peyvan di 400 rojan de (xêza hişk a sor + xeta zer 30 hûrdem).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Applications</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Serlêdanên nivîskarê ji bo hînkirina têgihîştina bihîstinê û axaftinê bi her zimanek biyanî.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Serlêdana Android-ê ji bo pratîkkirina axaftina bi zimanek biyanî.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zêdetir di derbarê serîlêdanê de</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Pirsgirêkên sereke di fêrbûnê de</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Pir gotinên nehewce. Dema ku hûn dest bi fêrbûnê dikin, hûn tenê hewce ne ku 100-300 peyvên herî gelemperî bibihîzin û bikar bînin. Lê di jiyana asayî de, hûn hemî zimanê biyanî yekcar dibihîzin. Ji ber vê yekê, hûn hêdî hêdî fêr dibin. 70-80% ji peyvan di destpêkê de ne hewce ne - ew di bîranîna peyvên girîng de asteng dikin. Serlêdana me peyvên nehewce ji axaftina biyanî radike.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Zehmet e ku meriv nivîsên balkêş bibîne. Zehmet e ku meriv pirtûk û malperên bi zimanê ku hûn fêr dibin bibînin. Di vê serîlêdanê de hûn dikarin li her pirtûk û malperan guhdarî bikin. Ew dikarin bi zimanek sêyemîn ku hûn qet nizanin jî bêne nivîsandin.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Ji bo perwerdekirina li ser rêwîtiyê hêsan e. Awayê herî baş ji bo pratîkkirina axaftinê dema meşîn an jî li ser riya kar e. Ji bo ku hûn li ekranê nenihêrin, hûn dikarin bi bişkokên li ser guh, têlefon, mişka Bluetooth, kontrola dûr an joystikê serîlêdanê kontrol bikin.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Amadekirina ji bo xebatê</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Mezinahiya ferhengê hilbijêre. Nîşan bidin ka hûn çend peyvan dixwazin perwerde bikin. Ji bo nimûne, 100-300 peyvan. Bawer bikin ku wergera AI-ê vekin. Bêyî wê, wergêrek birêkûpêk (Google an Bing) dê bixebite, ku nizane nivîsê çawa hêsan bike.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Dirêjahiya hevokê hilbijêrin. Peyvên herî kêm û herî zêde yên ku serîlêdan dê yek carî bixwîne diyar bikin. Ji bo destpêkê, çêtir e ku hûn 2-5 peyvan (an hieroglyphs) hilbijêrin.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Zimanan hilbijêrin. Zimanê xwe yê zikmakî û zimanê biyanî yê ku hûn dixwînin nîşan bidin.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Kontrolan saz bikin. Ji bo du çalakiyan li ser têlefon û guhên xwe swipe an bişkokan destnîşan bikin: peyva heyî bi zimanekî biyanî deng bidin; derbasî hevoka din bibin û bi zimanê xwe yê zikmakî deng bidin (ev awayê herî baş ê pratîkê ye).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Meriv çawa perwerde dike</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Li cîhê nivîsê li ser malperek an pirtûkek bikirtînin. Serlêdan dê hevoka yekem bi zimanê weya zikmakî bixwîne.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Biceribînin ku vê hevokê bi zimanê ku hûn hîn dibin bi dengekî bilind bibêjin.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bişkojkê bikirtînin da ku vê hevokê bi zimanekî biyanî bibihîzin. Vebijarka xwe bi vebijarka AI-yê re bidin hev.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Bişkojka paşîn bikirtînin. Serlêdan dê hevoka paşîn bi zimanê weya zikmakî bixwîne.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Taybetmendiyên serîlêdanê</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Malperan di tablo û pelên cîhazê de vedike (FB2, EPUB, DOCX, TXT û arşîv).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Nivîsên bi zimanên xwemalî û biyanî bi lez û bez dixwîne. Hûn dikarin axaftina biyanî hêdî bikin da ku wê çêtir fam bikin.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Nivîsan bi navgîniya wergêrên çêkirî an bi AI-ya bijareya we werdigerîne.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Karûbarên bi OpenAI-ê re hevaheng piştgirî dike: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Di paşperdeyê de dixebite. Hûn dikarin ekranê vekin, xwendin û rêveberiya nivîsê dê berdewam bike.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Kontrolkirina her bişkokan piştgirî dike: li ser têlefonê, mişka Bluetooth, kontrolê ji dûr ve an klavyeyê.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Berfirehkirina Chrome ji bo pratîkkirina têgihîştina guhdarî ya axaftina biyanî.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zêdetir di derbarê serîlêdanê de</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Pirsgirêkên sereke di fêrbûna zimanan de</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Di destpêka perwerdehiyê de, divê mirov tenê 100-300 peyvên herî gelemperî bibihîze. Lê di axaftina asayî de hemû peyvên zimanekî biyanî tên bihîstin. Ji ber vê yekê, fêrbûn pir hêdî ye. Di destpêkê de, 70-80% ji peyvan ne hewce ne. Ew tenê di bîranîna peyvên sereke de asteng dikin. Ji ber vê yekê, serlêdana me peyvên nehewce ji axaftinê derdixe.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Vîdyoyên perwerdehiyê hene ku tenê peyvên hêsan têne bihîstin. Lê ew pir bêzar in, û mirov dev ji xwendinê berdidin. Hûn hîn jî dikarin ji bo pênc zimanên herî populer ên cîhanê vîdyoyên perwerdehiya balkêş bibînin. Ji bo zimanên din ev hema hema ne gengaz e. Lê mirov dixwazin ji her cûre vîdyoyê, wekî yên ku her roj temaşe dikin, zimanan fêr bibin.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Amadekarî</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Mezinahiya ferhengê hilbijêre. Nîşan bidin ka hûn çend peyvan dixwazin perwerde bikin. Ji bo nimûne, ji 100 heta 300 peyvan.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Wergera AI-ê çalak bike. Ev pêdivî ye. Bêyî AI-ê, wergera birêkûpêk û çalakiya deng ji Google an Bing dê bixebite.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Zimanan hilbijêrin. Ji kerema xwe zimanê xwe yê zikmakî û zimanê ku hûn dixwînin nîşan bidin.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Pêngava paşvekişandinê saz bikin. Dema paşveçûn û pêşdebirinê hilbijêrin. Ji bo destpêk, vebijarka çêtirîn 1 çirk e.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Meriv çawa perwerde dike</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Li cîhê nivîsê li ser malperek an pirtûkek bikirtînin. Serlêdan dê hevoka yekem bi zimanê weya zikmakî bixwîne.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Biceribînin ku vê hevokê bi zimanê ku hûn hîn dibin bi dengekî bilind bibêjin.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bişkojkê bikirtînin da ku vê hevokê bi zimanekî biyanî bibihîzin. Vebijarka xwe bi vebijarka AI-yê re bidin hev.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Bişkojka paşîn bikirtînin. Serlêdan dê hevoka paşîn bi zimanê weya zikmakî bixwîne.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Alîkarî</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Pirtûk û malper belaş in. Ger rêbaz ji we re bû alîkar, ji kesên din re li ser wê bêjin an ji nivîskarê re binivîsin.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Pirtûk</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Di 4 mehan de meriv çawa dibe axaftvanê zimanên biyanî\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Têkilî</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Zimanê malperê</h2>"
+    }
+  }
+}

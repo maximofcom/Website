@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "rw",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Jya mu bice by'ibitabo</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Igitabo</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Porogaramu</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Inkunga</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Nigute ushobora kuba kavukire kavukire yindimi zamahanga mumezi 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Uburyo bwihuse bwo kwiga indimi z'amahanga.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Igitekerezo nyamukuru cyuburyo nugushikira byihuse kumva neza imiyoboro ya tereviziyo, kumva ibisobanuro rusange, udasesenguye birambuye. Igitabo cyose kiri hepfo: kanda kumutwe kugirango wagure.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Soma igitabo</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Gusaba Umwanditsi</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Shyigikira umwanditsi</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Igitabo</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Uburyo bwihuse bwo kwiga indimi z'amahanga.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Igitekerezo nyamukuru cyuburyo bwanjye ni ukugera byihuse kubyunvikana kumirongo ya tereviziyo, kumva ibisobanuro rusange, utumva ibisobanuro birambuye. Ntabwo wiga ururimi rwamahanga, uhinduka ururimi kavukire rwururimi rwamahanga. Imiyoboro ya tereviziyo ifite umuvuduko mwinshi nubucucike bwinshi bwururimi ruvugwa, bizagufasha kugera ku kibonezamvugo n’amagambo menshi. Kuri uru rwego, ururimi rwamahanga rurakomezwa kandi rugatera imbere bitagoranye. Kandi intego yawe nukugera kururu rwego, bitabaye ibyo kwiga ururimi rwamahanga bizatwara ubuziraherezo.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Intambwe ikurikiraho ni ukureba ibiganiro byinshi bya tereviziyo, firime, na televiziyo bishoboka buri munsi, ukagerageza kumva amakuru arambuye y’amahanga. Mu mezi atandatu uzasobanukirwa kugeza 80% byimvugo yamahanga.  Muyindi myaka mike, uzasobanukirwa kugeza 95% byimvugo yamahanga. Nyuma yo gusobanukirwa imiyoboro ya tereviziyo yamahanga ukoresheje ugutwi, bizoroha kwiga gusoma, kwandika no kuvuga ururimi rwamahanga.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ntugasome ibitabo cyangwa insanganyamatsiko mu rurimi rwamahanga niba udasobanukiwe ururimi rwamahanga ukoresheje ugutwi.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Ibitabo, subtitles ni ururimi ruvugwa rwahinduwe kuva sisitemu yo kwumva kuri sisitemu yo kureba. Ninkaho guhindura impumuro nuburyohe mubyanditswe: \"Igitoki ni ibirayi nisukari.\" Ururimi rwanditse ni bumwe mu buryo bwo guhuza no kohereza ururimi ruvugwa, bityo kwiga ururimi rw'amahanga muri ubu buryo ntibishoboka. Kurugero, gereranya ubunini bwibiganiro bito muri firime wabitse nka dosiye ya videwo, dosiye y amajwi, na dosiye. Itandukaniro riri hagati yaya madosiye inshuro ibihumbi - utekereza ko aya ari amakuru adakenewe?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Kurugero, imvugo ngo \"Urakora iki uyu munsi?\" ninzira yonyine ushobora kubyandika. Mu rurimi ruvugwa, iyi nteruro ifite imvugo ibihumbi. Biterwa nibiranga abavuga kavukire:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Ururimi kavukire</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Aho uba</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Imibereho</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Inenge zo kuvuga, indwara</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Umuntu agarukira kumurongo wururimi rwe kavukire, ni ukuvuga, avuga kandi yumva amajwi amwe. Kubera iyo mpamvu, kuri iyo mirongo gusa ashobora kumva indimi z'amahanga no kuvuga indimi z'amahanga.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Indimi zigabanya imvugo ivugwa itagira ingano kumubare muto wamagambo namategeko yikibonezamvugo. Mugihe kimwe, ubumenyi bwindimi bugora byumwihariko ururimi rwanditse, rukatugeza kure cyane yururimi rwambere ruvugwa.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kwandika hieroglyphic ni iki? Nigihe iyo imyandikire yijambo hamwe niyandikwa ryayo bitandukanye. Kandi biragaragara ko icyongereza nicyarabu nabyo byanditse igice cya hieroglyphic, nkururimi rwigishinwa. Nigute bishoboka kwiga ururimi rwamahanga murubu buryo?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Urashobora gusoma inyuguti z'amahanga uko ubishaka, nk'inyuguti \"A\" nk'inyuguti \"B\", inyuguti \"B\" nka \"274\", inyuguti \"C\" nka \"ABC\" n'ibindi! Ariko ibi ntibizakubuza kumva ururimi rwamahanga rwanditse. Muri ubu buryo, urema verisiyo yawe bwite yururimi rwamahanga, ariko niba ushaka kuvugana numuvukire kavukire wururimi rwamahanga, ntuzashobora kumvikana. Ibi bibaho, kurugero, niba wize ururimi rwamahanga ubifashijwemo nibitabo, inyigisho, aho imvugo yururimi rwamahanga isobanurwa hafi nijwi ryururimi rwawe kavukire.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Birashoboka gutoza imitsi yawe mumutwe gusa? Kuki utekereza ko murubu buryo ushobora kwiga kumva imvugo yamahanga ukoresheje ugutwi (kugenda kwamatwi). Cyangwa wige kuvuga ururimi rwamahanga (kugenda kwimitsi yiminwa nururimi)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Ururimi rw'amahanga” nyarwo bisobanura kumva “ururimi rw'amahanga” kandi byanze bikunze ubona “ururimi rw'amahanga”. Niba wumva gusa imvugo zamahanga, ariko ntubone imiterere yuzuye, ntushobora kumenya neza ibibera. Ugomba gukeka ibintu byose uhereye mugitabo, ariko ntibishoboka gusobanura byose. Ibi bizamura ikibazo cyukuntu wahitamo ibisobanuro byukuri kubijambo ryamahanga mumahitamo menshi.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Niba wiga ururimi rwamahanga ukoresheje serivise za tereviziyo hamwe na subtitles mu rurimi rwamahanga, noneho mubyukuri, wiga indimi ebyiri zitandukanye icyarimwe - ururimi rwanditse nururimi ruvugwa. Kandi kubera ko sisitemu yumuntu ifite imbaraga inshuro icumi kurenza sisitemu yo kumva, uribuka ijambo ryamahanga nkishusho yinyuguti nyinshi zamahanga, kandi ijambo ryamajwi rihagarikwa niyi shusho. Kubwibyo, biroroshye cyane kwiga gusoma mururimi rwamahanga, kandi ntibishoboka kwiga kumva ibiganiro bya tereviziyo mururimi rwamahanga.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ni ayahe magambo y'amahanga ugomba gufata mu mutwe ubungubu, ni ayahe magambo nyuma, n'aya magambo utagomba na rimwe gufata mu mutwe.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ikintu kigoye cyane iyo wiga ururimi rwamahanga ni amagambo. Amagambo hafi ya yose yamahanga wagerageje kwibuka, uribagirwa nyuma yigihe gito. Impamvu yabyo iroroshye cyane, imbaraga zikomeye zubwonko nukwibagirwa. Ururimi rwawe kavukire narwo ruhora rwibagirana kandi rusubirwamo kuko uhora utega amatwi, uvuga kandi utekereza mururimi rwawe kavukire. Nukuvuga ko, uko utumva, kuvuga no gutekereza mururimi rwawe kavukire cyangwa mumahanga, niko amagambo yawe ari mato.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ntibishoboka kwibuka ijambo ryamahanga bwa mbere! Ikigeragezo cyose ukora kugirango wibuke ijambo ryamahanga (igihe cyakoresheje amasegonda 5-30 kumagambo) cyangwa niba wunvise iri jambo ryamahanga mumafilime cyangwa inyandiko (munsi yisegonda kumagambo) byongera \"igihe cyo kubika\" ijambo murwibutso.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Kugerageza bwa mbere kwibuka ijambo ryamahanga - \"ubuzima bwo kubika\" bwijambo ryamahanga murwibutso rwawe ni iminota 15 (reba Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Kugerageza kwa kabiri kwibuka ijambo ryamahanga cyangwa kumenyekanisha bwa mbere ijambo ryamahanga muri firime cyangwa inyandiko .. isaha 1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Icya gatatu kugerageza kwibuka ijambo ryamahanga cyangwa kumenyekana bwa kabiri ijambo ryamahanga muri firime cyangwa inyandiko .. amasaha 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Kugerageza kwa kane kwibuka ijambo ryamahanga cyangwa kumenyekanisha kwa gatatu ijambo ryamahanga muri firime cyangwa inyandiko .. amasaha 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Witondere itandukaniro mugihe bifata kugirango wibuke ijambo rimwe ryamahanga nigihe bifata kugirango usubiremo iri jambo ryamahanga rimwe. Itandukaniro ni inshuro 100, ariko ingaruka ni imwe !!! Kubwibyo, kugirango udatakaza umwanya wo gufata mu mutwe amagambo yamahanga, ugomba guhora usubiramo amagambo yawe. Niki cyaruta imiyoboro yamakuru ya TV isubiramo amagambo 100-300 kumunota kuri wewe?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Kuki amakarita yanditseho amagambo yamahanga ntacyo amaze? Reka tuvuge ko ushaka kwibuka ijambo ry'amahanga \"papaya\". Buri munsi usoma ukumva amagambo igihumbi yamahanga. Inshuro yiri jambo mumyandiko ni rimwe mumagambo 20.000, ni ukuvuga ko uzabona iri jambo rimwe mubyumweru bitatu ukibagirwa iri jambo nyuma yiminota 15. Ufite amagambo angahe? Hafi ya byose ...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Niyo mpamvu, nyuma yimyaka myinshi yo kwiga ururimi rwamahanga, amagambo yawe ni amagambo menshi. Ariko niba ureba televiziyo ku muvuduko wamagambo 100-200 kumunota kumasaha menshi kumunsi, noneho urashobora kwibuka amagambo adasanzwe nka \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Biragaragara ko buri jambo rifite umuvuduko waryo mugihe ushobora gufata mu mutwe iri jambo. Niba gutegera ugutwi byihuta, noneho uzibagirwa rwose iri jambo.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Nigute ushobora kwiga ijambo ryamahanga neza kandi vuba.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Kurugero, urashaka kwibuka ijambo ryamahanga \"inyoni\". Mu rurimi rwawe kavukire, iri jambo ryamahanga ryumvikana nk \"igiti\", \"umutuku\", \"uruziga\". \"Inyoni\" na \"igiti\" ntabwo ari byiza bihagije byo gufata mu mutwe ijambo. Gerageza ubundi. Kuri wowe bisa nkaho iri jambo ryamahanga ryumvikana nkamagambo \"akazi\", \"inkoko\" mururimi rwawe kavukire. \"Inkoko\" nuburyo bwiza bwo gufata mu mutwe ijambo ryamahanga.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ninkaho utiga ururimi rwamahanga, ariko wagura ururimi rwawe kavukire hamwe na synonyme. Hanyuma hanyuma muguhindura inshuro zimbere, uhindura ururimi rwawe kavukire ukajya mururimi rwamahanga, nkuko uhindura ururimi rwawe kavukire ukajya mururimi ruteye isoni.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Nigute wasubiza ikibazo \"ha ha ha?\" (inshuro y'ururimi runaka rw'amahanga)? Ntekereza ko igisubizo cyawe cyaba “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ikibonezamvugo kikubuza kwiga ururimi rw'amahanga.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Ugomba gusesengura wigenga imvugo y’amahanga no gufata mu mutwe buri “tegeko ry'ikibonezamvugo” nk'ijambo rimwe. Byingenzi cyane, ntihakagombye kubaho ikibonezamvugo: inyito, amazina, uburyo bwa makumyabiri na gatanu passiyo yigihe kizaza. Iyo usobanuye ijambo \"akazi\" nkinshinga, uba uremereye cyane amakuru adakenewe akubuza kwiga ururimi rwamahanga. Intego yawe ntabwo gufata mu mutwe amategeko yikibonezamvugo, ahubwo ni ukwitoza kugeza igihe bizaba byikora rwose, nko mururimi rwawe kavukire.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ikibonezamvugo ni pseudoscience. Kurugero, niba mumvugo mvugo imvugo \"5\" ikunze kuboneka nyuma yumubare \"26,\" noneho iri ni itegeko ryikibonezamvugo. Niba undi mubare ubaye nyuma yumubare \"26\", noneho ibi nibidasanzwe cyangwa imvugo. Kubwibyo, ikibonezamvugo gisobanura 5-10% gusa byururimi ruvugwa. Ni ukuvuga, ikibonezamvugo ni imibare, igizwe n'imibare makumyabiri kugeza kuri mirongo itatu (a, m, s ...), ariko hano inshuro ebyiri ebyiri ntizingana enye.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Niba bidashoboka ko bibaho kandi ukibuka ikibonezamvugo cyose, ntuzashobora kuvugana nabavuga kavukire. Wabonye uburyo abantu batinda kuvuga bakoresheje ibitabo by'ikibonezamvugo? Ni ukubera ko abatunganya ubwonko bwabo baremerewe namategeko yikibonezamvugo. Kuki aba bantu nyuma bavuga nta guhagarara? Kuberako bagenda bahindura buhoro buhoro ikibonezamvugo cyururimi rwamahanga. \"Gufata ku ngufu\" \"Rhyming\" \"MCing.\" “La-la-la.” Kuki gufata mu mutwe imibare yose y'ururimi rw'amahanga. Urashobora gutangira kuvuza injyana ako kanya, buhoro buhoro wongera ubunini bwamategeko yikibonezamvugo.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Wige ururimi rumwe rwamahanga icyarimwe.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ntukabe umururumba! Ntukige indimi ebyiri cyangwa nyinshi zamahanga icyarimwe, bitabaye ibyo ntuziga ururimi urwo arirwo rwose. Urugero:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Niba wiga indimi ebyiri zamahanga zikurikiranye, uzakoresha amezi atandatu kuri buri rurimi rwamahanga.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Niba wiga indimi ebyiri zamahanga icyarimwe, uzamara imyaka 2 kuri yo. Niba wiga indimi ebyiri zamahanga icyarimwe, noneho uzayimaraho imyaka 2 (umubare windimi zamahanga zize icyarimwe kugeza imbaraga zibiri).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Buri munsi hagomba kubaho amasomo 5-10 yiminota 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Muri rusange, igihe cyamasomo kigomba kuba isaha cyangwa irenga buri munsi! Kugera ku ntera ntoya hagati yamasomo. Igihe kinini cyo kuruhuka hagati yamasomo, niko amagambo y’amahanga aribagirwa (reba Wikipedia “Umurongo wa Ebbinghaus”). Amasomo 10 yiminota 5 buriwese aruta amasomo 5 yiminota 10 buri umwe. Igihe kinini amasomo, niko umusaruro wawe urushaho ... Gabanya igihe cyamasomo kurenza iminota 10-15. Niba warengeje igihe ntarengwa, menya neza guhagarika isomo hanyuma ujye kurya, kuruhuka, no gukina. Igihe ntarengwa cyamasomo ntigarukira, kurugero, jya mu musarani urebe televiziyo ukunda hariya icyarimwe. Urugero:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Ufite isomo ryamasaha abiri mururimi rwamahanga rimwe mubyumweru. Reka tuvuge ko wafashe mu mutwe amagambo 100 mu isomo rimwe. Umurongo wa Ebbinghaus ugereranya ko nyuma yicyumweru uzashobora kwibuka amagambo agera ku 10-20. Ariko kubera kugerageza gufata mu mutwe amagambo menshi yamahanga icyarimwe hamwe nisomo rirerire cyane, uzashobora kwibuka amagambo 0-5 gusa.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Ufite amasomo atanu yiminota itanu buri munsi. Ufata mu mutwe amagambo mashya 15 yamahanga kumunsi kandi ugasubiramo amagambo yamahanga mumasomo yabanjirije. Rero, mugihe cyicyumweru uzibuka amagambo 100 yamahanga.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Indimi zose zamahanga zifite ingorane zimwe.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Iyindi ngaruka itangaje yuburyo bwanjye nuko indimi zose zamahanga zifite ingorane zimwe. Igishinwa = Icyongereza = Ikirusiya = Turukiya n'ibindi. Reka tugerageze kubara:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Umubare w'amagambo mu ndimi zose z'amahanga ni hafi.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ingorabahizi zindimi zi Burayi na Aziya zirasa.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Mubunararibonye bwanjye, abantu batize biga indimi zamahanga byihuse.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Niki gituma indimi zi burasirazuba zigora kurusha izindi ndimi? Kwandika! Mu ndimi z’i Burayi, buri jwi rifite inyuguti yaryo, no mu Gishinwa, buri jambo rifite imiterere yaryo, rikaba ryikubye inshuro igihumbi. Ndetse iyo wiga indimi \"byoroshye\" zi Burayi, gusoma mu rurimi rwamahanga birwanya rwose kumva gutegera; iyo wiga Igishinwa, byose bihinduka inzozi mbi ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Bishoboka bite kuvuga ururimi rw'amahanga, ariko ntusobanukirwe ururimi rw'amahanga n'amatwi?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Wigeze wumva uburyo abantu badasanzwe bavutse ari ibipfamatwi bavuga? Nubwo bagenzura buri rugendo rwururimi rwabo, iminwa, guhumeka kugirango bavuge \"neza\" amajwi yose, inyuguti, ijambo. Ariko ntibigeze bumva iryo jambo! Kubwibyo, ntugerageze kuvuga ururimi rwamahanga mbere yuko wumva uru rurimi rwamahanga ukoresheje ugutwi. Abantu b'injiji barema paradox bakoresheje ikibonezamvugo, iyo umuntu ashobora \"kuvuga\" ururimi rw'amahanga, ariko ntasobanukirwe imvugo y'amahanga n'amatwi.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ukeneye rwose kuvuga neza mururimi rwamahanga? Niba ari yego, noneho wumve kandi uvuge byinshi mururimi rwamahanga kandi ubwonko bwawe buzahuza imvugo yawe. Kuki uvuga ururimi rwawe kavukire udafite imvugo?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Gusoma ibitabo n'ijwi rirenga kugirango utezimbere imvugo yawe mundimi zamahanga birarambiranye.  Kandi indirimbo ninzira nziza! Nahisemo rap kugirango nimenyereze kuvuga. Kurangurura amajwi ni byiza. Ntugomba gufata mu mutwe indirimbo nyinshi. Ukeneye gufata mu mutwe indirimbo imwe cyangwa ebyiri mu rurimi rw'amahanga, kuko dutoza ururimi n'iminwa kuvuga fonema y'ururimi rw'amahanga.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Kuki ukeneye kubona umuntu uvuga ururimi rwamahanga?  Iyo ubonye urujya n'uruza rw'abavuga, biroroshye ko wumva imvugo ye. Nyuma, mugihe ugerageje kuvuga ururimi rwamahanga, uzasubiramo utabishaka gusubiramo izi ngendo zumuvugizi.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ntushobora kumva cyangwa kugira ikibazo cyo kumva fonema zimwe zururimi rwamahanga?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ufite ikibazo cyo kumva inyuguti cyangwa amagambo y'ururimi rw'amahanga? Ntugire ikibazo, ibi ntibizakubuza kwiga ururimi rwamahanga. Reba, kurugero, uburyo wowe ubwawe ugoreka ururimi rwawe kavukire. Ntukige fonetika y'ururimi rw'amahanga.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Wabonye igeragezwa rishimishije hamwe ninyandiko aho inyuguti zose mumagambo zidasanzwe, usibye inyuguti zambere nizanyuma? Ariko inyandiko iracyakomeza kumvikana! Ibi kandi bibaho iyo wiga ururimi rwamahanga. Inyuguti zimwe zururimi rwamahanga urumva ako kanya, inyuguti zimwe utangira kumva nyuma y amezi make.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Indimi zimwe zifite o nyinshi, nka Vietnam. Cyangwa inyuguti nyinshi \"s\", nkurugero mu kirusiya. Nigute ushobora gusobanura itandukaniro ryabo? Inzira imwe yo gusohoka nukureba no kumva ururimi rwamahanga igihe kirekire.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Urashaka kwiga gusana imodoka yawe? Ntukeneye cyane gusana imodoka yawe, kandi bisaba igihe kinini cyo kwiga. Kubwibyo, uhisemo kuvugana nububiko bwimodoka. Urashaka kwiga kwandika? Urashobora nibura kwandika nkubwenge bwubuhanga? Oya ..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Ni uruhe rwego rw'ururimi rw'amahanga rukeneye isuku n'umusemuzi?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Ni uruhe rwego rw'ururimi rw'amahanga ukeneye? Urashaka gukora nk'umusemuzi icyarimwe mubushinwa cyangwa kuzenguruka Ubufaransa? Birashoboka ko ushaka gutangaza abantu bose nukuvuga neza, amagambo yamagambo miliyoni 100? Niba ukeneye ururimi rwamahanga mugutumanaho kwa buri munsi, noneho imyitozo ninkunga ntibizagutwara igihe kinini.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Niba ushaka gukorera muri Arabiya Sawudite cyangwa Ubushinwa mugihe gito, none kuki ukeneye icyarabu cyangwa igishinwa? Kuki wakoresha amezi atandatu wiga ururimi rwamahanga niba ukeneye ururimi rwamahanga mumwaka umwe gusa?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Niba ugiye kujya mumahanga igihe kirekire, noneho utoze kumva gutegera amatwi imvugo yamahanga bishoboka. Amezi make mbere yo kuva mu kindi gihugu, kora imvugo yawe yo hanze.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Niba ugiye kugenda mumyaka 1-2, noneho nanone utoze kumva gutegera amatwi imvugo yamahanga bishoboka. Kandi iyo ugeze kurwego rwifuzwa rwururimi rwamahanga, noneho ugomba gukomeza ururimi rwamahanga murwibutso wifashishije imiyoboro ya TV (uburyo bwo guhagarara). Kandi nanone, amezi make mbere yo kuva mu kindi gihugu, kora ijambo ryawe.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Imyaka ntarengwa 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Kuvuga ko abana biga ururimi rwamahanga vuba kurusha abakuze ni ubuswa. Abakuze basesengura ikibonezamvugo vuba kandi bafata mu mutwe amagambo y’amahanga vuba. Ntekereza ko ariyo mpamvu abana bari munsi yimyaka 14-15 batagomba kwiga indimi zamahanga. Abana bamara imyaka 7-10 mururimi rwabo kavukire kugirango bagere kurwego abantu bakuru bagera mumezi atandatu. Niba ababyeyi cyangwa urungano batavuga ururimi kavukire, noneho abana ntibazamenya ururimi rwamahanga. Ntutoteze abana bawe n'indimi z'amahanga! Niba utazi neza ko abana bawe bagiye kwiga cyangwa gukorera mu kindi gihugu, ntukabahatire kwiga ururimi rwamahanga.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms yo gutoza amagambo, ikibonezamvugo, kumva mu rurimi rw'amahanga no kuvuga mu rurimi rw'amahanga.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Niba ushaka kwiga ururimi rwamahanga, ntukoreshe firime, podcast, koresha serivise za TV gusa, anime. Kuberako buri firime, ikarito ifite amagambo yihariye. Ugomba kumva amagambo asanzwe yururimi rwamahanga igihe kirekire kugirango wibuke aya magambo. Kurugero, warebye film ivuga kubaganga kandi ufata mumutwe ijambo \"stethoscope\" mururimi rwamahanga. Noneho ureba firime ivuga kuri dinosaurs, kandi ijambo \"stethoscope\" ryaribagiranye. Nkigisubizo, wabuze amasegonda 10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ntabwo ibiganiro byose bya TV bibereye kwiga ururimi rwamahanga. Niba wiga icyongereza cyabanyamerika, noneho wirengagize ibiganiro byose bya TV hamwe nicyongereza nu Butaliyani. Ibi ni kimwe no kwiga indimi z'amahanga 2-3-4 icyarimwe. Ubwa mbere ugomba kwiga icyongereza cyabanyamerika, hanyuma urashobora kwiga byoroshye imvugo yicyongereza nu Buhinde.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Uburyo bwanjye bukoresha subtitle imwe gusa:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ibisobanuro byambere ni subtitles yumwimerere, ihindurwa numusemuzi uwo ari we wese wo kuri interineti (urugero, guhinduranya byikora kuva kuri YouTube) mururimi rwawe kavukire. Umusemuzi kumurongo rimwe na rimwe agira ibibazo byikibonezamvugo. Ariko Umusemuzi kumurongo akora ibisobanuro byiza byamagambo, ukurikije imiterere rusange.  Ibi biradukiza gukeka ibisobanuro byamagambo kuva 10-20 mumahitamo. Kandi cyane cyane kugerageza kwawe kutagira umumaro kwibuka kwibuka ibisobanuro byose byubuhinduzi bwijambo ryamahanga. Ni ngombwa cyane ko gahunda yamagambo yahinduwe muri subtitle isa nkaho ari muri videwo yumwimerere. Kandi icy'ingenzi, ntushobora gusoma mu rurimi rwamahanga: inkoranyamagambo, insanganyamatsiko yumwimerere, ibitabo, niba utaragera kurwego rwo kumva kumva imiyoboro ya tereviziyo yo hanze.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Igice cya kabiri ni insanganyamatsiko yumwimerere. Koresha, kurugero, kubizamini mpuzamahanga byinjira.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Mbere yo kwiga ururimi rwamahanga, hitamo ibiganiro bya tereviziyo hamwe nubucucike bukabije bwibiganiro. Niba ari serivise itazwi, noneho urebe gato mu rurimi rwawe kavukire kugirango urebe ubwiza, ubunini n'ubucucike bw'ibiganiro muri serivise.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Imbonerahamwe yerekana urukurikirane rwa TV nakundaga kwiga Icyongereza. Gerageza kugabanya umubare winzibacyuho kuva kuri tereviziyo yoroshye kugera kuri tereviziyo igoye. Ariko buhoro buhoro wongere ingorane za serivise kugirango hatabaho amagambo mashya menshi namategeko yikibonezamvugo.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Amagambo.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Ikibonezamvugo.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Imvugo.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Urwego rwinjira.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Urukurikirane rwa TV Alf, Inshuti.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Urukurikirane rwa TV Alf ninshuti.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Impuzandengo.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Urukurikirane rwa TV Papa wumunyamerika, Umusore wumuryango, Nigute nahuye na nyoko.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>urukurikirane Abagabo Babiri nigice.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>urukurikirane Abagabo Babiri nigice.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Urwego rwo hejuru.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Urukurikirane rwa TV Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Kumva neza kumva imiyoboro ya tereviziyo.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Niba utarabona urukurikirane cyangwa anime mururimi rwamahanga rwifuzwa, noneho koresha videwo iyariyo yose (Youtube, Netflix, ubwenge bwubuhanga).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ntibikenewe ko ureba ibiganiro bya tereviziyo kuva mu ntangiriro kugeza mu gihe cyashize, cyangwa kumva neza televiziyo ukoresheje ugutwi. Rimwe na rimwe reba televiziyo igoye cyangwa imiyoboro ya televiziyo yo hanze; niba wunvise ibisobanuro rusange byibiganiro, hanyuma usimbukire kurwego rukurikira rugoye rwa serivise. Kurugero, nyuma yibihe bine byinshuti, utangira kumva byinshi mubiganiro muri The Big Bang Theory, hanyuma usimbukire kureba The Big Bang Theory. Niba kandi, nyuma yibihe bitanu bya Simpsons, watangiye kumva abasobanuzi ba politiki kuri CNN, hanyuma ukomeze kurwego rwo hejuru ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Nari narambiwe kwiga ururimi rw'amahanga mfashijwe na televiziyo imwe, nuko rero icyarimwe narebye televiziyo 3-5 zingana zingana, mpinduranya hagati yabo buri minota 2-5. Kurugero, ibiganiro bya tereviziyo \"Abagabo Babiri nigice\" bingana muburyo bugoye na televiziyo \"Inshuti,\" kandi \"Papa wumunyamerika\" bingana na \"Family Guy.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Urwego \"Akaduruvayo\". Mu kwiga ururimi rwamahanga, gusa amezi 2-3 yambere aragoye.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Ugomba guhitamo serivise yoroshye yo kwiga indimi zamahanga. Kuri uru rwego, ntitwumva aho intangiriro nimpera yamagambo mumvugo yamahanga ari. Niba wunvise ibiganiro bike mubiganiro bya tereviziyo, noneho menya neza ko uzakomeza kureba ibiganiro bya tereviziyo, nta mpamvu yo kureba amagambo yose utumva mu nkoranyamagambo. Niba udasobanukiwe n'ibiganiro, noneho subiza amashusho inshuro 1-2-3. Mugabanye ibiganiro birebire mubice 1-2 isegonda, nkaho aho umukinnyi ahagarara cyangwa agahumeka. Ibikurikira ni algorithm ikurikira:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Wigeze wumva ibiganiro nyuma yo gusubiramo 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Yego. Turakomeza kureba serivise.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Oya. Dukurikiza algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Wumva kenshi ijambo ridasobanutse mumvugo yamahanga ikora ijambo cyangwa igice cyijambo cyangwa amagambo menshi mumvugo yamahanga? Iri rishobora kuba ijambo risanzwe (\"ameza\", \"twe\", \"umwanda\", \"gukora\") cyangwa ijambo ryahinduwe n amategeko yikibonezamvugo (\"icyatsi\", \"cyakozwe\", \"uwanjye\"). Fata mu mutwe amagambo nk'ijambo ryakoreshejwe mu bihe runaka, kandi ntabwo ari ijambo mu buryo bw '“inshinga zidasanzwe zidasanzwe”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ikosa rimwe riba hano iyo ufashe mu mutwe imibare yose icyarimwe. Kandi iyo ugerageje kuvuga umubare \"5\", uhatirwa kubara kuva kuri \"1\" kugeza kuri \"5\".  Buri mubare ugomba gufata mu mutwe ukwe; uzahura numubare “0” na “1” mukwezi kwa mbere wize ururimi rwamahanga nkumubare usanzwe, kandi umubare “9” uzahura nawe nyuma y amezi abiri. Amagambo “Njye”, “my”, “intebe”, “njye” ni amagambo ane atandukanye, nta mpamvu yo kubateranya.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Hitamo gusa amagambo asanzwe yo gufata mumutwe mumvugo yamahanga. Nyuma yo kugerageza kwambere kwibuka ijambo murwibutso rwawe, niba muminota 15 utongeye guhura niri jambo murukurikirane rwa tereviziyo, noneho uzibagirwa iri jambo. Nyuma yo kugerageza kwa kabiri kwibuka ijambo, uzagira isaha 1 yo guhura niri jambo murukurikirane rwa TV, kugerageza kwa gatatu ni amasaha 8, kugerageza kwa kane ni amasaha 24. Ni ukuvuga, iri jambo rigomba kugaragara mubiganiro bya tereviziyo kenshi bihagije kuburyo utazibagirwa iri jambo. Niba indege idatwaye umuvuduko uri hejuru ya kilometero 180 mu isaha, ntizigera ihaguruka.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Yego. Wigeze wumva rwose ijambo ritazwi mumvugo yamahanga inshuro nyinshi. Gerageza ushake iri jambo muri subtitle mururimi rwawe kavukire. Niba utazi neza ko wabonye ijambo ryukuri muri subtitle mururimi rwawe kavukire, noneho simbuka iryo jambo ubutaha. Niba ubyizeye, noneho umva igice cyibiganiro inshuro 1-2-3 aho iri jambo riherereye kugirango wumve kandi wibuke iri jambo neza. Niba ari ijambo risanzwe mubyukuri mumvugo yamahanga, noneho uzongera kubona iri jambo nubundi. Nyuma yo guhura niri jambo, igihe cyo kubika iri jambo murwibutso rwawe kiziyongera. Ntiwite ku magambo adasanzwe! Kurwanya ubushake bwo gufata mumutwe amagambo yose mururimi rwamahanga utumva! Ntacyo bimaze! Niba udashobora kubona kimwe cyo kwibuka ijambo mumasegonda 10-20, noneho usige iri jambo ubutaha.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Oya. Himura kure ukurikije algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Uzi amagambo hafi ya yose mundimi zamahanga, ariko ntiwumva ibiganiro?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Yego. Ibi bivuze ko ikibazo kijyanye nikibonezamvugo. Mu masegonda 20-30 ugomba gusesengura ibiganiro mubiganiro bya tereviziyo, ni ayahe magambo y’amahanga nuburyo aya magambo agize itegeko ryikibonezamvugo (“Niba .., hanyuma ..”, “Bagomba kugira ..”, “.. yubatswe ..”). Niba wumva ko ibyo bikugoye cyane, noneho simbuka iki kiganiro ubutaha.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Niba wunvise amagambo yamahanga agize imiterere yikibonezamvugo cyibiganiro, suzuma inshuro uhura naya mategeko yikibonezamvugo (“Nzabikora,” “ntuzabikora”). Niba utekereza ko udakunze kubona ubwubatsi bw'ikibonezamvugo, ntuzongere gusubiramo ibiganiro mubiganiro bya tereviziyo. Niba bisa nkaho ukunze guhura nki mvugo yikibonezamvugo, noneho umva ibi biganiro mubiganiro bya tereviziyo inshuro nke. Umva cyane witonze amagambo mumvugo yamahanga agize amategeko yikibonezamvugo, kandi uyibuke nkijambo rimwe, injyana. Kurugero, nkukuvuga numero yawe ya terefone. \"1, 2, 3, 4, 5\" byumvikana neza kuruta \"5, 6, 2, 2\" cyangwa \"56, 22.\" Ugomba kumva \"5, 6, 2, 2\" umwanya muremure kugirango uhindure iri tegeko ryikibonezamvugo. “Agomba”, “Ukeneye kuko” ni amagambo abiri atandukanye.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Oya. Soma insanganyamatsiko hanyuma ukomeze urebe urukurikirane rwa TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Igice gikomeye kirarangiye! Turimo kugerageza kuvuga ururimi rwamahanga.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Niba utekereza ko ufite urwego ruhagije rwo kureba serivise zoroshye za TV, noneho urebe urukurikirane rwa TV kumasaha 1-2 kumunsi kugirango ukomeze ururimi rwamahanga murwibutso rwawe. Rero, mumyaka 1-2, uzagera kurwego rwo gusobanukirwa imiyoboro ya tereviziyo. Ariko niba ushaka kugera byihuse kurwego rwo hejuru, noneho reka duhindure algorithm gato.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Ugomba guhora wumva amagambo mumvugo yamahanga agize ikibonezamvugo cyururimi rwamahanga. Ariko kubwibi, umubare wibice byuruhererekane rwa tereviziyo warebaga uragabanuka, bityo imikurire yamagambo yawe irahagarara. Nigute wakemura iki kibazo?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Reba ibiganiro bigoye bya TV kugirango wongere amagambo yawe; Ntugasesengure ikibonezamvugo muri ibi biganiro bya TV; Koresha 70% yigihe cyawe kuriyi serivise.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Kwiga ikibonezamvugo, koresha urukurikirane rwa tereviziyo numubare muto wamagambo atazwi yururimi rwamahanga; ntufate mu mutwe amagambo mugihe ureba ibi biganiro bya tereviziyo; Koresha 30% yigihe cyawe kuriyi serivise.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Kuri uru rwego urashobora gutoza imvugo yawe. Niba udasobanukiwe ururimi rwamahanga kurwego ushaka kuvuga, uzakenera gukomeza kwiga amagambo nimbonezamvugo.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Ku ikubitiro ugomba kuvuga udafite iherezo ryamazina, inshinga yigihe, imvugo.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Koresha amagambo gusa namategeko yikibonezamvugo wibutse mumasegonda 2-3 yambere!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ntukoreshe ibitabo ninkoranyamagambo!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ntugahangayikishwe no kuvuga neza!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Kurugero, urashaka kuvuga imvugo \"Ugomba kujya mububiko ukagura amata\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Wowe. Hano. Cyane\" nigikorwa cyawe cya mbere cyo kuvuga. Ibikurikira, werekeza mu cyerekezo cyububiko no ku macupa yubusa yamata.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Amata. Ugomba\" - kugerageza kwa kabiri mucyumweru.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Wowe. Kugurisha. Amaduka. Amata\" - mu byumweru bitatu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ntibikenewe gufata mu mutwe amagambo yamahanga atazwi namategeko yikibonezamvugo hano!  Ugomba kugerageza kuvuga interuro inshuro nyinshi, noneho uzabivuga byikora.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Twishimiye! Ubu uri kavukire. Kumva imvugo zamahanga no kuvuga ururimi rwamahanga bitunganywa nubwonko bwawe utabigizemo uruhare mubitekerezo byawe.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Iyo ugeze kurwego rwibiganiro bigoye bya TV, ntutandukanya urukurikirane rwa tereviziyo yikibonezamvugo na serivise yamagambo. Reba urukurikirane rwa TV kumuvuduko ntarengwa, gerageza guhagarara gake kugirango urebe serivise nyinshi zishoboka. Ariko ugomba gusobanukirwa byinshi mubiganiro mubiganiro bya TV kugirango ushimishwe. Fata mu mutwe gusa amagambo yamahanga akunze kugaragara mubiganiro buri minota 2-5 hanyuma usesengure ikibonezamvugo cyinteruro zidasobanutse murukurikirane rwa tereviziyo buri minota 3-10. Guhora wihuta, gerageza gukora bike uhagarara ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ikibazo nyamukuru nuru rwego nuko ugomba guhora wihatira kwiga. Urashaka kuruhuka no kureba ibiganiro bya TV, ariko ntushobora kubikora. Ugomba guhora utega amatwi witonze imvugo yamahanga mugihe ureba ibiganiro bya tereviziyo.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Mugihe utangiye gusobanukirwa na tereviziyo igoye, rimwe na rimwe ufungura imiyoboro yamakuru yo hanze. Uriteguye kwimukira kurwego rugoye - urwego rwa tereviziyo? Ugomba gusobanukirwa byinshi mubiganiro kumiyoboro yamakuru yamahanga.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Iminsi yambere uzaba uri mu gihirahiro bitewe nuko udasobanukiwe imvugo yamahanga kumateleviziyo yamahanga. Tegereza gato. Amagambo menshi yamahanga utumva ko wumva kuri TV nimwe mubyukuri usanzwe uzi. Nyuma yigihe gito uzumva ko watangiye kubyumva. Algorithm kumiyoboro ya TV ni kimwe na algorithm ya seriveri igoye. Gusa ntukarebe imiyoboro ya TV itinda cyangwa igoye, nka \"Umuyoboro wa Discovery\", \"Siporo\", \"Amakuru Yisi y'Ubuhinde\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Kwiga ururimi rwamahanga birarangiye.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Imibare yimibare yuburyo bwanjye bwo kwiga indimi zamahanga.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Wige ururimi rumwe rwamahanga icyarimwe.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ntukige ururimi rwamahanga igihe kirekire.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Wige ururimi rw'amahanga buri munsi.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Imirongo y'umuhondo yibagiwe amagambo. Mugihe utiga ururimi rwamahanga, niko umurongo uhetamye, niko amagambo menshi yo mumahanga wibagirwa (igihe cyamasomo yururimi rwamahanga ni amasaha 2, isaha 1 niminota 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Umurongo utukura ni intego yawe yo kwiga amagambo 1000 muminsi 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Umurongo utudomo wicyatsi - igihe cyamasomo isaha 1 kumunsi; gufata mu mutwe amagambo 1000 muminsi 150 (umurongo utukura ukomeye + umurongo wumuhondo isaha 1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Umurongo utudomo wubururu - igihe cyamasomo ni amasaha 0.5 kumunsi; gufata mu mutwe amagambo 1000 muminsi 400 (umurongo ukomeye utukura + umurongo wumuhondo iminota 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Porogaramu</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Gusaba umwanditsi kwigisha kwigisha kumva no kuvuga mururimi urwo arirwo rwose.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Porogaramu ya Android yo kwitoza kuvuga mu rurimi rw'amahanga.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ibindi bijyanye na porogaramu</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ibibazo nyamukuru mukwiga</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Amagambo menshi adakenewe. Iyo utangiye kwiga, ukeneye kumva gusa no gukoresha amagambo 100-300 asanzwe. Ariko mubuzima busanzwe, urumva ururimi rwamahanga rwose icyarimwe. Kubera iyi, wiga buhoro. 70-80% yamagambo ntabwo akenewe mugitangira - bibangamira kwibuka amagambo yingenzi. Porogaramu yacu ikuraho amagambo adakenewe mumvugo yamahanga.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Biragoye kubona inyandiko zishimishije. Biragoye kubona ibitabo nurubuga mururimi wiga. Muri iyi porogaramu urashobora kumva ibitabo n'imbuga zose. Bashobora no kwandikwa mururimi rwa gatatu utazi na gato.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Nibyiza kwitoza mugenda. Inzira nziza yo kwitoza kuvuga ni mugihe ugenda cyangwa munzira y'akazi. Kugira ngo wirinde kureba kuri ecran, urashobora kugenzura porogaramu ukoresheje buto kuri terefone yawe, terefone, imbeba ya Bluetooth, igenzura rya kure cyangwa joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Kwitegura akazi</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Hitamo ingano yinkoranyamagambo. Erekana amagambo ushaka gutoza. Kurugero, amagambo 100–300. Witondere gufungura ibisobanuro bya AI. Bitabaye ibyo, umusemuzi usanzwe (Google cyangwa Bing) azakora, utazi koroshya inyandiko.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Hitamo interuro uburebure. Kugaragaza amagambo ntarengwa kandi ntarengwa porogaramu izasoma icyarimwe. Gutangira, nibyiza guhitamo amagambo 2-5 (cyangwa hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Hitamo indimi. Erekana ururimi rwawe kavukire nururimi rwamahanga wiga.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Shiraho igenzura. Shinga swipes cyangwa buto kuri terefone yawe na terefone kubikorwa bibiri: vuga interuro iriho mururimi rwamahanga; jya ku nteruro ikurikira hanyuma uyivugire mu rurimi rwawe kavukire (ubu ni bwo buryo bwiza bwo kwitoza).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Uburyo bwo kwitoza</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kanda ahantu hose mumyandiko kurubuga cyangwa mugitabo. Porogaramu izasoma interuro yambere mururimi rwawe kavukire.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gerageza kuvuga iyi nteruro n'ijwi rirenga mururimi wiga.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kanda buto kugirango wumve iyi nteruro mururimi rwamahanga. Gereranya amahitamo yawe nuburyo bwa AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kanda buto ikurikira. Porogaramu izasoma interuro ikurikira mururimi rwawe kavukire.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Ibiranga porogaramu</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Fungura imbuga muri tabs na dosiye ziva mubikoresho (FB2, EPUB, DOCX, TXT na archives).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Soma inyandiko mu ndimi kavukire n’amahanga ku muvuduko utandukanye. Urashobora gutinda kuvuga mumahanga kugirango ubyumve neza.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Guhindura inyandiko ukoresheje abasemuzi bubakiwe cyangwa binyuze muri AI wahisemo.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Shyigikira serivisi zijyanye na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Akazi inyuma. Urashobora kuzimya ecran, gusoma no gucunga inyandiko bizakomeza.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Shyigikira kugenzura buto iyo ari yo yose: kuri terefone, imbeba ya Bluetooth, kugenzura kure cyangwa clavier.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Kwagura Chrome yo kwitoza kumva kumva imvugo zamahanga.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Ibindi bijyanye na porogaramu</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Ibibazo nyamukuru mukwiga indimi</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Mugitangira imyitozo, umuntu agomba kumva amagambo 100-300 gusa. Ariko mumvugo isanzwe amagambo yose yururimi rwamahanga arumvikana. Kubera iyo mpamvu, kwiga biratinda cyane. Mugitangira, 70-80% yamagambo ntabwo akenewe. Babangamira gusa kwibuka amagambo nyamukuru. Kubwibyo, gusaba kwacu gukuraho amagambo adakenewe mumvugo.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Hano hari amashusho yuburere aho humvikana amagambo yoroshye gusa. Ariko birarambiranye, kandi abantu baretse kwiga. Urashobora kubona amashusho ashimishije yindimi eshanu zizwi kwisi. Ku zindi ndimi ibi ntibishoboka. Ariko abantu bifuza kwiga indimi muburyo ubwo aribwo bwose bwa videwo, nk'izo bareba buri munsi.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Kwitegura</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Hitamo ingano yinkoranyamagambo. Erekana amagambo ushaka gutoza. Kurugero, kuva kumagambo 100 kugeza 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Gushoboza gusobanura AI. Ibi ni ngombwa. Hatari AI, ibisobanuro bisanzwe hamwe nijwi rikora muri Google cyangwa Bing bizakora.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Hitamo indimi. Nyamuneka werekane ururimi rwawe kavukire nururimi wiga.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Shiraho intambwe yo gusubiza inyuma. Hitamo igihe cyo gusubiza inyuma no imbere. Kubatangiye, amahitamo meza ni 1 isegonda.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Uburyo bwo kwitoza</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kanda ahantu hose mumyandiko kurubuga cyangwa mugitabo. Porogaramu izasoma interuro yambere mururimi rwawe kavukire.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Gerageza kuvuga iyi nteruro n'ijwi rirenga mururimi wiga.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kanda buto kugirango wumve iyi nteruro mururimi rwamahanga. Gereranya amahitamo yawe nuburyo bwa AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kanda buto ikurikira. Porogaramu izasoma interuro ikurikira mururimi rwawe kavukire.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Inkunga</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Igitabo nurubuga ni ubuntu. Niba uburyo bwagufashaga, bwira abandi kubyerekeye cyangwa wandike umwanditsi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Igitabo</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Nigute ushobora kuba kavukire kavukire mu ndimi z'amahanga mu mezi 4”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Twandikire</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Ururimi</h2>"
+    }
+  }
+}

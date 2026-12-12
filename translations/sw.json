@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "sw",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Nenda kwenye sura za kitabu</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Kitabu</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Maombi</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Msaada</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Jinsi ya kuwa mzungumzaji asilia wa lugha za kigeni katika miezi 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Njia ya haraka sana ya kujifunza lugha za kigeni.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Wazo kuu la njia ni kufikia haraka uelewa wa sauti wa chaneli za runinga, kuelewa maana ya jumla, bila kuchambua maelezo. Kitabu kizima kiko hapa chini: bofya kwenye sura ili kukipanua.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Soma kitabu</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Maombi ya Mwandishi</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Muunge mkono mwandishi</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Kitabu</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Njia ya haraka sana ya kujifunza lugha za kigeni.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Wazo kuu la njia yangu ni kufikia haraka uelewa wa sauti wa vituo vya televisheni, kuelewa maana ya jumla, bila kuelewa maelezo. Hujifunzi lugha ya kigeni, unakuwa mzungumzaji wa asili wa lugha ya kigeni. Vituo vya televisheni vina kasi ya juu na msongamano mkubwa wa lugha inayozungumzwa, ambayo itakuruhusu kufikia sarufi na msamiati wa juu. Katika kiwango hiki, lugha ya kigeni inadumishwa na kuendelezwa bila juhudi. Na lengo lako ni kufikia kiwango hiki, vinginevyo kujifunza lugha ya kigeni itachukua milele.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Hatua inayofuata ni kutazama vipindi vingi vya televisheni, filamu na vipindi vya televisheni iwezekanavyo kila siku, kujaribu kuelewa maelezo ya hotuba ya kigeni. Katika miezi sita utaelewa hadi asilimia 80 ya hotuba ya kigeni.  Katika miaka michache zaidi, utaelewa hadi asilimia 95 ya hotuba ya kigeni. Baada ya kuelewa njia za TV za kigeni kwa sikio, itakuwa rahisi kujifunza kusoma, kuandika na kuzungumza lugha ya kigeni.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Usisome vitabu au manukuu katika lugha ya kigeni ikiwa huelewi lugha ya kigeni kwa masikio.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Vitabu, manukuu ni lugha ya mazungumzo iliyobadilishwa kutoka kwa mfumo wa kusikia hadi mfumo wa kuona. Ni kama kubadilisha harufu na ladha kuwa maandishi: \"Ndizi ni viazi na sukari.\" Lugha iliyoandikwa ni mojawapo ya njia za kubana na kusambaza lugha inayozungumzwa, hivyo kujifunza lugha ya kigeni kwa njia hii haiwezekani. Kwa mfano, linganisha ukubwa wa mazungumzo madogo katika filamu uliyohifadhi kama faili ya video, faili ya sauti na faili ya maandishi. Tofauti kati ya faili hizi ni maelfu ya mara - unafikiri hii ni habari isiyo ya lazima?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Kwa mfano, maneno \"Unafanya nini leo?\" ndio njia pekee unayoweza kuiandika. Katika lugha ya mazungumzo, kifungu hiki cha maneno kina maelfu ya matamshi. Inategemea sifa za mzungumzaji asilia:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Lugha ya asili</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Mahali pa kuishi</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Hali ya kijamii</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Kasoro za hotuba, magonjwa</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Mtu hupunguzwa na wigo wa lugha yake ya asili, yaani, anaongea na kusikia kwa masafa fulani ya sauti. Ipasavyo, kwa masafa haya tu anaweza kusikia lugha za kigeni na kuzungumza lugha za kigeni.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Isimu hupunguza lugha isiyoisha ya mazungumzo hadi idadi ndogo ya maneno na kanuni za kisarufi. Wakati huo huo, isimu huchanganya haswa lugha iliyoandikwa, ambayo hutusogeza mbali zaidi na lugha asili inayozungumzwa.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Uandishi wa hieroglyphic ni nini? Hapa ndipo tahajia ya neno na unukuzi wake hutofautiana. Na ikawa kwamba Kiingereza na Kiarabu pia ni maandishi ya hieroglyphic, kama lugha ya Kichina. Inawezekanaje kujifunza lugha ya kigeni kwa njia hii?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Unaweza kusoma herufi za kigeni upendavyo, kama vile herufi \"A\" kama herufi \"B\", herufi \"B\" kama \"274\", herufi \"C\" kama \"ABC\" na kadhalika! Lakini hii haitakuzuia kuelewa lugha ya kigeni iliyoandikwa. Kwa njia hii, unaunda toleo lako la lugha ya kigeni, lakini ikiwa unataka kuwasiliana na mzungumzaji wa asili wa lugha ya kigeni, hautaweza kuelewana. Hii hutokea, kwa mfano, ikiwa unajifunza lugha ya kigeni kwa msaada wa vitabu vya kiada, mafunzo, ambapo fonetiki ya lugha ya kigeni ni takriban ilivyoelezwa na sauti za lugha yako ya asili.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Je, inawezekana kufundisha misuli yako kiakili tu? Kwa nini unafikiri kwamba kwa njia hii unaweza kujifunza kuelewa hotuba ya kigeni kwa sikio (harakati za eardrums). Au jifunze kuzungumza lugha ya kigeni (mwendo wa misuli ya midomo na ulimi)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>\"Lugha ya kigeni\" halisi inamaanisha kusikia \"lugha ya kigeni\" na lazima kuona \"lugha ya kigeni\". Ikiwa unasikiliza tu hotuba ya kigeni, lakini usione muktadha kamili, basi hujui nini hasa kinaendelea. Unapaswa kukisia kila kitu kutoka kwa kitabu, lakini haiwezekani kuelezea kila kitu. Hii inaleta shida ya jinsi ya kuchagua tafsiri sahihi kwa neno la kigeni kutoka kwa chaguzi kadhaa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ikiwa unajifunza lugha ya kigeni kupitia mfululizo wa televisheni na manukuu katika lugha ya kigeni, basi kwa kweli, unajifunza lugha mbili tofauti za kigeni kwa wakati mmoja - lugha iliyoandikwa na lugha inayozungumzwa. Na kwa sababu mfumo wa kuona wa mwanadamu una nguvu mara kumi zaidi kuliko mfumo wa kusikia, unakumbuka neno la kigeni kama picha ya herufi kadhaa za kigeni, na neno la sauti linakandamizwa na picha hii. Kwa hiyo, ni rahisi sana kujifunza kusoma katika lugha ya kigeni, na haiwezekani kujifunza kusikiliza mfululizo wa televisheni katika lugha ya kigeni.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ni maneno gani ya kigeni unapaswa kukariri sasa, ni maneno gani baadaye, na ni maneno gani ambayo haupaswi kukariri.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Kitu ngumu zaidi wakati wa kujifunza lugha ya kigeni ni msamiati. Karibu maneno yote ya kigeni ambayo ulijaribu kukumbuka, unasahau baada ya muda. Sababu ya hii ni rahisi sana, nguvu kuu ya ubongo ni kusahau. Lugha yako ya asili pia inasahaulika kila mara na kuzaliwa upya kwa sababu unasikiliza kila mara, unazungumza na kufikiria katika lugha yako ya asili. Hiyo ni, jinsi unavyosikiliza, kuzungumza na kufikiria kidogo katika lugha yako ya asili au ya kigeni, ndivyo msamiati wako unavyopungua.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Haiwezekani kukumbuka neno la kigeni mara ya kwanza! Kila jaribio unalofanya kukumbuka neno geni (muda unaotumika takriban sekunde 5-30 kwa neno) au ukisikia neno hili geni katika filamu au maandishi (chini ya sekunde kwa kila neno) huongeza \"muda wa kuhifadhi\" wa neno kwenye kumbukumbu yako.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Jaribio la kwanza la kukumbuka neno la kigeni - \"maisha ya kuhifadhi\" ya neno la kigeni kwenye kumbukumbu yako ni kama dakika 15 (angalia Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Jaribio la pili la kukumbuka neno geni au utambuzi wa kwanza wa neno geni katika filamu au maandishi.. Saa 1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Jaribio la tatu la kukumbuka neno geni au utambuzi wa pili wa neno geni katika filamu au maandishi.. Saa 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Jaribio la nne la kukumbuka neno geni au utambuzi wa tatu wa neno geni katika filamu au maandishi.. Saa 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Zingatia tofauti katika muda gani inachukua kukumbuka neno moja la kigeni na inachukua muda gani kurudia neno hili la kigeni mara moja. Tofauti ni mara 100, lakini athari ni sawa !!! Kwa hivyo, ili usipoteze wakati kukariri maneno ya kigeni, unapaswa kukagua msamiati wako kila wakati. Je, ni nini kinachoweza kuwa bora zaidi kuliko vituo vya habari vya TV vinavyorudia maneno 100-300 kwa dakika kwa ajili yako?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Kwa nini kadi zenye maneno ya kigeni hazina maana? Hebu sema unataka kukumbuka neno la kigeni \"papai\". Kila siku unasoma na kusikia maneno elfu moja ya kigeni. Mzunguko wa neno hili katika maandishi ni mara moja kwa maneno 20,000, yaani, utaona neno hili mara moja kila wiki tatu na utasahau neno hili baada ya dakika 15. Una maneno mangapi kama haya? Karibu kila kitu...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ndio maana, baada ya miaka mingi ya kusoma lugha ya kigeni, msamiati wako ni maneno kadhaa. Lakini ikiwa unatazama vituo vya televisheni kwa kasi ya maneno 100-200 kwa dakika kwa saa kadhaa kwa siku, basi unaweza kukumbuka maneno adimu kama \"papai\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Inatokea kwamba kila neno lina kasi yake wakati unaweza kukariri neno hili. Ikiwa kasi yako ya ufahamu wa kusikiliza ni ya chini, basi hakika utasahau neno hili.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Jinsi ya kujifunza neno la kigeni kwa usahihi na haraka.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Kwa mfano, unataka kukumbuka neno la kigeni \"ndege\". Katika lugha yako ya asili, neno hili la kigeni linasikika kama \"mti\", \"nyekundu\", \"gurudumu\". \"Ndege\" na \"mti\" sio chaguzi za kutosha za kukariri neno. Jaribio moja zaidi. Inaonekana kwako kuwa neno hili la kigeni linasikika takriban kama maneno \"kazi\", \"kuku\" katika lugha yako ya asili. \"Kuku\" ni chaguo kubwa kwa kukariri neno la kigeni.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ni kana kwamba hujifunzi lugha ya kigeni, lakini unapanua lugha yako ya asili kwa visawe. Na kisha kwa kubadilisha mzunguko wako wa ndani, unabadilisha kutoka lugha yako ya asili hadi lugha ya kigeni, kama vile unavyobadilisha kutoka lugha yako ya asili hadi lugha chafu.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Ungejibuje swali \"ha ha ha?\" (marudio ya lugha fulani ya kigeni)? Nadhani jibu lako litakuwa \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Sarufi hukuzuia kujifunza lugha ya kigeni.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Lazima uchambue hotuba ya kigeni kwa uhuru na kukariri kila \"kanuni ya kisarufi\" kama neno moja. Muhimu sana, haipaswi kuwa na sarufi: vivumishi, nomino, fomu ya ishirini na tano ya wakati ujao. Unapofafanua neno \"kazi\" kama kitenzi, unajijaza habari isiyo ya lazima ambayo inakuzuia kujifunza lugha ya kigeni. Kusudi lako sio kukariri sheria ya kisarufi, lakini kufanya mazoezi hadi iwe kiotomatiki kabisa, kama katika lugha yako ya asili.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Sarufi ni sayansi bandia. Kwa mfano, ikiwa katika hotuba ya mazungumzo nambari \"5\" mara nyingi hupatikana baada ya nambari \"26,\" basi hii ni kanuni ya kisarufi. Ikiwa nambari nyingine itatokea baada ya nambari \"26\", basi hii ni ubaguzi au nahau. Kwa hivyo, sarufi inaelezea 5-10% tu ya lugha inayozungumzwa. Hiyo ni, sarufi ni hisabati, ambayo ina tarakimu ishirini hadi thelathini (a, m, s...), lakini hapa mara mbili mbili hailingani na nne.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ikiwa isiyofikiriwa hutokea na unakumbuka sarufi yote, basi huwezi kuwasiliana na wasemaji wa asili. Je, umeona jinsi watu wa polepole wanavyozungumza kwa kutumia vitabu vya sarufi? Hii ni kwa sababu vichakataji vyao vya ubongo vimeelemewa na kanuni za kisarufi. Kwa nini watu hawa baadaye huzungumza bila kupumzika? Kwa sababu polepole wanabadilisha sarufi ya lugha ya kigeni kiotomatiki. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Kwa nini ukariri hesabu zote za lugha ya kigeni. Unaweza kuanza rhyming mara moja, hatua kwa hatua kuongeza utata wa sheria za sarufi.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Jifunze lugha moja tu ya kigeni kwa wakati mmoja.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Usiwe mchoyo! Usijifunze lugha mbili au zaidi za kigeni kwa wakati mmoja, vinginevyo hutajifunza lugha yoyote. Mfano:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ikiwa utajifunza lugha mbili za kigeni kwa mlolongo, utatumia miezi sita kwa kila lugha ya kigeni.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ikiwa utasoma lugha mbili za kigeni kwa wakati mmoja, utatumia miaka 2 juu yake. Ikiwa utasoma lugha mbili za kigeni kwa wakati mmoja, basi utatumia miaka 2 juu yake (idadi ya lugha za kigeni zilizosomwa wakati huo huo kwa nguvu ya mbili).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Kila siku kunapaswa kuwa na masomo 5-10 ya dakika 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Kwa jumla, muda wa madarasa unapaswa kuwa saa moja au zaidi kila siku! Fikia vipindi vya chini kati ya masomo. Kadiri muda unavyosimama kati ya madarasa, ndivyo maneno ya kigeni yanavyosahaulika (tazama Wikipedia \"Ebbinghaus Curve\"). Masomo 10 ya dakika 5 kila moja ni bora kuliko masomo 5 ya dakika 10 kila moja. Muda wa masomo, ndivyo tija yako inavyozidi kuwa mbaya zaidi... Punguza muda wa somo usizidi dakika 10-15. Ikiwa umevuka mipaka ya muda, hakikisha umesimamisha somo na kwenda kula, kupumzika na kucheza. Muda wa chini wa somo sio mdogo, kwa mfano, nenda kwenye choo na uangalie mfululizo wako wa TV unaopenda huko kwa wakati mmoja. Mfano:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Una somo la saa mbili katika lugha ya kigeni mara moja kwa wiki. Tuseme umekariri maneno 100 katika somo moja. Curve ya Ebbinghaus inakadiria kuwa baada ya wiki moja utaweza kukumbuka maneno 10-20. Lakini kutokana na jaribio lako la kukariri maneno mengi ya kigeni kwa wakati mmoja na somo refu sana, utaweza tu kukumbuka maneno 0-5.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Una masomo matano ya dakika tano kila siku. Unakariri maneno mapya 15 kwa siku na kurudia maneno ya kigeni kutoka kwa masomo ya awali. Kwa hivyo, ndani ya wiki moja utakumbuka maneno 100 ya kigeni.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Lugha zote za kigeni zina ugumu sawa.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Athari nyingine nzuri ya njia yangu ni kwamba lugha zote za kigeni zina ugumu sawa. Kichina = Kiingereza = Kirusi = Kituruki na kadhalika. Hebu jaribu kuhesabu:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Idadi ya maneno katika lugha zote za kigeni ni karibu sawa.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ugumu wa lugha za Uropa na Asia ni karibu sawa.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Katika uzoefu wangu, watu wasio na elimu hujifunza lugha za kigeni haraka.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ni nini hufanya lugha za Mashariki kuwa ngumu zaidi kuliko lugha zingine? Kuandika! Katika lugha za Ulaya, kila sauti ina herufi yake, na katika Kichina, kila neno lina tabia yake, ambayo ni ngumu mara elfu moja zaidi. Hata wakati wa kusoma lugha \"rahisi\" za Uropa, kusoma katika lugha ya kigeni hukandamiza kabisa ufahamu wa kusikiliza; wakati wa kujifunza Kichina, yote yanageuka kuwa ndoto mbaya ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Inawezekanaje kuzungumza lugha ya kigeni, lakini usielewe lugha ya kigeni kwa sikio?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Je, umesikia jinsi watu waliozaliwa viziwi wanavyozungumza kwa njia isiyo ya kawaida? Ingawa wanadhibiti kila harakati za ulimi wao, midomo, kupumua kwa matamshi \"sahihi\" ya kila sauti, herufi, neno. Lakini hawakuwahi kusikia hotuba! Kwa hiyo, usijaribu kuzungumza lugha ya kigeni kabla ya kuelewa lugha hii ya kigeni kwa sikio. Watu wajinga huunda kitendawili kwa kutumia fomula za kisarufi, wakati mtu anaweza \"kuzungumza\" lugha ya kigeni, lakini haelewi hotuba ya kigeni kwa sikio.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Je, unahitaji kweli matamshi sahihi katika lugha ya kigeni? Ikiwa ndio, basi sikiliza na uongee sana kwa lugha ya kigeni na ubongo wako utarekebisha matamshi yako. Kwa nini unazungumza lugha yako ya asili bila lafudhi?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Kusoma vitabu kwa sauti ili kuboresha matamshi yako katika lugha ya kigeni ni jambo la kuchosha.  Na nyimbo ni chaguo bora! Nilichagua rap kufanya mazoezi ya matamshi. sauti kubwa ni bora zaidi. Huhitaji kukariri nyimbo nyingi. Unahitaji tu kukariri wimbo mmoja au mbili katika lugha ya kigeni, kwa sababu tunazoeza ulimi na midomo yetu kutamka fonimu za lugha ya kigeni.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Kwa nini unahitaji kuona mtu akizungumza lugha ya kigeni?  Unapoona mienendo ya mzungumzaji, ni rahisi kwako kuelewa hotuba yake. Baadaye, unapojaribu kuzungumza lugha ya kigeni, utarudia harakati hizi za mzungumzaji bila kujua.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Je, husikii au kuwa na ugumu wa kusikia baadhi ya fonimu za lugha ya kigeni?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Je, unatatizika kusikia baadhi ya herufi au maneno ya lugha ya kigeni? Usijali, hii haitakuzuia kujifunza lugha ya kigeni. Angalia, kwa mfano, jinsi wewe mwenyewe unavyopotosha lugha yako ya asili. Usisome fonetiki ya lugha ya kigeni.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Umeona jaribio la kupendeza la maandishi ambapo herufi zote kwa maneno ni za nasibu, isipokuwa herufi ya kwanza na ya mwisho? Lakini maandishi bado yanaeleweka! Hii pia hutokea wakati wa kujifunza lugha ya kigeni. Barua zingine za lugha ya kigeni unazisikia mara moja, barua zingine unaanza kusikia tu baada ya miezi michache.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Lugha zingine zina o nyingi, kama vile Kivietinamu. Au herufi kadhaa \"s\", kama kwa mfano katika Kirusi. Jinsi ya kuelezea tofauti kati yao? Njia pekee ya nje ni kutazama na kusikiliza lugha ya kigeni kwa muda mrefu.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Je, ungependa kujifunza jinsi ya kutengeneza gari lako? Huhitaji kukarabati gari lako mara chache, na inachukua muda mrefu kujifunza. Kwa hiyo, unapendelea kuwasiliana na duka la kutengeneza gari. Je! unataka kujifunza kuandika? Je, unaweza kuandika angalau kama akili ya bandia? Hapana..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Je, msafishaji na mfasiri anahitaji kiwango gani cha lugha ya kigeni?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Unahitaji kiwango gani cha lugha ya kigeni? Je, unataka kufanya kazi kama mkalimani kwa wakati mmoja nchini Uchina au kuzunguka Ufaransa? Labda unataka kushangaza kila mtu na matamshi yako kamili, msamiati wa maneno milioni 100? Ikiwa unahitaji lugha ya kigeni kwa mawasiliano ya kila siku, basi mafunzo na usaidizi hautakuchukua muda mwingi.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ikiwa unataka kufanya kazi nchini Saudi Arabia au Uchina kwa muda mfupi, basi kwa nini unahitaji Kiarabu au Kichina? Kwa nini utumie miezi sita kujifunza lugha ya kigeni ikiwa unahitaji tu lugha ya kigeni kwa mwaka mmoja?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ikiwa hivi karibuni utaenda nje ya nchi kwa muda mrefu, basi fundisha ufahamu wako wa kusikiliza wa hotuba ya kigeni iwezekanavyo. Miezi michache kabla ya kuondoka kuelekea nchi nyingine, washa hotuba yako ya kigeni.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ikiwa utaondoka katika miaka 1-2, basi pia fundisha ufahamu wako wa kusikiliza wa hotuba ya kigeni iwezekanavyo. Na unapofikia kiwango cha taka cha lugha ya kigeni, basi lazima uhifadhi lugha ya kigeni katika kumbukumbu kwa usaidizi wa vituo vya TV (hali ya kusubiri). Na pia, miezi michache kabla ya kuondoka kwenda nchi nyingine, washa hotuba yako.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Kikomo cha umri 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Madai kwamba watoto hujifunza lugha ya kigeni haraka kuliko watu wazima ni upuuzi. Watu wazima huchanganua sarufi haraka na kukariri maneno ya kigeni haraka. Nadhani hii ndiyo sababu watoto chini ya miaka 14-15 hawapaswi kujifunza lugha za kigeni. Watoto hutumia miaka 7-10 katika mazingira ya lugha yao ya asili kufikia kiwango ambacho watu wazima hufikia katika miezi sita. Ikiwa wazazi au wenzao si wazungumzaji asilia, basi watoto hawatajua lugha ya kigeni. Usiwatese watoto wako kwa lugha za kigeni! Ikiwa huna uhakika kwamba watoto wako wataenda kusoma au kufanya kazi katika nchi nyingine, basi usiwalazimishe kujifunza lugha ya kigeni.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms ya mafunzo ya msamiati, sarufi, kusikiliza katika lugha ya kigeni na kuzungumza kwa lugha ya kigeni.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ikiwa unataka kujifunza lugha ya kigeni, usitumie filamu, podcasts, tumia mfululizo wa TV tu, anime. Kwa sababu kila filamu, katuni ina msamiati wake wa kipekee. Na unapaswa kusikiliza maneno ya kawaida ya lugha ya kigeni kwa muda mrefu ili kukumbuka maneno haya. Kwa mfano, ulitazama filamu kuhusu madaktari na kukariri neno \"stethoscope\" katika lugha ya kigeni. Kisha unatazama filamu kuhusu dinosaurs, na neno \"stethoscope\" limesahau. Kama matokeo, umepoteza sekunde 10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Sio mfululizo wote wa TV unafaa kwa kujifunza lugha ya kigeni. Ikiwa unajifunza Kiingereza cha Marekani, basi puuza maonyesho yote ya televisheni yenye lafudhi za Uingereza na Italia. Hii ni sawa na kujifunza lugha 2-3-4 za kigeni kwa wakati mmoja. Kwanza unahitaji kujifunza Kiingereza cha Amerika, kisha unaweza kujifunza kwa urahisi lafudhi za Uingereza na India.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Njia yangu hutumia manukuu moja tu:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Manukuu ya kwanza ni manukuu asili, ambayo yanatafsiriwa na Mtafsiri yeyote wa Mtandaoni (kwa mfano, tafsiri ya kiotomatiki kutoka YouTube) hadi lugha yako ya asili. Mtafsiri wa Mtandao wakati mwingine ana matatizo na sarufi. Lakini Mtafsiri wa Mtandaoni hufanya tafsiri nzuri ya maneno, akizingatia muktadha wa jumla.  Hii inatuepusha na kubahatisha tafsiri ya maneno kutoka chaguzi 10-20 kwenye kamusi. Na haswa majaribio yako yasiyo na maana ya kukumbuka chaguzi zote za kutafsiri kwa neno la kigeni. Ni muhimu sana kwamba mpangilio wa maneno yaliyotafsiriwa katika manukuu ni karibu sawa na katika video asili. Na muhimu zaidi, huwezi kusoma kwa lugha ya kigeni: kamusi, manukuu ya asili, vitabu, ikiwa haujafikia kiwango cha ufahamu wa kusikiliza wa chaneli za runinga za kigeni.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Manukuu ya pili ni manukuu asili. Zitumie, kwa mfano, kwa mitihani ya kuingia kimataifa.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kabla ya kujifunza lugha ya kigeni, chagua mfululizo wa televisheni na msongamano mkubwa wa mazungumzo. Ikiwa ni mfululizo wa TV usiojulikana, basi utazame kidogo katika lugha yako ya asili ili kutathmini ubora, utata na msongamano wa mazungumzo katika mfululizo wa TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Jedwali linaonyesha mfululizo wa TV ambao nilitumia kujifunza Kiingereza. Jaribu kupunguza idadi ya mabadiliko kutoka kwa safu rahisi za runinga hadi chaneli ngumu za runinga. Lakini hatua kwa hatua ongeza ugumu wa mfululizo wa TV ili hakuna maneno mengi mapya na sheria za sarufi.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Msamiati.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Sarufi.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Hotuba.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Kiwango cha kuingia.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Mfululizo wa TV Alf, Marafiki.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Mfululizo wa TV wa Alf na Marafiki.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Kiwango cha wastani.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Mfululizo wa vipindi vya TV vya Baba wa Marekani, Jamaa wa Familia, Jinsi Nilivyokutana na Mama Yako.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>mfululizo Wawili na Nusu Wanaume.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>mfululizo Wawili na Nusu Wanaume.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Kiwango cha juu.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Mfululizo wa TV The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Uelewa wa kusikiliza kwa ufasaha wa chaneli za televisheni.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ikiwa hujapata mfululizo au anime katika lugha ya kigeni unayotaka, basi tumia video yoyote iliyo na manukuu (Youtube, Netflix, akili ya bandia).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Hakuna haja ya kutazama mfululizo wa televisheni tangu mwanzo hadi msimu wa mwisho kabisa, au kuelewa kikamilifu mfululizo wa televisheni kwa sikio. Wakati mwingine tazama mfululizo wa televisheni ngumu zaidi au chaneli za TV za kigeni; ikiwa unaelewa maana ya jumla ya mazungumzo, basi ruka kwenye ngazi inayofuata ya utata wa mfululizo wa televisheni. Kwa mfano, baada ya misimu minne ya Marafiki, unaanza kuelewa mazungumzo mengi katika Nadharia ya The Big Bang, kisha ruka kutazama Nadharia ya The Big Bang. Na ikiwa, baada ya misimu mitano ya The Simpsons, umeanza kuelewa wachambuzi wa kisiasa kwenye CNN, basi nenda kwenye ngazi ya juu zaidi...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Nilikuwa na kuchoka kujifunza lugha ya kigeni kwa msaada wa mfululizo mmoja wa televisheni, kwa hiyo wakati huo huo nilitazama mfululizo wa televisheni 3-5 wa utata sawa, kubadili kati yao kila dakika 2-5. Kwa mfano, mfululizo wa televisheni “Wanaume Wawili na Nusu” ni mgumu sawa na mfululizo wa televisheni “Marafiki,” na “Baba wa Marekani” ni takriban sawa na “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Kiwango cha \"Machafuko\". Katika kujifunza lugha ya kigeni, miezi 2-3 tu ya kwanza ni vigumu.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Unapaswa kuchagua mfululizo rahisi zaidi wa TV ili kujifunza lugha za kigeni. Katika kiwango hiki, hatuelewi mwanzo na mwisho wa maneno katika hotuba ya kigeni ni wapi. Ikiwa unaelewa mazungumzo kidogo katika mfululizo wa televisheni, basi hakikisha kuendelea kutazama mfululizo wa televisheni, hakuna haja ya kuangalia maneno yote ambayo huelewi katika kamusi. Ikiwa hauelewi mazungumzo, basi rudisha video mara 1-2-3. Gawanya mazungumzo marefu katika sehemu za sekunde 1-2, kama vile ambapo mwigizaji anasitisha au kuvuta pumzi. Ifuatayo ni algorithm ifuatayo:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Je, ulielewa mazungumzo baada ya marudio 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ndiyo. Tunaendelea kutazama mfululizo wa TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Hapana. Tunafuata kanuni.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Je, mara nyingi husikia neno lisiloeleweka katika hotuba ya kigeni ambayo huunda neno au nusu ya neno au maneno kadhaa katika hotuba ya kigeni? Hili linaweza kuwa neno la kawaida (\"meza\", \"sisi\", \"chafu\", \"fanya\") au neno ambalo linarekebishwa na kanuni ya kisarufi (\"kijani\", \"imefanywa\", \"mgodi\"). Kariri maneno kama neno linalotumika katika hali maalum, na sio kama neno katika umbo la \"kitenzi cha wakati uliopita kisicho kawaida\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Hitilafu sawa hutokea hapa unapokariri nambari zote kwa wakati mmoja. Na unapojaribu kusema nambari \"5\", unalazimika kuhesabu kutoka nambari \"1\" hadi nambari \"5\".  Kila nambari lazima ikumbukwe tofauti; utakutana na nambari \"0\" na \"1\" katika mwezi wa kwanza wa kujifunza lugha ya kigeni kama nambari za kawaida, na nambari \"9\" itakupata miezi michache baadaye. Maneno \"mimi\", \"yangu\", \"mwenyekiti\", \"mimi\" ni maneno manne tofauti, hakuna haja ya kuwaweka katika vikundi.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Chagua tu maneno ya kawaida ya kukariri katika hotuba ya kigeni. Baada ya jaribio lako la kwanza la kukumbuka neno kwenye kumbukumbu yako, ikiwa ndani ya dakika 15 hautakutana na neno hili kwenye safu ya runinga tena, basi utasahau neno hili. Baada ya jaribio lako la pili la kukumbuka neno, utakuwa na muda wa saa 1 kukutana na neno hili katika mfululizo wa TV, jaribio la tatu ni saa 8, jaribio la nne ni saa 24. Hiyo ni, neno hili linapaswa kuonekana katika mfululizo wa televisheni mara nyingi kutosha kwamba huwezi kusahau neno hili. Ikiwa ndege haichukui kasi zaidi ya kilomita 180 kwa saa, haitapaa kamwe.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ndiyo. Hakika umesikia neno lisilojulikana katika hotuba ya kigeni mara kadhaa. Jaribu kupata neno hili katika manukuu katika lugha yako ya asili. Ikiwa huna uhakika kuwa umepata neno sahihi katika manukuu katika lugha yako ya asili, basi ruka neno hilo wakati ujao. Ikiwa una hakika, basi sikiliza sehemu ya mazungumzo mara 1-2-3 ambapo neno hili liko ili kusikia na kukumbuka neno hili vizuri. Ikiwa ni neno la kawaida katika hotuba ya kigeni, basi utaona neno hili tena na tena. Baada ya kila kukutana na neno hili, muda wa uhifadhi wa neno hili kwenye kumbukumbu yako utaongezeka. Usizingatie maneno adimu! Pambana na hamu ya kukariri maneno yote katika lugha ya kigeni ambayo huelewi! Haifai kitu! Ikiwa huwezi kupata kisawe cha kukumbuka neno ndani ya sekunde 10-20, basi acha neno hili kwa wakati ujao.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Hapana. Sogeza zaidi kwenye algoriti.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Unajua karibu maneno yote katika lugha ya kigeni, lakini huelewi mazungumzo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ndiyo. Hii ina maana tatizo linahusiana na sarufi. Ndani ya sekunde 20-30 unahitaji kuchambua mazungumzo katika safu ya runinga, ni maneno gani ya kigeni na jinsi maneno haya yanaunda sheria ya kisarufi (\"Ikiwa .., basi ..\", \"Wanapaswa kuwa na ..\", \".. ilijengwa..\"). Ikiwa unahisi kuwa hii ni ngumu sana kwako, basi ruka mazungumzo haya wakati ujao.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ikiwa unaelewa ni maneno gani ya kigeni yanaunda muundo wa kisarufi wa mazungumzo, tathmini ni mara ngapi unakutana na kanuni hii ya kisarufi (\"Nita,\" \"huwezi\"). Ikiwa unafikiri huoni muundo kama huo wa kisarufi mara chache, basi usirudie mazungumzo haya katika safu ya runinga. Ikiwa inaonekana kwako kuwa mara nyingi hukutana na misemo kama hiyo ya kisarufi, basi sikiliza mazungumzo haya kwenye safu ya runinga mara chache zaidi. Sikiliza kwa uangalifu sana maneno katika hotuba ya kigeni ambayo huunda kanuni ya kisarufi, na uyakumbuke kama neno moja, wimbo. Kwa mfano, kama matamshi ya nambari yako ya simu. \"1, 2, 3, 4, 5\" inaonekana bora kuliko \"5, 6, 2, 2\" au \"56, 22.\" Lazima usikilize \"5, 6, 2, 2\" kwa muda mrefu ili kurekebisha sheria hii ya sarufi. \"Lazima\", \"Unahitaji kwa sababu\" ni maneno mawili tofauti.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Hapana. Soma manukuu na uendelee kutazama mfululizo wa TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Sehemu ngumu zaidi imekwisha! Tunajaribu kuzungumza lugha ya kigeni.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ikiwa unafikiri kuwa una kiwango cha kutosha cha kutazama mfululizo rahisi wa TV, basi angalia tu mfululizo wa TV kwa saa 1-2 kwa siku ili kudumisha lugha ya kigeni katika kumbukumbu yako. Kwa hivyo, ndani ya miaka 1-2, utafikia kiwango cha uelewa wa njia za televisheni. Lakini ikiwa unataka kufikia haraka kiwango cha juu, basi hebu tubadilishe algorithm kidogo.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Lazima usikilize kila wakati maneno katika hotuba ya kigeni ambayo huunda sarufi ya lugha ya kigeni. Lakini kwa sababu ya hili, idadi ya vipindi vya mfululizo wa televisheni vinavyotazamwa hupungua, na kwa hiyo ukuaji wa msamiati wako unasimama. Jinsi ya kutatua tatizo hili?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Tazama mfululizo wa TV wenye changamoto ili kuongeza msamiati wako; Usichambue sarufi katika mfululizo huu wa TV; Tumia 70% ya wakati wako kwenye mfululizo huu wa TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Ili kujifunza sarufi, tumia mfululizo wa televisheni na idadi ndogo ya maneno yasiyojulikana ya lugha ya kigeni; usikariri maneno unapotazama mfululizo huu wa televisheni; Tumia 30% ya muda wako kwenye mfululizo huu wa TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Katika kiwango hiki unaweza kutoa mafunzo kwa hotuba yako. Ikiwa hauelewi lugha ya kigeni katika kiwango unachotaka kuzungumza, utahitaji kuendelea kujifunza msamiati na sarufi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Mwanzoni unapaswa kuzungumza bila miisho ya nomino, nyakati za vitenzi, nahau.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Tumia maneno na sheria za sarufi pekee ambazo umekumbuka ndani ya sekunde 2-3 za kwanza!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Usitumie vitabu vya kiada na kamusi!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Usijali kuhusu matamshi sahihi!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Kwa mfano, unataka kusema maneno \"Unapaswa kwenda dukani na kununua maziwa\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Wewe. Huko. Sana\" ndilo jaribio lako la kwanza kusema. Ifuatayo, unaonyesha mwelekeo wa duka na kuelekea chupa tupu za maziwa.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Maziwa. Lazima \"- jaribio lako la pili katika wiki.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Wewe. Uza. Duka. Maziwa\" - katika wiki tatu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Hakuna haja ya kukariri maneno ya kigeni isiyojulikana na sheria za sarufi hapa!  Unahitaji kujaribu kusema maneno mara kadhaa, kisha utasema moja kwa moja.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Hongera! Sasa wewe ni mzungumzaji asilia. Kusikiliza hotuba ya kigeni na kuzungumza lugha ya kigeni ni kusindika na ubongo wako bila ushiriki wa akili yako fahamu.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Unapofikia kiwango cha mfululizo mgumu wa TV, hautenganishi mfululizo wa TV kwa sarufi na mfululizo wa TV kwa msamiati. Tazama mfululizo wa TV kwa kasi ya juu zaidi, jaribu kusitisha kidogo ili kutazama vipindi vingi vya TV iwezekanavyo. Lakini lazima uelewe mazungumzo mengi katika mfululizo wa TV ili kupendezwa. Kariri maneno ya kigeni ya mara kwa mara katika mazungumzo kila baada ya dakika 2-5 na uchanganue sarufi ya sentensi zisizoeleweka katika safu ya runinga kila baada ya dakika 3-10. Ongeza kasi kila wakati, jaribu kuacha vituo vichache...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Shida kuu ya kiwango hiki ni kwamba lazima ujilazimishe kila wakati kujifunza. Unataka kupumzika na kutazama mfululizo wa TV, lakini huwezi kufanya hivyo. Lazima usikilize kwa uangalifu hotuba ya kigeni wakati wa kutazama safu ya runinga.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Unapoanza kuelewa mfululizo tata wa televisheni, wakati mwingine washa chaneli za habari za kigeni. Je, uko tayari kuendelea na ngazi ngumu zaidi - kiwango cha vituo vya TV? Unapaswa kuelewa mazungumzo mengi kwenye chaneli za habari za kigeni.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Siku chache za kwanza utakuwa katika usingizi kutokana na ukweli kwamba hauelewi hotuba ya kigeni kwenye vituo vya televisheni vya kigeni. Subiri kidogo. Maneno mengi ya kigeni usiyoyaelewa ambayo unasikia kwenye TV ni yale ambayo tayari unayajua. Baada ya muda utahisi kuwa umeanza kuelewa. Algorithm ya vituo vya TV ni sawa na algorithm ya mfululizo tata wa televisheni. Usitazame tu chaneli za televisheni za polepole au ngumu, kama vile \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Kujifunza lugha ya kigeni kumekamilika.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Uthibitisho wa hisabati wa njia yangu ya kujifunza lugha za kigeni.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Jifunze lugha moja tu ya kigeni kwa wakati mmoja.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Usisome lugha ya kigeni kwa muda mrefu.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Jifunze lugha ya kigeni kila siku.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Mistari ya manjano ni maneno yaliyosahaulika. Kadiri unavyosoma lugha ya kigeni, ndivyo mteremko mkubwa wa curve unavyoongezeka, ndivyo unavyosahau maneno ya kigeni (muda wa somo la lugha ya kigeni ni masaa 2, saa 1 na dakika 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Laini nyekundu thabiti ni lengo lako kujifunza maneno 1000 kwa siku 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Mstari wa kijani kibichi - muda wa somo saa 1 kila siku; kukariri maneno 1000 kwa siku 150 (mstari mwekundu thabiti + mstari wa manjano saa 1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mstari wa alama za bluu - muda wa somo ni masaa 0.5 kila siku; kukariri maneno 1000 kwa siku 400 (mstari mwekundu thabiti + mstari wa manjano dakika 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Maombi</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Maombi ya mwandishi ya kufundisha ufahamu wa kusikiliza na kuzungumza katika lugha yoyote ya kigeni.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Programu ya Android ya kufanya mazoezi ya kuzungumza katika lugha ya kigeni.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zaidi kuhusu maombi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Matatizo kuu katika kujifunza</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Maneno mengi sana yasiyo ya lazima. Unapoanza kujifunza, unahitaji tu kusikia na kutumia maneno 100–300 ya kawaida zaidi. Lakini katika maisha ya kawaida, unasikia lugha nzima ya kigeni mara moja. Kwa sababu hii, unajifunza polepole. 70-80% ya maneno hayahitajiki mwanzoni - yanaingilia kati na kukumbuka maneno muhimu. Maombi yetu huondoa maneno yasiyo ya lazima kutoka kwa hotuba ya kigeni.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Ni vigumu kupata maandiko ya kuvutia. Ni vigumu kupata vitabu na tovuti katika lugha unayojifunza. Katika programu hii unaweza kusikiliza vitabu na tovuti yoyote. Zinaweza hata kuandikwa kwa lugha ya tatu ambayo huijui kabisa.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Rahisi kutoa mafunzo popote ulipo. Njia bora ya kufanya mazoezi ya hotuba ni wakati wa kutembea au njiani kwenda kazini. Ili kuepuka kutazama skrini, unaweza kudhibiti programu kwa kutumia vitufe kwenye vipokea sauti vyako vya masikioni, simu, kipanya cha Bluetooth, kidhibiti cha mbali au kijiti cha furaha.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Kujiandaa kwa kazi</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Chagua ukubwa wa kamusi. Onyesha ni maneno mangapi unataka kutoa mafunzo. Kwa mfano, maneno 100-300. Hakikisha kuwasha tafsiri ya AI. Bila hivyo, mtafsiri wa kawaida (Google au Bing) atafanya kazi, ambayo hajui jinsi ya kurahisisha maandishi.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Chagua urefu wa maneno. Bainisha maneno ya chini na ya juu zaidi ambayo programu itasoma kwa wakati mmoja. Kuanza, ni bora kuchagua maneno 2-5 (au hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Chagua lugha. Onyesha lugha yako ya asili na lugha ya kigeni unayosoma.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Weka vidhibiti. Agiza swipes au vifungo kwenye simu yako na vipokea sauti vya masikioni kwa vitendo viwili: sauti ya maneno ya sasa katika lugha ya kigeni; nenda kwenye kishazi kinachofuata na uise sauti katika lugha yako ya asili (hii ndiyo njia bora ya kufanya mazoezi).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Jinsi ya kutoa mafunzo</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Bofya popote katika maandishi kwenye tovuti au katika kitabu. Programu itasoma kifungu cha kwanza katika lugha yako ya asili.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Jaribu kusema kifungu hiki kwa sauti katika lugha unayojifunza.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bofya kitufe ili kusikia kifungu hiki katika lugha ya kigeni. Linganisha chaguo lako na chaguo la AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Bofya kitufe kinachofuata. Programu itasoma kifungu kifuatacho katika lugha yako ya asili.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Vipengele vya maombi</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Hufungua tovuti katika vichupo na faili kutoka kwa kifaa (FB2, EPUB, DOCX, TXT na kumbukumbu).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Husoma maandishi katika lugha asilia na za kigeni kwa kasi tofauti. Unaweza kupunguza kasi ya hotuba ya kigeni ili kuielewa vyema.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Hutafsiri maandishi kupitia watafsiri waliojengewa ndani au kupitia AI ya chaguo lako.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Inasaidia huduma zinazoendana na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Inafanya kazi chinichini. Unaweza kuzima skrini, usomaji na udhibiti wa maandishi utaendelea.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Inasaidia udhibiti wa vifungo vyovyote: kwenye simu, panya ya Bluetooth, udhibiti wa kijijini au kibodi.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Kiendelezi cha Chrome cha kufanya mazoezi ya ufahamu wa kusikiliza wa matamshi ya kigeni.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zaidi kuhusu maombi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Matatizo kuu katika kujifunza lugha</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Mwanzoni mwa mafunzo, mtu anapaswa kusikia tu maneno 100-300 ya kawaida. Lakini katika hotuba ya kawaida maneno yote ya lugha ya kigeni yanasikika. Kwa sababu hii, kujifunza ni polepole sana. Mwanzoni, 70-80% ya maneno haihitajiki. Wanaingilia tu kukumbuka maneno kuu. Kwa hivyo, maombi yetu huondoa maneno yasiyo ya lazima kutoka kwa hotuba.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Kuna video za elimu ambapo maneno rahisi tu yanasikika. Lakini zinachosha sana, na watu huacha kusoma. Bado unaweza kupata video za kuvutia za elimu kwa lugha tano maarufu zaidi duniani. Kwa lugha zingine hii ni karibu haiwezekani. Lakini watu wanataka kujifunza lugha kutoka kwa aina yoyote ya video, kama zile wanazotazama kila siku.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Maandalizi</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Chagua ukubwa wa kamusi. Onyesha ni maneno mangapi unataka kutoa mafunzo. Kwa mfano, kutoka kwa maneno 100 hadi 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Washa tafsiri ya AI. Hii ni lazima. Bila AI, utafsiri wa kawaida na uigizaji wa sauti kutoka Google au Bing utafanya kazi.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Chagua lugha. Tafadhali onyesha lugha yako ya asili na lugha unayosoma.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Weka hatua ya kurudi nyuma. Chagua wakati wa kurejesha nyuma na mbele. Kwa Kompyuta, chaguo bora ni sekunde 1.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Jinsi ya kutoa mafunzo</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Bofya popote katika maandishi kwenye tovuti au katika kitabu. Programu itasoma kifungu cha kwanza katika lugha yako ya asili.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Jaribu kusema kifungu hiki kwa sauti katika lugha unayojifunza.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Bofya kitufe ili kusikia kifungu hiki katika lugha ya kigeni. Linganisha chaguo lako na chaguo la AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Bofya kitufe kinachofuata. Programu itasoma kifungu kifuatacho katika lugha yako ya asili.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Msaada</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Kitabu na tovuti ni bure. Ikiwa njia hiyo ilikusaidia, waambie wengine kuhusu hilo au uandike kwa mwandishi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Kitabu</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Jinsi ya kuwa mzungumzaji asilia wa lugha za kigeni katika miezi 4\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Anwani</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Lugha ya tovuti</h2>"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "si",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"වචන මතක තබා ගැනීම සහ අමතක කිරීම සඳහා කාලසටහන\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"si\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>මාස 4 කින් විදේශීය භාෂා ස්වදේශික කථිකයෙකු වන්නේ කෙසේද - මැක්සිමොව් ඇලෙක්සැන්ඩර්</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"පොත Maximov ඇලෙක්සැන්ඩර්: විදේශ භාෂා ඉගෙන ගැනීමට ඉක්මන් ක්රමයක්. සියලුම පරිච්ඡේද එක් පිටුවක.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"මාස 4 කින් විදේශීය භාෂා දේශීය කථිකයෙකු වන්නේ කෙසේද\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"විදේශීය භාෂා ඉගෙනීමේ ඉක්මන් ක්රමයක්: පළමුව, සවන්දීමේ අවබෝධය, ව්යාකරණ තදබදයෙන් තොරව. සම්පූර්ණ පොත අන්තර්ජාලයෙන්.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/si/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"පොත් කවරය: මාස 4 කින් විදේශීය භාෂා දේශීය කථිකයෙකු වන්නේ කෙසේද\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"මාස 4 කින් විදේශීය භාෂා දේශීය කථිකයෙකු වන්නේ කෙසේද\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"විදේශීය භාෂා ඉගෙනීමේ ඉක්මන් ක්රමයක්: පළමුව, සවන්දීමේ අවබෝධය, ව්යාකරණ තදබදයෙන් තොරව. සම්පූර්ණ පොත අන්තර්ජාලයෙන්.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"පොත් කවරය: මාස 4 කින් විදේශීය භාෂා දේශීය කථිකයෙකු වන්නේ කෙසේද\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"මාස 4 කින් විදේශීය භාෂා දේශීය කථිකයෙකු වන්නේ කෙසේද\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"si\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/si/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"විදේශීය භාෂා ඉගෙනීමේ ඉක්මන් ක්රමයක්: පළමුව, සවන්දීමේ අවබෝධය, ව්යාකරණ තදබදයෙන් තොරව. සම්පූර්ණ පොත අන්තර්ජාලයෙන්.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"අඩවි කොටස්\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"ආලෝකය සහ අඳුරු තේමාව මාරු කරන්න\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">අඩවි භාෂාව</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">අඩවි භාෂාව</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>බාහිර පුස්තකාල නොමැතිව HTML, CSS සහ JavaScript</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"si\",\"loadError\":\"පොත් පෙළ පූරණය කිරීමට අසමත් විය: දත්ත ගොනුව පරීක්ෂා කරන්න.\",\"themeToDark\":\"අඳුරු තේමාව සබල කරන්න\",\"themeToLight\":\"සැහැල්ලු තේමාව සබල කරන්න\"};</script>"
+    }
+  ]
+}

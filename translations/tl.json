@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "tl",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Pumunta sa mga kabanata ng libro</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Aklat</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Mga aplikasyon</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Suporta</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Paano maging katutubong nagsasalita ng mga banyagang wika sa loob ng 4 na buwan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ang pinakamabilis na paraan ng pag-aaral ng mga banyagang wika.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ang pangunahing ideya ng pamamaraan ay upang mabilis na makamit ang isang pandinig na pag-unawa sa mga channel sa telebisyon, pag-unawa sa pangkalahatang kahulugan, nang hindi sinusuri ang mga detalye. Ang buong aklat ay nasa ibaba: mag-click sa isang kabanata upang palawakin ito.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Magbasa ng libro</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Mga Aplikasyon ng May-akda</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Suportahan ang may-akda</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Aklat</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ang pinakamabilis na paraan ng pag-aaral ng mga banyagang wika.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ang pangunahing ideya ng aking pamamaraan ay upang mabilis na makamit ang isang pandinig na pag-unawa sa mga channel sa telebisyon, pag-unawa sa pangkalahatang kahulugan, nang hindi nauunawaan ang mga detalye. Hindi ka natututo ng wikang banyaga, naging katutubong nagsasalita ka ng isang wikang banyaga. Ang mga channel sa telebisyon ay may mataas na bilis at mataas na density ng pasalitang wika, na magbibigay-daan sa iyong makamit ang maximum na grammar at bokabularyo. Sa antas na ito, ang isang banyagang wika ay pinananatili at binuo nang walang kahirap-hirap. At ang iyong layunin ay maabot ang antas na ito, kung hindi, ang pag-aaral ng isang wikang banyaga ay magtatagal magpakailanman.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Ang susunod na hakbang ay ang manood ng maraming serye sa TV, pelikula, at palabas sa TV hangga't maaari araw-araw, sinusubukang unawain ang mga detalye ng pananalita sa ibang bansa. Sa anim na buwan mauunawaan mo ang hanggang 80 porsiyento ng pananalita sa dayuhan.  Sa loob ng ilang taon, mauunawaan mo ang hanggang 95 porsiyento ng pananalita sa dayuhan. Matapos maunawaan ang mga banyagang channel sa TV sa pamamagitan ng tainga, magiging madaling matutong magbasa, magsulat at magsalita ng banyagang wika.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Huwag magbasa ng mga libro o subtitle sa isang banyagang wika kung hindi mo naiintindihan ang banyagang wika sa pamamagitan ng tainga.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Ang mga aklat, subtitle ay sinasalitang wika na na-convert mula sa auditory system patungo sa visual system. Ito ay tulad ng pag-convert ng amoy at lasa sa teksto: \"Ang saging ay patatas at asukal.\" Ang nakasulat na wika ay isa sa mga paraan ng pag-compress at pagpapadala ng pasalitang wika, kaya ang pag-aaral ng banyagang wika sa ganitong paraan ay imposible. Halimbawa, ihambing ang mga sukat ng isang maliit na dialogue sa isang pelikula na iyong na-save bilang isang video file, isang audio file, at isang text file. Ang pagkakaiba sa pagitan ng mga file na ito ay libu-libong beses - sa tingin mo ba ito ay hindi kinakailangang impormasyon?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Halimbawa, ang pariralang \"Ano ang ginagawa mo ngayon?\" ay ang tanging paraan upang maisulat mo ito. Sa pasalitang wika, ang pariralang ito ay may libu-libong pagbigkas. Depende ito sa mga katangian ng katutubong nagsasalita:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>katutubong wika</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Lugar ng paninirahan</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Katayuan sa lipunan</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Mga depekto sa pagsasalita, mga sakit</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Ang isang tao ay limitado sa pamamagitan ng spectrum ng kanyang katutubong wika, iyon ay, siya ay nagsasalita at nakakarinig sa ilang mga frequency ng tunog. Alinsunod dito, tanging sa mga frequency na ito ay maririnig niya ang mga banyagang wika at nagsasalita ng mga banyagang wika.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Binabawasan ng linggwistika ang walang katapusang sinasalitang wika sa isang maliit na bilang ng mga salita at mga tuntunin sa gramatika. Kasabay nito, ang linggwistika ay partikular na nagpapakumplikado sa nakasulat na wika, na mas lumalayo sa atin mula sa orihinal na sinasalitang wika.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Ano ang hieroglyphic na pagsulat? Ito ay kapag ang pagbabaybay ng isang salita at ang transkripsyon nito ay naiiba sa bawat isa. At lumalabas na ang Ingles at Arabe ay bahagyang hieroglyphic na pagsulat, tulad ng wikang Tsino. Paano posible na matuto ng wikang banyaga sa ganitong paraan?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Maaari kang magbasa ng mga banyagang titik kung gusto mo, tulad ng letrang \"A\" bilang letrang \"B\", ang letrang \"B\" bilang \"274\", ang letrang \"C\" bilang \"ABC\" at iba pa! Ngunit hindi ito hahadlang sa iyo na maunawaan ang isang nakasulat na wikang banyaga. Sa ganitong paraan, gagawa ka ng sarili mong bersyon ng isang wikang banyaga, ngunit kung gusto mong makipag-usap sa isang katutubong nagsasalita ng isang wikang banyaga, hindi kayo magkakaintindihan. Nangyayari ito, halimbawa, kung natututo ka ng isang wikang banyaga sa tulong ng mga aklat-aralin, mga tutorial, kung saan ang phonetics ng isang wikang banyaga ay tinatayang inilalarawan ng mga tunog ng iyong katutubong wika.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Posible bang sanayin ang iyong mga kalamnan sa pag-iisip lamang? Sa iyong palagay, bakit sa ganitong paraan matututo kang umunawa sa pananalita ng dayuhan sa pamamagitan ng tainga (movement of the eardrums). O matutong magsalita ng banyagang wika (galaw ng mga kalamnan ng labi at dila)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ang tunay na \"banyagang wika\" ay nangangahulugang marinig ang isang \"banyagang wika\" at kinakailangang makakita ng \"banyagang wika\". Kung nakikinig ka lang sa dayuhang pananalita, ngunit hindi nakikita ang buong konteksto, hindi mo alam kung ano mismo ang nangyayari. Dapat mong hulaan ang lahat mula sa libro, ngunit imposibleng ilarawan ang lahat. Itinataas nito ang problema kung paano pumili ng tamang pagsasalin para sa isang banyagang salita mula sa ilang mga pagpipilian.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kung natututo ka ng isang wikang banyaga sa pamamagitan ng mga serye sa telebisyon na may mga subtitle sa isang wikang banyaga, sa katunayan, natututo ka ng dalawang magkaibang wikang banyaga sa parehong oras - isang nakasulat na wika at isang sinasalitang wika. At dahil ang visual system ng tao ay sampung beses na mas malakas kaysa sa auditory system, naaalala mo ang isang banyagang salita bilang isang larawan ng ilang mga banyagang titik, at ang audio na salita ay pinigilan ng larawang ito. Samakatuwid, napakadaling matutong magbasa sa wikang banyaga, at imposibleng matutong makinig sa mga serye sa telebisyon sa wikang banyaga.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Aling mga banyagang salita ang dapat mong isaulo ngayon, aling mga salita sa ibang pagkakataon, at aling mga salita ang hindi mo dapat isaulo.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ang pinakamahirap na bagay kapag nag-aaral ng wikang banyaga ay bokabularyo. Halos lahat ng mga salitang banyaga na sinubukan mong tandaan, nakakalimutan mo pagkaraan ng ilang sandali. Ang dahilan nito ay napaka-simple, ang pangunahing superpower ng utak ay ang makalimot. Ang iyong sariling wika ay patuloy ding nalilimutan at muling nabubuo dahil palagi kang nakikinig, nagsasalita at nag-iisip sa iyong sariling wika. Ibig sabihin, kapag hindi ka nakikinig, nagsasalita at nag-iisip sa iyong katutubong o banyagang wika, mas maliit ang iyong bokabularyo.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Imposibleng matandaan ang isang banyagang salita sa unang pagkakataon! Bawat pagtatangka mong matandaan ang isang banyagang salita (oras na ginugol ng humigit-kumulang 5-30 segundo bawat salita) o kung naririnig mo ang banyagang salitang ito sa mga pelikula o teksto (mas mababa sa isang segundo bawat salita) ay nagpapataas ng \"oras ng pag-iimbak\" ng salita sa iyong memorya.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ang unang pagtatangka na matandaan ang isang banyagang salita - ang \"buhay ng imbakan\" ng isang banyagang salita sa iyong memorya ay humigit-kumulang 15 minuto (tingnan ang Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Ang pangalawang pagtatangka na alalahanin ang isang banyagang salita o ang unang pagkilala sa isang banyagang salita sa isang pelikula o teksto.. 1 oras.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Pangatlong pagtatangka na alalahanin ang isang banyagang salita o pangalawang pagkilala sa isang banyagang salita sa isang pelikula o teksto.. 8 oras.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ang ika-apat na pagtatangkang alalahanin ang isang banyagang salita o ang ikatlong pagkilala sa isang banyagang salita sa isang pelikula o teksto.. 24 na oras.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Bigyang-pansin ang pagkakaiba sa kung gaano katagal upang matandaan ang isang banyagang salita at kung gaano katagal upang ulitin ang banyagang salitang ito nang isang beses. Ang pagkakaiba ay 100 beses, ngunit ang epekto ay pareho!!! Samakatuwid, upang hindi mag-aksaya ng oras sa pagsasaulo ng mga banyagang salita, dapat mong patuloy na suriin ang iyong bokabularyo. Ano ang mas mahusay kaysa sa mga channel ng balita sa TV na umuulit ng 100-300 salita bawat minuto para sa iyo?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Bakit walang silbi ang mga card na may mga salitang banyaga? Sabihin nating gusto mong matandaan ang banyagang salitang \"papaya\". Araw-araw kang nagbabasa at nakakarinig ng isang libong banyagang salita. Ang dalas ng salitang ito sa teksto ay isang beses bawat 20,000 salita, ibig sabihin, makikita mo ang salitang ito minsan tuwing tatlong linggo at malilimutan ang salitang ito pagkatapos ng 15 minuto. Ilang ganyang salita mayroon ka? Halos lahat...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Kaya naman, pagkatapos ng maraming taon ng pag-aaral ng wikang banyaga, ang iyong bokabularyo ay ilang dosenang salita. Ngunit kung nanonood ka ng mga channel sa telebisyon sa bilis na 100-200 salita kada minuto sa loob ng maraming oras sa isang araw, maaalala mo ang mga bihirang salita tulad ng \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>May kanya-kanyang bilis pala ang bawat salita kapag kabisado mo ang salitang ito. Kung mas mababa ang bilis ng iyong pag-unawa sa pakikinig, tiyak na makakalimutan mo ang salitang ito.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Paano matutunan ang isang banyagang salita nang tama at mabilis.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Halimbawa, gusto mong matandaan ang banyagang salitang \"ibon\". Sa iyong sariling wika, ang salitang banyaga na ito ay halos parang \"puno\", \"pula\", \"gulong\". Ang \"ibon\" at \"puno\" ay hindi sapat na mga pagpipilian para sa pagsasaulo ng salita. Isang pagsubok pa. Sa tingin mo, ang salitang banyaga na ito ay halos katulad ng mga salitang \"trabaho\", \"manok\" sa iyong sariling wika. Ang \"manok\" ay isang mahusay na pagpipilian para sa pagsasaulo ng isang banyagang salita.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Para bang hindi ka nag-aaral ng banyagang wika, ngunit pinapalawak mo ang iyong katutubong wika sa mga kasingkahulugan. At pagkatapos ay sa pamamagitan ng pagbabago ng iyong panloob na dalas, lumipat ka mula sa iyong katutubong wika patungo sa isang wikang banyaga, tulad ng paglipat mo mula sa iyong sariling wika patungo sa isang malaswang wika.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Paano mo sasagutin ang tanong na \"ha ha ha?\" (dalas ng isang tiyak na wikang banyaga)? Sa tingin ko ang magiging sagot mo ay \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Pinipigilan ka ng Grammar na matuto ng wikang banyaga.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Dapat mong independiyenteng pag-aralan ang dayuhang pananalita at kabisaduhin ang bawat \"patakaran sa gramatika\" bilang isang salita. Napakahalaga, dapat walang grammar: adjectives, nouns, dalawampu't limang passive form ng future tense. Kapag tinukoy mo ang salitang \"trabaho\" bilang isang pandiwa, nasobrahan mo ang iyong sarili ng hindi kinakailangang impormasyon na pumipigil sa iyong matuto ng isang wikang banyaga. Ang iyong layunin ay hindi kabisaduhin ang isang tuntunin sa gramatika, ngunit magsanay hanggang sa maging ganap itong awtomatiko, tulad ng sa iyong katutubong sinasalitang wika.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ang grammar ay isang pseudoscience. Halimbawa, kung sa kolokyal na pananalita ang bilang na \"5\" ay madalas na matatagpuan pagkatapos ng bilang na \"26,\" kung gayon ito ay isang tuntunin sa gramatika. Kung ang isa pang numero ay nangyayari pagkatapos ng numerong \"26\", kung gayon ito ay isang pagbubukod o isang idyoma. Samakatuwid, ang grammar ay naglalarawan lamang ng 5-10% ng sinasalitang wika. Ibig sabihin, ang grammar ay matematika, na binubuo ng dalawampu hanggang tatlumpung digit (a, m, s...), ngunit dito dalawang beses ang dalawa ay hindi katumbas ng apat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Kung mangyari ang hindi maiisip at naaalala mo ang lahat ng grammar, hindi ka makakapag-usap sa mga katutubong nagsasalita. Nakita mo ba kung gaano kabagal magsalita ang mga tao gamit ang mga grammar book? Ito ay dahil ang kanilang mga processor ng utak ay overloaded sa mga tuntunin sa gramatika. Bakit sa bandang huli ay nagsasalita ang mga taong ito nang walang tigil? Dahil unti-unti nilang ino-automate ang grammar ng isang wikang banyaga. \"Rapping\" \"Rhyming\" \"MCing.\" “La-la-la.” Bakit kabisaduhin ang lahat ng matematika ng isang wikang banyaga. Maaari kang magsimulang tumula kaagad, unti-unting pinapataas ang pagiging kumplikado ng mga panuntunan sa grammar.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Matuto lamang ng isang banyagang wika sa isang pagkakataon.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Huwag maging gahaman! Huwag matuto ng dalawa o higit pang wikang banyaga nang sabay-sabay, kung hindi, hindi ka matututo ng anumang wika. Halimbawa:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Kung natutunan mo ang dalawang wikang banyaga nang sunud-sunod, gugugol ka ng anim na buwan sa bawat wikang banyaga.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Kung nag-aaral ka ng dalawang wikang banyaga sa parehong oras, gugugol ka dito ng 2 taon. Kung nag-aaral ka ng dalawang wikang banyaga sa parehong oras, gugugol ka dito ng 2 taon (ang bilang ng mga banyagang wika na pinag-aralan nang sabay-sabay sa kapangyarihan ng dalawa).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Araw-araw dapat mayroong 5-10 aralin ng 10-5 minuto.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Sa kabuuan, ang tagal ng mga klase ay dapat na isang oras o higit pa bawat araw! Makamit ang pinakamababang agwat sa pagitan ng mga aralin. Kung mas matagal ang paghinto sa pagitan ng mga klase, mas maraming mga banyagang salita ang nakalimutan (tingnan ang Wikipedia \"Ebbinghaus Curve\"). Ang 10 aralin na 5 minuto bawat isa ay mas mahusay kaysa sa 5 aralin na 10 minuto bawat isa. Kung mas mahaba ang mga aralin, mas malala ang iyong pagiging produktibo... Limitahan ang tagal ng aralin sa hindi hihigit sa 10-15 minuto. Kung nalampasan mo na ang mga takdang oras, siguraduhing ihinto ang aralin at kumain, magpahinga, at maglaro. Ang pinakamababang tagal ng aralin ay hindi limitado, halimbawa, pumunta sa banyo at panoorin ang iyong paboritong serye sa TV doon sa parehong oras. Halimbawa:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Mayroon kang dalawang oras na aralin sa isang wikang banyaga minsan sa isang linggo. Sabihin nating naisaulo mo ang 100 salita sa isang aralin. Tinatantya ng Ebbinghaus Curve na pagkatapos ng isang linggo ay maaalala mo ang mga 10-20 salita. Ngunit dahil sa iyong pagtatangka na kabisaduhin ang napakaraming banyagang salita sa isang pagkakataon at napakahabang aralin, 0-5 salita lang ang iyong maaalala.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Mayroon kang limang aralin na limang minuto bawat araw. Nagsasaulo ka ng 15 bagong banyagang salita bawat araw at inuulit ang mga banyagang salita mula sa mga nakaraang aralin. Kaya, sa loob ng isang linggo ay maaalala mo ang 100 banyagang salita.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Ang lahat ng mga banyagang wika ay may parehong kahirapan.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ang isa pang kamangha-manghang epekto ng aking pamamaraan ay ang lahat ng mga banyagang wika ay may parehong kahirapan. Chinese = English = Russian = Turkish at iba pa. Subukan nating kalkulahin:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Ang bilang ng mga salita sa lahat ng wikang banyaga ay halos pareho.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ang pagiging kumplikado ng mga wikang European at Asian ay halos pareho.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Sa aking karanasan, mas mabilis na natututo ang mga hindi nakapag-aral ng mga wikang banyaga.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ano ang ginagawang mas mahirap ang mga wika sa Silangan kaysa sa iba pang mga wika? Nagsusulat! Sa mga wikang European, ang bawat tunog ay may sariling titik, at sa Chinese, ang bawat salita ay may sariling katangian, na isang libong beses na mas kumplikado. Kahit na nag-aaral ng \"madaling\" mga wikang European, ang pagbabasa sa isang wikang banyaga ay ganap na pinipigilan ang pag-unawa sa pakikinig; kapag nag-aaral ng Chinese, nagiging bangungot ang lahat...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Paano posible na magsalita ng isang wikang banyaga, ngunit hindi maunawaan ang wikang banyaga sa pamamagitan ng tainga?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Narinig mo na ba kung gaano kakaiba ang pagsasalita ng mga taong ipinanganak na bingi? Bagama't kontrolado nila ang bawat galaw ng kanilang dila, labi, paghinga para sa \"tamang\" pagbigkas ng bawat tunog, titik, salita. Ngunit hindi nila narinig ang talumpati! Samakatuwid, huwag subukang magsalita ng wikang banyaga bago mo maunawaan ang wikang banyaga sa pamamagitan ng tainga. Ang mga hangal na tao ay lumikha ng isang kabalintunaan gamit ang mga pormula ng gramatika, kapag ang isang tao ay maaaring \"magsalita\" ng isang banyagang wika, ngunit hindi nakakaintindi ng banyagang pananalita sa pamamagitan ng tainga.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Kailangan mo ba talaga ng tamang pagbigkas sa isang wikang banyaga? Kung oo, pagkatapos ay makinig at magsalita ng maraming sa isang banyagang wika at ang iyong utak ay tune sa iyong pagbigkas. Bakit nagsasalita ka ng iyong sariling wika nang walang accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ang pagbabasa ng mga libro nang malakas upang mapabuti ang iyong pagbigkas sa isang banyagang wika ay nakakainip.  At ang mga kanta ay ang pinakamahusay na pagpipilian! Pinili ko ang rap para sanayin ang pagbigkas. Ang mas malakas ay mas mahusay. Hindi mo kailangang mag-memorize ng maraming kanta. Isa o dalawang kanta lang ang kailangan mong isaulo sa wikang banyaga, dahil sinasanay natin ang ating dila at labi sa pagbigkas ng mga ponema ng wikang banyaga.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Bakit kailangan mong makakita ng isang taong nagsasalita ng wikang banyaga?  Kapag nakita mo ang mga galaw ng nagsasalita, mas madali mong maunawaan ang kanyang pananalita. Sa ibang pagkakataon, kapag sinubukan mong magsalita ng banyagang wika, hindi mo namamalayan na uulitin ang mga galaw na ito ng nagsasalita.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Hindi marinig o nahihirapang marinig ang ilang ponema ng isang wikang banyaga?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Nahihirapan ka bang marinig ang ilang mga titik o salita ng banyagang wika? Huwag mag-alala, hindi ka nito pipigilan sa pag-aaral ng wikang banyaga. Pansinin, halimbawa, kung paano mo baluktutin ang iyong sariling wika. Huwag pag-aralan ang phonetics ng isang banyagang wika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Nakakita ka na ba ng isang kawili-wiling eksperimento na may teksto kung saan ang lahat ng mga titik sa mga salita ay random, maliban sa una at huling mga titik? Ngunit ang teksto ay nananatiling naiintindihan! Nangyayari rin ito kapag nag-aaral ng wikang banyaga. Ang ilang mga titik ng isang banyagang wika ay maririnig mo kaagad, ang ilang mga titik ay nagsisimula ka lamang marinig pagkatapos ng ilang buwan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Ang ilang mga wika ay may maraming o, gaya ng Vietnamese. O ilang mga titik na \"s\", tulad ng halimbawa sa Russian. Paano ipaliwanag ang pagkakaiba sa pagitan nila? Ang tanging paraan ay ang manood at makinig sa isang wikang banyaga sa loob ng mahabang panahon.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Gusto mo bang matutunan kung paano ayusin ang iyong sasakyan? Bihirang kailangan mong ayusin ang iyong sasakyan, at ito ay tumatagal ng mahabang panahon upang matuto. Samakatuwid, mas gusto mong makipag-ugnay sa isang tindahan ng pagkumpuni ng kotse. Gusto mo bang matutong magsulat? Kaya mo bang magsulat ng parang artificial intelligence? hindi..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Anong antas ng wikang banyaga ang kailangan ng isang tagapaglinis at tagasalin?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Anong antas ng wikang banyaga ang kailangan mo? Gusto mo bang magtrabaho bilang sabay-sabay na interpreter sa China o maglakbay sa paligid ng France? Baka gusto mong sorpresahin ang lahat sa iyong perpektong pagbigkas, isang bokabularyo ng 100 milyong salita? Kung kailangan mo ng isang banyagang wika para sa pang-araw-araw na komunikasyon, kung gayon ang pagsasanay at suporta ay hindi magdadala sa iyo ng maraming oras.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Kung gusto mong magtrabaho sa Saudi Arabia o China sa maikling panahon, bakit kailangan mo ng Arabic o Chinese? Bakit ka gugugol ng anim na buwan sa pag-aaral ng isang wikang banyaga kung kailangan mo lamang ng isang wikang banyaga sa loob ng isang taon?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Kung malapit ka nang mag-abroad nang mahabang panahon, sanayin ang iyong pakikinig sa pag-unawa sa dayuhang pananalita hangga't maaari. Ilang buwan bago umalis papuntang ibang bansa, i-activate ang iyong pananalita sa ibang bansa.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Kung aalis ka sa loob ng 1-2 taon, sanayin din ang iyong pag-unawa sa pakikinig sa dayuhang pananalita hangga't maaari. At kapag naabot mo ang nais na antas ng isang wikang banyaga, dapat mong panatilihin ang wikang banyaga sa memorya sa tulong ng mga channel sa TV (standby mode). At saka, ilang buwan bago umalis papuntang ibang bansa, i-activate ang iyong speech.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limitasyon sa edad 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Ang pag-aangkin na ang mga bata ay natututo ng wikang banyaga nang mas mabilis kaysa sa mga matatanda ay walang kapararakan. Mas mabilis na sinusuri ng mga nasa hustong gulang ang grammar at mas mabilis na isinasaulo ang mga banyagang salita. Sa tingin ko ito ang dahilan kung bakit ang mga batang wala pang 14-15 taong gulang ay hindi dapat matuto ng mga banyagang wika. Ang mga bata ay gumugugol ng 7-10 taon sa kapaligiran ng kanilang katutubong wika upang maabot ang antas na naaabot ng mga matatanda sa loob ng anim na buwan. Kung ang mga magulang o mga kapantay ay hindi katutubong nagsasalita, kung gayon ang mga bata ay hindi makakaalam ng banyagang wika. Huwag pahirapan ang iyong mga anak ng mga banyagang wika! Kung hindi ka sigurado na ang iyong mga anak ay mag-aaral o magtatrabaho sa ibang bansa, huwag mo silang pilitin na mag-aral ng wikang banyaga.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithm para sa pagsasanay ng bokabularyo, gramatika, pakikinig sa isang wikang banyaga at pagsasalita sa isang wikang banyaga.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kung gusto mong matuto ng banyagang wika, huwag gumamit ng mga pelikula, podcast, gumamit lamang ng mga serye sa TV, anime. Dahil bawat pelikula, ang cartoon ay may sariling natatanging bokabularyo. At kailangan mong makinig sa mga pinakakaraniwang salita ng isang wikang banyaga sa mahabang panahon upang matandaan ang mga salitang ito. Halimbawa, nanood ka ng isang pelikula tungkol sa mga doktor at kabisado mo ang salitang \"stethoscope\" sa isang banyagang wika. Pagkatapos ay manood ka ng isang pelikula tungkol sa mga dinosaur, at ang salitang \"stethoscope\" ay nakalimutan. Bilang resulta, nawala ka ng 10-30 segundo.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Hindi lahat ng serye sa TV ay angkop para sa pag-aaral ng wikang banyaga. Kung nag-aaral ka ng American English, huwag pansinin ang lahat ng palabas sa TV na may mga British at Italian accent. Ito ay kapareho ng pag-aaral ng 2-3-4 na wikang banyaga sa parehong oras. Una kailangan mong matuto ng American English, pagkatapos ay madali mong matutunan ang British at Indian accent.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Gumagamit lamang ng isang subtitle ang aking pamamaraan:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ang mga unang subtitle ay ang orihinal na mga subtitle, na isinalin ng anumang Online Translator (halimbawa, awtomatikong pagsasalin mula sa YouTube) sa iyong katutubong wika. Ang Online Translator minsan ay may mga problema sa grammar. Ngunit ang Online Translator ay gumagawa ng isang mahusay na pagsasalin ng mga salita, na isinasaalang-alang ang pangkalahatang konteksto.  Ito ay nakakatipid sa amin mula sa paghula ng pagsasalin ng mga salita mula sa 10-20 mga pagpipilian sa diksyunaryo. At lalo na ang iyong walang kwentang mga pagtatangka na alalahanin ang lahat ng mga opsyon sa pagsasalin para sa isang banyagang salita. Napakahalaga na ang pagkakasunud-sunod ng mga isinaling salita sa subtitle ay halos kapareho ng sa orihinal na video. At higit sa lahat, hindi ka makakabasa sa wikang banyaga: mga diksyunaryo, orihinal na subtitle, libro, kung hindi mo pa naabot ang antas ng pag-unawa sa pakikinig ng mga dayuhang channel sa telebisyon.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ang pangalawang subtitle ay ang orihinal na mga subtitle. Gamitin ang mga ito, halimbawa, para sa mga internasyonal na pagsusulit sa pasukan.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Bago mag-aral ng banyagang wika, pumili ng mga serye sa telebisyon na may mataas na density ng diyalogo. Kung ito ay isang hindi kilalang serye sa TV, panoorin ito nang kaunti sa iyong sariling wika upang suriin ang kalidad, pagiging kumplikado at densidad ng diyalogo sa mga serye sa TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Ang talahanayan ay nagpapakita ng mga serye sa TV na dati kong natutunan ang Ingles. Subukang bawasan ang bilang ng mga transition mula sa simpleng serye sa telebisyon patungo sa kumplikadong mga channel sa telebisyon. Ngunit unti-unting dagdagan ang kahirapan ng mga serye sa TV upang hindi masyadong maraming mga bagong salita at tuntunin sa gramatika.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Talasalitaan.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Balarila.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>talumpati.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Entry level.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Mga serye sa TV na Alf, Friends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Mga serye sa TV na Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Average na antas.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Mga serye sa TV na American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seryeng Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seryeng Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Mataas na antas.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Mga serye sa TV na The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Matatas na pag-unawa sa pakikinig ng mga channel sa telebisyon.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Kung wala kang nakitang serye o anime sa gustong banyagang wika, gumamit ng anumang video na may mga subtitle (Youtube, Netflix, artificial intelligence).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Hindi na kailangang manood ng mga serye sa telebisyon mula sa simula hanggang sa huling season, o upang lubos na maunawaan ang mga serye sa telebisyon sa pamamagitan ng tainga. Minsan nanonood ng mas kumplikadong mga serye sa telebisyon o mga banyagang channel sa TV; kung naiintindihan mo ang pangkalahatang kahulugan ng mga diyalogo, pagkatapos ay tumalon sa susunod na antas ng pagiging kumplikado ng serye sa telebisyon. Halimbawa, pagkatapos ng apat na season ng Friends, sisimulan mong maunawaan ang karamihan sa dialogue sa The Big Bang Theory, pagkatapos ay tumalon sa panonood ng The Big Bang Theory. At kung, pagkatapos ng limang panahon ng The Simpsons, sinimulan mong maunawaan ang mga komentarista sa pulitika sa CNN, pagkatapos ay lumipat sa pinakamataas na antas...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Nainis ako sa pag-aaral ng wikang banyaga sa tulong ng isang serye sa telebisyon, kaya sabay-sabay akong nanood ng 3-5 serye sa telebisyon na may pantay na kumplikado, na nagpapalipat-lipat sa mga ito tuwing 2-5 minuto. Halimbawa, ang serye sa telebisyon na \"Two and a Half Men\" ay katumbas ng kumplikado sa serye sa telebisyon na \"Friends,\" at ang \"American Dad\" ay tinatayang katumbas ng \"Family Guy.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Antas na \"Gaguhin\". Sa pag-aaral ng wikang banyaga, ang unang 2-3 buwan lamang ang mahirap.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Dapat mong piliin ang pinakamadaling serye sa TV upang matuto ng mga banyagang wika. Sa antas na ito, hindi natin naiintindihan kung nasaan ang simula at wakas ng mga salita sa banyagang pananalita. Kung naiintindihan mo ang isang maliit na diyalogo sa isang serye sa telebisyon, siguraduhing ipagpatuloy ang panonood ng serye sa telebisyon, hindi na kailangang hanapin ang lahat ng mga salitang hindi mo naiintindihan sa diksyunaryo. Kung hindi mo naiintindihan ang dialogue, i-rewind ang video nang 1-2-3 beses. Hatiin ang mahahabang diyalogo sa 1-2 segundong mga segment, tulad ng kung saan huminto o humihinga ang aktor. Susunod ay ang sumusunod na algorithm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Naunawaan mo ba ang diyalogo pagkatapos ng 1-2-3 pag-uulit?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Oo. Patuloy kaming nanonood ng teleserye.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Hindi. Sinusunod namin ang algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Madalas ka bang makarinig ng hindi maintindihang salita sa isang banyagang pananalita na bumubuo ng isang salita o kalahating salita o ilang salita sa banyagang pananalita? Ito ay maaaring isang karaniwang salita (\"talahanayan\", \"kami\", \"marumi\", \"gawin\") o isang salita na binago ng isang tuntunin sa gramatika (\"greener\", \"done\", \"mine\"). Kabisaduhin ang mga salita bilang isang salitang ginamit sa isang partikular na sitwasyon, at hindi bilang isang salita sa anyo ng \"irregular past tense verb\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ang parehong pagkakamali ay nangyayari dito kapag kabisaduhin mo ang lahat ng mga numero sa parehong oras. At kapag sinubukan mong sabihin ang numerong \"5\", mapipilitan kang magbilang mula sa numerong \"1\" hanggang sa numerong \"5\".  Ang bawat numero ay dapat isaulo nang hiwalay; makakatagpo ka ng mga numerong \"0\" at \"1\" sa unang buwan ng pag-aaral ng wikang banyaga bilang ang pinakakaraniwang mga numero, at ang numerong \"9\" ay makikita sa iyo pagkalipas ng ilang buwan. Ang mga salitang \"ako\", \"aking\", \"upuan\", \"ako\" ay apat na magkakaibang salita, hindi na kailangang pangkatin ang mga ito.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Piliin lamang ang pinakakaraniwang salita na isaulo sa dayuhang pananalita. Matapos ang iyong unang pagtatangka na matandaan ang isang salita sa iyong memorya, kung sa loob ng 15 minuto ay hindi mo na makikita muli ang salitang ito sa isang serye sa telebisyon, pagkatapos ay makakalimutan mo ang salitang ito. Pagkatapos ng iyong pangalawang pagtatangka na alalahanin ang isang salita, magkakaroon ka ng humigit-kumulang 1 oras upang makatagpo ng salitang ito sa isang serye sa TV, ang ikatlong pagtatangka ay 8 oras, ang ikaapat na pagtatangka ay 24 na oras. Iyon ay, ang salitang ito ay dapat na madalas na lumitaw sa mga serye sa telebisyon upang hindi mo makalimutan ang salitang ito. Kung ang eroplano ay hindi umabot sa bilis na higit sa 180 kilometro bawat oras, hindi ito aalis.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Oo. Tiyak na narinig mo na ang ilang hindi kilalang salita sa banyagang pananalita nang ilang beses. Subukang hanapin ang salitang ito sa subtitle sa iyong sariling wika. Kung hindi ka sigurado na natagpuan mo ang tamang salita sa isang subtitle sa iyong katutubong wika, laktawan ang salitang iyon sa susunod. Kung sigurado ka, pakinggan ang bahagi ng diyalogo ng 1-2-3 beses kung saan matatagpuan ang salitang ito upang marinig at matandaan ng mabuti ang salitang ito. Kung ito ay talagang karaniwang salita sa banyagang pananalita, makikita mo ang salitang ito nang paulit-ulit. Pagkatapos ng bawat pakikipagtagpo sa salitang ito, ang panahon ng pag-iimbak ng salitang ito sa iyong memorya ay tataas. Huwag pansinin ang mga bihirang salita! Labanan ang pagnanais na kabisaduhin ang lahat ng mga salita sa isang banyagang wika na hindi mo naiintindihan! Walang silbi! Kung hindi ka makahanap ng kasingkahulugan upang matandaan ang isang salita sa loob ng 10-20 segundo, pagkatapos ay iwanan ang salitang ito para sa susunod na pagkakataon.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Hindi. Ilipat pa ang algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Alam mo halos lahat ng mga salita sa isang banyagang wika, ngunit hindi mo naiintindihan ang mga diyalogo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Oo. Nangangahulugan ito na ang problema ay nauugnay sa gramatika. Sa loob ng 20-30 segundo kailangan mong pag-aralan ang diyalogo sa serye sa telebisyon, kung anong mga banyagang salita at kung paano ang mga salitang ito ay bumubuo ng isang tuntunin sa gramatika (\"Kung.., kung gayon..\", \"Dapat ay mayroon sila..\", \".. ay binuo..\"). Kung sa tingin mo ay napakahirap para sa iyo, laktawan ang dialogue na ito sa susunod.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Kung naiintindihan mo kung aling mga banyagang salita ang bumubuo sa gramatikal na istruktura ng isang diyalogo, suriin kung gaano kadalas ka nakakaharap ng tuntuning panggramatika na ito (\"I will,\" \"you won't\"). Kung sa tingin mo ay bihira kang makakita ng ganitong grammatical construction, huwag ulitin ang diyalogong ito sa isang serye sa telebisyon. Kung sa tingin mo ay madalas kang makatagpo ng gayong mga grammatical expression, pagkatapos ay makinig sa diyalogong ito sa serye sa telebisyon nang ilang beses. Pakinggan nang mabuti ang mga salita sa banyagang pananalita na bumubuo ng isang tuntunin sa gramatika, at tandaan ang mga ito bilang isang salita, isang tula. Halimbawa, tulad ng pagbigkas ng iyong numero ng telepono. Mas maganda ang tunog ng \"1, 2, 3, 4, 5\" kaysa sa \"5, 6, 2, 2\" o \"56, 22.\" Kailangan mong makinig sa \"5, 6, 2, 2\" sa loob ng mahabang panahon upang i-automate ang panuntunan sa grammar na ito. \"Kailangan niya\", \"Kailangan mo dahil\" ay dalawang magkaibang salita.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Hindi. Basahin ang subtitle at magpatuloy sa panonood ng serye sa TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Ang pinakamahirap na bahagi ay tapos na! Sinusubukan naming magsalita ng wikang banyaga.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Kung sa tingin mo ay mayroon kang sapat na antas upang manood ng mga simpleng serye sa TV, pagkatapos ay manood lamang ng mga serye sa TV sa loob ng 1-2 oras sa isang araw upang mapanatili ang isang wikang banyaga sa iyong memorya. Kaya, sa loob ng 1-2 taon, maaabot mo ang antas ng pag-unawa sa mga channel sa telebisyon. Ngunit kung gusto mong mabilis na maabot ang pinakamataas na antas, baguhin natin nang kaunti ang algorithm.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Dapat mong patuloy na makinig sa mga salita sa banyagang pananalita na bumubuo sa gramatika ng isang wikang banyaga. Ngunit dahil dito, bumababa ang bilang ng mga episode ng mga napanood na serye sa telebisyon, at samakatuwid ay humihinto ang paglaki ng iyong bokabularyo. Paano malutas ang problemang ito?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Manood ng mapaghamong serye sa TV upang madagdagan ang iyong bokabularyo; Huwag pag-aralan ang grammar sa mga seryeng ito sa TV; Gumugol ng 70% ng iyong oras sa mga serye sa TV na ito.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Upang pag-aralan ang grammar, gumamit ng mga serye sa telebisyon na may maliit na bilang ng mga hindi kilalang salita ng isang banyagang wika; huwag kabisaduhin ang mga salita kapag nanonood ng mga serye sa telebisyon; Gumugol ng 30% ng iyong oras sa mga serye sa TV na ito.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Sa antas na ito maaari mong sanayin ang iyong pananalita. Kung hindi mo naiintindihan ang banyagang wika sa antas na gusto mong magsalita, kakailanganin mong ipagpatuloy ang pag-aaral ng bokabularyo at gramatika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Sa simula ay dapat kang magsalita nang walang mga pagtatapos ng mga pangngalan, pandiwa tenses, idioms.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gumamit lamang ng mga salita at panuntunan sa gramatika na naalala mo sa loob ng unang 2-3 segundo!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Huwag gumamit ng mga aklat-aralin at diksyunaryo!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Huwag mag-alala tungkol sa tamang pagbigkas!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Halimbawa, gusto mong sabihin ang pariralang \"Dapat kang pumunta sa tindahan at bumili ng gatas\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"You. There. Very\" ang una mong pagtatangka na sabihin. Susunod, ituro mo ang direksyon ng tindahan at patungo sa mga walang laman na bote ng gatas.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Gatas. Dapat\" - ang iyong pangalawang pagtatangka sa isang linggo.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ikaw. Magbenta. Mamili. Gatas\" - sa tatlong linggo.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Hindi na kailangang kabisaduhin ang mga hindi kilalang banyagang salita at mga panuntunan sa gramatika dito!  Kailangan mong subukang sabihin ang parirala nang maraming beses, pagkatapos ay awtomatiko mong sasabihin ito.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Binabati kita! Isa ka na ngayong native speaker. Ang pakikinig sa banyagang pananalita at pagsasalita ng wikang banyaga ay pinoproseso ng iyong utak nang walang partisipasyon ng iyong malay na pag-iisip.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kapag umabot ka sa antas ng mahirap na serye sa TV, hindi mo pinaghihiwalay ang mga serye sa TV para sa gramatika at mga serye sa TV para sa bokabularyo. Manood ng mga serye sa TV sa maximum na bilis, subukang mag-pause nang kaunti upang manood ng maraming serye sa TV hangga't maaari. Ngunit kailangan mong maunawaan ang karamihan sa mga diyalogo sa isang serye sa TV upang maging interesado. Isaulo lamang ang pinakamadalas na banyagang salita sa mga diyalogo tuwing 2-5 minuto at suriin ang gramatika ng mga hindi maintindihang pangungusap sa isang serye sa telebisyon tuwing 3-10 minuto. Patuloy na bilisan, subukang gumawa ng mas kaunting paghinto...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ang pangunahing problema sa antas na ito ay dapat mong patuloy na pilitin ang iyong sarili na matuto. Gusto mong magpahinga at manood ng mga serye sa TV, ngunit hindi mo magagawa iyon. Dapat kang patuloy na makinig nang mabuti sa dayuhang pananalita kapag nanonood ng mga serye sa telebisyon.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kapag nagsimula kang maunawaan ang mga kumplikadong serye sa telebisyon, minsan ay i-on ang mga dayuhang channel ng balita. Handa ka na bang magpatuloy sa pinakamahirap na antas - ang antas ng mga channel sa TV? Dapat mong maunawaan ang karamihan sa mga dayalogo sa mga dayuhang channel ng balita.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Sa mga unang araw ay malilito ka dahil sa hindi mo naiintindihan na pananalita sa dayuhan sa mga banyagang TV channel. Maghintay ng kaunti. Karamihan sa mga salitang banyaga na hindi mo naiintindihan na naririnig mo sa TV ay talagang alam mo na. Pagkaraan ng ilang sandali ay mararamdaman mo na nagsimula ka nang maunawaan. Ang algorithm para sa mga channel sa TV ay kapareho ng algorithm para sa kumplikadong serye sa telebisyon. Huwag lang manood ng mabagal o mahirap na mga channel sa TV, gaya ng \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Nakumpleto ang pag-aaral ng wikang banyaga.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematika na patunay ng aking paraan ng pag-aaral ng mga banyagang wika.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Matuto lamang ng isang banyagang wika sa isang pagkakataon.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Huwag mag-aral ng wikang banyaga nang mahabang panahon.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Matuto ng banyagang wika araw-araw.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Ang mga dilaw na linya ay mga nakalimutang salita. Kung mas kaunti ang iyong pag-aaral ng isang wikang banyaga, mas malaki ang slope ng curve, mas maraming mga banyagang salita ang iyong nakalimutan (tagal ng isang aralin sa wikang banyaga ay 2 oras, 1 oras at 30 minuto).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Ang pulang solidong linya ay ang iyong layunin na matuto ng 1000 salita sa loob ng 100 araw.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Green dotted line - tagal ng aralin 1 oras bawat araw; pagsasaulo ng 1000 salita sa loob ng 150 araw (pulang solidong linya + dilaw na linya 1 oras).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Asul na tuldok na linya - tagal ng aralin ay 0.5 oras bawat araw; pagsasaulo ng 1000 salita sa loob ng 400 araw (pulang solidong linya + dilaw na linya 30 minuto).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Mga aplikasyon</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Mga aplikasyon ng may-akda para sa pagtuturo ng pag-unawa sa pakikinig at pagsasalita sa anumang wikang banyaga.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android application para sa pagsasanay sa pagsasalita sa isang banyagang wika.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Higit pa tungkol sa application</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ang mga pangunahing problema sa pag-aaral</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Masyadong maraming hindi kinakailangang salita. Kapag nagsimula kang matuto, kailangan mo lang marinig at gamitin ang 100–300 pinakakaraniwang salita. Ngunit sa ordinaryong buhay, maririnig mo ang buong wikang banyaga nang sabay-sabay. Dahil dito, dahan-dahan kang natututo. 70–80% ng mga salita ay hindi kailangan sa simula - nakakasagabal sila sa pag-alala ng mahahalagang salita. Ang aming application ay nag-aalis ng mga hindi kinakailangang salita mula sa dayuhang pananalita.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Mahirap maghanap ng mga kawili-wiling teksto. Mahirap maghanap ng mga libro at website sa wikang iyong pinag-aaralan. Sa application na ito maaari kang makinig sa anumang mga libro at site. Maaari pa nga silang isulat sa ikatlong wika na hindi mo alam.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Maginhawa upang sanayin on the go. Ang pinakamahusay na paraan upang magsanay ng pagsasalita ay habang naglalakad o papunta sa trabaho. Upang maiwasan ang pagtingin sa screen, maaari mong kontrolin ang application gamit ang mga button sa iyong headphone, telepono, Bluetooth mouse, remote control o joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Paghahanda para sa trabaho</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Piliin ang laki ng diksyunaryo. Ipahiwatig kung gaano karaming mga salita ang gusto mong sanayin. Halimbawa, 100–300 salita. Tiyaking i-on ang pagsasalin ng AI. Kung wala ito, gagana ang isang regular na tagasalin (Google o Bing), na hindi alam kung paano pasimplehin ang teksto.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Piliin ang haba ng parirala. Tukuyin ang minimum at maximum na mga salita na babasahin ng application sa isang pagkakataon. Upang magsimula sa, ito ay mas mahusay na pumili ng 2-5 salita (o hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pumili ng mga wika. Ipahiwatig ang iyong sariling wika at ang wikang banyaga na iyong pinag-aaralan.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>I-set up ang mga kontrol. Magtalaga ng mga swipe o button sa iyong telepono at headphone para sa dalawang pagkilos: boses ang kasalukuyang parirala sa isang wikang banyaga; lumipat sa susunod na parirala at boses ito sa iyong sariling wika (ito ang pinakamahusay na paraan upang magsanay).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Paano magsanay</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Mag-click saanman sa teksto sa isang website o sa isang aklat. Babasahin ng app ang unang parirala sa iyong sariling wika.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Subukang sabihin ang pariralang ito nang malakas sa wikang iyong pinag-aaralan.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-click ang button para marinig ang pariralang ito sa isang wikang banyaga. Ihambing ang iyong opsyon sa opsyon ng AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-click ang susunod na button. Babasahin ng app ang susunod na parirala sa iyong sariling wika.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Mga tampok ng application</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Nagbubukas ng mga site sa mga tab at file mula sa device (FB2, EPUB, DOCX, TXT at mga archive).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Nagbabasa ng teksto sa katutubong at banyagang wika sa iba't ibang bilis. Maaari mong pabagalin ang banyagang pananalita upang mas maunawaan ito.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Nagsasalin ng teksto sa pamamagitan ng mga built-in na tagapagsalin o sa pamamagitan ng AI na iyong pinili.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Sinusuportahan ang mga serbisyong tugma sa OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Gumagana sa background. Maaari mong i-off ang screen, magpapatuloy ang pagbabasa at pamamahala ng text.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Sinusuportahan ang kontrol ng anumang mga pindutan: sa telepono, Bluetooth mouse, remote control o keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Extension ng Chrome para sa pagsasanay ng pag-unawa sa pakikinig ng banyagang pananalita.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Higit pa tungkol sa application</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Ang mga pangunahing problema sa pag-aaral ng mga wika</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Sa simula ng pagsasanay, dapat marinig lamang ng isang tao ang 100–300 pinakakaraniwang salita. Ngunit sa ordinaryong pananalita ang lahat ng mga salita ng isang wikang banyaga ay naririnig. Dahil dito, napakabagal ng pag-aaral. Sa simula, 70–80% ng mga salita ang hindi kailangan. Nakikialam lamang sila sa pag-alala sa mga pangunahing salita. Samakatuwid, ang aming application ay nag-aalis ng mga hindi kinakailangang salita mula sa pagsasalita.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>May mga video na pang-edukasyon kung saan simpleng salita lang ang maririnig. Ngunit sila ay napaka-boring, at ang mga tao ay huminto sa pag-aaral. Makakahanap ka pa rin ng mga kawili-wiling pang-edukasyon na video para sa limang pinakasikat na wika sa mundo. Para sa iba pang mga wika, ito ay halos imposible. Ngunit nais ng mga tao na matuto ng mga wika mula sa anumang uri ng video, tulad ng mga pinapanood nila araw-araw.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Paghahanda</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Piliin ang laki ng diksyunaryo. Ipahiwatig kung gaano karaming mga salita ang gusto mong sanayin. Halimbawa, mula 100 hanggang 300 salita.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Paganahin ang pagsasalin ng AI. Ito ay kinakailangan. Kung walang AI, gagana ang regular na pagsasalin at voice acting mula sa Google o Bing.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pumili ng mga wika. Mangyaring ipahiwatig ang iyong sariling wika at ang wikang iyong pinag-aaralan.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Itakda ang hakbang sa pag-rewind. Piliin ang rewind at forward time. Para sa mga nagsisimula, ang pinakamagandang opsyon ay 1 segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Paano magsanay</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Mag-click saanman sa teksto sa isang website o sa isang aklat. Babasahin ng app ang unang parirala sa iyong sariling wika.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Subukang sabihin ang pariralang ito nang malakas sa wikang iyong pinag-aaralan.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-click ang button para marinig ang pariralang ito sa isang wikang banyaga. Ihambing ang iyong opsyon sa opsyon ng AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-click ang susunod na button. Babasahin ng app ang susunod na parirala sa iyong sariling wika.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Suporta</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Ang libro at website ay libre. Kung nakatulong sa iyo ang pamamaraan, sabihin sa iba ang tungkol dito o sumulat sa may-akda.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Aklat</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Paano maging isang katutubong nagsasalita ng mga banyagang wika sa loob ng 4 na buwan\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Mga contact</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Wika ng site</h2>"
+    }
+  }
+}

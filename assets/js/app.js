@@ -174,9 +174,26 @@
     } catch (error) { /* history unavailable */ }
   }
 
+  function openAnchor(id, smooth) {
+    var target = document.getElementById(id);
+    if (!target) return false;
+    var details = target.tagName.toLowerCase() === 'details'
+      ? target
+      : target.querySelector('details');
+    if (details && !details.open) details.open = true;
+    scheduleLayout(true);
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(function () {
+        target.scrollIntoView({ block: 'start', behavior: smooth ? 'smooth' : 'auto' });
+      });
+    });
+    return true;
+  }
+
   function openFromHash(smooth) {
-    var tile = findTile(window.location.hash.replace(/^#/, ''));
-    if (!tile) return false;
+    var id = window.location.hash.replace(/^#/, '');
+    var tile = findTile(id);
+    if (!tile) return openAnchor(id, smooth);
     var toggle = tile.querySelector('.tile-toggle');
     var body = tile.querySelector('.tile-body');
     if (toggle && body && !tile.classList.contains('is-open')) {

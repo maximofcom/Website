@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ny",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Pitani ku mitu yamabuku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Mapulogalamu</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Thandizo</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Momwe mungakhalire wolankhula zilankhulo zakunja m'miyezi 4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Njira yachangu yophunzirira zilankhulo zakunja.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Lingaliro lalikulu la njirayi ndikukwaniritsa mwachangu kumvetsetsa kwamakanema a kanema wawayilesi, kumvetsetsa tanthauzo lonse, osasanthula mwatsatanetsatane. Buku lonse lili pansipa: dinani mutu kuti mukulikulitsa.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Werengani buku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Mapulogalamu a Author</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Thandizani wolemba</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Njira yachangu yophunzirira zilankhulo zakunja.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Lingaliro lalikulu la njira yanga ndikukwaniritsa mwachangu kumvetsetsa kwamakanema a kanema wawayilesi, kumvetsetsa tanthauzo lonse, osamvetsetsa tsatanetsatane. Simuphunzira chinenero china, mumakhala wolankhula chinenero china. Makanema apawailesi yakanema ali ndi liwiro lalikulu komanso kachulukidwe kakang'ono ka zilankhulo zolankhulidwa, zomwe zimakupatsani mwayi wopeza galamala ndi mawu. Pamlingo uwu, chinenero chachilendo chimasungidwa ndikupangidwa molimbika. Ndipo cholinga chanu ndikufikira pamlingo uwu, apo ayi kuphunzira chinenero chachilendo kudzatenga mpaka kalekale.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Chotsatira ndicho kuwonera nkhani zambiri zapa TV, mafilimu, ndi mapulogalamu apawailesi yakanema tsiku lililonse, kuyesera kumvetsetsa tsatanetsatane wa malankhulidwe akunja. M'miyezi isanu ndi umodzi mudzamvetsetsa mpaka 80 peresenti ya zolankhula zakunja.  M’zaka zoŵerengeka, mudzamvetsetsa mpaka 95 peresenti ya zilankhulo zakunja. Pambuyo pomvetsetsa ma TV akunja ndi khutu, kudzakhala kosavuta kuphunzira kuwerenga, kulemba ndi kulankhula chinenero china.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Osawerenga mabuku kapena mawu ang'onoang'ono m'chinenero chachilendo ngati simukumvetsa chinenero chachilendo ndi khutu.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Mabuku, ma subtitles ndi chilankhulo cholankhulidwa chosinthidwa kuchoka pamawu omvera kupita ku mawonekedwe. Zili ngati kutembenuza fungo ndi kukoma kukhala mawu: \"Nthonje ndi mbatata ndi shuga.\" Chilankhulo cholembedwa ndi njira imodzi yosindikizira ndi kutumiza chinenero cholankhulidwa, kotero kuphunzira chinenero chachilendo motere sikutheka. Mwachitsanzo, yerekezerani kukula kwa zokambirana zazing'ono mufilimu yomwe mudasunga ngati fayilo ya kanema, fayilo yomvera, ndi fayilo. Kusiyana pakati pa mafayilowa ndi kambirimbiri - kodi mukuganiza kuti izi ndizosafunikira?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Mwachitsanzo, mawu akuti \"Mukuchita chiyani lero?\" ndi njira yokhayo yomwe mungalembe. M'chinenero cholankhulidwa, mawuwa ali ndi matchulidwe zikwizikwi. Zimatengera mawonekedwe a mbadwayo:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Chilankhulo chakomweko</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Malo okhala</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Udindo wa anthu</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Kulephera kulankhula, matenda</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Munthu amaletsedwa chifukwa cha kusiyanasiyana kwa chinenero chake, kutanthauza kuti amalankhula ndi kumva pa mamvekedwe a mawu. Chifukwa chake, pamayendedwe awa okha amatha kumva zilankhulo zakunja ndikulankhula zinenero zakunja.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistics amachepetsa chinenero cholankhulidwa kosatha kukhala mawu ochepa ndi malamulo a galamala. Panthawi imodzimodziyo, zinenero zimasokoneza kwambiri chinenero cholembedwa, zomwe zimatipangitsa kutalikirana ndi chinenero choyambirira.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kodi kulemba kwa hieroglyphic ndi chiyani? Apa ndi pamene kalembedwe ka mawu ndi kumasulira kwake kumasiyana. Ndipo zidapezeka kuti Chingerezi ndi Chiarabu ndizolembanso mwanjira ina, monga chilankhulo cha Chitchaina. Kodi zingatheke bwanji kuphunzira chinenero china mwanjira imeneyi?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Mukhoza kuwerenga zilembo zakunja monga momwe mukufunira, monga chilembo \"A\" monga chilembo \"B\", chilembo \"B\" monga \"274\", chilembo \"C\" monga \"ABC\" ndi zina zotero! Koma izi sizidzakulepheretsani kumvetsetsa chinenero chachilendo cholembedwa. Mwanjira imeneyi, mumapanga chinenero chanu, koma ngati mukufuna kulankhulana ndi wolankhula chinenero chachilendo, simungathe kumvetsetsana. Izi zimachitika, mwachitsanzo, ngati muphunzira chinenero china mothandizidwa ndi mabuku, maphunziro, kumene mafonetiki a chinenero china pafupifupi amafotokozedwa ndi mawu a chinenero chanu.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Kodi n'zotheka kuphunzitsa minofu yanu mwamaganizo? Nchifukwa chiyani mukuganiza kuti mwanjira imeneyi mungaphunzire kumvetsetsa mawu achilendo ndi khutu (kuyenda kwa makutu). Kapena kuphunzira kulankhula chinenero chachilendo (kusuntha kwa minofu ya milomo ndi lilime)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>\"Chiyankhulo chachilendo\" chenicheni chimatanthawuza kumva \"chinenero chachilendo\" ndipo ndithudi kuwona \"chinenero chachilendo\". Ngati mumangomvetsera zolankhula zachilendo, koma osawona nkhani yonse, ndiye kuti simukudziwa zomwe zikuchitika. Muyenera kulingalira zonse kuchokera m'bukuli, koma ndizosatheka kufotokoza zonse. Izi zimabweretsa vuto la momwe mungasankhire kumasulira koyenera kwa liwu lachilendo kuchokera ku zosankha zingapo.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ngati mumaphunzira chinenero china kudzera pa TV ndi mawu omasulira m'chinenero china, ndiye kuti mukuphunzira zilankhulo ziwiri zachilendo nthawi imodzi - chinenero cholembedwa ndi chinenero cholankhulidwa. Ndipo chifukwa chakuti dongosolo la maso la munthu ndi lamphamvu kwambiri kuwirikiza kakhumi kuposa dongosolo lomvetsera, mumakumbukira mawu achilendo monga chithunzi cha zilembo zingapo zakunja, ndipo mawu omvera amaponderezedwa ndi chithunzichi. Choncho, n’zosavuta kuphunzira kuŵerenga m’chinenero china, ndipo n’zosatheka kuphunzira kumvetsera nkhani za pawailesi yakanema m’chinenero china.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ndi mawu ati akunja omwe muyenera kuloweza tsopano, mawu omwe pambuyo pake, ndi mawu omwe simuyenera kuloweza.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Chinthu chovuta kwambiri pophunzira chinenero china ndi mawu. Pafupifupi mawu onse akunja omwe mumayesa kukumbukira, mumayiwala pakapita nthawi. Chifukwa cha ichi ndi chophweka kwambiri, mphamvu yaikulu ya ubongo ndi kuiwala. Chilankhulo chanu chimayiwalika ndikusinthidwanso chifukwa mumamvetsera nthawi zonse, mumalankhula ndi kuganiza m'chinenero chanu. Ndiko kuti, mukamamvetsera pang'ono, kulankhula ndi kuganiza m'chinenero chanu kapena chinenero chachilendo, kumachepetsa mawu anu.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>N'zosatheka kukumbukira mawu achilendo nthawi yoyamba! Kuyesera kulikonse komwe mumapanga kukumbukira mawu akunja (nthawi yogwiritsidwa ntchito pafupifupi masekondi 5-30 pa liwu lililonse) kapena ngati mumva mawu achilendowa m'mafilimu kapena m'mawu (osachepera sekondi pa liwu lililonse) kumawonjezera \"nthawi yosungira\" ya mawuwo kukumbukira kwanu.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Kuyesera koyamba kukumbukira mawu achilendo - \"moyo wosungira\" wa mawu achilendo m'chikumbukiro chanu ndi pafupifupi mphindi 15 (onani Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Kuyesera kwachiwiri kukumbukira mawu achilendo kapena kuzindikira koyamba kwa mawu achilendo mufilimu kapena malemba .. 1 ora.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Kuyesera kwachitatu kukumbukira mawu achilendo kapena kuzindikira kachiwiri kwa mawu achilendo mufilimu kapena malemba.. Maola a 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Kuyesera kwachinayi kukumbukira mawu achilendo kapena kuzindikira kwachitatu kwa mawu achilendo mufilimu kapena malemba .. Maola 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Samalani kusiyana kwa nthawi yomwe zimatenga nthawi kuti mukumbukire liwu limodzi lachilendo komanso kuti zimatenga nthawi yayitali bwanji kubwereza mawu achilendowa kamodzi. Kusiyana kwake ndi nthawi 100, koma zotsatira zake ndizofanana !!! Choncho, kuti musataye nthawi kuloweza mawu achilendo, muyenera kubwereza mawu anu nthawi zonse. Ndi chiyani chomwe chingakhale chabwino kuposa makanema apa TV omwe amabwereza mawu 100-300 pamphindi kwa inu?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Chifukwa chiyani makhadi okhala ndi mawu akunja alibe ntchito? Tiyerekeze kuti mukufuna kukumbukira mawu achilendo \"papaya\". Tsiku lililonse mumawerenga ndi kumva mawu chikwi achilendo. Kuchuluka kwa mawu awa m'malemba ndi kamodzi pa mawu 20,000, ndiko kuti, mudzawona mawu awa kamodzi pa masabata atatu ndipo mudzaiwala mawu awa pambuyo pa mphindi 15. Kodi muli ndi mawu angati otere? Pafupifupi chilichonse...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ichi ndichifukwa chake, patatha zaka zambiri mukuphunzira chilankhulo china, mawu anu amakhala ndi mawu khumi ndi awiri. Koma ngati muonera ma TV pa liwiro la mawu 100-200 mphindi kwa maola angapo patsiku, mukhoza kukumbukira mawu osowa monga \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Zikuoneka kuti mawu aliwonse ali ndi liwiro lake pamene mungathe kuloweza mawu awa. Ngati liwiro lanu lomvera liri lotsika, ndiye kuti mudzayiwala mawu awa.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Momwe mungaphunzire mawu achilendo molondola komanso mwachangu.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Mwachitsanzo, mukufuna kukumbukira mawu achilendo \"mbalame\". M'chinenero chanu, mawu achilendowa amamveka ngati \"mtengo\", \"wofiira\", \"gudumu\". \"Mbalame\" ndi \"mtengo\" sizosankha zokwanira kuloweza mawu. Yesani imodzi. Zikuwoneka kwa inu kuti mawu achilendowa amamveka ngati mawu akuti \"ntchito\", \"nkhuku\" m'chinenero chanu. \"Nkhuku\" ndi njira yabwino kuloweza mawu achilendo.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Zili ngati simukuphunzira chinenero china, koma mukukulitsa chinenero chanu ndi mawu ofanana. Ndiyeno posintha mafupipafupi anu amkati, mumasintha kuchokera ku chinenero chanu kupita ku chinenero china, monga momwe mumasinthira kuchoka ku chinenero chanu kupita ku chinenero chonyansa.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kodi mungayankhe bwanji funso lakuti \"ha ha ha?\" (kuchuluka kwa chilankhulo china chachilendo)? Ndikuganiza kuti yankho lanu lingakhale \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammar imakulepheretsani kuphunzira chilankhulo china.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Muyenera kusanthula paokha zolankhula zakunja ndikuloweza \"lamulo lililonse la galamala\" ngati liwu limodzi. Chofunika kwambiri, payenera kukhala palibe galamala: adjectives, maina, twente-faifi passive mawonekedwe a nthawi yamtsogolo. Mukatanthauzira liwu lakuti “ntchito” monga mneni, mumadzichulukitsira ndi chidziŵitso chosafunika chimene chimakulepheretsani kuphunzira chinenero china. Cholinga chanu si kuloweza lamulo la kalankhulidwe, koma kuyeserera mpaka litakhazikika, monga m’chinenero chanu.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar ndi pseudoscience. Mwachitsanzo, ngati m'mawu oyankhulana nambala \"5\" nthawi zambiri imapezeka pambuyo pa nambala \"26,\" ndiye kuti ili ndi lamulo la galamala. Ngati nambala ina imapezeka pambuyo pa nambala \"26\", ndiye kuti izi ndizosiyana kapena chiganizo. Choncho, galamala imalongosola 5-10% yokha ya chinenero cholankhulidwa. Ndiko kuti, galamala ndi masamu, omwe amakhala ndi manambala makumi awiri mpaka makumi atatu (a, m, s...), koma apa kawiri kuchulukitsa kawiri sikufanana ndi zinayi.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ngati zosaganizirika zikuchitika ndipo mukukumbukira galamala yonse, ndiye kuti simungathe kuyankhulana ndi olankhula. Kodi mwawona momwe anthu odekha amalankhulira pogwiritsa ntchito mabuku a galamala? Izi zili choncho chifukwa mapurosesa awo aubongo amadzaza ndi malamulo a galamala. N’chifukwa chiyani anthu amenewa pambuyo pake amalankhula mosapumira? Chifukwa chakuti pang’onopang’ono amasintha kalembedwe ka chinenero chachilendo. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Chifukwa chiyani kuloweza masamu onse a chinenero china. Mutha kuyamba kuyimba nthawi yomweyo, pang'onopang'ono ndikuwonjezera zovuta za malamulo a galamala.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Phunzirani chinenero chimodzi chokha panthawi imodzi.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Musakhale aumbombo! Osaphunzira zilankhulo ziwiri kapena zingapo zakunja nthawi imodzi, apo ayi simudzaphunzira chilankhulo chilichonse. Chitsanzo:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ngati muphunzira zilankhulo ziwiri zakunja motsatizana, mudzakhala miyezi isanu ndi umodzi pachilankhulo chilichonse chakunja.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ngati muphunzira zilankhulo ziwiri zakunja nthawi imodzi, mudzakhala zaka 2 pamenepo. Ngati muphunzira zilankhulo ziwiri zakunja nthawi imodzi, mudzakhala zaka 2 pamenepo (chiwerengero cha zilankhulo zakunja chimawerengedwa nthawi imodzi ndi mphamvu ziwiri).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Tsiku lililonse payenera kukhala maphunziro 5-10 a mphindi 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Pazonse, nthawi yamakalasi iyenera kukhala ola limodzi kapena kuposerapo tsiku lililonse! Pezani zocheperako pakati pa maphunziro. Kupumira kwakanthawi pakati pa makalasi, ndipamenenso mawu akunja amaiwalika (onani Wikipedia \"Ebbinghaus Curve\"). Maphunziro 10 a mphindi 5 iliyonse ndi abwino kuposa maphunziro asanu a mphindi 10 aliwonse. Kutalikira kwa maphunziro, kumapangitsa kuti zokolola zanu zikhale zoipitsitsa ... Chepetsani nthawi ya phunziro kuti isapitirire mphindi 10-15. Ngati mwapyola malire a nthawi, onetsetsani kuti mwasiya phunzirolo ndikupita kukadya, kupumula, ndi kusewera. Kutalika kochepa kwa phunziro sikuli kochepa, mwachitsanzo, pitani kuchimbudzi ndikuwona mndandanda wa TV womwe mumakonda nthawi yomweyo. Chitsanzo:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Mumakhala ndi phunziro la maola awiri m’chinenero china kamodzi pamlungu. Tiyerekeze kuti mwaloweza mawu 100 paphunziro limodzi. Ebbinghaus Curve ikuyerekeza kuti pakatha sabata mudzatha kukumbukira mawu 10-20. Koma chifukwa choyesa kuloweza mawu akunja ambiri nthawi imodzi komanso phunziro lalitali kwambiri, mutha kukumbukira mawu 0-5 okha.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Mumakhala ndi maphunziro asanu a mphindi zisanu tsiku lililonse. Mumaloweza mawu 15 atsopano patsiku ndikubwereza mawu akunja kuchokera m'maphunziro am'mbuyomu. Chifukwa chake, mkati mwa sabata mudzakumbukira mawu 100 akunja.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Zilankhulo zonse zakunja zimakhala ndi zovuta zofanana.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Chinanso chosangalatsa cha njira yanga ndikuti zilankhulo zonse zakunja zimakhala ndi zovuta zofanana. Chinese = English = Russian = Turkish ndi zina zotero. Tiyeni tiyese kuwerengera:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Chiwerengero cha mawu m'zinenero zonse zakunja ndi pafupifupi ofanana.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kuvuta kwa zilankhulo za ku Europe ndi ku Asia kuli kofanana.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Muzochitika zanga, anthu osaphunzira amaphunzira zilankhulo zakunja mwachangu.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Kodi ndi chiyani chomwe chimapangitsa kuti zilankhulo za Kum'mawa zikhale zovuta kuposa zilankhulo zina? Kulemba! M’zinenero za ku Ulaya, liwu lililonse limakhala ndi chilembo chake, ndipo m’Chitchaina, liwu lililonse lili ndi zilembo zake, zomwe ndi zovuta kuwirikiza kawiri. Ngakhale pophunzira zinenero “zosavuta” za ku Ulaya, kuŵerenga m’chinenero chachilendo kumapondereza kotheratu kumvetsera; pophunzira Chitchaina, zonse zimasanduka zoopsa ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Nanga n’zotheka bwanji kulankhula chinenero chachilendo koma osachimva ndi khutu?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Kodi munamvapo mmene anthu amene anabadwa osamva amalankhula modabwitsa? Ngakhale kuti amalamulira kusuntha kulikonse kwa lilime lawo, milomo, kupuma kaamba ka matchulidwe “olondola” a mawu aliwonse, chilembo, liwu. Koma sanamvepo mawuwo! Choncho, musayese kulankhula chinenero chachilendo musanamvetse chinenerochi ndi khutu. Anthu opusa amapanga chododometsa pogwiritsa ntchito galamala, pamene munthu angathe \"kulankhula\" chinenero chachilendo, koma samamva mawu achilendo ndi khutu.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Kodi mumafunikira katchulidwe kolondola m'chinenero chachilendo? Ngati inde, ndiye mvetserani ndikulankhula zambiri m'chinenero chachilendo ndipo ubongo wanu udzasintha katchulidwe kanu. Chifukwa chiyani mumalankhula chilankhulo chanu popanda mawu?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Kuwerenga mabuku mokweza kuti katchulidwe kanu katchulidwe m’chinenero china n’kotopetsa.  Ndipo nyimbo ndiye njira yabwino kwambiri! Ndinasankha rap kuti ndiyambe kutchula mawu. Mkokomo ndi bwino. Simufunikanso kuloweza nyimbo zambiri. Muyenera kuloweza nyimbo imodzi kapena ziwiri m'chinenero chachilendo, chifukwa timaphunzitsa lilime lathu ndi milomo kutchula mafoni a chinenero china.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>N’chifukwa chiyani muyenera kuona munthu akulankhula chinenero china?  Mukawona mayendedwe a wokamba nkhani, zimakhala zosavuta kuti mumvetsetse zolankhula zake. Pambuyo pake, mukamayesa kulankhula chinenero chachilendo, mudzabwereza mosazindikira mayendedwe awa a wolankhulayo.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Kodi simukumva kapena kuvutikira kumva maimelo a chinenero china?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Kodi mumavutika kumva zilembo kapena mawu a chinenero china? Osadandaula, izi sizidzakulepheretsani kuphunzira chinenero china. Mwachitsanzo, taonani mmene inuyo mumapotozera chinenero chanu. Osaphunzira fonetiki ya chilankhulo china.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Kodi mwawona kuyesa kosangalatsa kwamalemba pomwe zilembo zonse m'mawu ndizosasintha, kupatula zilembo zoyambirira ndi zomaliza? Koma mawu ake adakali omveka! Izi zimachitikanso pophunzira chinenero china. Zilembo zina za chinenero china mumamva mwamsanga, makalata ena mumayamba kumva pakangopita miyezi yochepa.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Zilankhulo zina zimakhala ndi ma o angapo, monga Vietnamese. Kapena zilembo zingapo \"s\", mwachitsanzo mu Russian. Momwe mungafotokozere kusiyana pakati pawo? Njira yokhayo yotulukira ndiyo kuonera ndi kumvetsera chinenero chachilendo kwa nthawi yaitali.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Kodi mungakonde kuphunzira kukonza galimoto yanu? Simufunikanso kukonza galimoto yanu, ndipo zimatenga nthawi yaitali kuti muphunzire. Chifukwa chake, mumakonda kulumikizana ndi malo ogulitsa magalimoto. Kodi mukufuna kuphunzira kulemba? Kodi mungathe kulemba ngati luntha lochita kupanga? Ayi..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Kodi woyeretsa ndi womasulira amafunikira mulingo wotani wa chilankhulo chakunja?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Mukufuna mulingo wanji wachilankhulo chakunja? Kodi mukufuna kugwira ntchito yomasulira nthawi imodzi ku China kapena kuyendayenda ku France? Mwina mukufuna kudabwitsa aliyense ndi matchulidwe anu abwino, mawu a mawu 100 miliyoni? Ngati mukufuna chinenero chachilendo kuti muzilankhulana tsiku ndi tsiku, ndiye kuti maphunziro ndi chithandizo sichidzatenga nthawi yambiri.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ngati mukufuna kugwira ntchito ku Saudi Arabia kapena China kwakanthawi kochepa, ndiye chifukwa chiyani mukufunikira Chiarabu kapena Chitchaina? N’chifukwa chiyani mungaphunzire chinenero china kwa miyezi isanu ndi umodzi ngati mukufunikira chinenero china kwa chaka chimodzi chokha?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ngati posachedwa mupita kudziko lina kwa nthawi yayitali, ndiye phunzitsani kumvera kwanu kumvetsetsa mawu akunja momwe mungathere. Miyezi ingapo musananyamuke kupita kudziko lina, yambitsani mawu anu akunja.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ngati muchoka m'zaka 1-2, phunzitsaninso kumvetsetsa kwanu kwamalankhulidwe akunja momwe mungathere. Ndipo mukafika pamlingo wofunikira wa chilankhulo chakunja, ndiye kuti muyenera kukumbukira chilankhulo chakunja mothandizidwa ndi ma TV (mode yoyimilira). Komanso, miyezi ingapo musananyamuke kupita kudziko lina, yambitsani zolankhula zanu.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Zaka zosachepera 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Zoti ana amaphunzira chinenero china mofulumira kuposa akuluakulu ndi zopanda pake. Akuluakulu amasanthula galamala mwachangu ndikuloweza mawu akunja mwachangu. Ndikuganiza kuti ndichifukwa chake ana osakwana zaka 14-15 sayenera kuphunzira zilankhulo zakunja. Ana amatha zaka 7-10 m'malo olankhula chinenero chawo kuti afikire mlingo umene akuluakulu amafika m'miyezi isanu ndi umodzi. Ngati makolo kapena anzawo sali olankhula, ndiye kuti ana sangadziwe chinenero china. Osazunza ana anu ndi zilankhulo zakunja! Ngati simukutsimikiza kuti ana anu akupita kukaphunzira kapena kukagwira ntchito kudziko lina, musawakakamize kuphunzira chinenero china.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Ma algorithms ophunzitsira mawu, galamala, kumvetsera chilankhulo china komanso kuyankhula chilankhulo china.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ngati mukufuna kuphunzira chinenero china, musagwiritse ntchito mafilimu, ma podcasts, gwiritsani ntchito mndandanda wa TV, anime. Chifukwa filimu iliyonse, zojambula zimakhala ndi mawu akeake. Ndipo muyenera kumvera mawu ambiri a chinenero china kwa nthawi yaitali kuti mukumbukire mawuwa. Mwachitsanzo, munaonera filimu yokhudza madokotala ndipo munaloweza mawu oti “stethoscope” m’chinenero china. Kenako mumayang'ana kanema wokhudza ma dinosaurs, ndipo mawu oti \"stethoscope\" aiwalika. Zotsatira zake, mudataya masekondi 10-30.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Sikuti ma TV onse ndi oyenera kuphunzira chinenero china. Ngati mukuphunzira American English, ndiye musanyalanyaze ma TV onse okhala ndi mawu aku Britain ndi Italy. Izi ndizofanana ndi kuphunzira zilankhulo zakunja 2-3-4 nthawi yomweyo. Choyamba muyenera kuphunzira American English, ndiye inu mosavuta kuphunzira British ndi Indian accents.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Njira yanga imagwiritsa ntchito mawu amodzi okha:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Mawu ang'onoang'ono oyambilira ndi ang'onoang'ono oyambilira, omwe amamasuliridwa ndi Womasulira Wapaintaneti aliyense (mwachitsanzo, kumasulira basi kuchokera pa YouTube) kupita kuchilankhulo chanu. Womasulira Wapaintaneti nthawi zina amakhala ndi vuto la galamala. Koma Womasulira Wapaintaneti amamasulira bwino mawu, poganizira zomwe zikuchitika.  Izi zimatipulumutsa kuti tisangoyerekeza kumasulira kwa mawu kuchokera pa zosankha 10-20 mumtanthauzira mawu. Ndipo makamaka kuyesa kwanu kopanda ntchito kukumbukira njira zonse zomasulira mawu achilendo. Ndikofunika kwambiri kuti dongosolo la mawu omasuliridwa mu subtitle likhale lofanana ndi kanema woyambirira. Ndipo chofunika kwambiri, simungathe kuwerenga m'chinenero china: otanthauzira mawu, omasulira oyambirira, mabuku, ngati simunafike pamlingo womvetsera kumvetsetsa kwa ma TV akunja.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ma subtitles achiwiri ndi mawu oyambira. Gwiritsani ntchito, mwachitsanzo, pamayeso olowera mayiko.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Musanaphunzire chinenero china, sankhani nkhani za pawailesi yakanema zomwe zimakhala ndi zokambirana zambiri. Ngati ndi mndandanda wa TV wosadziwika, ndiye yang'anani pang'ono m'chinenero chanu kuti muwone ubwino, zovuta komanso kachulukidwe ka zokambirana pa TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Gomelo likusonyeza nkhani za pa TV zimene ndinkaphunzira Chingelezi. Yesetsani kuchepetsa kuchuluka kwa masinthidwe kuchokera pawamba wa kanema wawayilesi kupita ku mawayilesi ovuta. Koma pang'onopang'ono onjezerani zovuta za mndandanda wa TV kuti pasakhale mawu ambiri atsopano ndi malamulo a galamala.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Mawu.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammar.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Zolankhula.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Mulingo wolowera.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Nkhani zapa TV za Alf, Anzanu.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Makanema apa TV a Alf ndi Anzanu.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Mulingo wapakati.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Nkhani zapa TV za Abambo aku America, Guy Family, Momwe Ndidakumana ndi Amayi Anu.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>mndandanda Amuna awiri ndi theka.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>mndandanda Amuna awiri ndi theka.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Mulingo wapamwamba.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Nkhani zapa TV za The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Kumvetsetsa bwino kwamakanema a kanema wawayilesi.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ngati simunapeze mndandanda kapena anime m'chilankhulo chakunja chomwe mukufuna, ndiye gwiritsani ntchito kanema aliyense wokhala ndi mawu am'munsi (Youtube, Netflix, luntha lochita kupanga).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Palibe chifukwa chowonera kanema wawayilesi kuyambira koyambira mpaka nyengo yomaliza, kapena kumvetsetsa mndandanda wapa TV ndi khutu. Nthawi zina penyani nkhani zovuta kwambiri pawailesi yakanema kapena ma TV akunja; ngati mumvetsetsa tanthauzo lazokambirana, ndiye kulumphira ku gawo lina la zovuta za mndandanda wa kanema wawayilesi. Mwachitsanzo, pakatha nyengo zinayi za Anzanu, mumayamba kumvetsetsa zokambirana zambiri mu The Big Bang Theory, kenako kudumpha kuti muwone The Big Bang Theory. Ndipo ngati, patatha nyengo zisanu za The Simpsons, mwayamba kumvetsetsa ndemanga za ndale pa CNN, ndiye pita kumtunda wapamwamba ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ndinkatopa kuphunzira chinenero chachilendo mothandizidwa ndi mndandanda wina wa kanema wawayilesi, choncho nthawi imodzi ndimayang'ana mndandanda wa 3-5 wa kanema wawayilesi wofanana, ndikusintha pakati pawo mphindi 2-5 zilizonse. Mwachitsanzo, mpambo wa pawailesi yakanema wakuti “Amuna Awiri ndi Theka” n’ngofanana mocholoŵana ndi mpambo wa pawailesi yakanema wakuti “Anzake,” ndipo “Abambo Achimereka” ali pafupifupi wofanana ndi “Guy Family.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Level \"Chisokonezo\". Pophunzira chinenero chachilendo, miyezi 2-3 yokha ndiyovuta.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Muyenera kusankha chophweka TV mndandanda kuphunzira zinenero zakunja. Pa mlingo uwu, sitikumvetsa kumene chiyambi ndi mapeto a mawu mu kulankhula zachilendo. Ngati mumamvetsetsa kukambirana pang'ono mumndandanda wa kanema wawayilesi, onetsetsani kuti mupitiliza kuwonera kanema wawayilesi, osafunikira kuyang'ana mawu onse omwe simukumvetsetsa mudikishonale. Ngati simukumvetsetsa zokambiranazo, bwereraninso kanema nthawi 1-2-3. Gawani zokambirana zazitali mu magawo achiwiri a 1-2, monga pomwe wosewera wayima kaye kapena kupuma. Chotsatira ndi algorithm yotsatirayi:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Kodi mwamvetsetsa zokambiranazo pambuyo pobwereza 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Inde. Tikupitiriza kuonera TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ayi. Timatsatira algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Kodi nthawi zambiri mumamva mawu osamvetsetseka m'chinenero chachilendo chomwe chimapanga mawu kapena theka la mawu kapena mawu angapo m'chinenero chachilendo? Awa akhoza kukhala liwu lokhazikika (\"tebulo\", \"ife\", \"zodetsedwa\", \"kuchita\") kapena mawu omwe amasinthidwa ndi lamulo la galamala (\"obiriwira\", \"wachita\", \"wanga\"). Lowezani mawu ngati mawu ogwiritsidwa ntchito pazochitika zinazake, osati monga mawu oti “mneni wakale wanthawi yosadziwika”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kulakwitsa komweko kumachitika apa mukaloweza manambala onse nthawi imodzi. Ndipo mukayesa kunena nambala \"5\", mumakakamizika kuwerengera kuchokera pa \"1\" kufika pa \"5\".  Nambala iliyonse iyenera kuloweza payokha; mudzakumana ndi manambala \"0\" ndi \"1\" m'mwezi woyamba kuphunzira chilankhulo china monga manambala odziwika kwambiri, ndipo nambala \"9\" idzakupezani pakapita miyezi ingapo. Mawu akuti \"ine\", \"wanga\", \"mpando\", \"ine\" ndi mawu anayi osiyana, palibe chifukwa chowayika m'magulu.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Sankhani mawu odziwika kwambiri oti muwaloweza m'zilankhulo zachilendo. Mutayesa koyamba kukumbukira mawu, ngati mkati mwa mphindi 15 simukumananso ndi mawu awa pawailesi yakanema, ndiye kuti mudzayiwala mawu awa. Pambuyo poyesa kachiwiri kukumbukira mawu, mudzakhala ndi ola la 1 kuti mukumane ndi mawu awa mu mndandanda wa TV, kuyesa kwachitatu ndi maola 8, kuyesa kwachinayi ndi maola 24. Ndiko kuti, mawu awa ayenera kuonekera mu mndandanda TV nthawi zambiri mokwanira kuti musaiwale mawu awa. Ngati ndegeyo sichita kuthamanga kwambiri kuposa makilomita 180 pa ola, sidzanyamuka.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Inde. Mwamvapo mawu ena osadziwika m'chilankhulo chachilendo kangapo. Yesani kupeza liwu ili m'mawu am'munsi m'chinenero chanu. Ngati simukutsimikiza kuti mwapeza mawu olondola m'mawu ang'onoang'ono m'chinenero chanu, mulumphe liwulo nthawi ina. Ngati mukutsimikiza, ndiye mverani gawo la zokambirana 1-2-3 nthawi pomwe mawu awa ali kuti mumve ndikukumbukira bwino mawuwa. Ngati ndi mawu ofala kwenikweni m'mawu achilendo, ndiye kuti mudzawona mawu awa mobwerezabwereza. Mukakumana ndi mawu awa, nthawi yosungira mawu awa mu kukumbukira kwanu idzawonjezeka. Osatengera mawu osowa! Limbanani ndi mtima wofuna kuloweza mawu onse m'chinenero chachilendo chomwe simukuchimva! Sizithandiza! Ngati simungapeze mawu ofanana kuti mukumbukire mawu mkati mwa masekondi 10-20, ndiye kusiya mawuwa nthawi ina.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ayi. Pitirizani motsatira ndondomekoyi.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Mukudziwa pafupifupi mawu onse m'chinenero chachilendo, koma simukumvetsa zokambiranazo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Inde. Izi zikutanthauza kuti vutoli likugwirizana ndi galamala. Pasanathe masekondi 20-30 muyenera kusanthula kukambirana mu mndandanda TV, zimene mawu achilendo ndi mmene mawu amenewa kupanga galamala ulamuliro (\"Ngati .., ndiye ..\", \"Ayenera ...\", \".. anamangidwa..\" Ngati mukuwona kuti izi ndizovuta kwambiri kwa inu, tulukani zokambiranazi nthawi ina.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ngati mumvetsetsa kuti ndi mawu ati akunja omwe amapanga kalembedwe ka galamala ya zokambirana, yesani kangati mumakumana ndi lamulo la galamala (\"Ndidzatero,\" \"simutero\"). Ngati mukuganiza kuti simukuwona kamangidwe ka galamala yotere, musabwereze zokambirana izi pawailesi yakanema. Ngati mukuona kuti kaŵirikaŵiri mumakumana ndi mawu a kalankhulidwe oterowo, ndiye kuti mvetserani kukambitsirana kumeneku m’nkhani za pawailesi yakanema kaŵirikaŵiri. Mvetserani mosamalitsa makamaka mawu a m’chinenero chachilendo amene amapanga lamulo la kalankhulidwe, ndipo akumbukireni monga liwu limodzi, rhyme. Mwachitsanzo, monga katchulidwe ka nambala yanu ya foni. \"1, 2, 3, 4, 5\" imamveka bwino kuposa \"5, 6, 2, 2\" kapena \"56, 22.\" Muyenera kumvera \"5, 6, 2, 2\" kwa nthawi yayitali kuti musinthe lamulo la galamala. “Ayenera”, “Mukufunika chifukwa” ndi mawu awiri osiyana.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ayi. Werengani mutuwu ndikupitiriza kuonera TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Chovuta kwambiri chatha! Tikuyesera kulankhula chinenero china.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ngati mukuganiza kuti muli ndi mlingo wokwanira kuti muwonere zosavuta za TV, ndiye ingoyang'anani mndandanda wa TV kwa maola 1-2 patsiku kuti mukhale ndi chinenero chachilendo kukumbukira kwanu. Chifukwa chake, mkati mwa zaka 1-2, mudzafika pakumvetsetsa kwamakanema akanema. Koma ngati mukufuna kuti mufike pamlingo wapamwamba kwambiri, ndiye kuti tisinthe ma aligorivimu pang'ono.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Muyenera kumvetsera nthawi zonse mawu achilankhulo chachilendo omwe amapanga galamala ya chinenero china. Koma chifukwa cha izi, kuchuluka kwa magawo a kanema wawayilesi akucheperachepera, motero kukula kwa mawu anu kumasiya. Kodi kuthetsa vutoli?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Onerani ma TV ovuta kuti muwonjezere mawu; Osapenda galamala m’nkhani za pa TV zimenezi; Tengani 70% ya nthawi yanu pazowonera TV izi.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Kuti muphunzire galamala, gwiritsani ntchito mndandanda wa kanema wawayilesi wokhala ndi mawu ochepa osadziwika achilankhulo china; osaloweza mawu poonera nkhani za pawailesi yakanema zimenezi; Tengani 30% ya nthawi yanu pazowonera TV izi.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Pamlingo uwu mutha kuphunzitsa zolankhula zanu. Ngati simukumvetsa chinenero chachilendo pamlingo womwe mukufuna kulankhula, muyenera kupitiriza kuphunzira mawu ndi galamala.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Pachiyambi muyenera kulankhula popanda mathero a maina, verebu, miyambi.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gwiritsani ntchito mawu okha ndi malamulo a galamala omwe mudakumbukira mkati mwa masekondi 2-3 oyamba!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Osagwiritsa ntchito mabuku ndi madikishonale!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Osadandaula ndi matchulidwe olondola!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Mwachitsanzo, mukufuna kunena mawu akuti \"Muyenera kupita kusitolo kukagula mkaka\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Inu. Apo.\" Kwambiri \"ndiko kuyesa kwanu koyamba kunena. Kenako, mumaloza njira ya sitolo ndi ku mabotolo opanda kanthu a mkaka.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Mkaka. Muyenera \"- kuyesa kwanu kwachiwiri mu sabata.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Inu. Gulitsani. Gulani. Mkaka\" - mu masabata atatu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Palibe chifukwa choloweza mawu osadziwika akunja ndi malamulo a galamala pano!  Muyenera kuyesa kunena mawuwo kangapo, ndiye kuti mudzazinena zokha.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Zabwino zonse! Ndinu wolankhula mbadwa. Kumvetsera zolankhula zachilendo ndikulankhula chinenero china kumakonzedwa ndi ubongo wanu popanda kutengapo mbali kwa malingaliro anu ozindikira.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Mukafika pagulu lazovuta zapa TV, simulekanitsa makanema apa TV a galamala ndi makanema apa TV kuti amve. Onerani makanema apa TV mwachangu kwambiri, yesani kupuma pang'ono kuti muwonere makanema apa TV ambiri momwe mungathere. Koma muyenera kumvetsetsa zambiri pazokambirana zapa TV kuti mukhale ndi chidwi. Lowezani mawu achilendo omwe amapezeka pafupipafupi pamakambirano mphindi 2-5 zilizonse ndikusanthula galamala ya ziganizo zosamvetsetseka pawailesi yakanema mphindi 3-10 zilizonse. Kufulumizitsa nthawi zonse, yesani kuyimitsa pang'ono...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Vuto lalikulu pamlingo uwu ndikuti muyenera kudzikakamiza nthawi zonse kuti muphunzire. Mukufuna kupumula ndikuwonera makanema apa TV, koma simungathe kuchita izi. Muyenera kumvetsera mosamalitsa zolankhula zakunja powonera makanema apa TV.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Mukayamba kumvetsetsa zovuta za kanema wawayilesi, nthawi zina tsegulani makanema akunja. Kodi mwakonzeka kupita pamlingo wovuta kwambiri - mulingo wa makanema apa TV? Muyenera kumvetsetsa zambiri za zokambirana pamayendedwe ankhani zakunja.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Masiku angapo oyambilira mudzakhala muphokoso chifukwa simukumvetsetsa malankhulidwe akunja pamawayilesi akunja a TV. Dikirani pang'ono. Ambiri mwa mawu akunja omwe simukuwamvetsetsa omwe mumamva pa TV ndi omwe mumawadziwa kale. Patapita kanthawi mudzamva kuti mwayamba kumvetsa. Algorithm yamakanema a TV ndi yofanana ndi ma algorithm pama TV ovuta. Osangowonera makanema apa TV ochedwa kapena ovuta, monga \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Kuphunzira chinenero chachilendo kwatha.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Umboni wa masamu wa njira yanga yophunzirira zilankhulo zakunja.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Phunzirani chinenero chimodzi chokha panthawi imodzi.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Osaphunzira chinenero china kwa nthawi yaitali.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Phunzirani chinenero china tsiku lililonse.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Mizere yachikasu ndi mawu oiwalika. Mukangophunzira chinenero chachilendo, m'pamenenso mumatsetsereka kwambiri, mumayiwala mawu achilendo (nthawi ya phunziro la chinenero china ndi maola 2, ola limodzi ndi mphindi 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Mzere wofiira wolimba ndi cholinga chanu kuti muphunzire mawu 1000 m'masiku 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Mzere wamadontho obiriwira - nthawi ya phunziro 1 ola tsiku lililonse; kuloweza mawu 1000 m'masiku 150 (mzere wofiira wolimba + wachikasu ola limodzi).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mzere wa madontho a buluu - nthawi ya phunziro ndi maola 0,5 tsiku lililonse; kuloweza mawu 1000 m'masiku 400 (mzere wofiyira wolimba + mzere wachikasu mphindi 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Mapulogalamu</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Mapulogalamu a olemba pophunzitsa kumvetsetsa kumvetsera ndi kulankhula m'chinenero china chilichonse.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Pulogalamu ya Android yoyeserera kuyankhula chilankhulo china.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zambiri za pulogalamuyi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Mavuto aakulu mu maphunziro</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Mawu ambiri osafunikira. Mukayamba kuphunzira, muyenera kungomva ndikugwiritsa ntchito mawu odziwika kwambiri 100–300. Koma m’moyo wamba, mumamva chinenero chonse chachilendo nthawi imodzi. Chifukwa cha ichi, mumaphunzira pang'onopang'ono. 70-80% ya mawu safunikira poyambira - amasokoneza kukumbukira mawu ofunikira. Ntchito yathu imachotsa mawu osafunikira pazolankhula zakunja.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>N’zovuta kupeza malemba osangalatsa. N’zovuta kupeza mabuku ndi mawebusaiti a m’chinenero chimene mukuphunzira. Mu pulogalamuyi mutha kumvera mabuku ndi masamba aliwonse. Akhozanso kulembedwa m’chinenero chachitatu chimene simuchidziwa n’komwe.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Zabwino kuphunzitsa popita. Njira yabwino yophunzitsira kulankhula ndikuyenda kapena popita kuntchito. Kuti mupewe kuyang'ana pazenera, mutha kuwongolera pulogalamuyo pogwiritsa ntchito mabatani pamakutu anu, foni, mbewa ya Bluetooth, chowongolera chakutali kapena chosangalatsa.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Kukonzekera ntchito</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Sankhani kukula kwa mtanthauzira mawu. Onetsani kuchuluka kwa mawu omwe mukufuna kuwaphunzitsa. Mwachitsanzo, mawu 100-300. Onetsetsani kuti mwayatsa kumasulira kwa AI. Popanda izo, womasulira wokhazikika (Google kapena Bing) adzagwira ntchito, yemwe sadziwa momwe angachepetsere malembawo.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Sankhani kutalika kwa mawu. Tchulani mawu ochepa komanso ochulukirapo omwe pulogalamuyo idzawerenge nthawi imodzi. Poyamba, ndi bwino kusankha mawu 2-5 (kapena hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Sankhani zinenero. Onetsani chinenero chanu ndi chinenero chachilendo chomwe mukuphunzira.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Konzani zowongolera. Perekani ma swipe kapena mabatani pa foni yanu ndi mahedifoni kuti muzichita zinthu ziwiri: tchulani mawu omwe alipo muchilankhulo china; pitirirani ku mawu otsatirawa ndikuwutchula m'chinenero chanu (iyi ndi njira yabwino yophunzirira).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Momwe mungaphunzitsire</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Dinani paliponse palemba pawebusaiti kapena m'buku. Pulogalamuyi iwerenga mawu oyamba m'chinenero chanu.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Yesani kunena mawuwa mokweza m’chinenero chimene mukuphunzira.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Dinani batani kuti mumve mawuwa m'chinenero china. Fananizani njira yanu ndi njira ya AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Dinani batani lotsatira. Pulogalamuyi iwerenga mawu otsatirawa m'chinenero chanu.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Zogwiritsa ntchito</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Imatsegula masamba pama tabu ndi mafayilo kuchokera pachida (FB2, EPUB, DOCX, TXT ndi zosungidwa).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Amawerenga zolemba m'zilankhulo zakubadwa komanso zakunja mwachangu. Mukhoza kuchepetsa kulankhula kwachilendo kuti mumvetse bwino.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Amamasulira mawu kudzera mwa omasulira omangika mkati kapena kudzera mu AI yomwe mwasankha.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Imathandizira ntchito zomwe zimagwirizana ndi OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Zimagwira ntchito kumbuyo. Mutha kuzimitsa chophimba, kuwerenga ndi kasamalidwe ka mawu kupitilira.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Imathandizira kuwongolera mabatani aliwonse: pafoni, mbewa ya Bluetooth, chiwongolero chakutali kapena kiyibodi.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Kukula kwa Chrome poyeserera kumvera kumvera mawu akunja.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zambiri za pulogalamuyi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>The mavuto aakulu kuphunzira zilankhulo</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Kumayambiriro kwa maphunziro, munthu ayenera kumva mawu 100-300 omwe amapezeka kwambiri. Koma m’mawu wamba mawu onse a chinenero chachilendo amamveka. Pachifukwa ichi, kuphunzira kumachedwa kwambiri. Poyamba, mawu 70-80% safunikira. Amangosokoneza kukumbukira mawu akulu. Chifukwa chake, kugwiritsa ntchito kwathu kumachotsa mawu osafunikira pakulankhula.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Pali mavidiyo ophunzitsa omwe amangomveka mawu osavuta. Koma ndi otopetsa kwambiri, ndipo anthu anasiya kuphunzira. Mutha kupezabe makanema osangalatsa amaphunziro azilankhulo zisanu zodziwika kwambiri padziko lapansi. Kwa zilankhulo zina izi ndizosatheka. Koma anthu amafuna kuphunzira zilankhulo kuchokera kumavidiyo amtundu uliwonse, monga omwe amawonera tsiku lililonse.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Kukonzekera</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Sankhani kukula kwa mtanthauzira mawu. Onetsani kuchuluka kwa mawu omwe mukufuna kuwaphunzitsa. Mwachitsanzo, mawu 100 mpaka 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Yambitsani kumasulira kwa AI. Izi ndizofunikira. Popanda AI, kumasulira kwanthawi zonse ndikuchita mawu kuchokera ku Google kapena Bing kudzagwira ntchito.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Sankhani zinenero. Chonde onetsani chinenero chanu ndi chinenero chimene mukuphunzira.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Khazikitsani sitepe yobwereranso. Sankhani nthawi yobwezera ndi kubweza. Kwa oyamba kumene, njira yabwino kwambiri ndi sekondi imodzi.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Momwe mungaphunzitsire</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Dinani paliponse palemba pawebusaiti kapena m'buku. Pulogalamuyi iwerenga mawu oyamba m'chinenero chanu.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Yesani kunena mawuwa mokweza m’chinenero chimene mukuphunzira.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Dinani batani kuti mumve mawuwa m'chinenero china. Fananizani njira yanu ndi njira ya AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Dinani batani lotsatira. Pulogalamuyi iwerenga mawu otsatirawa m'chinenero chanu.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Thandizo</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku ndi webusaitiyi ndi zaulere. Ngati njirayo yakuthandizani, auzeni ena za izo kapena lembani kwa wolemba.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Momwe mungakhalire wolankhula zilankhulo zakunja m'miyezi 4\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Contacts</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Chilankhulo chapatsamba</h2>"
+    }
+  }
+}

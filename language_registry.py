@@ -21,7 +21,7 @@ def load_registry(path=ROOT / "languages.json"):
             or not data["base_url"].endswith("/")):
         raise ValueError("invalid language registry")
     for item in languages:
-        if (not re.fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]+)*", item["code"])
+        if (not re.fullmatch(r"[a-z]{2,3}(?:-[A-Za-z0-9]+)*", item["code"])
                 or not isinstance(item["name"], str) or not item["name"]
                 or (item["dir"] and item["dir"] != item["code"] + "/")):
             raise ValueError("invalid language: " + str(item))

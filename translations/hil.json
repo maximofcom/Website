@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "hil",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Lakat sa mga kapitulo sang libro</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Mga kasulatan sa papel</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Mga aplikasyon</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Suporta</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ang labing paspas nga pamaagi sa pagtuon langyaw nga pinulongan.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ang panguna nga ideya sang pamaagi amo ang madasig nga pag-angkon sang paghangop sa mga channel sang telebisyon, paghangop sang pangkabilugan nga kahulugan, nga wala gina-analisar ang mga detalye. Ang bug-os nga libro yara sa idalom: i-klik ang isa ka kapitulo agod mapasangkad ini.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Magbasa sang libro</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Mga Aplikasyon sang Tagsulat</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Suportahan ang tagsulat</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Mga kasulatan sa papel</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ang labing paspas nga pamaagi sa pagtuon langyaw nga pinulongan.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ang panguna nga ideya sang akon pamaagi amo ang madasig nga pag-angkon sang paghangop sa mga channel sang telebisyon, paghangop sang pangkabilugan nga kahulugan, nga wala nagahangop sang mga detalye. Wala ka nagatuon sang dumuluong nga lenguahe, nangin isa ka tumandok nga manughambal sang dumuluong nga lenguahe. Ang mga channel sang telebisyon may mataas nga kadasigon kag mataas nga densidad sang ginahambal nga lenguahe, nga magatugot sa imo nga malab-ot ang pinakamataas nga gramatika kag bokabularyo. Sa sini nga lebel, ang isa ka dumuluong nga lenguahe ginamentinar kag ginapauswag nga wala sing panikasog. Kag ang imo tulumuron amo ang paglab-ot sa sini nga lebel, kon indi ang pagtuon sang isa ka dumuluong nga lenguahe magalawig sing dayon.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Ang masunod nga tikang amo ang pagtan-aw sing madamo nga serye sa TV, mga pelikula, kag mga palagwaon sa TV kada adlaw, nga nagatinguha nga mahangpan ang mga detalye sang dumuluong nga paghambal. Sa sulod sang anum ka bulan mahangpan mo ang tubtob sa 80 porsyento sang dumuluong nga hambal.  Sa pila pa ka tuig, mahangpan mo ang tubtob sa 95 porsiento sang dumuluong nga hambal. Pagkatapos nga mahangpan ang mga dumuluong nga channel sang TV paagi sa dulunggan, mangin mahapos ang pagtuon sa pagbasa, pagsulat kag paghambal sang dumuluong nga lenguahe.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Indi magbasa sang mga libro ukon mga subtitulo sa dumuluong nga lenguahe kon indi mo mahangpan ang dumuluong nga lenguahe paagi sa dulunggan.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Ang mga libro, mga subtitulo amo ang ginahambal nga lenguahe nga ginbaylo gikan sa sistema sang palamatin-an pakadto sa sistema sang pagtan-aw. Daw pareho lang ini sa pagbaylo sang baho kag sabor sa teksto: \"Ang saging amo ang patatas kag asukar.\" Ang nasulat nga lenguahe isa sa mga paagi sa pag-compress kag pagpasa sang ginahambal nga lenguahe, gani ang pagtuon sang isa ka dumuluong nga lenguahe sa sini nga paagi imposible. Halimbawa, ipaanggid ang kadakuon sang isa ka gamay nga dayalogo sa isa ka pelikula nga imo gin-save bilang isa ka video file, isa ka audio file, kag isa ka text file. Ang kinalain sa tunga sining mga file linibo ka beses - sa banta mo indi bala ini kinahanglanon nga impormasyon?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Halimbawa, ang prase nga “Ano ang imo ginahimo subong nga adlaw?” amo lang ang paagi nga masulat mo ini. Sa ginahambal nga lenguahe, ini nga prase may linibo ka pagmitlang. Nagadepende ini sa mga kinaiya sang tumandok nga manughambal:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Tumandok nga pulong</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Lugar nga ginapuy-an</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Kahimtang sa katilingban</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Mga depekto sa paghambal, mga balatian</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Ang isa ka tawo ginalimitahan sang spectrum sang iya tumandok nga lenguahe, kon sayuron, nagahambal sia kag nagapamati sa pila ka frequency sang tunog. Gani, sa sini nga mga frequency lamang nga makabati sia sing dumuluong nga mga lenguahe kag makahambal sing dumuluong nga mga lenguahe.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Ginabuhinan sang linggwistika ang wala katapusan nga ginahambal nga lenguahe sa diutay nga kadamuon sang mga tinaga kag mga pagsulundan sa gramatika. Sa amo man nga tion, ang linggwistika partikular nga nagapabudlay sang nasulat nga lenguahe, nga nagapalayo pa gid sa aton gikan sa orihinal nga ginahambal nga lenguahe.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Ano ang hieroglyphic nga pagsulat? Amo ini kon ang spelling sang isa ka tinaga kag ang transkripsyon sini magkatuhay sa isa kag isa. Kag nagaguwa nga ang Ingles kag Arabiko isa man ka hieroglyphic nga pagsulat, pareho sang Intsik nga lenguahe. Paano posible nga matun-an ang isa ka dumuluong nga lenguahe sa sini nga paagi?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Mahimo mo basahon ang mga letra nga dumuluong suno sa imo luyag, pareho sang letra nga \"A\" bilang letra \"B\", ang letra \"B\" bilang \"274\", ang letra \"C\" bilang \"ABC\" kag iban pa! Apang indi ini makaupang sa imo sa paghangop sang isa ka nasulat nga dumuluong nga lenguahe. Sa sini nga paagi, makahimo ka sang imo kaugalingon nga bersyon sang isa ka dumuluong nga lenguahe, apang kon luyag mo makig-angot sa isa ka tumandok nga nagahambal sang isa ka dumuluong nga lenguahe, indi kamo makahangpanay. Nagakatabo ini, halimbawa, kon magtuon ka sang isa ka dumuluong nga lenguahe sa bulig sang mga libro, mga tutorial, sa diin ang mga fonetika sang isa ka dumuluong nga lenguahe ginabulubanta nga ginalaragway sang mga tunog sang imo tumandok nga lenguahe.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Posible bala nga hanason ang imo mga maskulo sa hunahuna lamang? Ngaa sa banta mo nga sa sini nga paagi makatuon ka sa paghangop sang dumuluong nga hambal paagi sa dulunggan (paghulag sang mga eardrum). Ukon magtuon sa paghambal sang dumuluong nga lenguahe (paghulag sang mga maskulo sang mga bibig kag dila)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ang isa ka matuod nga \"dumuluong nga lenguahe\" nagakahulugan sang pagpamati sang isa ka \"dumuluong nga lenguahe\" kag kinahanglan nga makita ang isa ka \"dumuluong nga lenguahe\". Kon nagapamati ka lang sa dumuluong nga hambal, apang wala mo makita ang bug-os nga konteksto, nian wala ka makahibalo kon ano gid ang nagakatabo. Dapat mo hulaton ang tanan gikan sa libro, apang imposible nga ilaragway ang tanan. Nagapautwas ini sang problema kon paano pilion ang husto nga badbad para sa isa ka dumuluong nga tinaga gikan sa pila ka mga kapilian.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kon magtuon ka sang isa ka dumuluong nga lenguahe paagi sa serye sa telebisyon nga may mga subtitulo sa isa ka dumuluong nga lenguahe, nian sa pagkamatuod, nagatuon ka sang duha ka magkatuhay nga dumuluong nga lenguahe sa amo man nga tion - isa ka nasulat nga lenguahe kag isa ka ginahambal nga lenguahe. Kag bangod ang sistema sang panulok sang tawo napulo ka pilo nga mas gamhanan sangsa sistema sang palamatin-an, madumduman mo ang isa ka dumuluong nga tinaga subong isa ka laragway sang pila ka dumuluong nga mga letra, kag ang audio nga tinaga ginapunggan sini nga laragway. Gani, mahapos gid magtuon sa pagbasa sa dumuluong nga lenguahe, kag imposible nga makatuon sa pagpamati sa mga serye sa telebisyon sa dumuluong nga lenguahe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ano nga mga dumuluong nga tinaga ang dapat mo saulohon subong, ano nga mga tinaga sa ulihi, kag ano nga mga tinaga ang indi mo gid dapat saulohon.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Ang pinakamabudlay nga butang kon nagatuon sang isa ka dumuluong nga lenguahe amo ang bokabularyo. Halos tanan nga dumuluong nga mga tinaga nga gintinguhaan mo nga dumdumon, malipatan mo pagkatapos sang pila ka tion. Ang rason sini simple gid, ang panguna nga superpower sang utok amo ang pagkalipat. Ang imo tumandok nga pulong padayon man nga ginakalimtan kag ginabag-o bangud padayon ka nga nagapamati, nagahambal kag nagahunahuna sa imo tumandok nga pulong. Buot silingon, kon mas diutay ang imo pagpamati, paghambal kag paghunahuna sa imo tumandok ukon dumuluong nga hambal, mas gamay ang imo bokabularyo.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Imposible nga madumduman ang isa ka dumuluong nga tinaga sa una nga tion! Ang tagsa ka pagtinguha nga imo ginahimo sa pagdumdom sang isa ka dumuluong nga tinaga (tion nga ginahinguyang sang mga 5-30 segundos kada tinaga) ukon kon mabatian mo ining dumuluong nga tinaga sa mga pelikula ukon mga teksto (kubos sa isa ka segundo kada tinaga) nagadugang sang “tion sang pagtipig” sang tinaga sa imo memorya.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ang una nga pagtinguha sa pagdumdom sang isa ka dumuluong nga tinaga - ang \"kabuhi sang pagtipig\" sang isa ka dumuluong nga tinaga sa imo memorya mga 15 minutos (tan-awa ang Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Ang ikaduha nga pagtinguha sa pagdumdom sang isa ka dumuluong nga tinaga ukon ang una nga pagkilala sang isa ka dumuluong nga tinaga sa isa ka pelikula ukon teksto.. 1 ka oras.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Ikatlo nga pagtinguha sa pagdumdom sang isa ka dumuluong nga tinaga ukon ikaduha nga pagkilala sang isa ka dumuluong nga tinaga sa isa ka pelikula ukon teksto.. 8 ka oras.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ang ikaapat nga pagtinguha sa pagdumdom sang isa ka dumuluong nga tinaga ukon ang ikatlo nga pagkilala sang isa ka dumuluong nga tinaga sa isa ka pelikula ukon teksto.. 24 oras.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Talupangda ang kinatuhayan kon daw ano kalawig ang pagdumdom sang isa ka dumuluong nga tinaga kag kon daw ano kalawig ang pagsulit sining dumuluong nga tinaga sing makaisa. Ang kinalain 100 ka beses, pero ang epekto pareho lang!!! Busa, agod indi mag-uyang sing tion sa pagsaulo sing dumuluong nga mga tinaga, dapat mo pirme repasuhon ang imo bokabularyo. Ano pa ang mas maayo sangsa mga balita sa TV nga nagasulit sang 100-300 ka tinaga kada minuto para sa imo?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Ngaa wala sing pulos ang mga kard nga may dumuluong nga mga tinaga? Ibutang ta nga gusto mo dumdumon ang dumuluong nga tinaga nga \"papaya\". Kada adlaw makabasa ka kag makabati sang isa ka libo ka dumuluong nga mga tinaga. Ang kasunson sini nga tinaga sa teksto makaisa kada 20,000 ka tinaga, buot silingon, makita mo ini nga tinaga makaisa kada tatlo ka semana kag malipatan mo ini nga tinaga pagkatapos sang 15 minutos. Pila ka amo sini nga mga tinaga ang imo? Halos tanan...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Amo kon ngaa, pagkatapos sang madamo nga tinuig nga pagtuon sa isa ka dumuluong nga lenguahe, ang imo bokabularyo pila ka dosena ka mga tinaga. Apang kon magtan-aw ka sang mga channel sa telebisyon sa kadasigon nga 100-200 ka tinaga kada minuto sa sulod sang pila ka oras kada adlaw, nian madumduman mo ang talagsahon nga mga tinaga subong sang “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Nagaguwa nga ang tagsa ka tinaga may kaugalingon nga kadasigon kon makasaulo ka sini nga tinaga. Kon ang imo kadasigon sa paghangop sa pagpamati mas manubo, nian pat-od gid nga malipatan mo ini nga tinaga.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kon paano matun-an ang isa ka dumuluong nga tinaga sing husto kag madasig.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Halimbawa, luyag mo dumdumon ang dumuluong nga tinaga nga \"pispis\". Sa imo tumandok nga hambal, ini nga dumuluong nga tinaga halos daw \"kahoy\", \"pula\", \"ruweda\". Ang \"pispis\" kag \"kahoy\" indi bastante nga mga kapilian para sa pagsaulo sang tinaga. Isa pa ka pagtilaw. Daw sa imo nga ining dumuluong nga tinaga daw pareho sa mga tinaga nga \"trabaho\", \"manok\" sa imo tumandok nga lenguahe. Ang \"manok\" isa ka maayo nga kapilian para sa pagsaulo sang isa ka dumuluong nga tinaga.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Daw pareho lang nga wala ka nagatuon sang dumuluong nga lenguahe, kundi ginapasangkad mo ang imo tumandok nga lenguahe paagi sa mga sinonimo. Kag dayon paagi sa pagbag-o sang imo internal nga frequency, nagasaylo ka gikan sa imo tumandok nga lenguahe pakadto sa isa ka dumuluong nga lenguahe, subong nga nagasaylo ka gikan sa imo tumandok nga lenguahe pakadto sa isa ka malaw-ay nga lenguahe.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Paano mo sabton ang pamangkot nga “ha ha ha?” (kasunson sang isa ka dumuluong nga lenguahe)? Sa banta ko ang imo sabat amo ang \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Ang gramatika nagapugong sa imo sa pagtuon sang isa ka dumuluong nga lenguahe.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Kinahanglan mo nga analisahon sing independiente ang dumuluong nga hambal kag saulohon ang tagsa ka “pagsulundan sa gramatika” subong isa ka tinaga. Importante gid, dapat wala sing gramatika: mga adhetibo, mga nombre, ika-beinte-singko nga pasibo nga porma sang palaabuton nga panahon. Kon ginahatagan mo sing kahulugan ang tinaga nga “trabaho” subong isa ka berbo, ginabug-atan mo ang imo kaugalingon sing indi kinahanglanon nga impormasyon nga nagapugong sa imo sa pagtuon sing dumuluong nga lenguahe. Ang imo tulumuron indi ang pagsaulo sang isa ka pagsulundan sa gramatika, kundi ang pagpraktis tubtob nga mangin bug-os ini nga awtomatiko, subong sang sa imo tumandok nga ginahambal nga lenguahe.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ang gramatika isa ka pseudoscience. Halimbawa, kon sa kinaandan nga paghambal ang numero nga “5” masami nga makita pagkatapos sang numero nga “26,” nian isa ini ka pagsulundan sa gramatika. Kon ang isa pa ka numero nagakatabo pagkatapos sang numero nga \"26\", nian ini isa ka eksepsiyon ukon isa ka idiom. Gani, ang gramatika nagalaragway lamang sang 5-10% sang ginahambal nga lenguahe. Buot silingon, ang gramatika amo ang matematika, nga ginabug-usan sang baynte tubtob katloan ka numero (a, m, s...), apang diri ang duha ka pilo nga duha indi katumbas sa apat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Kon ang indi mahunahuna matabo kag madumduman mo ang tanan nga gramatika, nian indi ka makakomunikar sa tumandok nga mga humalambal. Nakita mo bala kon daw ano kahinay maghambal ang mga tawo nga nagagamit sang mga libro sa gramatika? Ini bangud ang ila mga processor sa utok puno sang mga pagsulundan sa gramatika. Ngaa ining mga tawo nagahambal sa ulihi nga wala sing untat? Bangod amat-amat nila nga gina-automate ang gramatika sang isa ka dumuluong nga lenguahe. \"Pag-rap\" \"Pag-rhyme\" \"Pag-MC.\" “La-la-la.” Ngaa memoryahon ang tanan nga matematika sang isa ka dumuluong nga lenguahe. Mahimo ka magsugod sa pag-rhyme gilayon, nga amat-amat nga nagadugang sang pagkakomplikado sang mga pagsulundan sang gramatika.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Tun-i lang ang isa ka dumuluong nga lenguahe sa isa ka tion.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Indi ka maghakog! Indi magtuon sing duha ukon kapin pa ka dumuluong nga lenguahe sing dungan, kay kon indi, indi ka makatuon sing bisan ano nga lenguahe. Halimbawa:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Kon magtuon ka sing duha ka dumuluong nga lenguahe sing sunodsunod, magahinguyang ka sing anom ka bulan sa tagsa ka dumuluong nga lenguahe.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Kon magtuon ka sang duha ka dumuluong nga lenguahe sa amo man nga tion, magahinguyang ka sing 2 ka tuig sa sini. Kon magtuon ka sang duha ka dumuluong nga lenguahe sa amo man nga tion, nian magahinguyang ka sing 2 ka tuig sa sini (ang kadamuon sang dumuluong nga mga lenguahe nga gintun-an sing dungan sa gahum sang duha).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Kada adlaw dapat may 5-10 ka leksyon nga 10-5 minutos.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Sa kabilugan, ang kalawigon sang klase dapat isa ka oras ukon kapin pa kada adlaw! Maglab-ot sang minimum nga mga agwat sa tunga sang mga leksyon. Kon mas malawig ang pag-untat sa tunga sang mga klase, mas madamo nga mga dumuluong nga tinaga ang nalipatan (tan-awa ang Wikipedia “Ebbinghaus Curve”). 10 ka leksyon nga 5 minutos ang kada isa mas maayo sangsa 5 ka leksyon nga 10 minutos ang kada isa. Kon mas malawig ang mga leksyon, mas malain ang imo pagkaproduktibo... Limitahi ang kalawigon sang leksyon sa indi magsobra sa 10-15 minutos. Kon nagsobra ka sa mga limitasyon sa oras, siguraduha nga untaton ang leksyon kag magkaon, magrelaks, kag maghampang. Ang minimum nga kalawigon sang leksyon wala ginalimitahan, halimbawa, magkadto sa kasilyas kag magtan-aw sang imo paborito nga serye sa TV didto sa amo man nga tion. Halimbawa:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>May duha ka oras ka nga leksyon sa isa ka dumuluong nga lenguahe makaisa kada semana. Ibutang ta nga nasaulo mo ang 100 ka tinaga sa isa ka leksyon. Ang Ebbinghaus Curve nagabulubanta nga pagkatapos sang isa ka semana makadumdom ka sang mga 10-20 ka mga tinaga. Apang bangod sang imo pagtinguha nga masaulo ang madamo nga mga tinaga nga dumuluong sa isa ka tion kag isa ka malawig nga leksyon, 0-5 ka tinaga lang ang imo madumduman.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>May ara ka lima ka leksyon nga lima ka minuto kada adlaw. Ginasaulo mo ang 15 ka bag-o nga dumuluong nga mga tinaga kada adlaw kag ginasulit ang mga dumuluong nga tinaga gikan sa nagligad nga mga leksyon. Gani, sa sulod sang isa ka semana madumduman mo ang 100 ka dumuluong nga tinaga.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Ang tanan nga langyaw nga mga pinulongan may parehas nga kabudlayan.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ang isa pa ka makatilingala nga epekto sang akon pamaagi amo nga ang tanan nga dumuluong nga mga lenguahe may pareho nga kabudlayan. Intsik = Ingles = Ruso = Turko kag iban pa. Tinguhaan naton nga makalkulo:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Ang kadamuon sang mga tinaga sa tanan nga dumuluong nga mga lenguahe halos pareho.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Ang pagkakomplikado sang mga lenguahe sa Europa kag sa Asya halos pareho.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Sa akon eksperyensya, ang mga tawo nga wala sing tinun-an mas madasig nga makatuon sang dumuluong nga mga lenguahe.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Ano ang nagahimo sa mga lenguahe sa Sidlangan nga mas mabudlay sangsa iban nga mga lenguahe? Nagasulat! Sa mga lenguahe sa Europa, ang tagsa ka tunog may kaugalingon nga letra, kag sa Inintsik, ang tagsa ka tinaga may kaugalingon nga kinaiya, nga isa ka libo ka pilo nga mas komplikado. Bisan pa kon nagatuon sang \"mahapos\" nga mga lenguahe sa Europa, ang pagbasa sa isa ka dumuluong nga lenguahe bug-os nga nagapugong sang paghangop sa pagpamati; kon nagatuon sang Intsik, ini tanan nangin isa ka malain nga damgo...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Paano posible nga makahambal sang dumuluong nga hambal, apang indi makahangop sang dumuluong nga hambal paagi sa dulunggan?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Nabatian mo na bala kon daw ano ka tumalagsahon ang paghambal sang mga tawo nga natawo nga bungol? Bisan pa nga ginakontrol nila ang tagsa ka hulag sang ila dila, bibig, pagginhawa para sa “husto” nga pagmitlang sang tagsa ka tunog, letra, tinaga. Apang wala gid nila mabatian ang pamulongpulong! Gani, indi pagtinguhai nga maghambal sing dumuluong nga lenguahe antes mo mahangpan ining dumuluong nga lenguahe paagi sa dulunggan. Ang mga buangbuang nga tawo nagahimo sang isa ka paradox gamit ang mga pormula sa gramatika, kon ang isa ka tawo makahambal sang isa ka dumuluong nga lenguahe, apang wala makahangop sang dumuluong nga hambal paagi sa dulunggan.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Kinahanglan mo gid bala ang husto nga pagmitlang sa isa ka dumuluong nga lenguahe? Kon huo, nian magpamati kag maghambal sing madamo sa isa ka dumuluong nga lenguahe kag ang imo utok maga-tune sang imo pagmitlang. Ngaa nagahambal ka sang imo tumandok nga lenguahe nga wala sing accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ang pagbasa sang mga libro sing matunog agod mapauswag ang imo pagmitlang sa isa ka dumuluong nga lenguahe makatalaka.  Kag ang mga kanta amo ang pinakamaayo nga kapilian! Ginpili ko ang rap para magpraktis sang pagmitlang. Ang mas kusog ang mas maayo. Indi mo kinahanglan nga magmemorya sang madamo nga mga kanta. Kinahanglan mo lang nga isa ukon duha ka ambahanon sa isa ka dumuluong nga hambal ang isaulohon, bangod ginahanas naton ang aton dila kag mga bibig sa pagmitlang sang mga ponema sang isa ka dumuluong nga hambal.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Ngaa kinahanglan mo makita ang isa ka tawo nga nagahambal sang dumuluong nga lenguahe?  Kon makita mo ang mga hulag sang humalambal, mas mahapos para sa imo nga mahangpan ang iya paghambal. Sa ulihi, kon tinguhaan mo nga maghambal sing dumuluong nga lenguahe, indi mo hungod nga suliton mo ining mga hulag sang humalambal.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Indi makabati ukon nabudlayan sa pagpamati sang pila ka mga ponema sang isa ka dumuluong nga hambal?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Nabudlayan ka bala sa pagpamati sa pila ka letra ukon mga tinaga sang dumuluong nga lenguahe? Indi magkabalaka, indi ini makapugong sa imo sa pagtuon sang isa ka dumuluong nga lenguahe. Talupangda, halimbawa, kon paano mo mismo ginatuis ang imo tumandok nga lenguahe. Indi pagtun-i ang ponetika sang isa ka dumuluong nga hambal.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Nakakita ka bala sang isa ka makawiwili nga eksperimento sa teksto sa diin ang tanan nga mga letra sa mga tinaga random, magluwas sa una kag katapusan nga mga letra? Pero ang teksto nagapabilin gihapon nga mahangpan! Nagakatabo man ini kon nagatuon sing dumuluong nga lenguahe. Ang iban nga mga letra sang dumuluong nga lenguahe mabatian mo gilayon, ang iban nga mga letra mabatian mo lamang pagkatapos sang pila ka bulan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Ang iban nga mga lenguahe may madamo nga o, pareho sang Vietnamese. O pila ka mga letra nga \"s\", sama sa pananglitan sa Russian. Paano ipaathag ang kinatuhayan sa tunga nila? Ang paagi lamang sa pagguwa amo ang pagtan-aw kag pagpamati sa isa ka dumuluong nga lenguahe sa malawig nga tion.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Luyag mo bala matun-an kon paano kay-uhon ang imo salakyan? Talagsa mo lang kinahanglan nga kay-uhon ang imo salakyan, kag nagakinahanglan ini sing malawig nga tion agod matun-an. Gani, mas gusto mo nga makig-angot sa isa ka tindahan sang pagkay-o sang salakyan. Gusto mo bala magtuon sa pagsulat? Makasulat ka bala pareho sang isa ka artipisyal nga intelihensya? Indi..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Ano nga lebel sang dumuluong nga lenguahe ang kinahanglan sang isa ka manugtinlo kag manugbadbad?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Ano nga lebel sang dumuluong nga lenguahe ang kinahanglan mo? Gusto mo bala mag-obra bilang isa ka simultaneous interpreter sa China ukon magbiyahe sa palibot sang France? Ayhan luyag mo makibot ang tanan paagi sa imo himpit nga pagmitlang, isa ka bokabularyo nga 100 milyones ka tinaga? Kon kinahanglan mo ang isa ka dumuluong nga lenguahe para sa adlaw-adlaw nga komunikasyon, nian ang paghanas kag suporta indi magkinahanglan sa imo sing madamo nga tion.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Kon luyag mo mag-obra sa Saudi Arabia ukon China sa malip-ot nga tion, nian ngaa kinahanglan mo ang Arabiko ukon Intsik? Ngaa maghinguyang ka sing anom ka bulan sa pagtuon sing dumuluong nga lenguahe kon kinahanglan mo lang ang dumuluong nga lenguahe sa sulod sang isa ka tuig?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Kon sa indi madugay magakadto ka sa luwas sang pungsod sa malawig nga tion, nian hanasa ang imo paghangop sa pagpamati sa dumuluong nga hambal tubtob posible. Pila ka bulan antes maglakat pakadto sa iban nga pungsod, i-activate ang imo foreign speech.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Kon magahalin ka sa sulod sang 1-2 ka tuig, nian hanasa man ang imo paghangop sa pagpamati sa dumuluong nga hambal tubtob posible. Kag kon malab-ot mo ang ginahandum nga lebel sang isa ka dumuluong nga lenguahe, nian dapat mo huptan ang dumuluong nga lenguahe sa memorya sa bulig sang mga channel sang TV (standby mode). Kag subong man, pila ka bulan antes maglakat pakadto sa iban nga pungsod, i-activate ang imo paghambal.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limitasyon sa edad 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Ang pagsiling nga ang mga kabataan mas madasig makatuon sing dumuluong nga lenguahe sangsa mga adulto kabuangan. Ang mga adulto mas madasig mag-analisar sang gramatika kag mas madasig magsaulo sang dumuluong nga mga tinaga. Sa banta ko amo ini ang rason kon ngaa ang mga kabataan nga wala pa 14-15 anyos indi dapat magtuon sang dumuluong nga mga lenguahe. Ang mga kabataan nagahinguyang sang 7-10 ka tuig sa ila tumandok nga lenguahe nga palibot agud malab-ot ang lebel nga malab-ot sang mga adulto sa sulod sang anom ka bulan. Kon ang mga ginikanan ukon mga katubotubo indi tumandok nga mga manughambal, nian ang mga kabataan indi makahibalo sang isa ka dumuluong nga lenguahe. Indi ninyo pagpaantuson ang inyo mga kabataan paagi sa mga dumuluong nga hambal! Kon indi ka sigurado nga ang imo kabataan magatuon ukon magatrabaho sa iban nga pungsod, nian indi sila pagpilita nga magtuon sing dumuluong nga lenguahe.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Mga algorithm para sa paghanas sang bokabularyo, gramatika, pagpamati sa isa ka dumuluong nga lenguahe kag paghambal sa isa ka dumuluong nga lenguahe.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kon gusto mo magtuon sang dumuluong nga lenguahe, indi maggamit sang mga pelikula, podcast, maggamit lamang sang mga serye sa TV, anime. Bangod ang tagsa ka pelikula, cartoon may kaugalingon nga pinasahi nga bokabularyo. Kag dapat mo pamatian ang labing kinaandan nga mga tinaga sang isa ka dumuluong nga lenguahe sa malawig nga tion agod madumduman mo ining mga tinaga. Halimbawa, nakatan-aw ka sing pelikula parte sa mga doktor kag nasaulo mo ang tinaga nga “stethoscope” sa dumuluong nga lenguahe. Dayon nagtan-aw ka sang pelikula parte sa mga dinosaur, kag ang tinaga nga \"stethoscope\" nalipatan. Bilang resulta, nadulaan ka sing 10-30 segundos.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Indi tanan nga serye sa TV nagakabagay sa pagtuon sang isa ka dumuluong nga lenguahe. Kon nagatuon ka sang Amerikano nga Ingles, nian indi pagsapakon ang tanan nga mga palagwaon sa TV nga may mga aksento nga British kag Italyano. Pareho ini sa pagtuon sang 2-3-4 ka dumuluong nga lenguahe sa amo man nga tion. Una kinahanglan mo magtuon sang American English, dayon mahapos ka makatuon sang mga accent sang British kag Indian.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Ang akon pamaagi nagagamit lamang sang isa ka subtitulo:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ang una nga mga subtitulo amo ang orihinal nga mga subtitulo, nga ginbadbad sang bisan sin-o nga Online Translator (halimbawa, awtomatiko nga paglubad gikan sa YouTube) sa imo tumandok nga lenguahe. Ang Online Translator kon kaisa may mga problema sa gramatika. Apang ang Online Translator nagahimo sang maayo nga paglubad sang mga tinaga, nga ginabinagbinag ang kabilugan nga konteksto.  Ginaluwas kita sini sa pagtag-an sang paglubad sang mga tinaga gikan sa 10-20 ka mga kapilian sa diksyonaryo. Kag ilabi na ang imo wala pulos nga mga pagtinguha nga madumduman ang tanan nga mga kapilian sa paglubad para sa isa ka dumuluong nga tinaga. Importante gid nga ang pagkasunodsunod sang ginbadbad nga mga tinaga sa subtitulo halos pareho sa orihinal nga video. Kag labing importante, indi ka makabasa sa isa ka dumuluong nga lenguahe: mga diksyonaryo, orihinal nga mga subtitulo, mga libro, kon wala ka pa nakalab-ot sa lebel sang paghangop sa pagpamati sang mga dumuluong nga mga channel sang telebisyon.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ang ikaduha nga mga subtitulo amo ang orihinal nga mga subtitulo. Gamita sila, halimbawa, para sa internasyonal nga mga eksaminasyon sa pagsulod.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Antes magtuon sang isa ka dumuluong nga lenguahe, pilia ang mga serye sa telebisyon nga may mataas nga densidad sang dayalogo. Kon ini isa ka wala mahibaluan nga serye sa TV, nian tan-awa ini sing diutay sa imo tumandok nga lenguahe agod mahibaluan ang kalidad, pagkakomplikado kag kadamuon sang dayalogo sa serye sa TV.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Ang lamesa nagapakita sang serye sa TV nga akon gingamit sa pagtuon sang Ingles. Tinguhai nga buhinan ang kadamuon sang mga pagbalhin gikan sa simple nga mga serye sa telebisyon pakadto sa komplikado nga mga channel sa telebisyon. Apang amat-amat nga dugangan ang kabudlayan sang mga serye sa TV agod indi na magdamo ang bag-o nga mga tinaga kag mga pagsulundan sa gramatika.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Bokabularyo.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Pagsugilanon.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Lebel sa pagsulod.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serye sa TV nga Alf, Mga Higala.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serye sa TV nga Alf kag mga Abyan.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Average nga lebel.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serye sa TV American Dad, Family Guy, Paano Ko Nakilala ang Imo Iloy.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serye nga Duha kag Tunga nga mga Lalaki.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serye nga Duha kag Tunga nga mga Lalaki.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Mataas nga lebel.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serye sa TV nga The Simpsons, Ang Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Talunsay nga pagpamati pagsabot sa mga channel sa telebisyon.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Kon wala ka pa sing nakita nga serye ukon anime sa luyag mo nga dumuluong nga lenguahe, nian gamita ang bisan ano nga video nga may mga subtitulo (Youtube, Netflix, artipisyal nga intelihensya).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Indi kinahanglan nga magtan-aw sang mga serye sa telebisyon halin sa umpisa tubtob sa katapusan nga panahon, ukon sa paghangop sing bug-os sang mga serye sa telebisyon paagi sa dulunggan. Kon kaisa magtan-aw sang mas komplikado nga mga serye sa telebisyon ukon mga dumuluong nga mga channel sa TV; kon nahangpan mo ang kabilugan nga kahulugan sang mga dayalogo, dayon maglukso sa masunod nga lebel sang pagkakomplikado sang serye sa telebisyon. Halimbawa, pagkatapos sang apat ka mga season sang Friends, nagasugod ka sa paghangop sang kalabanan nga mga dayalogo sa The Big Bang Theory, dayon nagalukso sa pagtan-aw sang The Big Bang Theory. Kag kon, pagkatapos sang lima ka season sang The Simpsons, nagsugod ka na sa paghangop sang mga komentarista sa politika sa CNN, dayon magsaylo sa pinakamataas nga lebel...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Natak-an ako sa pagtuon sang isa ka dumuluong nga lenguahe sa bulig sang isa ka serye sa telebisyon, gani dungan ako nga nagtan-aw sang 3-5 ka serye sa telebisyon nga pareho ang pagkakomplikado, nga nagabalhin sa tunga nila kada 2-5 minutos. Halimbawa, ang serye sa telebisyon nga \"Two and a Half Men\" katumbas sa pagkakomplikado sang serye sa telebisyon nga \"Friends,\" kag ang \"American Dad\" halos katumbas sa \"Family Guy.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Lebel nga \"Kagubot\". Sa pagtuon sang isa ka dumuluong nga lenguahe, ang una nga 2-3 ka bulan lamang ang mabudlay.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Dapat mo pilion ang pinakamahapos nga serye sa TV sa pagtuon sang dumuluong nga mga lenguahe. Sa sini nga lebel, wala naton mahangpan kon diin ang umpisa kag katapusan sang mga tinaga sa dumuluong nga paghambal. Kon nakahangop ka sang diutay nga dayalogo sa isa ka serye sa telebisyon, nian siguraduha nga magpadayon sa pagtan-aw sang serye sa telebisyon, indi kinahanglan nga pangitaon ang tanan nga mga tinaga nga wala mo mahangpan sa diksyonaryo. Kon indi mo mahangpan ang dayalogo, dayon i-rewind ang video sing 1-2-3 ka beses. Bahina ang malawig nga mga dayalogo sa 1-2 ka segundo nga mga bahin, pareho sang kon diin ang aktor nagauntat ukon nagaginhawa. Next is the following algorithm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Nahangpan mo bala ang dayalogo pagkatapos sang 1-2-3 ka pagsulit?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Huo. Padayon kami sa pagtan-aw sa serye sa TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Indi. Ginasunod namon ang algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Masami ka bala makabati sang indi mahangpan nga tinaga sa dumuluong nga hambal nga nagaporma sang isa ka tinaga ukon tunga sang tinaga ukon pila ka tinaga sa dumuluong nga hambal? Mahimo ini nga isa ka sulundan nga tinaga (\"lamesa\", \"kita\", \"higko\", \"himuon\") ukon isa ka tinaga nga ginbag-o sang isa ka pagsulundan sa gramatika (\"mas berde\", \"tapos\", \"akon\"). Sauluha ang mga tinaga bilang isa ka tinaga nga gingamit sa isa ka partikular nga sitwasyon, kag indi bilang isa ka tinaga sa porma sang “irregular past tense verb”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ang amo man nga sayop nagakatabo diri kon ginasaulo mo ang tanan nga mga numero sing dungan. Kag kon tinguhaan mo nga ihambal ang numero nga \"5\", mapilitan ka nga mag-isip halin sa numero nga \"1\" pakadto sa numero nga \"5\".  Ang tagsa ka numero dapat saulohon sing separado; masugata mo ang mga numero nga \"0\" kag \"1\" sa una nga bulan sang pagtuon sang isa ka dumuluong nga lenguahe bilang pinaka-kinaandan nga mga numero, kag ang numero nga \"9\" makita sa imo pagligad sang duha ka bulan. Ang mga tinaga nga \"ako\", \"akon\", \"lingkuran\", \"ako\" apat ka nagkalainlain nga mga tinaga, indi kinahanglan nga grupohon ini.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pilia lamang ang labing kinaandan nga mga tinaga nga saulohon sa dumuluong nga paghambal. Pagkatapos sang imo una nga pagtinguha nga madumduman ang isa ka tinaga sa imo memorya, kon sa sulod sang 15 minutos indi mo na makita liwat ini nga tinaga sa isa ka serye sa telebisyon, nian malipatan mo ini nga tinaga. Pagkatapos sang imo ikaduha nga pagtinguha sa pagdumdom sang isa ka tinaga, may yara ka mga 1 ka oras sa pagsugata sini nga tinaga sa isa ka serye sa TV, ang ikatlo nga pagtinguha 8 ka oras, ang ikaapat nga pagtinguha 24 ka oras. Buot silingon, ini nga tinaga dapat makita sa mga serye sa telebisyon sing masunson nga indi mo malipatan ini nga tinaga. Kon ang eroplano indi magdalagan sing kapin sa 180 kilometros kada oras, indi gid ini maglupad.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Huo. Nakabati ka gid sing pila ka wala mahibaluan nga tinaga sa dumuluong nga hambal sing pila ka beses. Tinguhai nga pangitaon ini nga tinaga sa subtitulo sa imo tumandok nga lenguahe. Kon indi ka sigurado nga nakita mo ang husto nga tinaga sa isa ka subtitulo sa imo tumandok nga lenguahe, nian laktawan ina nga tinaga sa masunod nga tion. Kon sigurado ka, nian pamatii ang bahin sang dayalogo sing 1-2-3 ka beses kon diin nahamtang ini nga tinaga agod mabatian kag madumduman sing maayo ini nga tinaga. Kon ini isa gid ka kinaandan nga tinaga sa dumuluong nga hambal, nian makita mo ini nga tinaga sing sulitsulit. Pagkatapos sang tagsa ka engkwentro sa sini nga tinaga, ang tion sang pagtipig sini nga tinaga sa imo memorya magadugang. Indi pagsapakon ang talagsahon nga mga tinaga! Pakig-away sa handum nga sauluhon ang tanan nga mga tinaga sa isa ka dumuluong nga lenguahe nga wala mo mahangpan! Wala ini sing pulos! Kon indi ka makakita sang sinonimo nga madumduman ang isa ka tinaga sa sulod sang 10-20 segundos, dayon ibilin ini nga tinaga para sa masunod nga tion.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Indi. Magpadayon pa sa algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Nahibaluan mo ang halos tanan nga mga tinaga sa isa ka dumuluong nga lenguahe, apang wala mo mahangpi ang mga dayalogo?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Huo. Nagakahulugan ini nga ang problema may kaangtanan sa gramatika. Sa sulod sang 20-30 segundos kinahanglan mo nga analisahon ang dayalogo sa serye sa telebisyon, kon ano nga mga dumuluong nga tinaga kag kon paano ining mga tinaga nagaporma sang isa ka pagsulundan sa gramatika (“Kon.., nian..”, “Dapat sila..”, “.. gintukod..”). Kon sa banta mo mabudlay ini para sa imo, nian laktawan ini nga dayalogo sa masunod nga tion.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Kon nahangpan mo kon ano nga mga dumuluong nga tinaga ang nagaporma sang gramatika nga istruktura sang isa ka dayalogo, tan-awa kon daw ano kasunson mo masugata ining gramatika nga pagsulundan (“Himuon ko,” “indi ka”). Kon sa banta mo talagsa ka lang makakita sang amo nga gramatika nga pagtukod, nian indi pagsulit ini nga dayalogo sa isa ka serye sa telebisyon. Kon sa banta mo masami ka makasumalang sang amo nga mga ekspresyon sa gramatika, nian pamatii ining dayalogo sa serye sa telebisyon sing pila pa ka beses. Pamatii sing maayo ilabi na ang mga tinaga sa dumuluong nga paghambal nga nagaporma sang isa ka pagsulundan sa gramatika, kag dumduma ini subong isa ka tinaga, isa ka rima. Halimbawa, pareho sang pagmitlang sang imo numero sang telepono. Ang \"1, 2, 3, 4, 5\" mas maayo pamatian sangsa \"5, 6, 2, 2\" ukon \"56, 22.\" Kinahanglan mo pamatian ang \"5, 6, 2, 2\" sa malawig nga tion agud ma-automate ini nga pagsulundan sa gramatika. Ang “Kinahanglan niya”, “Kinahanglan mo bangod” duha ka magkatuhay nga tinaga.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Indi. Basaha ang subtitle kag magpadayon sa pagtan-aw sang serye sa TV.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Ang pinakamabudlay nga bahin natapos na! Ginatinguhaan namon nga maghambal sing dumuluong nga lenguahe.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Kon sa banta mo may bastante ka nga lebel sa pagtan-aw sang simple nga serye sa TV, nian magtan-aw lang sang serye sa TV sa sulod sang 1-2 ka oras kada adlaw agud mahuptan ang isa ka dumuluong nga lenguahe sa imo memorya. Gani, sa sulod sang 1-2 ka tuig, makalab-ot ka sa isa ka lebel sang paghangop sa mga channel sang telebisyon. Pero kon gusto mo nga malab-ot sing madasig ang pinakamataas nga lebel, nian bag-uhon naton sing diutay ang algorithm.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Dapat pirme mo pamatian ang mga tinaga sa dumuluong nga hambal nga nagahuman sang gramatika sang dumuluong nga hambal. Apang bangod sini, ang kadamuon sang mga yugto sang serye sa telebisyon nga ginatan-aw naganubo, kag busa ang pagtubo sang imo bokabularyo nagauntat. Paano solbaron ini nga problema?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Magtan-aw sang makahalangkat nga mga serye sa TV agud madugangan ang imo bokabularyo; Indi pag-analisaha ang gramatika sa sini nga mga serye sa TV; Maghinguyang sang 70% sang imo tion sa sini nga mga serye sa TV.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Sa pagtuon sang gramatika, gamita ang mga serye sa telebisyon nga may diutay nga kadamuon sang wala mahibaluan nga mga tinaga sang isa ka dumuluong nga lenguahe; indi pagsauloha ang mga tinaga kon nagatan-aw sining mga serye sa telebisyon; Maghinguyang sang 30% sang imo tion sa sini nga mga serye sa TV.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Sa sini nga lebel mahimo mo mahanas ang imo paghambal. Kon indi mo mahangpan ang dumuluong nga lenguahe sa lebel nga luyag mo ihambal, kinahanglan mo nga magpadayon sa pagtuon sang bokabularyo kag gramatika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Sa umpisa dapat ka maghambal nga wala sing mga katapusan sang mga nombre, mga tense sang berbo, mga idiom.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gamita lamang ang mga tinaga kag mga pagsulundan sa gramatika nga imo nadumduman sa sulod sang una nga 2-3 ka segundo!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Indi maggamit sang mga libro kag diksyonaryo!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Indi magkabalaka sa husto nga pagmitlang!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Halimbawa, luyag mo ihambal ang dinalan nga \"Dapat ka magkadto sa balaligyaan kag magbakal sang gatas\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ikaw. Didto. Tuman” ang imo una nga pagtinguha sa pagsiling. Masunod, ginatudlo mo ang direksyon sang balaligyaan kag pakadto sa wala unod nga mga botelya sang gatas.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Gatas. Kinahanglan mo\" - ang imo ikaduha nga pagtinguha sa isa ka semana.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ikaw. Ibaligya. Tindahan. Gatas\" - sa tulo ka semana.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Indi kinahanglan nga magmemorya sang wala mahibaluan nga mga tinaga kag mga pagsulundan sa gramatika diri!  Kinahanglan mo tinguhaan nga ihambal ang prase sing pila ka beses, dayon ihambal mo ini sing awtomatiko.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Panginbulahan! Isa ka na karon ka tumandok nga manughambal. Ang pagpamati sa dumuluong nga hambal kag paghambal sang dumuluong nga lenguahe ginaproseso sang imo utok nga wala sing partisipasyon sang imo mahunahunaon nga hunahuna.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kon makalab-ot ka sa lebel sang mabudlay nga serye sa TV, indi mo pag-ipain ang serye sa TV para sa gramatika kag serye sa TV para sa bokabularyo. Tan-awa ang mga serye sa TV sa pinakamadasig nga kadasigon, tinguhai nga mag-untat sing diutay agod makatan-aw sing madamo nga serye sa TV tubtob posible. Pero dapat mo hangpon ang kalabanan nga dayalogo sa isa ka serye sa TV para mangin interesado ka. Sauluha lamang ang labing masunson nga mga tinaga nga dumuluong sa mga dayalogo kada 2-5 minutos kag analisaha ang gramatika sang indi mahangpan nga mga dinalan sa isa ka serye sa telebisyon kada 3-10 minutos. Pirme magpadasig, tinguhai nga maghimo sang diutay nga pag-untat...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Ang panguna nga problema sa sini nga lebel amo nga dapat mo pirme piliton ang imo kaugalingon nga magtuon. Gusto mo magrelaks kag magtan-aw sang mga serye sa TV, pero indi mo ina mahimo. Dapat ka pirme mamati sing maayo sa dumuluong nga hambal kon nagatan-aw sing mga serye sa telebisyon.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kon magsugod ka sa paghangop sang komplikado nga mga serye sa telebisyon, kon kaisa buksi ang mga channel sang balita sa luwas. Handa ka na bala nga magsaylo sa pinakamabudlay nga lebel - ang lebel sang mga channel sa TV? Dapat mo mahangpan ang kalabanan sang mga paghambalanay sa mga dumuluong nga balita.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Ang una nga pila ka adlaw mangin isa ka ka stupor bangod sang kamatuoran nga wala ka makahangop sang dumuluong nga hambal sa dumuluong nga mga channel sang TV. Hulat anay. Ang kalabanan sang mga dumuluong nga tinaga nga indi mo mahangpan nga imo mabatian sa TV amo ang mga tinaga nga nahibaluan mo na. Pagligad sang pila ka tion mabatyagan mo nga nagsugod ka na sa paghangop. Ang algorithm para sa mga channel sang TV pareho sa algorithm para sa komplikado nga mga serye sa telebisyon. Indi lang magtan-aw sang mahinay ukon mabudlay nga mga channel sa TV, pareho sang \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Ang pagtuon sa langyaw nga pinulongan nahuman.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Pamatuod sa matematika sang akon pamaagi sa pagtuon sang dumuluong nga mga lenguahe.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Tun-i lang ang isa ka dumuluong nga lenguahe sa isa ka tion.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ayaw tun-i ang langyaw nga pinulongan sa dugay nga panahon.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Magtuon sang langyaw nga lenguahe kada adlaw.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Ang mga dilaw nga linya mga pulong nga nalimtan. Kon mas diutay ang imo pagtuon sa isa ka dumuluong nga lenguahe, mas daku ang slope sang kurba, mas madamo nga dumuluong nga mga tinaga ang imo malipatan (ang kalawigon sang leksyon sa dumuluong nga lenguahe 2 ka oras, 1 ka oras kag 30 minutos).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Ang pula nga solido nga linya amo ang imo tulumuron nga makatuon sang 1000 ka mga tinaga sa sulod sang 100 ka adlaw.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Berde nga tuldok-tuldok nga linya - kalawigon sang leksyon 1 ka oras kada adlaw; pagsaulo sang 1000 ka tinaga sa sulod sang 150 ka adlaw (pula nga solido nga linya + dilaw nga linya 1 ka oras).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Asul nga tuldok nga linya - ang kalawigon sang leksyon 0.5 ka oras kada adlaw; pagsaulo sang 1000 ka tinaga sa sulod sang 400 ka adlaw (pula nga solido nga linya + dilaw nga linya 30 minutos).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Mga aplikasyon</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Mga aplikasyon sang tagsulat para sa pagtudlo sang paghangop sa pagpamati kag paghambal sa bisan ano nga dumuluong nga lenguahe.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android nga aplikasyon para sa pagpraktis sa paghambal sa isa ka dumuluong nga lenguahe.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Dugang pa parte sa aplikasyon</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ang nag-unang mga problema sa pagtuon .</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Madamo sing indi kinahanglanon nga mga tinaga. Kon magsugod ka sa pagtuon, kinahanglan mo lang mabatian kag gamiton ang 100-300 ka kinaandan nga mga tinaga. Pero sa ordinaryo nga kabuhi, mabatian mo ang bug-os nga dumuluong nga lenguahe sing dungan. Bangod sini, amat-amat ka magtuon. 70-80% sang mga tinaga ang indi kinahanglanon sa pagsugod - nagaupang ini sa pagdumdom sang importante nga mga tinaga. Ang amon aplikasyon nagakuha sang indi kinahanglanon nga mga tinaga gikan sa dumuluong nga paghambal.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Lisod ang pagpangita makapaikag nga mga teksto. Mabudlay pangitaon ang mga libro kag mga website sa lenguahe nga imo ginatun-an. Sa sini nga aplikasyon mahimo ka mamati sa bisan ano nga mga libro kag mga site. Mahimo pa gani ini isulat sa ikatlo nga lenguahe nga wala mo gid mahibaluan.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Kombenyente sa pagbansay samtang nagalakat. Ang pinakamaayo nga paagi sa pag-ensayo sa paghambal amo ang samtang nagalakat ukon sa dalan pakadto sa trabaho. Agod malikawan ang pagtan-aw sa screen, mahimo mo makontrol ang aplikasyon gamit ang mga buton sa imo mga headphone, telepono, Bluetooth mouse, remote control ukon joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Paghanda para sa trabaho</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pilia ang gidak-on sa diksyonaryo. Ipakita kon pila ka tinaga ang luyag mo nga hanason. Halimbawa, 100-300 ka mga tinaga. Siguruha nga i-on ang AI nga paghubad. Kon wala ini, ang isa ka regular nga manugbadbad (Google ukon Bing) magatrabaho, nga wala makahibalo kon paano pasimplehon ang teksto.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pilia ang gitas-on sa prase. Ipahayag ang minimum kag maximum nga mga tinaga nga mabasa sang aplikasyon sa isa ka tion. Sa pagsugod, mas maayo nga magpili sang 2-5 ka mga tinaga (ukon mga hieroglyph).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pilia ang mga pinulongan. Ipakita ang imo tumandok nga lenguahe kag ang dumuluong nga lenguahe nga imo ginatun-an.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Ibutang ang mga kontrol. Mag-assign sang mga swipe ukon mga buton sa imo telepono kag mga headphone para sa duha ka aksyon: ihambal ang karon nga dinalan sa isa ka dumuluong nga lenguahe; magsaylo sa masunod nga dinalan kag ihambal ini sa imo tumandok nga lenguahe (amo ini ang pinakamaayo nga paagi sa pagpraktis).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Paano maghanas</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>I-klik ang bisan diin sa teksto sa isa ka website ukon sa isa ka libro. Ang app magabasa sang una nga dinalan sa imo tumandok nga lenguahe.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Tilawi nga ihambal ini nga dinalan sing matunog sa lenguahe nga imo ginatun-an.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-klik ang buton para mabatian ini nga prase sa dumuluong nga lenguahe. Ikumparar ang imo kapilian sa kapilian sang AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-klik ang sunod nga buton. Ang app magabasa sang masunod nga dinalan sa imo tumandok nga lenguahe.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Mga bahin sang aplikasyon</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Nagabukas sang mga site sa mga tab kag mga file gikan sa device (FB2, EPUB, DOCX, TXT kag mga archive).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Nagabasa sang teksto sa tumandok kag dumuluong nga mga lenguahe sa lainlain nga kadasigon. Mahimo mo pahinayon ang paghambal sang dumuluong agod mahangpan ini sing maayo.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Nagabadbad sang teksto paagi sa mga built-in nga mga manugbadbad ukon paagi sa AI nga imo luyag.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Nagasuporta sang mga serbisyo nga nagakaigo sa OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Nagatrabaho sa likod. Mahimo mo patyon ang screen, ang pagbasa kag pagdumala sang teksto magapadayon.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Nagasuporta sa pagkontrol sang bisan ano nga mga buton: sa telepono, Bluetooth mouse, remote control ukon keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome extension para sa pagpraktis sang paghangop sa pagpamati sang dumuluong nga paghambal.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Dugang pa parte sa aplikasyon</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Ang panguna nga mga problema sa pagtuon sang mga lenguahe</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Sa pagsugod sang paghanas, ang isa ka tawo dapat makabati lamang sang 100-300 ka kinaandan nga mga tinaga. Apang sa ordinaryo nga paghambal ang tanan nga mga tinaga sang isa ka dumuluong nga hambal mabatian. Bangod sini, mahinay gid ang pagtuon. Sa pagsugod, 70-80% sang mga tinaga ang indi kinahanglanon. Nagapanghilabot lamang sila sa paghinumdom sang mga nag-unang mga tinaga. Gani, ang amon aplikasyon nagakuha sang indi kinahanglanon nga mga tinaga gikan sa paghambal.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>May mga edukasyonal nga video nga simple lang nga mga tinaga ang mabatian. Pero makatalaka gid sila, kag ang mga tawo nagauntat sa pagtuon. Makakita ka gihapon sang makawiwili nga mga video sa edukasyon para sa lima ka pinakapopular nga mga lenguahe sa kalibutan. Para sa iban nga mga lenguahe halos imposible ini. Apang luyag sang mga tawo nga magtuon sing mga lenguahe gikan sa bisan ano nga sahi sang video, subong sang mga ginatan-aw nila kada adlaw.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Preparasyon</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pilia ang gidak-on sa diksyonaryo. Ipakita kon pila ka tinaga ang luyag mo nga hanason. Halimbawa, halin sa 100 tubtob 300 ka tinaga.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>I-enable ang paglubad sang AI. Kinahanglan gid ini. Kon wala ang AI, ang regular nga paglubad kag pag-arte sang tingog gikan sa Google ukon Bing magatrabaho.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pilia ang mga pinulongan. Palihog ipakita ang imo tumandok nga lenguahe kag ang lenguahe nga imo ginatun-an.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ibutang ang lakang sa rewind. Pilia ang oras sang pag-atras kag pag-abante. Para sa mga nagasugod, ang pinakamaayo nga kapilian amo ang 1 segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Paano maghanas</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>I-klik ang bisan diin sa teksto sa isa ka website ukon sa isa ka libro. Ang app magabasa sang una nga dinalan sa imo tumandok nga lenguahe.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Tilawi nga ihambal ini nga dinalan sing matunog sa lenguahe nga imo ginatun-an.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>I-klik ang buton para mabatian ini nga prase sa dumuluong nga lenguahe. Ikumparar ang imo kapilian sa kapilian sang AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>I-klik ang sunod nga buton. Ang app magabasa sang masunod nga dinalan sa imo tumandok nga lenguahe.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Suporta</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Ang libro kag website libre. Kon ang pamaagi nakabulig sa imo, sugiri ang iban nahanungod sini ukon magsulat sa tagsulat.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Mga kasulatan sa papel</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Paano mangin isa ka tumandok nga manughambal sang dumuluong nga mga lenguahe sa sulod sang 4 ka bulan”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Mga Kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Lenguahe sang site</h2>"
+    }
+  }
+}
