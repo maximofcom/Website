@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from language_registry import load_registry, options, seo_links, urls
+from language_registry import (load_registry, options, pending_codes,
+                               seo_links, urls)
 
 
 class LanguageRegistryTest(unittest.TestCase):
@@ -36,6 +37,14 @@ class LanguageRegistryTest(unittest.TestCase):
             path.write_text(json.dumps(registry), encoding="utf-8")
             loaded = load_registry(path)
         self.assertIn('hreflang="zh-CN"', seo_links(loaded, "en"))
+
+    def test_pending_codes_skip_known_and_unsupported(self):
+        registry = load_registry()
+        lines = ["en\tEnglish", "uk\tUkrainian", "pcm\tNigerian", "xx\tTest"]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "languages.txt"
+            path.write_text("\n".join(lines), encoding="utf-8")
+            self.assertEqual(pending_codes(registry, path), ["uk", "xx"])
 
 
 if __name__ == "__main__":

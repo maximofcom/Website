@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "bm",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Taga gafe sapitiriw la</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Gafe</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikasi minnu bɛ kɛ</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Sɛmɛjiri</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Cogo min na i bɛ se ka kɛ jamana wɛrɛ kanw fɔbaga ye kalo 4 kɔnɔ</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Dunanw ka kanw kalanni fɛɛrɛ teliyalenba.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Fɛɛrɛ in hakilina jɔnjɔn ye ka telewisɔn ɲɛmɔgɔw faamuyali mɛnni sɔrɔ joona, ka kɔrɔ bɛɛ faamuya, k’a sɔrɔ i ma kunnafoni kunbabaw sɛgɛsɛgɛ. Gafe kuuru bɛɛ be jukɔrɔ: sapitiri dɔ digi walisa k’a bonya.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Gafe dɔ kalan</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Sɛbɛnnikɛla ka baarakɛminɛnw</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Aw ye sɛbɛnnikɛla dɛmɛ</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Gafe</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Dunanw ka kanw kalanni fɛɛrɛ teliyalenba.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ne ka fɛɛrɛ hakilina jɔnjɔn ye ka teliya ka faamuyali mɛnni sɔrɔ telewisɔn ɲɛnamaw kan, ka kɔrɔ caman faamuya, k’a sɔrɔ n ma kunnafoni kunbabaw faamuya. I tɛ dunankan dege, i bɛ kɛ dunankan fɔbaga ye. Telewisɔnw ka kan fɔcogo teliya ka bon ani u ka ca, o bɛna a to i ka se ka daɲɛgafe ni daɲɛgafe caman sɔrɔ. O hakɛ in na, kan wɛrɛ bɛ mara ani k’a yiriwa k’a sɔrɔ cɛsiri ma kɛ. Wa i ka laɲini ye ka Se nin hakɛ in na, n’o tɛ, kan wɛrɛ kalanni bɛna Taa fo abada.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>O kɔfɛ, o ye ka telewisɔn ɲɛjiraliw, filimuw ani telewisɔn ɲɛjirali caman lajɛ don o don, k’a ɲini ka jamana wɛrɛw ka kuma fɔcogo fitininw faamu. Kalo wɔɔrɔ kɔnɔ i bɛna jamana wɛrɛw ka kuma kɛmɛsarada la 80 faamuya.  San damadɔ wɛrɛw kɔfɛ, i bɛna jamana wɛrɛw ka kuma kɛmɛsarada la 95 faamu. Dunanw ka telewisɔnw faamuyali kɔfɛ tulo fɛ, a bɛna nɔgɔya ka kan wɛrɛ kalan, sɛbɛnni ani a fɔli dege.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Aw kana gafew walima sɛbɛnnibolow kalan kan wɛrɛ la ni aw tɛ kan wɛrɛ faamu tulo fɛ.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Gafew, daɲɛ fitininw ye kumakan ye min bɛ Yɛlɛma ka Bɔ lamɛnnikɛlan na ka Taa yecogo la. A bɛ i n'a fɔ ka kasa ni dumuni duman sɛmɛntiya ka kɛ sɛbɛnni ye: \"Bananku ye pɔmitɛri ni sukaro ye.\" Sɛbɛnnikan ye kan fɔlenw deguncogo n’a lasecogo dɔ ye, o la, kan wɛrɛ kalanni o cogo la, o tɛ se ka kɛ. Misali la, i ye baro fitinin dɔ hakɛw suma ɲɔgɔn na filimu kɔnɔ, i ye min mara i n’a fɔ videyo file, audio file ani text file. Danfara min bɛ nin dosiye ninnu ni ɲɔgɔn cɛ, o ye siɲɛ ba caman ye - e fɛ, yala nin ye kunnafoni kunntanw ye wa?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Misali la, kumasen min bɛ fɔ ko “I bɛ mun kɛ bi?” de ye sira kelenpe de ye i bɛ se k' a sɛbɛn cogo min na . Kan fɔlen na, nin kumasen in fɔcogo ba caman bɛ yen. A bɛ bɔ fasokanfɔla ka jogo de la:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Fasokan</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Yɔrɔ min bɛ sigiyɔrɔ la</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sosiyete ka jɔyɔrɔ</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Kuma dɛsɛ, banaw</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Mɔgɔ bɛ dan Kɛ a fasokan spektrum fɛ, o kɔrɔ ye ko a bɛ kuma ani ka mɛnni Kɛ mankan dɔw la. O hukumu kɔnɔ, o frequences (fɔkanw) dɔrɔn de la a bɛ Se ka kan wɛrɛw Mɛn ani ka kan wɛrɛw Fɔ.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Kanko dɔnniya bɛ kan fɔlen banbali Dɔgɔya ka Kɛ daɲɛ damadɔ ye ani daɲɛgafe sariyaw. O waati kelen na, kanko dɔnniya bɛ sɛbɛnnikan gɛlɛya kɛrɛnkɛrɛnnenya la, o min b’an yɔrɔ janya ka tɛmɛn fɔlɔ kan fɔlen kan.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Hieroglyphe sɛbɛnni ye mun ye? O ye waati ye min na daɲɛ dɔ sɛbɛnni n’a sɛbɛnni bɛ danfara Bɔ ɲɔgɔn na. Wa a y’a Sɔrɔ tubabukan ni arabukan fana ye sɛbɛnnibolo dɔw ye minnu bɛ Kɛ ni hieroglyphe ye, i n’a fɔ Sinuwakan. A bɛ se ka kɛ cogo di ka kan wɛrɛ dege nin cogo la?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>I bɛ se ka dunan sɛbɛnniw kalan i n'a fɔ i b'a fɛ cogo min na, i n'a fɔ \"A\" sɛbɛnni i n'a fɔ \"B\", \"B\" sɛbɛnni i n'a fɔ \"274\", \"C\" sɛbɛnni i n'a fɔ \"ABC\" ani o ɲɔgɔnnaw! Nka o tɛna i bali ka kan wɛrɛ sɛbɛnnen dɔ faamu. O cogo la, i b’i yɛrɛ ka kan wɛrɛ dabɔ, nka n’i b’a fɛ ka kumaɲɔgɔnya kɛ ni kan wɛrɛ fɔbaga ye, i tɛna se ka ɲɔgɔn faamuya. O bɛ Kɛ, misali la, n’i ye kan wɛrɛ dege ni kalan gafew dɛmɛ ye, kalansenw, yɔrɔ min na kan wɛrɛ fɔcogo bɛ ɲɛfɔ ka surun i fasokan mankanw fɛ.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Yala a bɛ se ka kɛ ka i farikolo dege hakili ta fan fɛ dɔrɔn wa? Mun na i b’a miiri ko o cogo la i bɛ se ka dunan kuma faamuyali dege tulo fɛ (tulolanɛgɛw lamagacogo). Walima ka kan wɛrɛ fɔli dege (dawolo ni kan farikolo lamagacogo)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>« Kan wɛrɛ » lakika kɔrɔ ye ka « kan wɛrɛ » mɛn, wa wajibi la ka « kan wɛrɛ » ye. N'i bɛ dunan kumaw dɔrɔn de Lamɛ, nka i ma a kɔnɔna bɛɛ Ye, o tuma na fɛ, i t'a Dɔn tigitigi min bɛ ka Kɛ. I ka kan ka fɛn bɛɛ jateminɛ ka bɔ gafe kɔnɔ, nka a tɛ se ka kɛ ka fɛn bɛɛ ɲɛfɔ. O bɛ gɛlɛya lawuli dunan daɲɛ bayɛlɛmacogo ɲuman sugandicogo kan ka bɔ sugandi damadɔw la.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>N’i ​​ye kan wɛrɛ dege telewisɔn ɲɛjiraliw fɛ minnu bɛ ni sɛbɛnni fitininw ye kan wɛrɛ la, o tuma na, tiɲɛ yɛrɛ la, i bɛ kan wɛrɛ dege waati kelen na - kan sɛbɛnnen ani kan fɔlen. Wa ikomi hadamaden ka yecogo fanga ka bon ni mɛnnikɛlan ye siɲɛ tan, i hakili bɛ dunan daɲɛ dɔ la i n’a fɔ dunan sɛbɛnni damadɔ ja, wa lamɛnta daɲɛ bɛ Dabɔ o ja in fɛ. O la, a ka nɔgɔn kosɛbɛ ka kalan dege kan wɛrɛ la, wa a tɛ se ka kɛ ka telewisɔn ka ɲɛjiraliw lamɛn kan wɛrɛ la.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">I ka kan ka dunan daɲɛ minnu to i hakili la sisan, kuma jumɛnw kɔfɛ, ani i man kan ka daɲɛ minnu to i hakili la abada.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Fɛn min ka gɛlɛn kosɛbɛ n’i bɛ kan wɛrɛ kalan, o ye daɲɛgafe ye. I y’a ɲini k’i hakili to dunan daɲɛ minnu na, a bɛ se ka fɔ ko olu bɛɛ, i bɛ ɲinɛ waati dɔ tɛmɛnen kɔ. O sababu ka nɔgɔn kosɛbɛ, hakili ka fanga belebeleba ye ka ɲinɛ. I fasokan fana bɛ ɲinɛ tuma bɛɛ ani ka lasegin a cogo kɔrɔ la bawo i bɛ to ka lamɛnni kɛ, ka kuma ani ka miiri i fasokan na. O kɔrɔ ye ko n’i ma lamɛnni, kuma ani miirili dɔgɔya i fasokan na walima i ka kan wɛrɛ la, i ka daɲɛgafe bɛ dɔgɔya.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>A tɛ se ka kɛ ka dunan daɲɛ dɔ hakili to a siɲɛ fɔlɔ la! I bɛ cɛsiri o cɛsiri kɛ walasa ka dunan daɲɛ dɔ hakili to a la (waati min bɛ kɛ sekɔndi 5-30 ɲɔgɔn daɲɛ kelen na) walima n’i ye dunan daɲɛ in mɛn filimuw walima sɛbɛnniw kɔnɔ (a tɛ sekɔndi kelen bɔ daɲɛ kelen na) o bɛ dɔ fara daɲɛ in “mara waati” kan i hakili la.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>A ɲinini fɔlɔ min bɛ kɛ ka dunan daɲɛ dɔ hakili to a la - dunan daɲɛ dɔ “mara ɲɛnamaya” min bɛ i hakili la, o bɛ miniti 15 ɲɔgɔn bɔ (wikipeja “Ebbinghaus Curve” lajɛ)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>A ɲinini filanan ka dunan daɲɛ dɔ hakili to a la walima dunan daɲɛ dɔnni fɔlɔ filimu walima sɛbɛn kɔnɔ.. Lɛrɛ 1.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>A ɲini sabanan ka dunan daɲɛ dɔ hakili to a la walima dunan daɲɛ dɔnni filanan filimu walima sɛbɛn kɔnɔ.. sanga 8.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>A ɲinini naaninan ka dunan daɲɛ dɔ hakili to a la walima dunan daɲɛ dɔnni sabanan filimu walima sɛbɛn kɔnɔ.. sanga 24 kɔnɔ.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Aw ye aw janto danfara la min bɛ dunan daɲɛ kelen hakili to waati hakɛ min na ani dunan daɲɛ in seginni waati hakɛ min na siɲɛ kelen. Danfara ye siɲɛ 100 ye, nka a nɔ ye kelen ye!!! O la sa, walisa i kana waati tiɲɛ ka dunan daɲɛw to i hakili la, i ka kan ka to ka segin i ka daɲɛw kan. Mun bɛ se ka fisaya ni telewisɔn kibaruyaw ye minnu bɛ segin daɲɛ 100-300 kan miniti kelen kɔnɔ i ye?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Mun na nafa tɛ karti minnu na ni kuma wɛrɛw ye? An k'a Fɔ ko i b'a fɛ k'i hakili To dunan daɲɛ \"papaya\" la. Don o don i bɛ dunanw ka kuma ba kelen kalan ani k’u mɛn. O daɲɛ in ka caya sɛbɛn kɔnɔ, o ye siɲɛ kelen ye daɲɛ 20000 kɔnɔ, o kɔrɔ ye ko i bɛna nin daɲɛ in ye siɲɛ kelen dɔgɔkun saba o dɔgɔkun saba, i bɛ ɲinɛ nin daɲɛ in kɔ miniti 15 kɔfɛ. O kuma sugu joli bɛ i bolo? A bɛ se ka fɔ ko fɛn bɛɛ...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>O de y’a To, san caman kɛlen kɔ ka kan wɛrɛ kalan, i ka daɲɛgafe ye daɲɛ tan ni damadɔ ye. Nka n’i bɛ telewisɔn ka telewisɔnw lajɛ ni teliya ye min bɛ se daɲɛ 100-200 ma miniti kelen kɔnɔ sanga damadɔ kɔnɔ tile kɔnɔ, o tuma na fɛ, i hakili bɛ se ka to daɲɛw la minnu man ca i n’a fɔ “papaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>A bɛ Sɔrɔ daɲɛ kelen-kelen bɛɛ n'a teliya don n'i bɛ Se k'o daɲɛ in To i hakili la. Ni i ka lamɛnni faamuyali teliya ka dɔgɔn, o tuma na, i bɛ ɲinɛ nin daɲɛ in kɔ sisan.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Dunan daɲɛ degecogo ɲuman ani teliya la.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Misali la, i b'a fɛ k'i hakili To dunan daɲɛ \"kɔnɔ\" la. I fasokan na, nin dunan daɲɛ in mankan bɛ i n’a fɔ “jiri”, “bilen”, “wotoro”. \"Kɔnɔ\" ni \"jiri\" tɛ sugandi ɲumanw ye daɲɛ in hakilijagabɔ la. A ɲini siɲɛ kelen wɛrɛ. A bɛ iko i fɛ ko nin dunan daɲɛ in mankan bɛ Taa i n’a fɔ “baara”, “kɔnɔ” daɲɛw i fasokan na. \"Kɔnɔ\" ye sugandi ɲuman ye dunan daɲɛ dɔ hakilijagabɔ la.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>A bɛ i n'a fɔ i tɛ dunankan dege, nka i b'i fasokan bonya ni kɔrɔɲɔgɔnmaw ye. Wa o kɔ fɛ, n’i y’i kɔnɔna fɔcogo Yɛlɛma, i bɛ Bɔ i fasokan na ka Taa kan wɛrɛ la, i n’a fɔ i bɛ Bɔ i fasokan na ka Taa kan nɔgɔlen na cogo min na.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>I bɛna ɲininkali jaabi cogo di ko “ha ha ha?” (kan wɛrɛ kan dɔ ka caya)? N hakili la, i ka jaabi bɛna kɛ “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Daɲɛgafe bɛ i bali ka kan wɛrɛ kalan.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>I ka kan ka dunan kumaw sɛgɛsɛgɛ i yɛrɛ ye ani ka “daɲɛgafe sariya” kelen-kelen bɛɛ to i hakili la i n’a fɔ daɲɛ kelen. A nafa ka bon kosɛbɛ, daɲɛgafe man kan ka Kɛ: tɔgɔdacogo, tɔgɔdacogo, waati nata-ko-fɔcogo mugan ni duurunan. N’i ​​ye “baara” daɲɛ ɲɛfɔ i n’a fɔ wale, i b’i yɛrɛ doni kojugu ni kunnafoni kunntanw ye minnu b’i bali ka kan wɛrɛ kalan. I ka laɲini tɛ ka daɲɛgafe sariya dɔ to i hakili la, nka i ka dege fo a ka kɛ otomatiki ye pewu, i n’a fɔ i fasokan fɔcogo la.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Daɲɛgafe ye dɔnniya nkalonma ye. Misali la, ni kumasen fɔcogo la, jateden “5” bɛ Sɔrɔ tuma caman na jateden “26” kɔfɛ, o tuma na nin ye daɲɛgafe sariya ye. Ni jateden wɛrɛ Nàna jatebla \"26\" kɔ fɛ, o tuma na nin ye danfara ye walima kumasen ye. O la, daɲɛgafe bɛ kan fɔlen 5-10% dɔrɔn de ɲɛfɔ. O kɔrɔ ye ko daɲɛgafe ye jatebla ye, min bɛ Kɛ ni jatebla mugan fo bisaba ye (a, m, s...), nka yan siɲɛ fla fla tɛ Bɛn naani ma.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ni ko min tɛ se ka miiri, o kɛra, n’i hakili bɛ daɲɛgafe bɛɛ la, o tuma na, i tɛna se ka kumaɲɔgɔnya kɛ ni kanfɔlaw ye. Yala i y’a ye cogo min na mɔgɔw bɛ kuma dɔɔnin dɔɔnin ni daɲɛgafe gafew ye wa? O bɛ Kɛ k’a sababu Kɛ u hakili-la-minɛnw bɛ doni Da kosɛbɛ ni daɲɛgafe sariyaw ye. Mun na o mɔgɔw bɛ kuma kɔfɛ k’a sɔrɔ u ma jɔ? Sabula u bɛ ka kan wɛrɛ daɲɛgafe Kɛ otomatiki ye dɔɔnin dɔɔnin. \"Rapping\" \"Rhyming\" “MCing” ye fɛn ye min bɛ se ka kɛ. “La-la-la.” Mun na i ka kan wɛrɛ ka jatebɔ bɛɛ kɛ i hakili la. I bɛ Se k’a da Minɛ ka daɲɛgafe-sɛbɛnni Daminɛ o yɔrɔnin bɛɛ, ka dɔ Fàra daɲɛgafe sariyaw gɛlɛya kan dɔɔnin dɔɔnin.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Kan wɛrɛ kelen dɔrɔn dege waati kelen na.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Kana kɛ namaratɔw ye! Kana kan fila walima kan caman dege waati kelen na, n’o tɛ, i tɛna kan si dege. Misaliya:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>N’i ​​ye kan wɛrɛ dege ka tugu ɲɔgɔn na, i bɛna kalo wɔɔrɔ kɛ kan wɛrɛ kan kelen-kelen bɛɛ la.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>N'i ye kan fla kàlan Kɛ waati kelen na, i bɛ sàn 2 Kɛ o la. N'i ye kan fla kàlan waati kelen na, o tuma i bɛ sàn 2 Kɛ o la (kan wɛrɛ minnu kàlan Kɛra waati kelen na fo ka Se fla fanga ma).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Don o don, kalansen 5-10 ka kan ka kɛ miniti 10-5 kɔnɔ.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>K’a bɛɛ lajɛlen ta, kalanw kuntaala ka kan ka kɛ lɛrɛ kelen walima ka tɛmɛ o kan don o don! Aw ye waati fitininw sɔrɔ kalanw ni ɲɔgɔn cɛ. Ni kalanw ni ɲɔgɔn cɛ lafiɲɛbɔ ka jan, dunan daɲɛw bɛ ɲinɛ ka caya (aw ye Wikipeja “Ebbinghaus Curve” lajɛ). Kalansen 10 minnu kelen-kelen bɛɛ ye miniti 5 ye, olu ka fisa ni kalansen 5 minnu kelen-kelen bɛɛ ye miniti 10 ye. Ni kalanw ka jan, i ka baarakɛcogo bɛ juguya... Aw bɛ kalan kuntaala dan ka tɛmɛ miniti 10-15 kan. Ni aw ye waati dantigɛlen tɛmɛn, aw ye aw jija ka kalan dabila ka taa dumuni kɛ, ka lafiɲɛ ani ka tulon kɛ. Kalan kuntaala fitinin tɛ dan, misali la, taa ɲɛgɛn na ka telewisɔn ɲɛnajɛ minnu ka di i ye, olu lajɛ yen o waati kelen na. Misaliya:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>I bɛ sanga fila kalan kɛ kan wɛrɛ kan na siɲɛ kelen dɔgɔkun kɔnɔ. An k’a fɔ ko i ye daɲɛ 100 to i hakili la kalansen kelen kɔnɔ. Ebbinghaus Curve (Ebbinghaus Curve) b’a Jira ko dɔgɔkun kelen tɛmɛnen kɔ i bɛ Se k’i hakili To daɲɛ 10-20 ɲɔgɔn na. Nka k’a sababu Kɛ i k’a ɲini ka dunan daɲɛ caman To i hakili la waati kelen na ani kàlan janba la, i bɛ Se ka daɲɛ 0-5 dɔrɔn de To i hakili la.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Kalansen duuru bɛ ​​i bolo minnu bɛ kɛ miniti duuru kɔnɔ don o don. I bɛ dunan daɲɛ kura 15 to i hakili la tile kɔnɔ ani ka segin dunan daɲɛw kan minnu bɔra kalan tɛmɛnenw na. O cogo la, dɔgɔkun kelen kɔnɔ, i hakili bɛna to dunan daɲɛ 100 la.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Dunanw bɛɛ ka gɛlɛya ye kelen ye.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>N ka fɛɛrɛ in nɔba wɛrɛ ye ko kan wɛrɛw bɛɛ ka gɛlɛya ye kelen ye. Sinuwakan = Angilɛkan = Irisikan = Turkikan ani o ɲɔgɔnnaw. An k’a ɲini ka jatebɔ kɛ:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Daɲɛ minnu bɛ kan wɛrɛw bɛɛ la, olu hakɛ bɛ Taa ɲɔgɔn fɛ.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Erɔpu ni Azi kanw ka gɛlɛya bɛ ɲini ka kɛ kelen ye.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Ne ka ko kɛlenw na, mɔgɔ minnu ma kalan, olu bɛ kan wɛrɛw dege joona.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Mun de bɛ kɔrɔnfɛkanw gɛlɛya ka tɛmɛ kan tɔw kan? Sɛbɛnni! Erɔpu kanw na, mankan kelen-kelen bɛɛ n’a ka sɛbɛnnibolo don, ani Sinuwakan na, daɲɛ kelen-kelen bɛɛ n’a ka taamaʃyɛn don, o min ka gɛlɛn ka tɛmɛ o kan siɲɛ ba kelen. Hali n’i bɛ Erɔpu kanw “nɔgɔn” kalan, ka kalan kɛ kan wɛrɛ la, o bɛ lamɛnni faamuyali bali pewu; ni i bɛ Sinuwakan kalan, o bɛɛ bɛ wuli ka kɛ sugo jugu ye...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Cogo jumɛn na a bɛ se ka kɛ ka dunankan fɔ, nka i tɛ dunankan faamu tulo fɛ?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Yala i y’a mɛn cogo min na mɔgɔ minnu wolola tulogwerenw ye, olu bɛ kuma cogo min tɛ deli ka kɛ wa? Hali n’u b’u nɛnkun, u dawolo, ninakili lamaga-lamagali bɛɛ Kɔrɔsi mankan, sɛbɛnni, daɲɛ bɛɛ fɔcogo “ɲuman” kama. Nka u ma o jɛmukan mɛn abada! O la, aw kana a ɲini ka kan wɛrɛ fɔ sani aw ka se ka kan wɛrɛ in faamu tulo fɛ. Nalomanw bɛ paradoksi dɔ Dabɔ ni daɲɛgafe-fɔcogo ye, k’a sɔrɔ mɔgɔ bɛ Se ka kan wɛrɛ “fɔ”, nka a tɛ dunan kuma Faamu tulo fɛ.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Yala i mago bɛ a fɔcogo ɲuman na tiɲɛ na kan wɛrɛ la wa? Ni ɔwɔ, o tuma na fɛ, i ka lamɛnni kɛ ani ka kuma caman fɔ kan wɛrɛ la ani i hakili bɛna i ka fɔcogo labɛn. Mun na i bɛ i fasokan fɔ k’a sɔrɔ i ma fɔcogo fɔ?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Ka gafew kalan ni kanba ye walisa k’i fɔcogo ɲɛ ka ɲɛ kan wɛrɛ la, o bɛ mɔgɔ sɛgɛn.  Ani dɔnkiliw de ye sugandili ɲuman ye! N ye rap sugandi walasa ka fɔcogo dege. Ni a mankan ka bon, o ka fisa. I man kan ka dɔnkili caman to i hakili la. I ka kan ka dɔnkili kelen walima fla dɔrɔn de To i hakili la kan wɛrɛ la, bari an b’an nɛnkun n’an dawolo dege dunan kan fɔcogo fɔcogo la.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Mun na i ka kan ka mɔgɔ dɔ ye min bɛ kan wɛrɛ fɔ?  N’i ​​ye kumalasela ka lamaga-lamagaliw ye, a bɛ nɔgɔya i ma k’a ka kuma faamuya. Kɔfɛ, n’i y’a ɲini ka kan wɛrɛ fɔ, i bɛna segin kumalasela ka o lamaga-lamagaliw kan k’a sɔrɔ i ma a dɔn.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">I tɛ se ka kan wɛrɛ fɔcogo dɔw mɛn walima i bɛ gɛlɛya sɔrɔ ka fɔcogo dɔw mɛn wa?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Yala a ka gɛlɛn i ma ka kan wɛrɛ sɛbɛnni walima kuma dɔw mɛn wa? Aw kana aw hakili ɲagami, o tɛna aw bali ka kan wɛrɛ kalan. Misali la, a kɔlɔsi cogo min na e yɛrɛ bɛ i fasokan tiɲɛ. Kana kan wɛrɛ fɔcogo kalan.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Yala i ye sɛbɛnni kɛcogo dɔ ye min ka di kosɛbɛ, daɲɛw kɔnɔ sɛbɛnniw bɛɛ bɛ Kɛ k’a sɔrɔ u ma Kɛ k’a sɔrɔ u ma Kɛ k’a sɔrɔ u ma Kɛ cogo si la, fo sɛbɛnni fɔlɔ ni laban wa? Nka, o sɛbɛn bɛ to ka faamuya hali bi! O fana bɛ Kɛ n’i bɛ kan wɛrɛ dege. Kan wɛrɛ sɛbɛnni dɔw i bɛ minnu mɛn o yɔrɔnin bɛɛ, lɛtɛrɛ dɔw bɛ daminɛ ka mɛn kalo damadɔw kɔfɛ dɔrɔn.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Kan dɔw bɛ ni o caman ye, i n’a fɔ Vietnamkan. Walima sɛbɛnni damadɔ \"s\", i n'a fɔ misali la Irisikan na. Danfara min bɛ u ni ɲɔgɔn cɛ, an bɛ se k’o ɲɛfɔ cogo di? O bɔyɔrɔ kelenpe ye ka kan wɛrɛ lajɛ ani k’a lamɛn waati jan kɔnɔ.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Yala i b’a fɛ k’i ka mobili dilancogo dege wa? A man teli ka kɛ ko i mago bɛ i ka mobili dilan, wa a bɛ waati jan ta ka kalan kɛ. O la sa, a ka fisa i ka taa mobili dilanyɔrɔ dɔ fɛ. Yala i b’a fɛ ka sɛbɛnni dege wa? Yala i bɛ se ka sɛbɛnni kɛ a dɔgɔyalenba la i n’a fɔ hakililata wa? Ayi..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Saniyabaga ni bamanankan baarakɛla mago bɛ kan wɛrɛ hakɛ jumɛn na?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>I mago bɛ kan wɛrɛ kan hakɛ jumɛn na? Yala i b’a fɛ ka baara kɛ i n’a fɔ bamanankanfalen waati kelen na Sinuwa jamana na walima ka taa Faransi jamana lamini na wa? N’a sɔrɔ i b’a fɛ ka bɛɛ kabakoya n’i ka fɔcogo dafalen ye, daɲɛ miliyɔn 100 bɛ min kɔnɔ wa? Ni i mago bɛ kan wɛrɛ la don o don kumaɲɔgɔnya kama, o tuma na, degeliw ni dɛmɛ tɛna waati caman ta i ye.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ni i b’a fɛ ka baara kɛ Arabie Saoudite walima Sinuwa jamana na waati kunkurunnin kɔnɔ, o tuma mun na i mago bɛ Arabukan walima Sinuwakan na? Mun na i bɛna kalo wɔɔrɔ kɛ ka kan wɛrɛ dege ni i mago bɛ kan wɛrɛ la san kelen dɔrɔn kɔnɔ?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>N’i ​​bɛna taa jamana wɛrɛ la sɔɔni waati jan kɔnɔ, o tuma na, i ka lamɛnni faamuyali dege jamana wɛrɛ kumakanw na i seko bɛɛ la. Kalo damadɔw sanni i ka taa jamana wɛrɛ la, i ka jamana wɛrɛ kuma daminɛ.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>N’i ​​bɛ taa san 1-2 kɔfɛ, o tuma na, i ka lamɛnni faamuyali fana dege jamana wɛrɛ kumakan na i seko bɛɛ la. Wa n’i Sera kan wɛrɛ hakɛ ɲininen ma, o tuma na fɛ, i ka kan ka kan wɛrɛ in To i hakili la ni telewisɔn-kanw dɛmɛ ye (standby mode). Wa fana, kalo damadɔw sanni i ka taa jamana wɛrɛ la, i ka kuma daminɛ.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">San hakɛ dan ye 14+ ye.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>K’a fɔ ko denmisɛnw bɛ kan wɛrɛ dege joona ka tɛmɛ balikuw kan, o ye kuma fu ye. Mɔgɔkɔrɔbaw bɛ daɲɛgafe sɛgɛsɛgɛ joona ani ka dunan daɲɛw to u hakili la joona. N hakili la, o de y’a to denmisɛn minnu si tɛ san 14-15 bɔ, olu man kan ka kan wɛrɛw dege. Denmisɛnw bɛ san 7-10 kɛ u fasokan sigida la walasa ka se hakɛ ma balikuw bɛ se min ma kalo wɔɔrɔ kɔnɔ. Ni bangebagaw walima u filankuruw tɛ fasokan fɔbagaw ye, o tuma na fɛ, denmisɛnw tɛna kan wɛrɛ dɔn. Aw kana aw denw tɔɔrɔ ni kan wɛrɛw ye! Ni aw dalen t’a la ko aw denw bɛna kalan kɛ walima ka baara kɛ jamana wɛrɛ la, o tuma na, aw kana u wajibiya ka kan wɛrɛ dege.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmɛw minnu bɛ daɲɛw dege, daɲɛgafe, lamɛnni kan wɛrɛ la ani ka kuma kan wɛrɛ la.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>N’i ​​b’a fɛ ka kan wɛrɛ dege, i kana baara kɛ ni filimuw ye, podcastw, baara kɛ ni telewisɔn seriyaliw dɔrɔn ye, anime. Sabula filimu, dessin animé bɛɛ n’a ka daɲɛgafe kɛrɛnkɛrɛnnen don. Wa i ka kan ka dunankan dɔ ka kuma fɔlenw lamɛn ka mɛn walasa i hakili ka to o daɲɛw la. Misali la, i ye filimu dɔ lajɛ min bɛ kuma dɔgɔtɔrɔw kan, ka “stɛtoskɔpu” daɲɛ to i hakili la kan wɛrɛ la. O kɔfɛ, i bɛ filimu dɔ lajɛ min bɛ kuma dinɔsɔsiw kan, i bɛ ɲinɛ “stéthoscope” daɲɛ kɔ. O de kosɔn, i ye segin 10-30 bɔnɛ.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Telewisɔn ka ɲɛjiraliw bɛɛ ma bɛn kan wɛrɛ kalanni ma. N’i ​​bɛ Ameriki Angilɛkan dege, o tuma na, i kana i janto telewisɔn ka ɲɛjiraliw bɛɛ la minnu bɛ tubabukan ni Italikan fɔcogo fɔ. O ni kan wɛrɛ 2-3-4 kalanni ye kelen ye waati kelen na. Fɔlɔ i ka kan ka Ameriki Angilɛkan dege, o kɔfɛ i bɛ se ka tubabukan ni Ɛndukan fɔcogo dege nɔgɔya la.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>N ka fɛɛrɛ bɛ baara Kɛ ni daɲɛ fitinin kelen dɔrɔn ye:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Dakun fɔlɔw ye dakun fɔlɔw ye, minnu bamanankanna Ɛntɛrinɛti Bamanankan Bamanankan-falenbaga o Bamanankan na (misali la, otomatiki bamanankan-falen ka bɔ YouTube la) i fasokan na. Tuma dɔw la, Bamanankan Bamanankan-falenbaga bɛ gɛlɛya sɔrɔ daɲɛgafe la. Nka Online Translator bɛ daɲɛw bayɛlɛmacogo ɲuman kɛ, k’a jateminɛ u kɔnɔkow bɛɛ lajɛlen na.  O b’an kisi daɲɛw bamanankan na ka bɔ sugandili 10-20 la daɲɛgafe kɔnɔ. Wa kɛrɛnkɛrɛnnenya la i ka cɛsiri nafamaw k’i hakili to bamanankan daɲɛ dɔ bamanankan-falencogo bɛɛ la. A nafa ka bon kosɛbɛ ko daɲɛ minnu bamanankanna, olu sigicogo min bɛ kumasen fitinin kɔnɔ, o ni wideyo fɔlɔ ta bɛ se ka kɛ kelen ye. Wa min nafa ka bon kosɛbɛ, o ye ko i tɛ se ka kalan kɛ kan wɛrɛ la: daɲɛgafew, daɲɛ kɔrɔ fɔlɔw, gafew, n’i ma se jamana wɛrɛw ka telewisɔnw ka lamɛnni faamuyali hakɛ ma.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Subtitles filananw ye subtitles fɔlɔw ye. Baara kɛ n’u ye, misali la, jamana wɛrɛw ka donko sɛgɛsɛgɛliw kama.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sani i ka kan wɛrɛ dege, telewisɔn ka ɲɛjiraliw sugandi minnu kɔnɔ baro ka ca. N’a ye telewisɔn ɲɛjirali dɔnbali ye, o tuma na fɛ, i k’a lajɛ dɔɔnin i fasokan na walasa ka baro kɛcogo ɲuman, a gɛlɛya ani a caya jateminɛ telewisɔn ɲɛjirali kɔnɔ.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabali bɛ telewisɔn ɲɛjirali minnu jira, n tun bɛ baara kɛ ni minnu ye tubabukan na. Aw ye aw jija ka dɔ bɔ mɔgɔw la minnu bɛ bɔ telewisɔn ɲɛjirali nɔgɔmanw na ka taa telewisɔn ɲɛnamaw la minnu ka gɛlɛn. Nka dɔ fara telewisɔn ɲɛnajɛw gɛlɛya kan dɔɔnin dɔɔnin walasa daɲɛ kuraw ni daɲɛgafe sariyaw kana caya kojugu.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Wokabilɛri.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Daɲɛgafe.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Kumakan.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Donda hakɛ.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Telewisɔn ka ɲɛjirali Alf, Teriw.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Telewisɔn ka ɲɛjirali Alf ni a teriw.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Nivo moyenne (nivo moyen).</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Telewisɔn seriyali Ameriki Papa, Denbaya cɛ, Cogo min na ne ye i ba kunbɛn.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Cɛ fila ni tila.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Cɛ fila ni tila.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Nivo sanfɛla.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Telewisɔn ka ɲɛjirali minnu bɛ wele ko The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Telewisɔn kanw lamɛnni faamuyali ɲuman.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>N’i ​​ma seri walima anime sɔrɔ kan wɛrɛ la i b’a fɛ min na, o tuma na, i ka baara kɛ ni wideyow o wideyow ye minnu tɔgɔw bɛ a kɔnɔ (Youtube, Netflix, artificial intelligence).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Wajibi tɛ ka telewisɔn ɲɛjiraliw lajɛ kabini a daminɛ na fo ka se waati laban yɛrɛ ma, walima ka telewisɔn ɲɛjiraliw faamuya ka ɲɛ ni tulo ye. Tuma dɔw la, telewisɔn seriyali minnu ka gɛlɛn kosɛbɛ walima jamana wɛrɛw ka telewisɔnw lajɛ; n’i ye barow kɔrɔ bɛɛ faamuya, o tuma na, i ka pan ka taa telewisɔn ɲɛjiraliw ka gɛlɛya hakɛ nata la. Misali la, Teriw ka waati naani kɔfɛ, i bɛ daminɛ ka baro fanba faamuya The Big Bang Theory kɔnɔ, o kɔfɛ, i bɛ pan ka taa The Big Bang Theory filɛli la. Wa ni, The Simpsons ka san duuru tɛmɛnen kɔfɛ, i y’a daminɛ ka politiki ɲɛfɔbagaw faamuya CNN kan, o tuma na, i ka taa sanfɛyɔrɔba la...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>N tun sɛgɛnnen don ka kan wɛrɛ kalan ni telewisɔn ɲɛjirali kelen dɛmɛ ye, o de la, n tun bɛ telewisɔn ɲɛjirali 3-5 lajɛ waati kelen na minnu ka gɛlɛn cogo kelen na, ka ɲɔgɔn falen-falen u ni ɲɔgɔn cɛ miniti 2-5 o miniti 2-5. Misali la, telewisɔn ka ɲɛjirali “Cɛ fila ni tila” ni telewisɔn ɲɛjirali “teriw” bɛ bɛn ɲɔgɔn ma, wa “Amerika Papa” ni “Denbaya cɛ” bɛ bɛn ɲɔgɔn ma.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivo \"Chaos\" ye. Kan wɛrɛ kalanni na, kalo 2-3 fɔlɔw dɔrɔn de ka gɛlɛn.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>I ka kan ka telewisɔn ɲɛjirali nɔgɔmanw sugandi walasa ka kan wɛrɛw dege. Nin hakɛ in na, an t’a Faamu daɲɛw daminɛ ni laban bɛ yɔrɔ min na dunankan na. N’i ​​ye baro dɔɔnin faamu telewisɔn ɲɛjirali dɔ la, o tuma na fɛ, i jija ka taa a fɛ ka telewisɔn ɲɛjirali lajɛ, kun t’a la k’i tɛ daɲɛ minnu faamu, i ka olu bɛɛ lajɛ daɲɛgafe kɔnɔ. N’i ​​ma baro faamu, o tuma na, i ka videwo kɔsegin siɲɛ 1-2-3. Aw bɛ baro janw tila tilayɔrɔba 1-2 ye, i n’a fɔ ɲɛnajɛla bɛ jɔ yɔrɔ min na walima ka ninakili. O kɔ fɛ, nin algorisimu in bɛ yen:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Yala i ye baro faamuya seginnkanni 1-2-3 kɔfɛ wa?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Awɔ. An bɛ taa a fɛ ka telewisɔn ka ɲɛjiraliw lajɛ.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ayi, an bɛ tugu algorisimu kɔ.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Yala i bɛ to ka daɲɛ dɔ mɛn min tɛ faamuya jamana wɛrɛ kumakan na min bɛ daɲɛ walima daɲɛ tilancɛ walima daɲɛ caman dilan dunan kuma dɔ kɔnɔ wa? O bɛ Se ka Kɛ daɲɛ jɔnjɔn ye (\"tabali\", \"an\", \"nɔgɔ\", \"kɛ\") walima daɲɛ min bɛ Lakodɔn ni daɲɛgafe sariya ye (\"greener\", \"done\", \"mine\"). Daɲɛw to i hakili la i n’a fɔ daɲɛ min bɛ kɛ cogo kɛrɛnkɛrɛnnen dɔ la, i kana i n’a fɔ daɲɛ min bɛ “wale tɛmɛnen waati tɛmɛnen na min tɛ bɛn” cogo la.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>O fili kelen in bɛ Kɛ yan n’i ye jatebla bɛɛ To i hakili la waati kelen na. Wa n'i y'a ɲini ka jatebla \"5\" Fɔ, i bɛ Wajibiya ka jatebla Bɔ jatebla \"1\" la ka Taa jatebla \"5\" la.  Jateden kelen-kelen bɛɛ ka kan ka to u hakili la u danma; i bɛna jateden “0” ni “1” sɔrɔ kan wɛrɛ kalanni kalo fɔlɔ la i n’a fɔ jateden minnu ka ca kosɛbɛ, jateden “9” bɛna na i sɔrɔ kalo fila-fila o kɔfɛ. Daɲɛ minnu ye « ne », « ne », « sigilan », « ne » ye daɲɛ naani ye minnu tɛ kelen ye, kun t’a la k’u kulu.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Daɲɛ minnu ka ca kosɛbɛ, i ka olu dɔrɔn de sugandi i hakili la jamana wɛrɛw ka kuma na. I ka cɛsiri fɔlɔ kɔfɛ ka daɲɛ dɔ hakili to i hakili la, ni miniti 15 kɔnɔ i ma nin daɲɛ in sɔrɔ telewisɔn ɲɛjirali dɔ la tugun, o tuma na, i bɛ ɲinɛ o daɲɛ kɔ. I ka cɛsiri filanan kɔfɛ ka daɲɛ dɔ hakili to a la, i bɛna sanga 1 ɲɔgɔn sɔrɔ ka nin daɲɛ in kunbɛn telewisɔn ɲɛjirali dɔ la, a ɲinini sabanan ye sanga 8 ye, a ɲinini naaninan ye sanga 24 ye. O kɔrɔ ye ko nin daɲɛ in ka kan ka bɔ telewisɔn ɲɛjiraliw la tuma caman na fo i kana ɲinɛ nin daɲɛ in kɔ. Ni awiyɔn ma teliya ka tɛmɛ kilomɛtɛrɛ 180 kan lɛrɛ kɔnɔ, a tɛna wuli abada.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Awɔ. Siga t’a la, i ye daɲɛ dɔnbali dɔw mɛn jamana wɛrɛw ka kuma na siɲɛ caman. A ɲini ka nin daɲɛ in sɔrɔ a tɔgɔlasɛbɛn kɔnɔ i fasokan na. N’i ​​dalen t’a la ko i ye daɲɛ ɲuman sɔrɔ daɲɛ fitinin dɔ kɔnɔ i fasokan na, o tuma na, i ka tɛmɛ o daɲɛ kan siɲɛ wɛrɛ. N’i ​​dalen b’a la, o tuma na fɛ, i ka baro yɔrɔ lamɛn siɲɛ 1-2-3 nin daɲɛ in bɛ yɔrɔ min na walasa ka nin daɲɛ in mɛn ani k’i hakili to a la kosɛbɛ. N'o ye daɲɛ ye min bɛ Fɔ jamana wɛrɛ kuma na tiɲɛ na, o tuma na fɛ, i bɛ nin daɲɛ in Ye siɲɛ caman. O daɲɛ in ɲɔgɔnye kelen-kelen bɛɛ kɔfɛ, o daɲɛ in marali waati bɛ bonya i hakili la. Kana i janto daɲɛw la minnu man ca! I ka nege kɛlɛ ka daɲɛw bɛɛ to i hakili la kan wɛrɛ la, i tɛ minnu faamu! Nafa t'a la dɛ! N’i ​​ma kɔrɔɲɔgɔnma Sɔrɔ k’i hakili To daɲɛ dɔ la segin 10-20 kɔnɔ, o tuma na, i ka nin daɲɛ in To yen siɲɛ wɛrɛ.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ayi, i ka taa ɲɛ ka tɛmɛn algorisimu kan.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. I bɛ dunankan daɲɛw bɛɛ lajɛlen dɔn, nka i t’a faamuya kumaɲɔgɔnyaw la wa?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Awɔ. O kɔrɔ ye ko gɛlɛya in bɛ tali Kɛ daɲɛgafe la. Seginnkanni 20-30 kɔnɔ i ka kan ka telewisɔn ɲɛjirali kɔnɔ baro sɛgɛsɛgɛ, dunan daɲɛ minnu ani o daɲɛw bɛ daɲɛgafe sariya dɔ sigi cogo min na (“Ni.., o tuma na..”, “U tun ka kan ka kɛ..”, “.. jɔra..”). N’i ​​y’a ye ko nin ka gɛlɛn i ma kojugu, o tuma na, i ka nin baro in tɛmɛ siɲɛ wɛrɛ.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>N’i ​​y’a faamuya ko dunan daɲɛ minnu bɛ kɛ barosen dɔ ka daɲɛgafe sigicogo ye, i k’a jateminɛ i bɛ nin daɲɛgafe sariya in sɔrɔ siɲɛ joli (“ne bɛna kɛ,” “i tɛna kɛ”). N’i ​​b’a miiri ko i man teli ka o daɲɛgafe jɔcogo sugu ye, o tuma na, i kana segin nin baro in kan telewisɔn ɲɛjirali dɔ kɔnɔ. N’a y’a ye ko i bɛ to ka o daɲɛgafe suguw sɔrɔ, o tuma na, i ka nin baro in lamɛn telewisɔn ɲɛjirali kɔnɔ siɲɛ damadɔ wɛrɛw. Kɛrɛnkɛrɛnnenya la, daɲɛ minnu bɛ dunankan na, n’olu bɛ kɛ daɲɛgafe sariya ye, i k’olu lamɛn kosɛbɛ, k’i hakili to u la i n’a fɔ daɲɛ kelen, n’o ye daɲɛ ye. Misali la, i n’a fɔ i ka telefɔni nimɔrɔ fɔcogo. \"1, 2, 3, 4, 5\" mankan ka fisa ni \"5, 6, 2, 2\" walima \"56, 22\" ye. I ka kan ka \"5, 6, 2, 2\" lamɛn ka mɛn walasa ka nin daɲɛgafe sariya in Kɛ otomatiki ye. “A ka kan”, “I mago bɛ bawo” ye daɲɛ fila ye minnu tɛ kelen ye.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ayi, a tɔgɔ fitinin kalan ani ka taa a fɛ ka telewisɔn ka ɲɛjiraliw lajɛ.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">A yɔrɔ min ka gɛlɛn kosɛbɛ, o banna! An b’a ɲini ka kan wɛrɛ fɔ.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>N’i ​​y’a miiri ko nivo bɛ i bolo ka telewisɔn nɔgɔmanw lajɛ, o tuma na, i ka telewisɔn ɲɛnajɛw lajɛ dɔrɔn sanga 1-2 kɔnɔ tile kɔnɔ walasa ka kan wɛrɛ kan dɔ to i hakili la. O cogo la, san 1-2 kɔnɔ, i bɛ se telewisɔn ɲɛmɔgɔso faamuyali hakɛ dɔ ma. Nka n’i b’a fɛ ka teliya ka Se sanfɛyɔrɔ la, o tuma na an ka algorisimu (algorisimu) Yɛlɛma dɔɔnin.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>I ka kan ka to ka daɲɛw lamɛn dunankan na minnu bɛ kɛ dunankan dɔ ka daɲɛgafe ye. Nka o de kosɔn, telewisɔn ɲɛjirali minnu bɛ lajɛ, olu hakɛ bɛ dɔgɔya, o de kama i ka daɲɛw bonya bɛ jɔ. O gɛlɛya bɛ se ka ɲɛnabɔ cogo di?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Telewisɔn ka ɲɛjirali gɛlɛnw lajɛ walasa ka dɔ fara i ka daɲɛw kan; Aw kana kanhakɛ sɛgɛsɛgɛ nin telewisɔn ɲɛjirali ninnu na; Aw ye aw ka waati 70% kɛ telewisɔn ɲɛjirali ninnu na.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Walasa ka daɲɛgafe kalan, baara kɛ ni telewisɔn seriyali ye ni kan wɛrɛ daɲɛ dɔnbali damadɔw ye; aw kana kumaw to aw hakili la ni aw bɛ nin telewisɔn ɲɛjirali ninnu lajɛ; Aw ye aw ka waati 30% kɛ nin telewisɔn ɲɛjirali ninnu na.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Nin hakɛ in na i bɛ se k’i ka kuma dege. N’i ​​ma kan wɛrɛ faamu i b’a fɛ ka min fɔ, i bɛna taa a fɛ ka daɲɛw ni daɲɛgafe dege.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>A daminɛ na i ka kan ka kuma k’a sɔrɔ tɔgɔw, wale waatiw, kumasenw laban tɛ.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Baara kɛ ni daɲɛw ni daɲɛgafe sariyaw dɔrɔn ye, i hakili tora minnu na segin 2-3 fɔlɔ kɔnɔ!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Aw kana baara kɛ ni kalan gafew ni daɲɛgafew ye!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Kana hami a fɔcogo ɲuman na!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Misali la, i b’a fɛ ka kumasen fɔ “I ka kan ka taa magasa la ka nɔnɔ san”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"I. O yɔrɔ la. Kosɛbɛ\" ye i ka cɛsiri fɔlɔ ye k'a fɔ. O kɔfɛ, i bɛ i bolo sin magasa fan fɛ ani nɔnɔ buteli lankolonw fan fɛ.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Nɔnɔ. I ka kan” - i ka cɛsiri filanan dɔgɔkun kelen kɔnɔ.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"I. Feere. Butigi. Nɔnɔ\" - dɔgɔkun saba kɔnɔ.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Wajibi tɛ ka dunan daɲɛ dɔnbaliw ni daɲɛgafe sariyaw to i hakili la yan!  I ka kan k’a ɲini ka kumasen fɔ siɲɛ caman, o kɔfɛ i bɛna a fɔ i yɛrɛma.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Aw ni ce! I ye fasokan fɔbaga ye sisan. Dunan kuma lamɛn ani kan wɛrɛ fɔli bɛ baara kɛ i hakili fɛ k’a sɔrɔ i hakili hakililama ma don a la.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>N’i ​​sera telewisɔn seriyali gɛlɛnw hakɛ ma, i tɛ telewisɔn seriyali faranfasi ni daɲɛgafe ye ani telewisɔn seriyali ni daɲɛw ye. Telewisɔn lajɛw lajɛ teliya la, i k’a ɲini ka jɔ dɔɔnin walasa ka telewisɔn seriyali caman lajɛ. Nka i ka kan ka telewisɔn ka baro fanba faamu walasa ka diya i ye. Dunan daɲɛ minnu bɛ fɔ kosɛbɛ barow kɔnɔ, olu dɔrɔn de to i hakili la miniti 2-5 o miniti 2-5 ani ka kumasenw faamuyabaliw ka daɲɛgafe sɛgɛsɛgɛ telewisɔn ɲɛjirali dɔ kɔnɔ miniti 3-10 o miniti 3-10. Aw bɛ teliya tuma bɛɛ, aw bɛ aw jija ka jɔli dɔɔnin kɛ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Gɛlɛya belebele min bɛ nin nivo in na, o ye ko i ka kan ka i yɛrɛ wajibiya tuma bɛɛ ka kalan kɛ. I b’a fɛ ka i lafiya ani ka telewisɔn ka ɲɛjiraliw lajɛ, nka i tɛ se k’o kɛ. I ka kan ka to ka dunanw ka kuma lamɛn koɲuman ni i bɛ telewisɔn ɲɛjiraliw lajɛ.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Ni i y’a daminɛ ka telewisɔn seriyali gɛlɛnw faamu, tuma dɔw la, i ka jamana wɛrɛw ka kunnafonidilanw daminɛ. Yala aw labɛnnen don ka taa sanfɛyɔrɔ gɛlɛnba la - telewisɔn telewisɔnw hakɛ la wa? Aw ka kan ka baro fanba faamu jamana wɛrɛw ka kunnafonidilanw kan.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Tile fɔlɔw i bɛna kɛ sɛgɛnba la k’a sababu kɛ i tɛ jamana wɛrɛw ka kuma faamuya jamana wɛrɛw ka telewisɔnw kan. Aw ye kɔnɔni kɛ dɔɔnin. Dunan kuma minnu tɛ i faamu, i bɛ minnu mɛn telewisɔn na, olu fanba ye i bɛ minnu dɔn tiɲɛ na kaban. Waati dɔ tɛmɛnen kɔ i bɛna a ye ko i y’a daminɛ ka faamuyali sɔrɔ. Telewisɔn kanw ka algorisimu ni telewisɔn seriyali gɛlɛnw ka algorisimu ye kelen ye. Aw kana telewisɔn telewisɔnw lajɛ minnu bɛ kɛ dɔɔnin dɔɔnin walima minnu ka gɛlɛn, i n’a fɔ “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Kan wɛrɛ kalanni bɛ ban.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Jatebla dalilu min bɛ ne ka kan wɛrɛw kalancogo kan.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Kan wɛrɛ kelen dɔrɔn dege waati kelen na.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Kana kan wɛrɛ kalan ka mɛn.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Kan wɛrɛ dege don o don.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Zana jɛmanw ye daɲɛw ye minnu ɲinɛna u kɔ. Ni i ma kan wɛrɛ kalan dɔɔnin, kurukuru in jiginni bɛ bonya, i bɛ ɲinɛ kan wɛrɛ daɲɛw kɔ ka caya (kan wɛrɛ kalan kuntaala ye sanga 2, sanga 1 ani miniti 30 ye).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Zana jɛlen bilenman ye i ka laɲini ye ka daɲɛ 1000 dege tile 100 kɔnɔ.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Layini jɛman - kalan kuntaala sanga 1 don o don; daɲɛ 1000 minɛni hakili la tile 150 kɔnɔ (sira jɛlen bilenman + tigɛli jɛman sanga 1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Layini bulu - kalan kuntaala ye sanga 0,5 ye don o don ; daɲɛ 1000 tali hakili la tile 400 kɔnɔ ( tigɛli jɛlen bilenman + tigɛli jɛman miniti 30).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikasi minnu bɛ kɛ</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Sɛbɛnnikɛla ka baarakɛminɛnw walasa ka lamɛnni faamuyali kalan ani ka kuma kan wɛrɛ kan o kan na.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android application min bɛ kɛ ka kuma dege kan wɛrɛ la.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Dɔ wɛrɛw bɛ sɔrɔ application in kan</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Gɛlɛyabaw minnu bɛ kalan na</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Kuma minnu tɛ mako ɲɛ, olu ka ca kojugu. Ni i ye kalan daminɛ, i ka kan ka daɲɛ 100–300 minnu ka ca kosɛbɛ, olu dɔrɔn de mɛn ani ka baara kɛ ni olu ye. Nka ɲɛnamaya gansan kɔnɔ, i bɛ dunankan bɛɛ mɛn siɲɛ kelen. O de kosɔn, i bɛ kalan kɛ dɔɔni dɔɔni. Daɲɛ 70–80% mago tɛ a daminɛ na - u bɛ daɲɛ nafamaw hakili toli bali. An ka application bɛ daɲɛ kunntanw bɔ jamana wɛrɛw ka kumaw la.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>A ka gɛlɛn ka sɛbɛn dumanw sɔrɔ. A ka gɛlɛn ka gafew ni sitiw sɔrɔ i bɛ kan min kalan. Nin porogaramu in kɔnɔ i bɛ se ka gafew ni sitiw bɛɛ lamɛn. U bɛ se ka sɛbɛn hali kan sabanan na, i tɛ min dɔn fewu.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>A ka nɔgɔn ka dege taama senfɛ. Kuma degecogo ɲuman ye taama senfɛ walima baara sira kan. Walasa i kana ekran filɛ, i bɛ se ka porogaramu in kunnafoni ni butɔni ye min bɛ i ka kungolodilan, telefɔni, bulutu sosɛti, yɔrɔjan kunnafoni walima joystick kan.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Ka baara labɛn</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Daɲɛgafe hakɛ sugandi. I b’a fɛ ka daɲɛ hakɛ min dege, o jira. Misali la, daɲɛ 100–300. Aw ye aw jija ka AI baarakɛcogo daminɛ. Ni o tɛ, bamanankanfalenkɛla basigilen (Google walima Bing) bɛna baara kɛ, min tɛ sɛbɛnni nɔgɔya cogo dɔn.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Kumasen janya sugandi. Aplikasiɔn bɛna daɲɛ minnu kalan waati kelen na, olu hakɛ fitinin ni a hakɛ cayalenba fɔ. Ka daminɛ na, a ka fisa ka daɲɛ 2-5 (walima hieroglyphes) sugandi.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Kanw sugandi. I fasokan jira ani i bɛ ka kan wɛrɛ min kalan.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Aw ye kunnafoni-di-minɛnw sigi sen kan. Aw bɛ swipe walima butɔni di aw ka telefɔni ni kungolodilanw ma walasa ka wale fila kɛ: aw bɛ kumasen min bɛ sen na sisan, o kan fɔ kan wɛrɛ la; aw bɛ taa kumasen nata la k’a fɔ aw fasokan na (o de ye degecogo ɲuman ye).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Degeli kɛcogo</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Sɛbɛnni yɔrɔ o yɔrɔ digi site web dɔ kan wala gafe dɔ kɔnɔ. O porogramu bena kumasen fɔlɔ kalan i fasokan na.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>I bɛ ka kan min kalan, i k’a ɲini k’o kumasen fɔ ni kanba ye.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Butɔn digi walisa k’o kumasen mɛn kan wɛrɛ la. Aw bɛ aw ka sugandili suma ni AI ka sugandi ye.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Butɔn nata digi. O porogramu bena kumasen nata kalan i fasokan na.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Aplikasiɔn ka baarakɛcogo</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>A bɛ yɔrɔw da wuli tabw ni dosiyew kɔnɔ ka bɔ minɛn kɔnɔ (FB2, EPUB, DOCX, TXT ani archives).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>A bɛ sɛbɛnniw kalan a fasokanw ni kan wɛrɛw la ni teliya tɛ kelen ye. I bɛ se ka dunan kumaw sumaya walasa k’a faamuya ka ɲɛ.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>A bɛ sɛbɛnniw baara bamanankan bamanankan-falen-falen-minɛnw fɛ minnu bɛ a kɔnɔ walima AI fɛ i ye min sugandi.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>A bɛ baarakɛminɛnw dɛmɛ minnu bɛ bɛn OpenAI ma: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Baara bɛ kɛ kɔfɛ. I bɛ se ka ekran faga, kalan ni sɛbɛnniw ɲɛnabɔli bɛna taa ɲɛ.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>A bɛ butɔni suguya bɛɛ kunbɛnni dɛmɛ: telefɔni na, bulutu sosɛti kan, yɔrɔjan kunnafoni walima klaviyeti kan.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome extension min bɛ kɛ ka jamana wɛrɛw ka kumaw lamɛnni faamuyali dege.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Dɔ wɛrɛw bɛ sɔrɔ application in kan</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Gɛlɛyabaw minnu bɛ kanw kalanni na</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Degeli daminɛ na, mɔgɔ ka kan ka daɲɛ 100–300 dɔrɔn de mɛn minnu ka ca kosɛbɛ. Nka kuma gansan na, kan wɛrɛ daɲɛw bɛɛ bɛ Mɛn. O de kosɔn, kalan bɛ sumaya kosɛbɛ. A daminɛ na, daɲɛ 70–80% mago tɛ. U bɛ dankari daɲɛ kolomaw hakili la dɔrɔn. O la sa, an ka application (application) bɛ kuma kunntanw bɔ kuma kɔnɔ.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Wideyo dɔw bɛ yen minnu bɛ mɔgɔ kalan, kuma nɔgɔmanw dɔrɔn de bɛ mɛn yɔrɔ minnu na. Nka u bɛ sɛgɛn kosɛbɛ, wa mɔgɔw bɛ kalan dabila. I bɛ se ka kalan videyo dumanw sɔrɔ hali bi kan duuru kan minnu ka di kosɛbɛ diɲɛ kɔnɔ. Kan wɛrɛw fɛ o bɛ ɲini ka Kɛ ko ye min tɛ Se ka Kɛ. Nka mɔgɔw b’a fɛ ka kanw dege videyo sugu o sugu la, i n’a fɔ u bɛ minnu lajɛ don o don.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Labɛnli</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Daɲɛgafe hakɛ sugandi. I b’a fɛ ka daɲɛ hakɛ min dege, o jira. Misali la, ka bɔ daɲɛ 100 na ka se daɲɛ 300 ma.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>AI baarakɛcogo ɲɛ. Nin ye wajibi ye. Ni AI tɛ, bamanankan baarakɛcogo basigilen ni kumakan fɔli ka bɔ Google walima Bing fɛ, o bɛna baara kɛ.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Kanw sugandi. Aw ye aw fasokan jira ani aw bɛ ka kan min kalan.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Aw bɛ segin-ka-bɔnye kɛcogo sigi sen kan. Aw bɛ kɔsegin ni ɲɛfɛ waati sugandi. Daminɛbagaw fɛ, sugandi ɲuman ye segin 1 ye.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Degeli kɛcogo</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Sɛbɛnni yɔrɔ o yɔrɔ digi site web dɔ kan wala gafe dɔ kɔnɔ. O porogramu bena kumasen fɔlɔ kalan i fasokan na.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>I bɛ ka kan min kalan, i k’a ɲini k’o kumasen fɔ ni kanba ye.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Butɔn digi walisa k’o kumasen mɛn kan wɛrɛ la. Aw bɛ aw ka sugandili suma ni AI ka sugandi ye.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Butɔn nata digi. O porogramu bena kumasen nata kalan i fasokan na.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Sɛmɛjiri</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">The book and website are free. Ni fɛɛrɛ ye aw dɛmɛ, aw bɛ o fɔ mɔgɔ wɛrɛw ye walima aw bɛ sɛbɛn ci sɛbɛnnikɛla ma.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Gafe</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Ka kɛ cogo min na ka kɛ kan wɛrɛw fɔbaga ye kalo 4 kɔnɔ”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Ladilikanw</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Site kan</h2>"
+    }
+  }
+}

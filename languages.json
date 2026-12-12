@@ -417,6 +417,36 @@
       "code": "ln",
       "name": "Lingala",
       "dir": "ln/"
+    },
+    {
+      "code": "bm",
+      "name": "Bamanankan",
+      "dir": "bm/"
+    },
+    {
+      "code": "cs",
+      "name": "čeština",
+      "dir": "cs/"
+    },
+    {
+      "code": "el",
+      "name": "ελληνικά",
+      "dir": "el/"
+    },
+    {
+      "code": "sv",
+      "name": "svenska",
+      "dir": "sv/"
+    },
+    {
+      "code": "sn",
+      "name": "Shauna",
+      "dir": "sn/"
+    },
+    {
+      "code": "ckb",
+      "name": "سۆرانی (کوردی ناوەندی)",
+      "dir": "ckb/"
     }
   ]
 }

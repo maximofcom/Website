@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "sv",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Gå till bokkapitel</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Boka</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ansökningar</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Stöd</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Hur man blir en främmande språk som modersmål på 4 månader</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Den snabbaste metoden att lära sig främmande språk.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Huvudidén med metoden är att snabbt uppnå en fonetisk förståelse av tv-kanaler, förstå den allmänna innebörden, utan att analysera detaljerna. Hela boken finns nedan: klicka på ett kapitel för att utöka det.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Läs en bok</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Författarens ansökningar</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Stöd författaren</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Boka</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Den snabbaste metoden att lära sig främmande språk.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Huvudidén med min metod är att snabbt uppnå en fonetisk förståelse av tv-kanaler, förstå den allmänna innebörden, utan att förstå detaljerna. Du lär dig inte ett främmande språk, du blir ett främmande språk som modersmål. TV-kanaler har hög hastighet och hög täthet av talat språk, vilket gör att du kan uppnå maximal grammatik och ordförråd. På denna nivå bibehålls och utvecklas ett främmande språk utan ansträngning. Och ditt mål är att nå denna nivå, annars kommer det att ta evigheter att lära sig ett främmande språk.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Nästa steg är att titta på så många TV-serier, filmer och TV-program som möjligt varje dag och försöka förstå detaljerna i utländskt tal. Om sex månader kommer du att förstå upp till 80 procent av utländskt tal.  Om några år till kommer du att förstå upp till 95 procent av utländskt tal. Efter att ha förstått utländska TV-kanaler på gehör blir det lätt att lära sig läsa, skriva och tala ett främmande språk.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Läs inte böcker eller undertexter på ett främmande språk om du inte förstår det främmande språket på gehör.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Böcker, undertexter är talat språk omvandlas från det auditiva systemet till det visuella systemet. Det är som att omvandla lukt och smak till text: \"Banan är potatis och socker.\" Skriftspråk är ett av sätten att komprimera och överföra talat språk, så att lära sig ett främmande språk på detta sätt är omöjligt. Jämför till exempel storleken på en liten dialog i en film som du sparat som en videofil, en ljudfil och en textfil. Skillnaden mellan dessa filer är tusentals gånger - tycker du att detta är onödig information?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Till exempel frasen \"Vad gör du idag?\" är det enda sättet du kan skriva det. I talat språk har denna fras tusentals uttal. Det beror på egenskaperna hos modersmålstalaren:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Modersmål</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Bostadsort</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Social status</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Talfel, sjukdomar</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>En person är begränsad av sitt modersmåls spektrum, det vill säga han talar och hör vid vissa ljudfrekvenser. Följaktligen kan han bara höra främmande språk och tala främmande språk vid dessa frekvenser.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingvistik reducerar det ändlösa talspråket till ett litet antal ord och grammatiska regler. Samtidigt komplicerar språkvetenskapen specifikt skriftspråket, vilket för oss ännu längre bort från det ursprungliga talspråket.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Vad är hieroglyfisk skrift? Det är när stavningen av ett ord och dess transkription skiljer sig från varandra. Och det visar sig att engelska och arabiska också delvis är hieroglyfisk skrift, som det kinesiska språket. Hur är det möjligt att lära sig ett främmande språk på detta sätt?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Du kan läsa utländska bokstäver som du vill, som bokstaven \"A\" som bokstaven \"B\", bokstaven \"B\" som \"274\", bokstaven \"C\" som \"ABC\" och så vidare! Men detta kommer inte att hindra dig från att förstå ett skrivet främmande språk. På så sätt skapar du din egen version av ett främmande språk, men om du vill kommunicera med en som talar ett främmande språk som modersmål kommer ni inte att kunna förstå varandra. Detta händer till exempel om du lär dig ett främmande språk med hjälp av läroböcker, tutorials, där fonetiken i ett främmande språk ungefär beskrivs av ditt modersmåls ljud.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Är det möjligt att träna sina muskler bara mentalt? Varför tror du att du på så sätt kan lära dig att förstå främmande tal på gehör (förflyttning av trumhinnorna). Eller lära sig tala ett främmande språk (rörelse av musklerna i läpparna och tungan)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Ett riktigt \"främmande språk\" betyder att höra ett \"främmande språk\" och nödvändigtvis se ett \"främmande språk\". Om du bara lyssnar på utländskt tal, men inte ser hela sammanhanget, så vet du inte exakt vad som händer. Man ska gissa allt från boken, men det är omöjligt att beskriva allt. Detta väcker problemet med hur man väljer rätt översättning för ett främmande ord bland flera alternativ.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Om du lär dig ett främmande språk genom tv-serier med undertexter på ett främmande språk, så lär du dig faktiskt två olika främmande språk samtidigt - ett skriftspråk och ett talat språk. Och eftersom det mänskliga visuella systemet är tio gånger kraftfullare än hörselsystemet, kommer du ihåg ett främmande ord som en bild av flera främmande bokstäver, och ljudordet undertrycks av denna bild. Därför är det väldigt lätt att lära sig läsa på ett främmande språk, och det är omöjligt att lära sig att lyssna på tv-serier på ett främmande språk.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Vilka främmande ord ska du memorera nu, vilka ord senare och vilka ord du aldrig ska memorera.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Det svåraste när man lär sig ett främmande språk är ordförråd. Nästan alla främmande ord som man försökte komma ihåg glömmer man efter ett tag. Anledningen till detta är väldigt enkel, hjärnans huvudsakliga superkraft är att glömma. Ditt modersmål glöms också ständigt bort och återskapas eftersom du ständigt lyssnar, talar och tänker på ditt modersmål. Det vill säga, ju mindre du lyssnar, talar och tänker på ditt modersmål eller främmande språk, desto mindre är ditt ordförråd.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Det är omöjligt att komma ihåg ett främmande ord första gången! Varje försök du gör att komma ihåg ett främmande ord (tiden går åt ungefär 5-30 sekunder per ord) eller om du hör detta främmande ord i filmer eller texter (mindre än en sekund per ord) ökar \"lagringstiden\" för ordet i ditt minne.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Det första försöket att komma ihåg ett främmande ord - \"lagringstiden\" för ett främmande ord i ditt minne är cirka 15 minuter (titta på Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Det andra försöket att komma ihåg ett främmande ord eller det första igenkännandet av ett främmande ord i en film eller text.. 1 timme.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Tredje försöket att komma ihåg ett främmande ord eller andra igenkänning av ett främmande ord i en film eller text.. 8 timmar.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Det fjärde försöket att komma ihåg ett främmande ord eller det tredje igenkännandet av ett främmande ord i en film eller text... 24 timmar.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Var uppmärksam på skillnaden i hur lång tid det tar att komma ihåg ett främmande ord och hur lång tid det tar att upprepa detta främmande ord en gång. Skillnaden är 100 gånger, men effekten är densamma!!! Därför, för att inte slösa tid på att memorera främmande ord, bör du ständigt se över ditt ordförråd. Vad kan vara bättre än TV-nyhetskanaler som upprepar 100-300 ord per minut för dig?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Varför är kort med främmande ord värdelösa? Låt oss säga att du vill komma ihåg det främmande ordet \"papaya\". Varje dag läser och hör du tusen främmande ord. Frekvensen av detta ord i texten är en gång per 20 000 ord, det vill säga du kommer att se detta ord en gång var tredje vecka och kommer att glömma detta ord efter 15 minuter. Hur många sådana ord har du? Nästan allt...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Det är därför, efter många år av att studera ett främmande språk, ditt ordförråd är flera dussin ord. Men om du tittar på tv-kanaler med en hastighet av 100-200 ord per minut i flera timmar om dagen, kan du komma ihåg sådana sällsynta ord som \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Det visar sig att varje ord har sin egen hastighet när du kan memorera detta ord. Om din hörförståelse är lägre, kommer du definitivt att glömma detta ord.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Hur man lär sig ett främmande ord korrekt och snabbt.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Till exempel vill du komma ihåg det främmande ordet \"fågel\". På ditt modersmål låter detta främmande ord ungefär som \"träd\", \"rött\", \"hjul\". \"Fågel\" och \"träd\" är inte tillräckligt bra alternativ för att memorera ordet. Ett försök till. Det verkar för dig som att detta främmande ord låter ungefär som orden \"arbete\", \"kyckling\" på ditt modersmål. \"Kyckling\" är ett bra alternativ för att memorera ett främmande ord.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Det är som att du inte lär dig ett främmande språk, utan du utökar ditt modersmål med synonymer. Och sedan genom att ändra din interna frekvens byter du från ditt modersmål till ett främmande språk, precis som du byter från ditt modersmål till ett obscent språk.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Hur skulle du svara på frågan \"ha ha ha?\" (frekvens av ett visst främmande språk)? Jag tror att ditt svar skulle vara \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammatik hindrar dig från att lära dig ett främmande språk.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Du måste självständigt analysera främmande tal och memorera varje \"grammatisk regel\" som ett ord. Mycket viktigt, det bör inte finnas någon grammatik: adjektiv, substantiv, tjugofemte passiva formen av framtida tid. När du definierar ordet \"arbeta\" som ett verb, överbelastas du dig själv med onödig information som hindrar dig från att lära dig ett främmande språk. Ditt mål är inte att memorera en grammatisk regel, utan att träna tills den blir helt automatisk, som på ditt modersmål.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammatik är en pseudovetenskap. Till exempel, om i vardagligt tal ofta siffran \"5\" hittas efter siffran \"26\", så är detta en grammatisk regel. Om ett annat nummer förekommer efter siffran \"26\", är detta ett undantag eller ett idiom. Därför beskriver grammatiken endast 5-10 % av det talade språket. Det vill säga, grammatik är matematik, som består av tjugo till trettio siffror (a, m, s...), men här är två gånger två inte lika med fyra.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Om det otänkbara händer och du kommer ihåg all grammatik, kommer du inte att kunna kommunicera med modersmålstalare. Har du sett hur långsamt människor talar med hjälp av grammatikböcker? Detta beror på att deras hjärnprocessorer är överbelastade med grammatiska regler. Varför talar dessa personer senare utan paus? Eftersom de gradvis automatiserar grammatiken på ett främmande språk. \"Rappar\" \"Rimar\" \"MCing.\" \"La-la-la.\" Varför memorera all matematik på ett främmande språk. Du kan börja rimma direkt och gradvis öka komplexiteten i grammatikreglerna.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Lär dig bara ett främmande språk åt gången.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Var inte girig! Lär dig inte två eller flera främmande språk samtidigt, annars lär du dig inget språk. Exempel:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Om du lär dig två främmande språk i följd kommer du att spendera sex månader på varje främmande språk.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Om du studerar två främmande språk samtidigt kommer du att spendera 2 år på det. Om du studerar två främmande språk samtidigt, kommer du att spendera 2 år på det (antalet främmande språk som studeras samtidigt i kraft av två).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Varje dag ska det vara 5-10 lektioner á 10-5 minuter.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Totalt bör lektionernas längd vara en timme eller mer varje dag! Uppnå minsta intervall mellan lektionerna. Ju längre paus mellan klasserna, desto fler främmande ord glöms bort (se Wikipedia \"Ebbinghaus Curve\"). 10 lektioner à 5 minuter vardera är bättre än 5 lektioner à 10 minuter vardera. Ju längre lektionerna är, desto sämre produktivitet... Begränsa lektionens längd till högst 10-15 minuter. Om du har överskridit tidsgränserna, se till att stoppa lektionen och gå och äta, koppla av och leka. Lektionens minsta längd är inte begränsad, gå till exempel på toaletten och titta på din favorit-tv-serie där samtidigt. Exempel:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Du har två timmars lektion i främmande språk en gång i veckan. Låt oss säga att du memorerade 100 ord på en lektion. Ebbinghaus-kurvan uppskattar att du efter en vecka kommer att kunna återkalla cirka 10-20 ord. Men på grund av ditt försök att memorera för många främmande ord på en gång och en mycket lång lektion, kommer du bara att kunna komma ihåg 0-5 ord.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Du har fem lektioner på fem minuter varje dag. Du memorerar 15 nya främmande ord per dag och upprepar främmande ord från tidigare lektioner. Således kommer du inom en vecka att komma ihåg 100 främmande ord.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Alla främmande språk har samma svårighet.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>En annan fantastisk effekt av min metod är att alla främmande språk har samma svårighet. Kinesiska = engelska = ryska = turkiska och så vidare. Låt oss försöka räkna ut:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Antalet ord på alla främmande språk är nästan detsamma.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Komplexiteten hos europeiska och asiatiska språk är nästan densamma.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Enligt min erfarenhet lär outbildade människor främmande språk snabbare.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Vad gör österländska språk svårare än andra språk? Handstil! På europeiska språk har varje ljud sin egen bokstav, och på kinesiska har varje ord sin egen karaktär, som är tusen gånger mer komplex. Även när man studerar \"enkla\" europeiska språk, undertrycker läsning på ett främmande språk helt hörförståelsen; när man lär sig kinesiska förvandlas det hela till en mardröm...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Hur är det möjligt att tala ett främmande språk, men inte förstå det främmande språket på gehör?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Har du hört hur ovanligt människor som är födda döva talar? Även om de kontrollerar varje rörelse av deras tunga, läppar, andning för det \"korrekta\" uttalet av varje ljud, bokstav, ord. Men de hörde aldrig talet! Försök därför inte prata ett främmande språk innan du kan förstå detta främmande språk på gehör. Dumma människor skapar en paradox med hjälp av grammatiska formler, när en person kan \"tala\" ett främmande språk, men inte förstår främmande tal på gehör.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Behöver du verkligen korrekt uttal på ett främmande språk? Om ja, lyssna och tala mycket på ett främmande språk och din hjärna kommer att ställa in ditt uttal. Varför talar du ditt modersmål utan accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Att läsa böcker högt för att förbättra ditt uttal på ett främmande språk är tråkigt.  Och sånger är det bästa alternativet! Jag valde rap för att öva på uttal. Ju högre desto bättre. Du behöver inte memorera många låtar. Du behöver bara memorera en eller två sånger på ett främmande språk, eftersom vi tränar vår tunga och läppar att uttala fonem på ett främmande språk.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Varför behöver du se någon som talar ett främmande språk?  När du ser talarens rörelser är det lättare för dig att förstå hans tal. Senare, när du försöker tala ett främmande språk, kommer du omedvetet att upprepa talarens rörelser.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Kan du inte höra eller har svårt att höra vissa fonem från ett främmande språk?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Har du svårt att höra vissa bokstäver eller ord på ett främmande språk? Oroa dig inte, detta kommer inte att hindra dig från att lära dig ett främmande språk. Lägg till exempel märke till hur du själv förvränger ditt modersmål. Studera inte fonetik för ett främmande språk.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Har du sett ett intressant experiment med text där alla bokstäver i ord är slumpmässiga, förutom första och sista bokstäverna? Men texten är fortfarande begriplig! Detta händer också när man lär sig ett främmande språk. Vissa bokstäver på ett främmande språk hör du direkt, vissa bokstäver börjar du höra först efter några månader.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Vissa språk har flera o, som vietnamesiska. Eller flera bokstäver \"s\", som till exempel på ryska. Hur förklarar man skillnaden mellan dem? Den enda utvägen är att titta på och lyssna på ett främmande språk under lång tid.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Vill du lära dig hur du reparerar din bil? Du behöver sällan reparera din bil, och det tar lång tid att lära sig. Därför föredrar du att kontakta en bilverkstad. Vill du lära dig skriva? Kan du åtminstone skriva som en artificiell intelligens? Inga..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Vilken nivå av främmande språk behöver en städare och översättare?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Vilken nivå av främmande språk behöver du? Vill du arbeta som simultantolk i Kina eller resa runt i Frankrike? Kanske vill du överraska alla med ditt perfekta uttal, en vokabulär på 100 miljoner ord? Om du behöver ett främmande språk för vardaglig kommunikation, kommer utbildning och stöd inte att ta dig mycket tid.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Om du vill arbeta i Saudiarabien eller Kina under en kort period, varför behöver du då arabiska eller kinesiska? Varför skulle du spendera sex månader på att lära dig ett främmande språk om du bara behöver ett främmande språk under ett år?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Om du snart ska åka utomlands en längre tid, träna då din hörförståelse av utländskt tal så mycket som möjligt. Några månader innan du åker till ett annat land, aktivera ditt utländska tal.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Om du ska lämna om 1-2 år, träna då också din hörförståelse av utländskt tal så mycket som möjligt. Och när du når önskad nivå av ett främmande språk, då måste du behålla det främmande språket i minnet med hjälp av TV-kanaler (standby-läge). Och aktivera ditt tal några månader innan du åker till ett annat land.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Åldersgräns 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Påståendet att barn lär sig ett främmande språk snabbare än vuxna är nonsens. Vuxna analyserar grammatik snabbare och memorerar främmande ord snabbare. Jag tror att det är därför barn under 14-15 år inte bör lära sig främmande språk. Barn tillbringar 7-10 år i sin modersmålsmiljö för att nå den nivå som vuxna når på sex månader. Om föräldrar eller kamrater inte talar som modersmål, kommer barn inte att kunna ett främmande språk. Plåga inte dina barn med främmande språk! Om du inte är säker på att dina barn ska studera eller arbeta i ett annat land, tvinga dem inte att lära sig ett främmande språk.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmer för att träna ordförråd, grammatik, lyssna på ett främmande språk och tala på ett främmande språk.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Om du vill lära dig ett främmande språk, använd inte filmer, podcasts, använd bara TV-serier, anime. Eftersom varje film, tecknad film har sin egen unika vokabulär. Och du måste lyssna på de vanligaste orden på ett främmande språk under lång tid för att komma ihåg dessa ord. Till exempel tittade du på en film om läkare och memorerade ordet \"stetoskop\" på ett främmande språk. Sedan tittar du på en film om dinosaurier, och ordet \"stetoskop\" glöms bort. Som ett resultat tappade du 10-30 sekunder.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Alla tv-serier är inte lämpliga för att lära sig ett främmande språk. Om du lär dig amerikansk engelska, ignorera alla TV-program med brittiska och italienska accenter. Detta är samma sak som att lära sig 2-3-4 främmande språk samtidigt. Först måste du lära dig amerikansk engelska, sedan kan du enkelt lära dig brittiska och indiska accenter.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Min metod använder bara en undertext:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>De första undertexterna är de ursprungliga undertexterna, som översätts av alla onlineöversättare (till exempel automatisk översättning från YouTube) till ditt modersmål. Onlineöversättaren har ibland problem med grammatiken. Men Online Translator gör en bra översättning av ord, med hänsyn till det allmänna sammanhanget.  Detta räddar oss från att gissa översättningen av ord från 10-20 alternativ i ordboken. Och speciellt dina värdelösa försök att komma ihåg alla översättningsalternativ för ett främmande ord. Det är mycket viktigt att ordningen på de översatta orden i undertexten är nästan densamma som i originalvideon. Och viktigast av allt, du kan inte läsa på ett främmande språk: ordböcker, originalundertexter, böcker, om du inte har nått nivån av lyssningsförståelse för utländska tv-kanaler.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Den andra undertexten är den ursprungliga undertexten. Använd dem till exempel för internationella inträdesprov.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Innan du lär dig ett främmande språk, välj tv-serier med en hög täthet av dialog. Om det är en okänd tv-serie, titta på den lite på ditt modersmål för att utvärdera kvaliteten, komplexiteten och tätheten i dialogen i tv-serien.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabellen visar tv-serien som jag brukade lära mig engelska. Försök att minska antalet övergångar från enkla tv-serier till komplexa tv-kanaler. Men öka successivt svårigheten för tv-serier så att det inte blir för många nya ord och grammatikregler.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Ordförråd.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammatik.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Tal.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Ingångsnivå.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV-serien Alf, Friends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV-serien Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Genomsnittlig nivå.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV-serien American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Hög nivå.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV-serien The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Flytande lyssningsförståelse av tv-kanaler.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Om du inte har hittat en serie eller anime på önskat främmande språk, använd vilken video som helst med undertexter (Youtube, Netflix, artificiell intelligens).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Det finns ingen anledning att se tv-serier från början till den allra sista säsongen, eller att helt förstå tv-serier på gehör. Tittar ibland på mer komplexa tv-serier eller utländska tv-kanaler; om du förstår den allmänna innebörden av dialogerna, hoppa till nästa komplexitetsnivå för tv-serien. Till exempel, efter fyra säsonger av Friends börjar du förstå det mesta av dialogen i The Big Bang Theory, och hoppar sedan till att titta på The Big Bang Theory. Och om du efter fem säsonger av The Simpsons har börjat förstå de politiska kommentatorerna på CNN, gå vidare till den högsta nivån...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Jag var uttråkad på att lära mig ett främmande språk med hjälp av en tv-serie, så jag tittade samtidigt på 3-5 tv-serier av samma komplexitet och växlade mellan dem var 2-5 minut. Till exempel är tv-serien \"Two and a Half Men\" lika i komplexitet som tv-serien \"Friends\" och \"American Dad\" är ungefär lika med \"Family Guy.\"</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivå \"Kaos\". Att lära sig ett främmande språk är bara de första 2-3 månaderna svåra.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Du bör välja den enklaste tv-serien för att lära dig främmande språk. På den här nivån förstår vi inte var början och slutet av ord i främmande tal är. Om du förstår lite dialog i en tv-serie, se till att fortsätta titta på tv-serien, du behöver inte slå upp alla ord du inte förstår i ordboken. Om du inte förstår dialogen, spola sedan tillbaka videon 1-2-3 gånger. Dela upp långa dialoger i 1-2 sekunders segment, till exempel där skådespelaren pausar eller tar ett andetag. Nästa är följande algoritm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Förstod du dialogen efter 1-2-3 repetitioner?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ja. Vi fortsätter att se tv-serien.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nej. Vi följer algoritmen.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Hör du ofta ett obegripligt ord i ett främmande tal som bildar ett ord eller ett halvt ord eller flera ord i ett främmande tal? Detta kan vara ett standardord (\"bord\", \"vi\", \"smutsigt\", \"gör\") eller ett ord som är modifierat av en grammatisk regel (\"grönare\", \"klar\", \"min\"). Memorera ord som ett ord som används i en specifik situation, och inte som ett ord i formen \"oregelbundet förfluten tid verb\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Samma misstag händer här när du memorerar alla siffror samtidigt. Och när du försöker säga siffran \"5\" tvingas du räkna från siffran \"1\" till siffran \"5\".  Varje nummer måste memoreras separat; du kommer att stöta på siffrorna \"0\" och \"1\" under den första månaden av att lära dig ett främmande språk som de vanligaste siffrorna, och siffran \"9\" kommer att stöta på dig ett par månader senare. Orden \"jag\", \"min\", \"stol\", \"mig\" är fyra olika ord, det finns ingen anledning att gruppera dem.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Välj bara de vanligaste orden att memorera i främmande tal. Efter ditt första försök att komma ihåg ett ord i ditt minne, om du inom 15 minuter inte stöter på detta ord i en tv-serie igen, då kommer du att glömma detta ord. Efter ditt andra försök att komma ihåg ett ord har du cirka 1 timme på dig att möta detta ord i en TV-serie, det tredje försöket är 8 timmar, det fjärde försöket är 24 timmar. Det vill säga, detta ord bör förekomma i tv-serier tillräckligt ofta för att du inte kommer att glömma detta ord. Om planet inte får fart över 180 kilometer i timmen kommer det aldrig att lyfta.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ja. Du har definitivt hört något okänt ord i utländskt tal flera gånger. Försök att hitta detta ord i undertexten på ditt modersmål. Om du inte är säker på att du har hittat rätt ord i en undertext på ditt modersmål, hoppa över det ordet nästa gång. Om du är säker, lyssna på den del av dialogen 1-2-3 gånger där detta ord finns för att höra och komma ihåg detta ord väl. Om det är ett riktigt vanligt ord i utländskt tal, så kommer du att se detta ord om och om igen. Efter varje möte med detta ord kommer lagringstiden för detta ord i ditt minne att öka. Var inte uppmärksam på sällsynta ord! Bekämpa lusten att memorera alla ord på ett främmande språk som du inte förstår! Det är ingen idé! Om du inte kan hitta en synonym för att komma ihåg ett ord inom 10-20 sekunder, lämna det här ordet till nästa gång.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nej. Flytta längre längs algoritmen.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Du kan nästan alla ord på ett främmande språk, men du förstår inte dialogerna?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ja. Detta betyder att problemet är relaterat till grammatik. Inom 20-30 sekunder behöver du analysera dialogen i tv-serien, vilka främmande ord och hur dessa ord bildar en grammatisk regel (\"Om.., då..\", \"De borde ha..\", \".. byggdes..\"). Om du känner att detta är för svårt för dig, hoppa över den här dialogen nästa gång.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Om du förstår vilka främmande ord som utgör den grammatiska strukturen i en dialog, utvärdera hur ofta du stöter på denna grammatiska regel (\"jag kommer\", \"du kommer inte\"). Om du tror att du sällan ser en sådan grammatisk konstruktion, upprepa då inte denna dialog i en tv-serie. Om det verkar för dig att du ofta stöter på sådana grammatiska uttryck, lyssna då på den här dialogen i tv-serien några gånger till. Lyssna särskilt noga på de ord i främmande tal som bildar en grammatisk regel, och kom ihåg dem som ett ord, ett rim. Till exempel, som uttalet av ditt telefonnummer. \"1, 2, 3, 4, 5\" låter bättre än \"5, 6, 2, 2\" eller \"56, 22.\" Du måste lyssna på \"5, 6, 2, 2\" länge för att automatisera denna grammatikregel. \"Han måste\", \"Du behöver därför\" är två olika ord.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nej. Läs undertexten och fortsätt titta på tv-serien.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Den svåraste delen är över! Vi försöker prata ett främmande språk.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Om du tror att du har tillräckligt med nivå för att se enkla tv-serier, se bara tv-serier 1-2 timmar om dagen för att behålla ett främmande språk i ditt minne. Således kommer du inom 1-2 år att nå en nivå av förståelse för tv-kanaler. Men om du snabbt vill nå den högsta nivån, låt oss ändra algoritmen lite.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Du måste ständigt lyssna på orden i främmande tal som utgör grammatiken i ett främmande språk. Men på grund av detta minskar antalet tittade på tv-serier, och därför stannar tillväxten av ditt ordförråd. Hur löser man detta problem?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Titta på utmanande tv-serier för att öka ditt ordförråd; Analysera inte grammatiken i dessa TV-serier; Spendera 70 % av din tid på dessa tv-serier.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>För att studera grammatik, använd tv-serier med ett litet antal okända ord på ett främmande språk; memorera inte ord när du tittar på dessa tv-serier; Spendera 30 % av din tid på dessa tv-serier.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>På den här nivån kan du träna ditt tal. Om du inte förstår främmande språk på den nivå du vill prata måste du fortsätta lära dig ordförråd och grammatik.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>I början bör du tala utan ändelser av substantiv, verbtid, idiom.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Använd bara ord och grammatikregler som du kom ihåg inom de första 2-3 sekunderna!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Använd inte läroböcker och ordböcker!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Oroa dig inte för rätt uttal!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Till exempel vill du säga frasen \"Du borde gå till affären och köpa mjölk\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Du. Där. Mycket\" är ditt första försök att säga. Därefter pekar du i riktning mot butiken och mot de tomma flaskorna med mjölk.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Mjölk. Du måste\" - ditt andra försök på en vecka.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Du. Sälj. Handla. Mjölk\" - om tre veckor.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Inget behov av att memorera okända främmande ord och grammatikregler här!  Du måste försöka säga frasen flera gånger, sedan säger du det automatiskt.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Grattis! Du är nu en infödd talare. Att lyssna på främmande tal och tala ett främmande språk bearbetas av din hjärna utan deltagande av ditt medvetna sinne.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>När man kommer till nivån med svåra tv-serier så skiljer man inte tv-serier för grammatik och tv-serier för ordförråd. Se tv-serier i högsta hastighet, försök pausa mindre för att se så många tv-serier som möjligt. Men man måste förstå det mesta av dialogen i en tv-serie för att vara intresserad. Memorera endast de vanligaste främmande orden i dialoger var 2-5 minut och analysera grammatiken för obegripliga meningar i en tv-serie var 3-10:e minut. Snabba upp hela tiden, försök göra färre stopp...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Det största problemet med denna nivå är att du hela tiden måste tvinga dig själv att lära dig. Man vill koppla av och titta på tv-serier, men det kan man inte göra. Du måste hela tiden lyssna noga på utländskt tal när du ser på tv-serier.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>När du börjar förstå komplexa tv-serier, slå ibland på utländska nyhetskanaler. Är du redo att gå vidare till den svåraste nivån - nivån på tv-kanaler? Du bör förstå det mesta av dialogen på utländska nyhetskanaler.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>De första dagarna kommer du att vara i stupor på grund av att du inte förstår utländskt tal på utländska TV-kanaler. Vänta lite. De flesta främmande ord som du inte förstår och som du hör på TV är sådana du faktiskt redan kan. Efter ett tag kommer du att känna att du har börjat förstå. Algoritmen för tv-kanaler är densamma som algoritmen för komplexa tv-serier. Titta bara inte på långsamma eller svåra TV-kanaler, som \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Lärandet av främmande språk är avslutat.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematiskt bevis på min metod att lära mig främmande språk.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Lär dig bara ett främmande språk åt gången.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Studera inte ett främmande språk under lång tid.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Lär dig ett främmande språk varje dag.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Gula streck är bortglömda ord. Ju mindre du studerar ett främmande språk, desto större lutning på kurvan, desto fler främmande ord glömmer du (längden på en främmande språklektion är 2 timmar, 1 timme och 30 minuter).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Den röda heldragna linjen är ditt mål att lära dig 1000 ord på 100 dagar.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Grön prickad linje - lektionens längd 1 timme varje dag; memorera 1000 ord på 150 dagar (röd heldragen linje + gul linje 1 timme).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Blå prickad linje - lektionens längd är 0,5 timmar varje dag; memorera 1000 ord på 400 dagar (röd heldragen linje + gul linje 30 minuter).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ansökningar</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Författarens ansökningar om undervisning i hörförståelse och att tala på vilket främmande språk som helst.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android-applikation för att öva på att tala på ett främmande språk.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mer om applikationen</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>De största problemen med lärande</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>För många onödiga ord. När du börjar lära dig behöver du bara höra och använda de 100–300 vanligaste orden. Men i det vanliga livet hör man hela det främmande språket på en gång. På grund av detta lär du dig långsamt. 70–80 % av orden behövs inte i början – de stör att komma ihåg viktiga ord. Vår applikation tar bort onödiga ord från utländskt tal.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Det är svårt att hitta intressanta texter. Det är svårt att hitta böcker och hemsidor på det språk du lär dig. I den här applikationen kan du lyssna på alla böcker och webbplatser. De kan till och med vara skrivna på ett tredje språk som du inte kan alls.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Bekvämt att träna på språng. Det bästa sättet att träna tal är när du går eller på väg till jobbet. För att slippa titta på skärmen kan du styra applikationen med hjälp av knappar på dina hörlurar, telefon, Bluetooth-mus, fjärrkontroll eller joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Förbereder för arbete</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Välj storlek på ordboken. Ange hur många ord du vill träna. Till exempel 100–300 ord. Se till att aktivera AI-översättning. Utan det kommer en vanlig översättare (Google eller Bing) att fungera, som inte vet hur man förenklar texten.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Välj fraslängd. Ange minsta och maximala ord som programmet kommer att läsa på en gång. Till att börja med är det bättre att välja 2-5 ord (eller hieroglyfer).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Välj språk. Ange ditt modersmål och det främmande språk du studerar.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Ställ in kontroller. Tilldela svep eller knappar på din telefon och hörlurar för två åtgärder: rösta den aktuella frasen på ett främmande språk; gå vidare till nästa fras och uttryck den på ditt modersmål (detta är det bästa sättet att öva).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hur man tränar</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klicka var som helst i texten på en webbplats eller i en bok. Appen kommer att läsa den första frasen på ditt modersmål.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Försök att säga den här frasen högt på det språk du lär dig.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klicka på knappen för att höra den här frasen på ett främmande språk. Jämför ditt alternativ med AI:s alternativ.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klicka på nästa knapp. Appen läser nästa fras på ditt modersmål.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Applikationsfunktioner</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Öppnar webbplatser i flikar och filer från enheten (FB2, EPUB, DOCX, TXT och arkiv).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Läser text på inhemska och främmande språk i olika hastigheter. Du kan bromsa utländskt tal för att förstå det bättre.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Översätter text genom inbyggda översättare eller genom AI som du väljer.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Stöder tjänster som är kompatibla med OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Fungerar i bakgrunden. Du kan stänga av skärmen, läsning och texthantering kommer att fortsätta.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Stöder kontroll av alla knappar: på telefonen, Bluetooth-mus, fjärrkontroll eller tangentbord.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome-tillägg för att öva på hörförståelse av främmande tal.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mer om applikationen</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>De största problemen med att lära sig språk</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>I början av träningen ska en person bara höra de 100–300 vanligaste orden. Men i vanligt tal hörs alla ord på ett främmande språk. På grund av detta går inlärningen väldigt långsamt. I början behövs inte 70–80 % av orden. De stör bara att komma ihåg huvudorden. Därför tar vår applikation bort onödiga ord från tal.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Det finns utbildningsfilmer där bara enkla ord hörs. Men de är väldigt tråkiga och folk slutar studera. Du kan fortfarande hitta intressanta utbildningsvideor för de fem mest populära språken i världen. För andra språk är detta nästan omöjligt. Men folk vill lära sig språk från vilken typ av video som helst, till exempel de de tittar på varje dag.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Förberedelse</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Välj storlek på ordboken. Ange hur många ord du vill träna. Till exempel från 100 till 300 ord.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktivera AI-översättning. Detta är ett måste. Utan AI fungerar vanlig översättning och röstskådespeleri från Google eller Bing.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Välj språk. Ange ditt modersmål och det språk du studerar.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ställ in bakåtspolningssteget. Välj tid för bakåt- och framåtspolning. För nybörjare är det bästa alternativet 1 sekund.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Hur man tränar</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klicka var som helst i texten på en webbplats eller i en bok. Appen kommer att läsa den första frasen på ditt modersmål.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Försök att säga den här frasen högt på det språk du lär dig.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klicka på knappen för att höra den här frasen på ett främmande språk. Jämför ditt alternativ med AI:s alternativ.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klicka på nästa knapp. Appen läser nästa fras på ditt modersmål.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Stöd</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Boken och hemsidan är gratis. Om metoden hjälpte dig, berätta för andra om den eller skriv till författaren.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Boka</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Hur man blir en främmande språk som modersmål på 4 månader\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontakter</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Webbplatsens språk</h2>"
+    }
+  }
+}

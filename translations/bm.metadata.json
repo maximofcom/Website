@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "language": "bm",
+  "source": "ru",
+  "replacements": [
+    {
+      "source": "alt=\"График запоминания и забывания слов\"",
+      "target": "alt=\"Waati bolodacogo min bɛ kɛ ka daɲɛw to i hakili la ani ka ɲinɛ u kɔ\""
+    },
+    {
+      "source": "<html lang=\"ru\" data-theme=\"light\">",
+      "target": "<html lang=\"bm\" data-theme=\"light\">"
+    },
+    {
+      "source": "<title>Как стать носителем иностранных языков за 4 месяца — Maximov Alexander</title>",
+      "target": "<title>Cogo min na i bɛ se ka kɛ jamana wɛrɛ kanw fɔbaga ye kalo 4 kɔnɔ – Maximov Alexander</title>"
+    },
+    {
+      "source": "<meta name=\"description\" content=\"Книга Maximov Alexander: быстрый метод изучения иностранных языков. Все главы на одной странице.\">",
+      "target": "<meta name=\"description\" content=\"Gafe Maximov Alexander: kan wɛrɛw kalanni fɛɛrɛ teliyalen. Sapitiriw bɛɛ be ɲɛ kelen kan.\">"
+    },
+    {
+      "source": "<meta property=\"og:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:title\" content=\"Cogo min na i bɛ se ka kɛ jamana wɛrɛ kanw fɔbaga ye kalo 4 kɔnɔ\">"
+    },
+    {
+      "source": "<meta property=\"og:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta property=\"og:description\" content=\"Dunanw ka kanw kalanni fɛɛrɛ teliyalen: fɔlɔ, lamɛnni faamuyali, k’a sɔrɔ daɲɛgafe ma caya. Gafe dafalen intɛrinɛti kan.\">"
+    },
+    {
+      "source": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/ru/\">",
+      "target": "<meta property=\"og:url\" content=\"https://maximofcom.github.io/Website/bm/\">"
+    },
+    {
+      "source": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta property=\"og:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta property=\"og:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta property=\"og:image:alt\" content=\"Gafe ɲɛ: I bɛ se ka kɛ kan wɛrɛw fɔbaga ye cogo min na kalo 4 kɔnɔ\">"
+    },
+    {
+      "source": "<meta property=\"og:locale\" content=\"ru_RU\">",
+      "target": ""
+    },
+    {
+      "source": "<meta name=\"twitter:title\" content=\"Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:title\" content=\"Cogo min na i bɛ se ka kɛ jamana wɛrɛ kanw fɔbaga ye kalo 4 kɔnɔ\">"
+    },
+    {
+      "source": "<meta name=\"twitter:description\" content=\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\">",
+      "target": "<meta name=\"twitter:description\" content=\"Dunanw ka kanw kalanni fɛɛrɛ teliyalen: fɔlɔ, lamɛnni faamuyali, k’a sɔrɔ daɲɛgafe ma caya. Gafe dafalen intɛrinɛti kan.\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-ru.png\">",
+      "target": "<meta name=\"twitter:image\" content=\"https://maximofcom.github.io/Website/assets/img/og-en.png\">"
+    },
+    {
+      "source": "<meta name=\"twitter:image:alt\" content=\"Обложка книги: Как стать носителем иностранных языков за 4 месяца\">",
+      "target": "<meta name=\"twitter:image:alt\" content=\"Gafe ɲɛ: I bɛ se ka kɛ kan wɛrɛw fɔbaga ye cogo min na kalo 4 kɔnɔ\">"
+    },
+    {
+      "source": "\"name\":\"Как стать носителем иностранных языков за 4 месяца\"",
+      "target": "\"name\":\"Cogo min na i bɛ se ka kɛ jamana wɛrɛ kanw fɔbaga ye kalo 4 kɔnɔ\""
+    },
+    {
+      "source": "\"inLanguage\":\"ru\"",
+      "target": "\"inLanguage\":\"bm\""
+    },
+    {
+      "source": "\"url\":\"https://maximofcom.github.io/Website/ru/\"",
+      "target": "\"url\":\"https://maximofcom.github.io/Website/bm/\""
+    },
+    {
+      "source": "\"description\":\"Быстрый метод изучения иностранных языков: сначала понимание на слух, без зубрёжки грамматики. Полная книга онлайн.\"",
+      "target": "\"description\":\"Dunanw ka kanw kalanni fɛɛrɛ teliyalen: fɔlɔ, lamɛnni faamuyali, k’a sɔrɔ daɲɛgafe ma caya. Gafe dafalen intɛrinɛti kan.\""
+    },
+    {
+      "source": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-ru.png\"",
+      "target": "\"image\":\"https://maximofcom.github.io/Website/assets/img/og-en.png\""
+    },
+    {
+      "source": "aria-label=\"Разделы сайта\"",
+      "target": "aria-label=\"Site yɔrɔw\""
+    },
+    {
+      "source": "aria-label=\"Переключить светлую и тёмную тему\"",
+      "target": "aria-label=\"Aw bɛ yeelen ni dibi barokun caman wuli\""
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select\">Site kan</label>"
+    },
+    {
+      "source": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Язык сайта</label>",
+      "target": "<label class=\"visually-hidden\" for=\"lang-select-footer\">Site kan</label>"
+    },
+    {
+      "source": "<span>HTML, CSS и JavaScript без внешних библиотек</span>",
+      "target": "<span>HTML, CSS ani JavaScript ni kɛnɛma gafemarayɔrɔw tɛ</span>"
+    },
+    {
+      "source": "<script>window.SITE_UI = {\"lang\":\"ru\",\"loadError\":\"Не удалось загрузить текст книги: проверьте файл данных.\",\"themeToDark\":\"Включить тёмную тему\",\"themeToLight\":\"Включить светлую тему\"};</script>",
+      "target": "<script>window.SITE_UI = {\"lang\":\"bm\",\"loadError\":\"Gafe sɛbɛnni ma se ka doni: data file lajɛ.\",\"themeToDark\":\"Dibi barokun kɛcogo ɲɛ\",\"themeToLight\":\"A ka kɛ yeelen barokun ye\"};</script>"
+    }
+  ]
+}

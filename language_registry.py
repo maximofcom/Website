@@ -8,6 +8,26 @@ from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent
 
+# Google's endpoint answers HTTP 400 for these codes, so no page can be built.
+UNSUPPORTED = frozenset({"pcm", "nan", "hak", "hne"})
+
+
+def pending_codes(registry, path=ROOT / "languages.txt"):
+    """Codes listed in languages.txt that have no page yet."""
+    path = Path(path)
+    if not path.exists():
+        return []
+    known = {item["code"] for item in registry["languages"]}
+    result = []
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        parts = line.split("\t")
+        code = parts[0].strip()
+        if (len(parts) != 2 or not code or code in known or code in UNSUPPORTED
+                or code in result or not re.fullmatch(r"[a-z]{2,3}(?:-[A-Za-z0-9]+)*", code)):
+            continue
+        result.append(code)
+    return result
+
 
 def load_registry(path=ROOT / "languages.json"):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -83,4 +103,9 @@ def replace_js_registry(text, registry):
                           "  var DEFAULT_LANGUAGE = '%s';" % registry["default"], text, count=1)
     if count != 1:
         raise ValueError("missing JS default language")
+    pending = json.dumps(pending_codes(registry), ensure_ascii=False)
+    text, count = re.subn(r"  var PENDING = \[.*?\];",
+                          lambda _: "  var PENDING = " + pending + ";", text, count=1, flags=re.S)
+    if count != 1:
+        raise ValueError("missing JS pending language list")
     return text

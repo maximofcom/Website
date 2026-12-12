@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ln",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Kende na mikapo ya buku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Mokanda</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ba applications</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Lisungi</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Ndenge nini okoki kokoma native speaker ya minoko ya bapaya na 4 mois</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Lolenge ya mbangu koleka ya koyekola minoko ya bapaya.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Likanisi ya monene ya méthode ezali ya kozua noki compréhension auditive ya ba chaînes ya télévision, ko comprendre signification générale, sans ko analyser ba détails. Buku mobimba ezali awa na nse: finá mokapo moko mpo na koyeisa yango monene.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Tángá buku moko</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Ba Applications ya Mokomi</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Bosunga mokomi</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Mokanda</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Lolenge ya mbangu koleka ya koyekola minoko ya bapaya.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Likanisi ya ntina ya méthode na ngai ezali ya kozua noki compréhension auditive ya ba chaînes ya télévision, ko comprendre signification générale, sans ko comprendre ba détails. Oyekolaka monoko ya bapaya te, okomi native speaker ya monoko ya poto. Ba chaînes ya télévision ezali na vitesse makasi mpe densité ya monoko oyo balobaka, oyo eko permettre yo ozua grammaire mpe vocabulaire maximum. Na niveau oyo, monoko ya bapaya ebatelami mpe ekolisami sans effort. Mpe mokano na yo ezali ya kokoma na niveau oyo, soki te koyekola monoko ya bapaya ekozwa libela.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Likambo oyo elandi ezali ya kotala ba séries ya televizyo, bafilme mpe baemisyo mingi ya televizyo mokolo na mokolo, kolukaka kososola makambo mikemike ya maloba ya bapaya. Na sanza motoba okososola kino 80 % ya maloba ya bapaya.  Nsima ya mwa bambula mosusu, okososola kino 95 % ya maloba ya bapaya. Nsima ya kososola ba chaînes ya télévision ya bapaya na matoyi, ekozala pete koyekola kotanga, kokoma mpe koloba monoko ya bapaya.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Kotanga mikanda to ba sous-titres na monoko ya bapaya te soki ozali kososola monoko ya bapaya na matoyi te.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Mikanda, ba sous-titres ezali monoko oyo balobaka oyo ebongwanaka uta na système auditif na système visuel. Ezali lokola kobongola nsolo mpe elengi na makomi: \"Banana ezali pondu mpe sukali.\" Monɔkɔ ya kokoma ezali moko ya banzela ya kofinafina mpe kotinda monɔkɔ oyo balobaka, yango wana koyekola monɔkɔ ya bapaya na ndenge wana ekoki kosalema te. Na ndakisa, kokanisá bonene ya mwa lisolo ya moke na filme oyo obombi lokola fisyé ya video, fisyé ya koyoka, mpe fisyé ya makomi. Bokeseni kati na ba fichiers oyo ezali mbala nkoto - okanisi oyo ezali information oyo ezali na tina te?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Na ndakisa, fraze “Ozali kosala nini lelo?” ezali lolenge bobele moko oyo okoki kokoma yango. Na monɔkɔ oyo balobaka, fraze yango ezali na bankóto ya ndenge ya kobenga maloba. Etali bizaleli ya moto oyo alobaka monɔkɔ ya mboka:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Monoko ya mboka</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Esika ya kofanda</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Ezalela ya bomoi ya bato</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Mabe ya koloba, bokono</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Moto azali na ndelo mpo na spectre ya monoko na ye ya mboka, elingi koloba ete alobaka mpe ayokaka na ba fréquences mosusu ya makelele. Na yango, bobele na ba fréquences wana nde akoki koyoka minoko ya bapaya mpe koloba minoko ya bapaya.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistique ekitisaka monoko oyo elobamaka oyo ezangi nsuka na motángo moke ya maloba mpe mibeko ya gramere. Bobele na ntango yango, mayele ya nkota esalaka mpenzampenza mindɔndɔ na monɔkɔ oyo ekomami, mpe yango ezali kotinda biso mosika lisusu na monɔkɔ oyo balobaka na ebandeli.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kokoma hiéroglyphe ezali nini? Yango nde ntango oyo ekomeli ya liloba mpe ndenge oyo ekomami ekeseni moko na mosusu. Mpe emonanaki ete Lingelesi mpe Arabe ezali mpe ndambo ya makomi ya hiéroglyphe, lokola monɔkɔ ya Chinois. Ndenge nini ekoki kosalema ete moto ayekola monɔkɔ ya bapaya na ndenge wana?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Okoki kotanga ba lettres ya bapaya ndenge olingi, neti letre \"A\" lokola letre \"B\", lettre \"B\" lokola \"274\", lettre \"C\" lokola \"ABC\" et ainsi de suite! Kasi yango ekopekisa yo te okanga ntina ya monɔkɔ ya bapaya oyo ekomami. Na ndenge wana, bozali kosala version na bino moko ya monoko ya bapaya, kasi soki bolingi kosolola na moto oyo alobaka monoko ya mboka mopaya, bokokoka kososolana te. Yango esalemaka, ndakisa, soki oyekoli monoko ya bapaya na lisalisi ya mikanda ya mateya, mateya, esika wapi fonétique ya monoko ya bapaya elimbolami penepene na makelele ya monoko na yo ya mboka.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Ezali likoki ya kopesa misisa na yo formasyo kaka na makanisi? Pourquoi okanisi que na ndenge wana okoki koyekola ko comprendre elobeli ya bapaya na matoyi (mouvement ya ba taux ya matoyi). To koyekola koloba monoko ya bapaya (mouvement ya ba muscles ya lips na monoko)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Monɔkɔ ya bapaya” ya solosolo elakisi koyoka “monɔkɔ ya bapaya” mpe mpenza komona “monɔkɔ ya bapaya”. Soki oyoki kaka maloba ya bapaya, kasi ozali komona contexte mobimba te, wana oyebi malamu te nini ezali koleka. Osengeli kokanisa makambo nyonso na buku yango, kasi ekoki kosalema te kolimbola makambo nyonso. Yango ebimisi mokakatano ya ndenge ya kopona libongoli ya malamu mpo na liloba ya bapaya na kati ya makambo mingi oyo okoki kopona.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Soki oyekoli monoko ya bapaya na nzela ya ba séries ya télévision na ba sous-titres na monoko ya bapaya, wana na bosolo, ozali koyekola minoko mibale ya bapaya ekeseni na tango moko - monoko ya kokoma mpe monoko ya koloba. Mpe lokola ebongiseli ya komona ya moto ezali na nguya mbala zomi koleka oyo ya koyoka, omikundoli liloba moko ya bapaya lokola elilingi ya balɛtrɛ mingi ya bapaya, mpe liloba oyo eyokamaka ekangami na elilingi yango. Yango wana, ezali mpenza pɛtɛɛ mpo na koyekola kotánga na monɔkɔ ya bapaya, mpe ezali likoki te ya koyekola koyoka basérie ya televizyo na monɔkɔ ya bapaya.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Maloba nini ya bapaya osengeli kokanga na motó sikoyo, maloba nini na nsima, mpe maloba nini osengeli kokanga na motó ata moke te.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Likambo ya mpasi mingi ntango ozali koyekola monɔkɔ ya bapaya ezali ndenge ya kosalela maloba. Pene na maloba nyonso ya bapaya oyo omekaki komikundola, obosani nsima ya mwa ntango. Raison ya likambo oyo eza très simple, superpuissance principale ya cerveau eza ya kobosana. Monoko na yo ya mboka ezali mpe ntango nyonso kobosanama mpe kozongisama sika mpo ete ozali ntango nyonso koyoka, koloba mpe kokanisa na monoko na yo ya mboka. Elingi koloba, soki ozali koyoka, koloba mpe kokanisa mingi te na monoko na yo ya mboka to ya bapaya, vocabulaire na yo ekozala moke.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ezali likoki te ya komikundola liloba ya mopaya mbala ya liboso! Meka nyonso oyo okosala mpo na komikundola liloba ya bapaya (ntango oyo olekisaka pene na 5-30 secondes na liloba moko) to soki oyoki liloba oyo ya mopaya na ba films to ba textes (na se ya seconde moko na liloba moko) ematisaka “ntango ya kobomba” ya liloba na mémoire na yo.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Meka ya liboso ya komikundola liloba ya bapaya - “bomoi ya kobombama” ya liloba ya bapaya na bokundoli na yo ezali pene na miniti 15 (tala na Wikipedia “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Meka ya mibale ya komikundola liloba ya bapaya to boyebi ya liboso ya liloba ya bapaya na film to texte.. 1 heure.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Meka ya misato ya komikundola liloba ya bapaya to reconnaissance ya mibale ya liloba ya bapaya na film to texte.. 8 heures.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Bomeki ya minei ya komikundola liloba ya bapaya to boyebi ya misato ya liloba ya bapaya na film to makomi.. ngonga 24.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Tyá likebi na bokeseni ya ntango boni esɛngaka mpo na komikundola liloba moko ya bapaya mpe ntango boni esɛngaka mpo na kozongela liloba yango ya bapaya mbala moko. Différence eza 100 fois, mais effet eza ndenge moko!!! Yango wana, mpo na kolekisa ntango te na kokanga maloba ya bapaya na motó, osengeli ntango nyonso kotalela maloba na yo. Nini ekoki malamu koleka ba chaînes ya ba sango ya TV oyo ezongelaka maloba 100-300 na minute mpo na yo?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Mpo na nini bakarte oyo ezali na maloba ya bapaya ezali na ntina te? Toloba olingi omikundola liloba ya poto \"papaya\". Mikolo nyonso otangaka mpe oyokaka maloba nkoto moko ya bapaya. Fréquence ya liloba oyo na kati ya texte ezali mbala moko na maloba 20.000, elingi koloba okomona liloba oyo mbala moko na ba semaines misato mpe okobosana liloba oyo sima ya 15 minutes. Ozali na maloba ya ndenge wana boni? Pene na nionso...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Yango wana, nsima ya bambula mingi ya koyekola monɔkɔ ya bapaya, maloba na yo ezali na maloba zomi na mibale. Kasi soki ozali kotala ba chaînes ya télévision na vitesse ya maloba 100-200 par minute pendant plusieurs heures par jour, alors okoki ko rappeler maloba oyo emonanaka mingi te lokola « papaya ».</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Emonani ete liloba mokomoko ezali na mbangu na yango ntango okoki kokanga liloba yango na motó. Soki mbangu ya bososoli na yo ya koyoka ezali moke, boye okobosana mpenza liloba oyo.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Ndenge nini koyekola liloba ya bapaya malamu mpe nokinoki.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Ndakisa, olingi komikundola liloba ya bapaya \"ndeke\". Na monoko na yo ya mboka, liloba oyo ya bapaya eyokanaka na ndenge ya moke lokola “nzete”, “motane”, “roue”. \"Ndeke\" na \"nzete\" ezali ba options ya malamu te pona ko mémoriser liloba. Meka lisusu moko. Emonani na yo ete liloba oyo ya bapaya eyokani pene na maloba “mosala”, “nsoso” na monoko na yo ya mboka. \"Nsoso\" ezali option ya malamu pona ko mémoriser liloba ya poto.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ezali lokola ozali koyekola monoko ya bapaya te, kasi ozali kopanzana na monoko na yo ya mboka na ba synonymes. Mpe na nsima na kobongola fréquence na yo ya kati, ozali kolongwa na monoko na yo ya mboka kino na monoko ya bapaya, kaka ndenge ozali kolongwa na monoko na yo ya mboka kino na monoko ya bosoto.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Ndenge nini okoki koyanola na motuna “ha ha ha?” (fréquence ya monoko moko boye ya bapaya)? Nakanisi ete eyano na yo ekozala “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammaire epekisaka yo oyekola monoko ya bapaya.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Osengeli kotalela na lipanda elobeli ya bapaya mpe kokanga na motó “mobeko moko na moko ya gramere” lokola liloba moko. Ezali na ntina mingi, esengeli kozala na gramere te : ba adjectifs, ba noms, forme passive ya tuku mibale na mitano ya temps futur. Ntango ozali kolimbola liloba “mosala” lokola verbe, ozali komipesa mingi na makambo oyo ezali na ntina te oyo ezali kopekisa yo oyekola monɔkɔ ya bapaya. Mokano na yo ezali te ya kokanga na motó mobeko moko ya gramere, kasi ya kosala ngalasisi tii ekokóma mpenza automatique, lokola na monɔkɔ na yo ya mboka.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammaire ezali pseudoscience. Na ndakisa, soki na elobeli ya monɔkɔ mbala mingi motángo “5” ezwamaka nsima ya motángo “26,” boye yango ezali mobeko ya gramere. Soki motango mosusu esalemi sima ya motango \"26\", wana oyo ezali exception to idiome. Yango wana, grammaire elimboli kaka 5-10% ya monoko oyo balobaka. Elingi koloba ete grammaire ezali matematiki, oyo ezali na ba chiffres tuku mibale kino tuku misato (a, m, s...), kasi awa mbala mibale mibale ekokani na minei te.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Soki makambo oyo okoki kokanisa te esalemi mpe omikundoli gramere nyonso, boye okozala na likoki te ya kosolola na bato oyo balobaka monɔkɔ ya mboka. Omoni ndenge bato balobaka malɛmbɛmalɛmbɛ na kosaleláká mikanda ya gramere? Yango ezali bongo mpamba te ba processeurs ya cerveau na bango etondi na mibeko ya grammaire. Mpo na nini na nsima bato yango balobaka kozanga kopema? Mpamba te bazali kosala ete mokemoke grammaire ya monɔkɔ ya bapaya ezala automatique. \"Kosala rap\" \"Kosala rime\" “Kosala MC.” “La-la-la.” Pourquoi ko mémoriser ba maths nionso ya langue étrangère. Okoki kobanda kosala rime mbala moko, mokemoke kosala ete mibeko ya gramere ezala mindɔndɔ.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Yekola kaka monɔkɔ moko ya bapaya na mbala moko.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Kozala na lokoso te! Koyekola minoko mibale to koleka ya bapaya na mbala moko te, soki te okoyekola monoko moko te. Ndakisa:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Soki oyekoli minɔkɔ mibale ya bapaya na molɔngɔ, okolekisa sanza motoba na monɔkɔ mokomoko ya bapaya.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Soki oyekoli minoko mibale ya bapaya na mbala moko, okolekisa mbula 2 na yango. Soki oyekoli minoko mibale ya bapaya na mbala moko, wana okolekisa mbula 2 na yango (motango ya minoko ya bapaya oyo oyekolaki mbala moko na nguya ya mibale).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Mikolo nyonso esengeli kozala na mateya 5-10 ya miniti 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Na mobimba, ntango ya bakelasi esengeli kozala ngonga moko to koleka mokolo na mokolo! Kosala ba intervalles minimum entre mateya. Soki pause ezali molai kati na bakelasi, maloba ya bapaya ekobosanama mingi (tala Wikipedia “Ebbinghaus Curve”). Mateya 10 ya miniti 5 mokomoko eleki mateya 5 oyo mokomoko na yango ezali na miniti 10. Soki mateya ezali molai, productivité na yo ekozala mabe... Limite durée ya liteya na koleka 10-15 minutes te. Soki olekisi ntango oyo etyami, kobosana te kotika liteya mpe kende kolya, kopema mpe kosakana. Bolai ya moke ya liteya ezali na ndelo te, na ndakisa, kende na twalɛti mpe talá ba série ya televizyo oyo olingaka mingi kuna na ntango moko. Ndakisa:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Ozali na liteya ya ngonga mibale na monɔkɔ ya bapaya mbala moko na pɔsɔ. Toloba ete okangaki maloba 100 na motó na liteya moko. Curve Ebbinghaus ekanisaka ete nsima ya pɔsɔ moko okozala na likoki ya komikundola maloba soki 10-20. Kasi mpo na koluka na yo kokanga na motó maloba ya bapaya mingi na mbala moko mpe liteya molai mpenza, okozala kaka na likoki ya komikundola maloba 0-5.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Ozali na mateya mitano ya miniti mitano mokolo na mokolo. Okangaka na motó maloba ya sika 15 ya bapaya na mokolo mpe ozongelaka maloba ya bapaya oyo ozwaki na mateya ya kala. Na yango, na boumeli ya pɔsɔ moko okokanisa maloba 100 ya bapaya.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Minɔkɔ nyonso ya bapaya ezali na mokakatano ndenge moko.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Effet fantastique mosusu ya méthode na ngai ezali que minoko nionso ya bapaya ezalaka na difficulté moko. Chinois = Anglais = Russe = Turc et ainsi de suite. Tomeka kosala calcul:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Motángo ya maloba na minɔkɔ nyonso ya bapaya ezali pene na ndenge moko.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Complexité ya minoko ya Europe mpe ya Azia ezali pene na ndenge moko.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Na likambo oyo nakutanaki na yango, bato oyo batángá kelasi te bayekolaka minɔkɔ ya bapaya nokinoki.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Nini esalaka ete minɔkɔ ya Ɛsti ezala mpasi koleka minɔkɔ mosusu? Kokoma! Na minɔkɔ ya Mpoto, mongongo mokomoko ezalaka na lɛtrɛ na yango, mpe na Chinois, liloba mokomoko ezali na elembo na yango, oyo ezali mindɔndɔ mbala nkóto. Ata ntango bazali koyekola minɔkɔ ya Mpoto oyo ezali “pete,” kotánga na monɔkɔ ya bapaya ekitisaka mpenza bososoli ya koyoka; tango ozali koyekola Chinois, nionso ebongwanaka ndoto ya mpasi...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Ndenge nini ekoki kozala ya koloba monoko ya bapaya, kasi kososola monoko ya bapaya na matoyi te?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Oyoká ndenge bato oyo babotamaki matoi balobaka na ndenge ya kokamwa? Atako batambwisaka koningana nyonso ya lolemo na bango, ya mbɛbu na bango, ya kopema mpo na ebengeli “ya malamu” ya mongongo nyonso, lɛtrɛ, liloba nyonso. Kasi bayokaki diskur yango ata mokolo moko te! Yango wana, koluka koloba monɔkɔ ya bapaya te liboso ete okoka kokanga ntina ya monɔkɔ oyo ya bapaya na matoi. Bato ya zoba basalaka paradoxe na kosalelaka ba formules grammatiques, tango mutu akoki « koloba » monoko ya bapaya, kasi a comprendre elobeli ya bapaya na matoyi te.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ozali mpenza na mposa ya kobenga yango malamu na monɔkɔ ya bapaya? Soki ɛɛ, boye yoká mpe lobá mingi na monɔkɔ ya bapaya mpe bɔɔngɔ na yo ekobongola ndenge oyo ozali kobenga yango. Pona nini olobaka monoko na yo ya mboka sans accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Kotánga mikanda na mongongo makasi mpo na kobongisa ndenge na yo ya kobenga yango na monɔkɔ ya bapaya ezali kolɛmbisa.  Mpe banzembo ezali option oyo eleki malamu! Naponaki rap mpo na komeka kobenga maloba. Soki mongongo ezali makasi, ekozala malamu. Ozali na ntina te ya kokanga banzembo mingi na motó. Esengeli kaka okanga nzembo moko to mibale na motó na monɔkɔ ya bapaya, mpamba te topesaka formasyo na monɔkɔ mpe mbɛbu na biso mpo na kobenga bafoneme ya monɔkɔ ya bapaya.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Mpo na nini osengeli komona moto oyo azali koloba monɔkɔ ya bapaya?  Ntango omoni ndenge molobi azali kotambola, ekozala mpasi te mpo okanga ntina ya elobeli na ye. Na nsima, ntango okomeka koloba monɔkɔ ya bapaya, kozanga koyeba, okozongela koningana wana ya molobi.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Okoki koyoka te to kozala na mokakatano mpo na koyoka mwa bafoneme ya monoko ya bapaya?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ozalaka na mokakatano mpo na koyoka mwa balɛtrɛ to maloba ya monɔkɔ ya bapaya? Komitungisa te, yango ekopekisa yo te oyekola monoko ya bapaya. Na ndakisa, talá ndenge yo moko ozali kobebisa monɔkɔ ya mboka na yo. Koyekola fonétique ya monoko ya bapaya te.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Omoni komeka moko ya kosepelisa na makomi epai balɛtrɛ nyonso oyo ezali na maloba ezali na mbalakaka, longola kaka balɛtrɛ ya liboso mpe ya nsuka? Kasi makomi yango ezali kaka kososolama! Yango esalemaka mpe ntango ozali koyekola monɔkɔ ya bapaya. Balɛtrɛ mosusu ya monɔkɔ ya bapaya oyoki mbala moko, balɛtrɛ mosusu obandi koyoka kaka nsima ya mwa basanza.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Minɔkɔ mosusu ezalaka na ba o ebele, na ndakisa Vietnamien. To balɛtrɛ mingi \"s\", lokola ndakisa na Russe. Ndenge nini kolimbola bokeseni oyo ezali kati na bango? Lolenge bobele moko ya kobima ezali ya kotala mpe koyoka monɔkɔ ya bapaya ntango molai.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Okosepela koyeba ndenge ya kobongisa motuka na yo? Ozalaka na mposa mingi te ya kobongisa motuka na yo, mpe esɛngaka ntango molai mpo na koyekola. Yango wana, olingi kokutana na esika oyo babongisaka mituka. Olingi koyekola kokoma? Okoki ata kokoma lokola mayele ya kosala? Te..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Niveau nini ya monoko ya bapaya asengeli na bopeto mpe mobongoli?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Niveau nini ya monoko ya bapaya oza na besoin? Olingi kosala lokola interprète simultané na Chine to kosala mobembo na France? Mbala mosusu olingi kokamwa bato nyonso na ndenge na yo ya kobenga maloba ya kokoka, oyo ezali na maloba milio 100? Soki ozali na mposa ya monoko ya bapaya mpo na kosolola mokolo na mokolo, boye formation mpe lisungi ekozwa yo ntango mingi te.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Soki olingi kosala na Arabie Saoudite to na Chine pona mua temps, alors pourquoi oza na besoin ya arabe to chinois? Mpo na nini okolekisa sanza motoba mpo na koyekola monɔkɔ ya bapaya soki ozali kaka na mposa ya monɔkɔ ya bapaya mpo na mbula moko?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Soki kala mingi te okokende na mboka mopaya mpo na ntango molai, na nsima, pesa formasyo na yo ya koyoka maloba ya bapaya soki likoki ezali. Mwa basanza liboso ya kokende na mboka mosusu, activer elobeli na yo ya bapaya.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Soki okokende sima ya 1-2 ans, alors pe former compréhension na yo ya koyoka ya elobeli ya bapaya autant que possible. Mpe tango okomi na niveau oyo olingi ya monoko ya bapaya, alors esengeli o garder langue étrangère na mémoire na aide ya ba chaînes ya télévision (mode d’attente). Mpe lisusu, mwa basanza liboso ya kokende na mboka mosusu, activer discours na yo.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Limite ya mbula 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Koloba ete bana bayekolaka monɔkɔ ya bapaya nokinoki koleka mikóló ezali bozoba. Mikóló batalelaka gramere nokinoki mpe bakangaka maloba ya bapaya na motó nokinoki. Nabanzi ete yango wana bana oyo bazali na nse ya mbula 14-15 basengeli koyekola minoko ya bapaya te. Bana balekisaka mibu 7-10 na esika ya monoko na bango ya mboka mpo na kokoma na niveau oyo mikóló bakomaka na sanza motoba. Soki baboti to baninga bazali balobi ya mboka te, boye bana bakoyeba monoko ya bapaya te. Konyokola bana na yo na minoko ya bapaya te! Soki ozali na ntembe te ete bana na yo bakokende koyekola to kosala mosala na mboka mosusu, boye kosɛnga bango na makasi te ete báyekola monɔkɔ ya bapaya.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithmes pona ko former vocabulaire, grammaire, koyoka na monoko ya bapaya pe koloba na monoko ya bapaya.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Soki olingi oyekola monoko ya bapaya, kosalela ba films, ba podcasts te, salela kaka ba séries ya TV, anime. Po film nionso, dessin animé ezalaka na vocabulaire na yango moko unique. Mpe esengeli koyoka maloba oyo bato mingi basalelaka na monɔkɔ ya bapaya ntango molai mpo na komikundola maloba yango. Na ndakisa, otalaki filme moko oyo elobelaki minganga mpe okangaki na motó liloba “stéthoscope” na monɔkɔ ya bapaya. Na nsima, ozali kotala filme moko oyo elobeli ba dinosaure, mpe babosani liloba “stéthoscope.” Yango wana, obungisaki 10-30 secondes.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ba séries nionso ya télévision ebongi te mpo na koyekola monoko ya bapaya. Soki ozali koyekola Anglais américain, alors ignorer ba émissions nionso ya TV na ba accents britanniques na italien. Yango ezali ndenge moko na koyekola minoko ya bapaya 2-3-4 na tango moko. Ya liboso esengeli oyekola Anglais américain, sima okoki koyekola na pete ba accents ya Anglais na mindele.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Méthode na ngai esalela kaka sous-titre moko:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ba sous-titres ya liboso ezali ba sous-titres ya ebandeli, oyo ebongolami na Mobongoli nyonso ya Internet (ndakisa, libongoli ya automatique uta na YouTube) na monoko na yo ya mboka. Mobongoli na Internet azalaka ntango mosusu na mikakatano na gramere. Kasi Online Translator esalaka libongoli ya malamu ya maloba, na kotalela contexte général.  Yango ebikisaka biso na kokanisa libongoli ya maloba uta na ba options 10-20 na dictionnaire. Mpe mingimingi komeka na yo ya mpamba mpo na komikundola banzela nyonso ya kobongola mpo na liloba ya bapaya. Ezali na ntina mingi ete molɔngɔ ya maloba oyo ebongolami na sous-titre ezala pene na ndenge moko na video ya ebandeli. Et surtout, okoki kotanga na monoko ya bapaya te : ba dictionnaires, ba sous-titres originals, ba livres, soki okomi na niveau ya compréhension auditive ya ba chaînes ya télévision ya poto te.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Ba sous-titres ya mibale ezali ba sous-titres ya ebandeli. Salelá yango, na ndakisa, mpo na baekzamɛ ya kokɔta na kelasi na mikili mosusu.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yambo ya koyekola monoko ya bapaya, pona ba séries ya télévision oyo ezali na densité ya masolo mingi. Soki ezali série ya TV oyo eyebani te, alors tala yango mua moke na monoko na yo ya mboka mpo na ko évaluer qualité, complexité mpe densité ya dialogue na série télévision.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Meza ezali kolakisa ba série ya TV oyo nasalelaki mpo na koyekola Lingelesi. Meka kokitisa motango ya mbongwana uta na ba séries ya télévision ya pete kino na ba chaînes ya télévision ya mindondo. Kasi mokemoke bobakisa mpasi ya ba séries ya TV mpo ete maloba ya sika mpe mibeko ya gramere ezala mingi te.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Maloba.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammaire.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Maloba.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Niveau ya entrée.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Série ya TV Alf, Baninga.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Série ya TV Alf na baninga.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Niveau ya moyenne.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Séries de TV Papa américain, Gars de famille, Ndenge nakutanaki na mama na yo.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>série Mibali Mibale na Ndambo.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>série Mibali Mibale na Ndambo.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Niveau ya likolo.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Série ya TV Ba Simpsons, Théorie ya Big Bang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Compréhension ya koyoka malamu ya ba chaînes ya télévision.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Soki ozui série to anime te na monoko ya bapaya oyo olingi, alors salela vidéo nionso oyo ezali na ba sous-titres (Youtube, Netflix, intelligence artificielle).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ezali na ntina te kotala ba séries ya televizyo uta ebandeli kino na eleko ya nsuka mpenza, to kososola malamu ba séries ya televizyo na matoyi. Ntango mosusu kotala ba série ya televizyo oyo ezali mindɔndɔ mingi to ba chaînes ya télévision ya mikili mosusu; soki o comprendre signification générale ya ba dialogues, alors sauter na niveau oyo elandi ya complexité ya série télévision. Na ndakisa, nsima ya basanza minei ya Baninga, obandi kososola mingi ya masolo na The Big Bang Theory, nsima opumbwa mpo na kotala The Big Bang Theory. Mpe soki, sima ya ba saisons mitano ya The Simpsons, obandi ko comprendre ba commentateurs politiques na CNN, alors kende na niveau ya likolo...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Nazalaki kolɛmba mpo na koyekola monɔkɔ ya bapaya na lisalisi ya série moko ya televizyo, yango wana nazalaki kotala mbala moko série ya televizyo 3-5 ya complexité ndenge moko, kobongola kati na yango nsima ya miniti 2-5 nyonso. Na ndakisa, série ya televizyo “Mibali mibale na ndambo” ekokani na mindondo na série ya televizyo “Baninga,” mpe “Tata ya Amerika” ekokani pene na “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Niveau \"Mobulu\". Na koyekola monoko ya bapaya, kaka sanza 2-3 ya liboso nde ezalaka mpasi.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Osengeli kopona série ya televizyo oyo ezali pɛtɛɛ mpo na koyekola minɔkɔ ya bapaya. Na niveau oyo, to comprendre te esika ebandeli pe suka ya maloba na elobeli ya bapaya ezali. Soki o comprendre mua dialogue na série ya télévision, alors sala sûr ya ko continuer kotala série ya télévision, pas besoin ya koluka maloba nionso oyo o comprendre te na dictionnaire. Soki ozali ko comprendre dialogue te, alors rebond video 1-2-3 fois. Kabola ba dialogues milayi na biteni ya 1-2 secondes, lokola esika oyo acteur apemaka to apemaka. Na sima ezali algorithme oyo elandi:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. O comprendre dialogue sima ya ba répétitions 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Iyo. Tozali kokoba kotala ba série ya TV.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Te. Tolandaka algorithme yango.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Mbala mingi oyokaka liloba moko oyo ekoki kososolama te na elobeli ya bapaya oyo esalaka liloba moko to ndambo ya liloba to maloba mingi na elobeli ya bapaya? Oyo ekoki kozala liloba ya momesano (\"tableau\", \"biso\", \"bosoto\", \"sala\") to liloba oyo ebongisami na mobeko ya grammaire (\"vert koleka\", \"esalami\", \"ya ngai\"). Kangá maloba na motó lokola liloba oyo esalelami na likambo moko boye, kasi te lokola liloba oyo ezali na lolenge ya “verbe ya ntango eleki oyo ezali mbala na mbala te.”</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Libunga yango esalemaka awa ntango ozali kokanga mituya nyonso na motó na mbala moko. Mpe tango omeki koloba motango \"5\", ozali kotindama na makasi mpo na kotanga kobanda na motango \"1\" kino na motango \"5\".  Esengeli kokanga motángo mokomoko na motó ekeseni; okokutana na mituya “0” mpe “1” na sanza ya liboso ya koyekola monɔkɔ ya bapaya lokola mituya oyo bato mingi basalelaka, mpe motángo “9” ekokutana na yo nsima ya mwa basanza. Maloba “ngai”, “ya ​​ngai”, “kiti”, “ngai” ezali maloba minei ekeseni, ntina ya kosangisa yango ezali te.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Poná kaka maloba oyo bato mingi basengeli kokanga na motó na elobeli ya bapaya. Nsima ya komeka na yo ya liboso ya komikundola liloba moko na bokundoli na yo, soki na boumeli ya miniti 15 okutani lisusu te na liloba oyo na série moko ya televizyo, boye okobosana liloba oyo. Sima ya komeka na yo ya mibale ya komikundola liloba moko, okozala na ngonga soki 1 mpo na kokutana na liloba oyo na série ya TV, komeka ya misato ezali ngonga 8, komeka ya minei ezali ngonga 24. Elingi koloba ete liloba oyo esengeli kobima na ba séries ya télévision mbala mingi na boye ete obosana liloba oyo te. Soki mpepo yango ezwi mbangu koleka kilomɛtrɛ 180 na ngonga moko te, ekomata ata mokolo moko te.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Iyo. Oyoká mpenza liloba moko boye oyo eyebani te na elobeli ya bapaya mbala mingi. Meka koluka liloba oyo na sous-titre na monoko na yo ya mboka. Soki ozali na ntembe te ete ozwi liloba oyo ebongi na sous-titre moko na monɔkɔ ya mboka na yo, na nsima salá liloba yango mbala ya nsima. Soki ozali sûr, alors yoka eteni ya dialogue 1-2-3 fois esika liloba oyo ezali pona koyoka pe ko rappeler liloba oyo bien. Soki ezali mpenza liloba oyo bato mingi basalelaka na elobeli ya bapaya, boye okomona liloba oyo mbala na mbala. Nsima ya bokutani moko na moko na liloba oyo, eleko ya kobomba liloba oyo na mémoire na yo ekomata. Kotya likebi te na maloba oyo emonanaka mingi te! Bundisa mposa ya kokanga na motó maloba nyonso na monɔkɔ ya bapaya oyo ozali kokanga ntina na yango te! Ezali na ntina te! Soki ozali kozwa synonyme te mpo na komikundola liloba moko na kati ya 10-20 secondes, sima tika liloba oyo mpo na mbala ya sima.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Te. Bokende lisusu mosika na nzela ya algorithme.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Oyebi presque maloba nionso na langue étrangère, mais o comprendre ba dialogues te?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Iyo. Yango elingi koloba ete mokakatano yango ezali na boyokani na gramere. Na kati ya 20-30 secondes esengeli o analyser dialogue na série ya télévision, maloba nini ya bapaya pe ndenge nini maloba wana esali règle grammatique (“Soki.., alors..”, “Esengelaki bazala..”, “.. etongamaki..”). Soki omoni ete likambo oyo ezali mpasi mingi mpo na yo, boye sauter dialogue oyo mbala ya sima.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Soki ososoli maloba nini ya bapaya esalaka structure grammatique ya dialogue, tala mbala boni okutanaka na mobeko oyo ya grammaire (“I will,” “you won’t”). Soki okanisi ete omonaka rarement construction grammatique ya boye, alors kozongela dialogue oyo te na série ya télévision. Soki emonani na yo ete mbala mingi okutanaka na maloba ya gramere ya ndenge wana, boye yoká lisolo oyo na série ya televizyo mwa mbala mosusu. Yoká mingimingi malamu maloba oyo ezali na elobeli ya bapaya oyo esalaka mobeko ya gramere, mpe kobosana yango te lokola liloba moko, rime. Na ndakisa, lokola ndenge ya kobenga nimero na yo ya telefone. \"1, 2, 3, 4, 5\" eyokani malamu koleka \"5, 6, 2, 2\" to \"56, 22.\" Il faut oyoka \"5, 6, 2, 2\" tango molayi po o automatiser règle grammaire oyo. “Asengeli”, “Ozali na mposa mpo” ezali maloba mibale ekeseni.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Te. Tángá sous-titre mpe kobá kotala série ya televizyo.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Eteni oyo eleki mpasi esili! Tozali koluka koloba monoko ya bapaya.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Soki okanisi que ozali na niveau ekoki pona kotala ba séries ya TV simples, alors tala kaka ba séries ya TV pendant 1-2 heures par jour po o maintenir langue étrangère na mémoire na yo. Na yango, na kati ya 1-2 ans, okokoma na niveau ya compréhension ya ba chaînes ya télévision. Kasi soki olingi okoma noki na niveau ya likolo, alors to changer algorithme mua moke.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Osengeli koyoka ntango nyonso maloba oyo ezali na elobeli ya bapaya oyo esalaka gramere ya monɔkɔ ya bapaya. Kasi mpo na yango, motángo ya biteni ya bafilme ya televizyo oyo otalaka ekiti, mpe na yango bokoli ya maloba na yo etelemaka. Ndenge nini kosilisa mokakatano yango?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Talá bafilme ya televizyo oyo ezali na mikakatano mpo na kobakisa maloba na yo; Ko analyser grammaire te na ba séries oyo ya TV; Lekisa 70% ya temps na yo na ba séries TV oyo.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Mpo na koyekola gramere, salelá bafilme ya televizyo oyo ezali na mwa maloba oyo eyebani te ya monɔkɔ ya bapaya; kokanga maloba na motó te ntango ozali kotala bafilme yango ya televizyo; Lekisa 30% ya temps na yo na ba séries TV oyo.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Na niveau oyo okoki ko former elobeli na yo. Soki ozali kokanga ntina ya monɔkɔ ya bapaya te na nivo oyo olingi koloba, ekosɛnga okoba koyekola maloba mpe gramere.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Na ebandeli esengeli oloba sans ba fins ya ba noms, ba temps verbes, ba idiomes.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Salelá kaka maloba mpe mibeko ya gramere oyo omikundoli na kati ya 2-3 secondes ya liboso!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Kosalela mikanda ya kelasi mpe badiksionɛrɛ te!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Komitungisa te mpo na lolenge ya kobenga yango malamu!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Na ndakisa, olingi koloba fraze “Osengeli kokende na magazini mpe kosomba miliki”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Yo. Kuna. Mingi” ezali komeka na yo ya liboso ya koloba. Na nsima, ozali kolakisa na ngámbo ya magazini mpe epai ya milangi ya miliki oyo ezali na eloko te.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Mili. Esengeli osala\" - komeka na yo ya mibale na poso moko.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Yo. Teka. Somba. Miliki\" - na poso misato.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ntina ya kokanga na motó maloba ya bapaya oyo oyebi te mpe mibeko ya gramere awa!  Esengeli omeka koloba fraze yango mbala mingi, na nsima okoloba yango automatiquement.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Félicitations na bino! Ozali sikoyo molobi ya mboka. Koyoka maloba ya bapaya mpe koloba monoko ya bapaya esalemaka na bɔɔngɔ na yo kozanga ete makanisi na yo oyo ezali na makanisi ekɔta.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Tango okomi na niveau ya ba séries TV difficiles, okaboli ba séries ya TV te pona grammaire na ba séries ya TV pona vocabulaire. Tala ba séries ya TV na vitesse maximale, meka ko pause moins po otala ba séries ya TV ebele soki likoki ezali. Kasi esengeli o comprendre mingi ya ba dialogues na série ya TV po ozala intéressé. Memoriser kaka maloba ya bapaya oyo emonanaka mingi na ba dialogues chaque 2-5 minutes mpe analyser grammaire ya ba phrases incompréhensibles na série ya télévision chaque 3-10 minutes. Constamment vitesse, luka kosala ba arrêts moke...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Problème principal ya niveau oyo ezali que il faut omi forcer constamment po oyekola. Olingi kopema mpe kotala ba séries ya télévision, kasi okoki kosala yango te. Osengeli ntango nyonso koyoka malamu maloba ya bapaya ntango ozali kotala bafilme ya televizyo.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Ntango obandi kososola ba séries ya televizyo ya mindondo, ntango mosusu fungola ba chaînes ya ba sango ya poto. Ozali prêt ya kokende na niveau ya pasi mingi - niveau ya ba chaînes ya TV? Esengeli bo comprendre mingi ya dialogue na ba chaînes ya sango ya poto.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Mikolo ya liboso okozala na stupor en raison ya le fait que o comprendre ba discours étranger te na ba chaînes ya télévision ya poto. Zelá mwa moke. Mingi ya maloba ya bapaya oyo o comprendre te oyo oyokaka na TV ezali oyo oyebi vraiment déjà. Nsima ya mwa ntango okomona ete obandi kososola. Algorithme ya ba chaînes ya TV ezali ndenge moko na algorithme ya ba séries ya télévision complexes. Kotala kaka ba chaînes ya TV ya malembe to ya mpasi te, lokola “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Boyekoli ya nkota ya bapaya esili.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Preuve mathématique ya méthode na ngai ya koyekola minoko ya bapaya.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Yekola kaka monɔkɔ moko ya bapaya na mbala moko.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Koyekola monɔkɔ ya bapaya ntango molai te.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Yekola monoko ya bapaya mikolo nyonso.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Milɔngɔ́ ya jaune ezali maloba oyo babosani. Soki oyekoli monoko ya bapaya moke, pente ya courbe ekozala monene, okobosana maloba ya bapaya mingi (bolai ya liteya ya monoko ya bapaya ezali ngonga 2, ngonga 1 mpe miniti 30).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Line solide rouge ezali but na yo ya koyekola maloba 1000 na mikolo 100.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Molongo ya vert oyo ezali na ba points - bolai ya liteya ngonga 1 mokolo na mokolo; kokanga na motó maloba 1000 na mikolo 150 (ligne solide rouge + ligne jaune 1 heure).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Molongo ya bleu oyo ezali na ba points - bolai ya liteya ezali ngonga 0,5 mokolo na mokolo; kokanga na motó maloba 1000 na mikolo 400 (ligne solide rouge + ligne jaune 30 minutes).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ba applications</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Ba applications ya mokomi pona koteya compréhension ya koyoka pe koloba na monoko nionso ya bapaya.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Application Android pona ko pratiquer koloba na monoko ya bapaya.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Makambo mingi na ntina na application</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Mikakatano minene na boyekoli</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Maloba mingi oyo ezali na ntina te. Ntango obandi koyekola, osengeli kaka koyoka mpe kosalela maloba 100–300 oyo bato mingi basalelaka. Kasi na bomoi ya bato mpamba, oyokaka monɔkɔ ya bapaya mobimba na mbala moko. Mpo na yango, oyekolaka malɛmbɛmalɛmbɛ. 70–80% ya maloba ezali na ntina te na ebandeli - epekisaka komikundola maloba ya ntina. Application na biso elongolaka maloba oyo ezali na ntina te na maloba ya bapaya.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Ezali mpasi mpo na kozwa makomi ya kosepelisa. Ezali mpasi mpo na kozwa mikanda mpe basite Internet na monɔkɔ oyo ozali koyekola. Na application oyo okoki koyoka ba livres na ba sites nionso. Bakoki kutu kokoma yango na monɔkɔ ya misato oyo oyebi ata moke te.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Convenient mpo na kosala ngalasisi na mobembo. Lolenge malamu ya komeka koloba ezali ntango ozali kotambola to na nzela ya mosala. Mpo na koboya kotala écran, okoki ko contrôler application na nzela ya ba boutons na écouteurs, téléphone, souris Bluetooth, télécommande to joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Komibongisa mpo na mosala</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Poná bonene ya diksionɛrɛ. Monisá maloba boni olingi kopesa formasyo. Ndakisa, maloba 100–300. Kobosana te kofungola libongoli ya AI. Soki yango ezali te, mobongoli ya mbala na mbala (Google to Bing) akosala, oyo ayebi te ndenge ya kosala ete makomi ezala pɛtɛɛ.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Poná bolai ya fraze yango. Lakisa maloba ya moke mpe ya monene oyo application ekotanga na mbala moko. Mpo na kobanda, ezali malamu kopona maloba 2-5 (to ba hiéroglyphes).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Poná minɔkɔ. Monisá monɔkɔ ya mboka na yo mpe monɔkɔ ya bapaya oyo ozali koyekola.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Bobongisa ba contrôles. Pesa ba swipes to ba boutons na téléphone na yo mpe na écouteurs mpo na misala mibale: pesa mongongo ya fraze ya lelo na monoko ya bapaya; kende na fraze oyo elandi mpe pesa yango na mongongo na monoko na yo ya mboka (yango ezali lolenge malamu ya komeka).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ndenge ya kosala ngalasisi</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Finá esika nyonso na makomi na site Internet to na buku moko. Application ekotanga fraze ya liboso na monoko na yo ya mboka.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Meká koloba fraze oyo na mongongo makasi na monɔkɔ oyo ozali koyekola.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Finá na butɔ mpo na koyoka fraze yango na monɔkɔ ya bapaya. Kokanisa option na yo na option ya AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Finá na butɔ oyo elandi. Application ekotanga fraze oyo elandi na monoko na yo ya mboka.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Makambo ya kosalela</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Efungolaka ba sites na ba onglets na ba fichiers oyo ewutaka na appareil (FB2, EPUB, DOCX, TXT na ba archives).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Atangaka makomi na minoko ya mboka mpe ya bapaya na mbangu ekeseni. Okoki kolɛmbisa maloba ya bapaya mpo na kososola yango malamu.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Ebongoli makomi na nzela ya babongoli oyo batongami na kati to na nzela ya AI oyo oponi.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Ezali kosunga ba services oyo ekokani na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Esalaka na sima. Okoki kokanga écran, kotanga pe gestion ya texte ekolanda.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Esungaka contrôle ya ba boutons nionso: na téléphone, souris Bluetooth, télécommande to clavier.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Extension ya Chrome pona ko pratiquer compréhension ya koyoka ya elobeli ya bapaya.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Makambo mingi na ntina na application</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Mikakatano minene na koyekola minoko</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Na ebandeli ya formation, moto asengeli koyoka kaka maloba 100–300 oyo eyebani mingi. Kasi na elobeli ya momeseno maloba nyonso ya monɔkɔ ya bapaya eyokamaka. Mpo na yango, koyekola esalemaka malɛmbɛ mpenza. Na ebandeli, 70–80% ya maloba ezali na ntina te. Bakɔtaka kaka na komikundola maloba ya ntina. Yango wana, application na biso elongolaka maloba oyo ezali na ntina te na elobeli.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ezali na ba vidéos ya éducation esika kaka maloba ya pete nde eyokamaka. Kasi bazali mpenza kolɛmbisa, mpe bato batikaka koyekola. Okoki naino kozwa bavideo ya kosepelisa oyo ezali koteya mpo na minɔkɔ mitano oyo bato mingi balingaka mingi na mokili mobimba. Mpo na minoko mosusu yango ezali pene na kosalema te. Kasi bato balingaka koyekola minɔkɔ na video ya ndenge nyonso, na ndakisa oyo batalaka mokolo na mokolo.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Kobongisa</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Poná bonene ya diksionɛrɛ. Monisá maloba boni olingi kopesa formasyo. Na ndakisa, kobanda na maloba 100 tii 300.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Activer traduction ya AI. Oyo ezali likambo oyo esengeli. Soki AI ezali te, bobongoli mbala na mbala mpe kosala mongongo uta na Google to Bing ekosala.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Poná minɔkɔ. Tosɛngi yo omonisa monɔkɔ ya mboka na yo mpe monɔkɔ oyo ozali koyekola.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Botia etape ya kozongisa sima. Pona ngonga ya kozongisa nsima mpe ya kokende liboso. Mpo na ba débutants, option ya malamu ezali 1 seconde.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Ndenge ya kosala ngalasisi</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Finá esika nyonso na makomi na site Internet to na buku moko. Application ekotanga fraze ya liboso na monoko na yo ya mboka.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Meká koloba fraze oyo na mongongo makasi na monɔkɔ oyo ozali koyekola.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Finá na butɔ mpo na koyoka fraze yango na monɔkɔ ya bapaya. Kokanisa option na yo na option ya AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Finá na butɔ oyo elandi. Application ekotanga fraze oyo elandi na monoko na yo ya mboka.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Lisungi</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku mpe site Internet ezali ofele. Soki mayele yango esalisaki yo, yebisa basusu likambo yango to komela mokomi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Mokanda</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Ndenge nini okoki kokóma molobi ya mboka na biso ya minɔkɔ ya bapaya na boumeli ya sanza 4”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Bato oyo bakoki kosolola na bango</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Monɔkɔ ya site</h2>"
+    }
+  }
+}

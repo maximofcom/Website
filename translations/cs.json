@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "cs",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Přejděte na kapitoly knihy</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Rezervovat</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikace</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Podpora</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Jak se stát rodilým mluvčím cizích jazyků za 4 měsíce</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Nejrychlejší způsob výuky cizích jazyků.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Hlavní myšlenkou metody je rychle dosáhnout sluchového porozumění televizním kanálům, pochopení obecného významu, bez analýzy detailů. Celá kniha je níže: kliknutím na kapitolu ji rozbalíte.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Přečtěte si knihu</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Autorské aplikace</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Podpořte autora</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Rezervovat</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Nejrychlejší způsob výuky cizích jazyků.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Hlavní myšlenkou mé metody je rychle dosáhnout sluchového porozumění televizním kanálům, pochopení obecného významu, bez pochopení detailů. Neučíte se cizí jazyk, stáváte se rodilým mluvčím cizího jazyka. Televizní kanály mají vysokou rychlost a vysokou hustotu mluveného jazyka, což vám umožní dosáhnout maximální gramatiky a slovní zásoby. Na této úrovni je cizí jazyk udržován a bez námahy rozvíjen. A vaším cílem je dosáhnout této úrovně, jinak bude učení cizího jazyka trvat věčnost.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Dalším krokem je sledovat každý den co nejvíce televizních seriálů, filmů a televizních pořadů a snažit se porozumět detailům cizí řeči. Za šest měsíců budete rozumět až 80 procentům cizí řeči.  Za pár let navíc budete rozumět až 95 procentům cizí řeči. Po porozumění cizím televizním kanálům sluchem bude snadné naučit se číst, psát a mluvit cizím jazykem.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Nečtěte knihy ani titulky v cizím jazyce, pokud cizímu jazyku nerozumíte sluchem.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Knihy, titulky jsou mluvený jazyk převedený ze sluchového systému do systému vizuálního. Je to jako převedení vůně a chuti do textu: \"Banán jsou brambory a cukr.\" Psaný jazyk je jedním ze způsobů komprimace a přenosu mluveného jazyka, takže naučit se cizí jazyk tímto způsobem je nemožné. Porovnejte například velikosti malého dialogu ve filmu, který jste uložili jako soubor videa, zvukový soubor a textový soubor. Rozdíl mezi těmito soubory je tisícinásobný – myslíte si, že je to zbytečná informace?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Například fráze „Co dnes děláš?“ je jediný způsob, jak to můžete napsat. V mluvené řeči má tato fráze tisíce výslovností. Záleží na vlastnostech rodilého mluvčího:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Rodný jazyk</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Bydliště</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sociální postavení</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Vady řeči, nemoci</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Člověk je omezen spektrem svého rodného jazyka, to znamená, že mluví a slyší na určitých zvukových frekvencích. V souladu s tím pouze na těchto frekvencích může slyšet cizí jazyky a mluvit cizími jazyky.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingvistika redukuje nekonečný mluvený jazyk na malý počet slov a gramatická pravidla. Lingvistika přitom specificky komplikuje psaný jazyk, čímž se ještě více vzdalujeme od původního mluveného jazyka.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Co je hieroglyfické písmo? To je případ, kdy se pravopis slova a jeho přepis liší. A ukázalo se, že angličtina a arabština jsou také částečně hieroglyfické písmo, jako čínský jazyk. Jak je možné se takto naučit cizí jazyk?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Cizí písmena můžete číst, jak chcete, například písmeno „A“ jako písmeno „B“, písmeno „B“ jako „274“, písmeno „C“ jako „ABC“ a tak dále! To vám ale nezabrání v porozumění psanému cizímu jazyku. Tímto způsobem si vytvoříte vlastní verzi cizího jazyka, ale pokud budete chtít komunikovat s rodilým mluvčím cizího jazyka, nebudete si rozumět. Stává se to například, pokud se cizí jazyk učíte pomocí učebnic, tutoriálů, kde je fonetika cizího jazyka přibližně popsána zvuky vašeho rodného jazyka.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Je možné trénovat svaly jen psychicky? Proč si myslíte, že se tímto způsobem můžete naučit rozumět cizí řeči sluchem (pohyb ušních bubínků). Nebo se naučit mluvit cizím jazykem (pohyb svalů rtů a jazyka)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Skutečný „cizí jazyk“ znamená slyšet „cizí jazyk“ a nutně vidět „cizí jazyk“. Pokud posloucháte pouze cizí řeč, ale nevidíte celý kontext, pak přesně nevíte, co se děje. Z knihy máte uhodnout vše, ale popsat vše nelze. Vzniká tak problém, jak vybrat správný překlad pro cizí slovo z několika možností.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Pokud se učíte cizí jazyk prostřednictvím televizního seriálu s titulky v cizím jazyce, pak se ve skutečnosti učíte dva různé cizí jazyky současně - psaný jazyk a mluvený jazyk. A protože lidský zrakový systém je desetkrát výkonnější než sluchový, pamatujete si cizí slovo jako obrázek několika cizích písmen a zvukové slovo je tímto obrázkem potlačeno. Proto je velmi snadné naučit se číst v cizím jazyce a je nemožné naučit se poslouchat televizní seriály v cizím jazyce.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Která cizí slova byste si měli zapamatovat nyní, která slova později a která slova byste si nikdy neměli zapamatovat.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Nejtěžší věc při učení cizího jazyka je slovní zásoba. Téměř všechna cizí slova, která jste si zkusili zapamatovat, po chvíli zapomenete. Důvod je velmi jednoduchý, hlavní superschopností mozku je zapomenout. Váš rodný jazyk je také neustále zapomenut a regenerován, protože neustále posloucháte, mluvíte a přemýšlíte ve svém rodném jazyce. To znamená, že čím méně posloucháte, mluvíte a myslíte ve svém rodném nebo cizím jazyce, tím menší je vaše slovní zásoba.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Není možné si na poprvé zapamatovat cizí slovo! Každý pokus o zapamatování si cizího slova (čas strávený přibližně 5-30 sekund na slovo) nebo pokud toto cizí slovo uslyšíte ve filmech nebo textech (méně než sekunda na slovo), prodlouží „dobu uložení“ slova ve vaší paměti.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>První pokus zapamatovat si cizí slovo – „životnost uložení“ cizího slova ve vaší paměti je asi 15 minut (podívejte se na Wikipedii „Ebbinghaus Curve“.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Druhý pokus zapamatovat si cizí slovo nebo první rozpoznání cizího slova ve filmu či textu.. 1 hodina.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Třetí pokus zapamatovat si cizí slovo nebo druhé rozpoznání cizího slova ve filmu nebo textu.. 8 hodin.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Čtvrtý pokus zapamatovat si cizí slovo nebo třetí rozpoznání cizího slova ve filmu či textu.. 24 hodin.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Pozor na rozdíl v tom, jak dlouho trvá zapamatovat si jedno cizí slovo a jak dlouho trvá toto cizí slovo jednou zopakovat. Rozdíl je 100x, ale efekt stejný!!! Abyste proto neztráceli čas zapamatováním cizích slovíček, měli byste si neustále opakovat slovní zásobu. Co by mohlo být lepší než televizní zpravodajské kanály, které pro vás opakují 100–300 slov za minutu?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Proč jsou karty s cizími slovy k ničemu? Řekněme, že si chcete zapamatovat cizí slovo „papája“. Každý den čtete a slyšíte tisíc cizích slov. Frekvence tohoto slova v textu je jednou za 20 000 slov, to znamená, že toto slovo uvidíte jednou za tři týdny a po 15 minutách toto slovo zapomenete. Kolik takových slov máte? Skoro všechno...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Proto po mnoha letech studia cizího jazyka tvoří vaše slovní zásoba několik desítek slov. Pokud však sledujete televizní kanály rychlostí 100–200 slov za minutu několik hodin denně, můžete si vzpomenout na taková vzácná slova jako „papája“.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ukazuje se, že každé slovo má svou vlastní rychlost, když si toto slovo dokážete zapamatovat. Pokud je vaše rychlost porozumění poslechu nižší, pak toto slovo určitě zapomenete.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Jak se správně a rychle naučit cizí slovo.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Například si chcete zapamatovat cizí slovo „pták“. Ve vašem rodném jazyce toto cizí slovo zní zhruba jako „strom“, „červené“, „kolo“. \"Pták\" a \"strom\" nejsou dost dobré možnosti pro zapamatování slova. Ještě jeden pokus. Zdá se vám, že toto cizí slovo zní přibližně jako slova „práce“, „kuře“ ve vašem rodném jazyce. \"Kuře\" je skvělá možnost, jak si zapamatovat cizí slovo.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Je to, jako byste se neučili cizí jazyk, ale rozšířili svůj rodný jazyk o synonyma. A pak změnou své vnitřní frekvence přejdete z rodného jazyka do cizího, stejně jako přejdete z rodného jazyka do obscénního jazyka.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Jak byste odpověděli na otázku \"ha ha ha?\" (frekvence určitého cizího jazyka)? Myslím, že vaše odpověď by byla „la la la“.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramatika vám brání učit se cizí jazyk.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Musíte samostatně analyzovat cizí řeč a zapamatovat si každé „gramatické pravidlo“ jako jedno slovo. Velmi důležité, neměla by zde být žádná gramatika: přídavná jména, podstatná jména, 25. trpný tvar budoucího času. Když definujete slovo „práce“ jako sloveso, přetěžujete se zbytečnými informacemi, které vám brání učit se cizí jazyk. Vaším cílem není zapamatovat si gramatické pravidlo, ale trénovat, dokud se nestane zcela automatickým, jako ve vašem rodném mluveném jazyce.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramatika je pseudověda. Pokud se například v hovorové řeči často za číslem „26“ nachází číslo „5“, jedná se o gramatické pravidlo. Pokud se za číslem „26“ objeví další číslo, jedná se o výjimku nebo idiom. Gramatika tedy popisuje pouze 5-10 % mluveného jazyka. To znamená, že gramatika je matematika, která se skládá z dvaceti až třiceti číslic (a, m, s...), ale zde dva krát dva nerovná se čtyři.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Pokud se stane nemyslitelné a vy si zapamatujete veškerou gramatiku, nebudete schopni komunikovat s rodilými mluvčími. Viděli jste, jak pomalu lidé mluví pomocí gramatických knih? Je to proto, že jejich mozkové procesory jsou přetížené gramatickými pravidly. Proč tito lidé později mluví bez přestávky? Protože postupně automatizují gramatiku cizího jazyka. \"Rapování\" \"Rýmování\" \"MCing.\" \"La-la-la.\" Proč se učit nazpaměť všechnu matematiku cizího jazyka. Můžete začít hned rýmovat a postupně zvyšovat složitost gramatických pravidel.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Učte se vždy pouze jeden cizí jazyk.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Nebuď lakomý! Neučte se dva nebo více cizích jazyků současně, jinak se nenaučíte žádný jazyk. Příklad:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Pokud se naučíte dva cizí jazyky postupně, strávíte u každého cizího jazyka šest měsíců.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Pokud studujete dva cizí jazyky současně, strávíte tím 2 roky. Pokud studujete dva cizí jazyky současně, pak na tom strávíte 2 roky (počet cizích jazyků studovaných současně na mocninu dvou).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Každý den by mělo být 5-10 lekcí po 10-5 minutách.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Celkově by měla výuka trvat hodinu nebo více každý den! Dosáhněte minimálních intervalů mezi lekcemi. Čím delší je pauza mezi hodinami, tím více cizích slov je zapomenuto (viz Wikipedia „Ebbinghausova křivka“). 10 lekcí po 5 minutách je lepších než 5 lekcí po 10 minutách. Čím delší lekce, tím horší je vaše produktivita... Omezte dobu trvání lekce na maximálně 10-15 minut. Pokud jste překročili časové limity, určitě zastavte lekci a jděte se najíst, odpočinout si a hrát. Minimální délka lekce není omezena, jděte například na toaletu a zároveň tam sledujte svůj oblíbený seriál. Příklad:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Jednou týdně máte dvouhodinovou lekci cizího jazyka. Řekněme, že jste si zapamatovali 100 slov v jedné lekci. Ebbinghaus Curve odhaduje, že po týdnu si budete schopni vybavit asi 10-20 slov. Ale kvůli vaší snaze zapamatovat si příliš mnoho cizích slov najednou a velmi dlouhé lekci si budete moci zapamatovat pouze 0-5 slov.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Každý den máte pět lekcí po pěti minutách. Za den si zapamatujete 15 nových cizích slov a zopakujete si cizí slova z předchozích lekcí. Za týden si tak zapamatujete 100 cizích slov.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Všechny cizí jazyky mají stejné potíže.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Dalším fantastickým efektem mé metody je, že všechny cizí jazyky mají stejnou obtížnost. Čínština = angličtina = ruština = turečtina a tak dále. Zkusme spočítat:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Počet slov ve všech cizích jazycích je téměř stejný.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Složitost evropských a asijských jazyků je téměř stejná.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Podle mých zkušeností se nevzdělaní lidé učí cizí jazyky rychleji.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>V čem jsou východní jazyky obtížnější než jiné jazyky? Psaní! V evropských jazycích má každý zvuk své písmeno a v čínštině má každé slovo svůj vlastní znak, který je tisíckrát složitější. I při studiu „lehkých“ evropských jazyků čtení v cizím jazyce zcela potlačuje poslech s porozuměním; při učení čínštiny se vše změní v noční můru...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Jak je možné mluvit cizím jazykem, ale nerozumět cizímu jazyku sluchem?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Slyšeli jste, jak neobvykle mluví lidé, kteří se narodili neslyšící? I když ovládají každý pohyb jazyka, rtů, dýchání pro „správnou“ výslovnost každého zvuku, písmene, slova. Ale nikdy tu řeč neslyšeli! Proto se nesnažte mluvit cizím jazykem dříve, než tomuto cizímu jazyku porozumíte sluchem. Hloupí lidé vytvářejí paradox pomocí gramatických vzorců, kdy člověk „mluví“ cizím jazykem, ale nerozumí cizí řeči sluchem.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Opravdu potřebujete správnou výslovnost v cizím jazyce? Pokud ano, pak hodně poslouchejte a mluvte v cizím jazyce a váš mozek vyladí vaši výslovnost. Proč mluvíte svým rodným jazykem bez přízvuku?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Číst knihy nahlas, abyste si zlepšili výslovnost v cizím jazyce, je nuda.  A písničky jsou ta nejlepší volba! K procvičování výslovnosti jsem si vybral rap. Čím hlasitěji, tím lépe. Nemusíte se učit nazpaměť spoustu písniček. Stačí si zapamatovat jednu nebo dvě písničky v cizím jazyce, protože jazyk a rty trénujeme vyslovovat fonémy cizího jazyka.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Proč potřebujete vidět někoho mluvit cizím jazykem?  Když vidíte pohyby mluvčího, je pro vás snazší porozumět jeho řeči. Později, když se pokusíte mluvit cizím jazykem, budete tyto pohyby mluvčího nevědomě opakovat.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Neslyšíte nebo máte potíže se sluchem některé fonémy cizího jazyka?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Máte problém slyšet některá písmena nebo slova v cizím jazyce? Nebojte se, to vám nezabrání učit se cizí jazyk. Všimněte si například, jak vy sami zkreslujete svůj rodný jazyk. Nestudujte fonetiku cizího jazyka.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Viděli jste zajímavý experiment s textem, kde jsou všechna písmena ve slovech náhodná, kromě prvního a posledního písmena? Ale text je stále srozumitelný! To se děje i při učení cizího jazyka. Některá písmena cizího jazyka slyšíte okamžitě, některá začnete slyšet až po několika měsících.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Některé jazyky mají několik písmen, například vietnamština. Nebo několik písmen \"s\", jako například v ruštině. Jak vysvětlit rozdíl mezi nimi? Jediným východiskem je dlouhodobě sledovat a poslouchat cizí jazyk.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Chcete se naučit opravit své auto? Málokdy potřebujete auto opravit a naučit se to trvá dlouho. Obraťte se proto raději na autoservis. Chcete se naučit psát? Umíte alespoň psát jako umělá inteligence? Žádný..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Jakou úroveň cizího jazyka potřebuje uklízeč a překladatel?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Jakou úroveň cizího jazyka potřebujete? Chcete pracovat jako simultánní tlumočník v Číně nebo cestovat po Francii? Možná chcete všechny překvapit svou dokonalou výslovností, slovní zásobou čítající 100 milionů slov? Pokud potřebujete cizí jazyk pro každodenní komunikaci, pak vám školení a podpora nezabere mnoho času.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Pokud chcete pracovat v Saúdské Arábii nebo Číně na krátkou dobu, tak proč potřebujete arabštinu nebo čínštinu? Proč byste se měli šest měsíců učit cizí jazyk, když potřebujete cizí jazyk pouze na jeden rok?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Pokud se brzy chystáte vyrazit na delší dobu do zahraničí, pak co nejvíce trénujte poslech s porozuměním cizí řeči. Pár měsíců před odjezdem do jiné země aktivujte svou cizí řeč.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Pokud se chystáte za 1-2 roky odejít, pak také co nejvíce trénujte poslech s porozuměním cizí řeči. A když dosáhnete požadované úrovně cizího jazyka, musíte si cizí jazyk udržovat v paměti pomocí TV kanálů (pohotovostní režim). A také pár měsíců před odjezdem do jiné země aktivujte svou řeč.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Věková hranice 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Tvrzení, že se děti učí cizí jazyk rychleji než dospělí, je nesmysl. Dospělí rychleji analyzují gramatiku a rychleji si zapamatují cizí slova. Myslím, že to je důvod, proč by se děti do 14-15 let neměly učit cizí jazyky. Děti stráví 7–10 let v prostředí svého rodného jazyka, aby dosáhly úrovně, které dospělí dosahují za šest měsíců. Pokud rodiče nebo vrstevníci nejsou rodilí mluvčí, pak děti nebudou umět cizí jazyk. Netrapte své děti cizími jazyky! Pokud si nejste jisti, že se vaše děti chystají studovat nebo pracovat do jiné země, pak je do učení cizího jazyka nenuťte.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmy pro trénování slovní zásoby, gramatiky, poslech v cizím jazyce a mluvení v cizím jazyce.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Pokud se chcete naučit cizí jazyk, nepoužívejte filmy, podcasty, používejte pouze televizní seriály, anime. Protože každý film, karikatura má svůj vlastní jedinečný slovník. A nejběžnější slova cizího jazyka musíte dlouho poslouchat, abyste si tato slova zapamatovali. Sledovali jste například film o lékařích a zapamatovali jste si slovo „stetoskop“ v cizím jazyce. Pak se podíváte na film o dinosaurech a slovo „stetoskop“ je zapomenuto. V důsledku toho jste ztratili 10-30 sekund.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ne všechny televizní seriály jsou vhodné pro výuku cizího jazyka. Pokud se učíte americkou angličtinu, ignorujte všechny televizní pořady s britským a italským přízvukem. Je to stejné, jako když se učíte 2-3-4 cizí jazyky současně. Nejprve se musíte naučit americkou angličtinu, poté se můžete snadno naučit britské a indické přízvuky.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Moje metoda používá pouze jeden titulek:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>První titulky jsou původní titulky, které jsou přeloženy jakýmkoli online překladačem (například automatickým překladem z YouTube) do vašeho rodného jazyka. Online překladač má někdy problémy s gramatikou. Online Translator však dělá dobrý překlad slov, přičemž bere v úvahu obecný kontext.  To nám ušetří hádání překladu slov z 10-20 možností ve slovníku. A hlavně vaše zbytečné pokusy zapamatovat si všechny možnosti překladu cizího slova. Je velmi důležité, aby pořadí přeložených slov v titulku bylo téměř stejné jako v původním videu. A co je nejdůležitější, nemůžete číst v cizím jazyce: slovníky, originální titulky, knihy, pokud jste nedosáhli úrovně poslechu zahraničních televizních kanálů.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Druhé titulky jsou původní titulky. Využijte je například u mezinárodních přijímacích zkoušek.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Než se naučíte cizí jazyk, vyberte si televizní seriál s vysokou hustotou dialogů. Pokud se jedná o neznámý televizní seriál, sledujte jej trochu ve svém rodném jazyce, abyste zhodnotili kvalitu, složitost a hustotu dialogů v seriálu.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabulka ukazuje televizní seriál, který jsem používal k učení angličtiny. Pokuste se snížit počet přechodů z jednoduchých televizních seriálů na složité televizní kanály. Postupně ale zvyšujte obtížnost televizních seriálů, aby nových slovíček a gramatických pravidel nebylo příliš mnoho.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Slovník.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Řeč.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Vstupní úroveň.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Televizní seriál Alf, přátelé.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Televizní seriál Alf a přátelé.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Průměrná úroveň.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Televizní seriál American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>série Dva a půl chlapa.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>série Dva a půl chlapa.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Vysoká úroveň.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Televizní seriál Simpsonovi, Teorie velkého třesku.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Plynulý poslech s porozuměním televizních kanálů.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Pokud jste nenašli seriál nebo anime v požadovaném cizím jazyce, použijte jakékoli video s titulky (Youtube, Netflix, umělá inteligence).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Není potřeba sledovat televizní seriály od začátku až do poslední sezóny, nebo úplně rozumět televizním seriálům sluchem. Někdy sledujte složitější televizní seriály nebo zahraniční televizní kanály; pokud rozumíte obecnému významu dialogů, přejděte na další úroveň složitosti televizního seriálu. Například po čtyřech sezónách Přátel začnete chápat většinu dialogů v Teorii velkého třesku a pak se vrhnete na Teorii velkého třesku. A pokud jste po pěti sezónách Simpsonových začali chápat politické komentátory na CNN, přejděte na nejvyšší úroveň...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Učení cizího jazyka pomocí jednoho televizního seriálu mě nudilo, a tak jsem současně sledoval 3-5 stejně složitých televizních seriálů, mezi kterými jsem každých 2-5 minut přepínal. Například televizní seriál „Dva a půl chlapa“ je co do složitosti stejný jako televizní seriál „Přátelé“ a „Americký táta“ je přibližně stejný jako „Rodinný chlap“.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Úroveň \"Chaos\". Při učení cizího jazyka jsou těžké jen první 2-3 měsíce.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Měli byste si vybrat nejjednodušší televizní seriál, abyste se naučili cizí jazyky. Na této úrovni nerozumíme tomu, kde je začátek a konec slov v cizí řeči. Pokud rozumíte trochu dialogu v televizním seriálu, pak určitě pokračujte ve sledování televizního seriálu, nemusíte hledat všechna slova, kterým nerozumíte, ve slovníku. Pokud dialogu nerozumíte, přetočte video 1-2-3krát zpět. Dlouhé dialogy rozdělte do 1-2 sekundových segmentů, například tam, kde se herec zastaví nebo nadechne. Následuje následující algoritmus:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Rozuměli jste dialogu po 1-2-3 opakováních?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ano. Pokračujeme ve sledování televizního seriálu.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ne. Postupujeme podle algoritmu.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Slyšíte často v cizí řeči nesrozumitelné slovo, které tvoří v cizí řeči slovo nebo půl slova nebo několik slov? Může se jednat o standardní slovo (\"stůl\", \"my\", \"špinavé\", \"dělat\") nebo slovo, které je upraveno gramatickým pravidlem (\"zelenější\", \"hotovo\", \"moje\"). Zapamatujte si slova jako slovo použité v konkrétní situaci, a ne jako slovo ve tvaru „slovesa nepravidelného minulého času“.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Stejná chyba se zde stane, když si zapamatujete všechna čísla najednou. A když se pokusíte vyslovit číslo „5“, jste nuceni počítat od čísla „1“ do čísla „5“.  Každé číslo musí být uloženo samostatně; s čísly „0“ a „1“ se setkáte v prvním měsíci výuky cizího jazyka jako s nejčastějšími čísly a s číslem „9“ se vám objeví o pár měsíců později. Slova „já“, „moje“, „židle“, „já“ jsou čtyři různá slova, není třeba je seskupovat.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Vybírejte pouze nejběžnější slova, která si zapamatujete v cizí řeči. Po prvním pokusu zapamatovat si slovo ve své paměti, pokud do 15 minut znovu nenarazíte na toto slovo v televizním seriálu, pak toto slovo zapomenete. Po druhém pokusu zapamatovat si slovo budete mít asi 1 hodinu na to, abyste se s tímto slovem setkali v televizním seriálu, třetí pokus je 8 hodin, čtvrtý pokus je 24 hodin. To znamená, že toto slovo by se mělo v televizních seriálech objevovat dostatečně často, abyste na něj nezapomněli. Pokud letadlo nenabere rychlost nad 180 kilometrů za hodinu, nikdy nevzlétne.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ano. Nějaké neznámé slovo v cizí řeči jste už určitě několikrát slyšeli. Zkuste najít toto slovo v podtitulu ve vašem rodném jazyce. Pokud si nejste jisti, že jste v titulku ve svém rodném jazyce našli správné slovo, příště toto slovo přeskočte. Pokud jste si jisti, poslouchejte 1-2-3krát tu část dialogu, kde se toto slovo nachází, abyste toto slovo dobře slyšeli a zapamatovali si. Pokud je to opravdu běžné slovo v cizí řeči, pak toto slovo uvidíte znovu a znovu. Po každém setkání s tímto slovem se doba uložení tohoto slova ve vaší paměti prodlouží. Nevšímejte si vzácných slov! Bojujte s nutkáním zapamatovat si všechna slova v cizím jazyce, kterému nerozumíte! To je k ničemu! Pokud nemůžete najít synonymum pro zapamatování slova do 10-20 sekund, nechte si toto slovo na příště.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ne. Posuňte se dále v algoritmu.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Znáte téměř všechna slova v cizím jazyce, ale nerozumíte dialogům?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ano. To znamená, že problém souvisí s gramatikou. Během 20-30 sekund musíte analyzovat dialog v televizním seriálu, jaká cizí slova a jak tato slova tvoří gramatické pravidlo („Pokud.., pak..“, „Měli by...“, „.. byl postaven...“). Pokud máte pocit, že je to pro vás příliš obtížné, pak tento dialog příště přeskočte.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Pokud rozumíte tomu, která cizí slova tvoří gramatickou strukturu dialogu, zhodnoťte, jak často se s tímto gramatickým pravidlem (\"budu\", \"nebudeš\") setkáváte. Pokud si myslíte, že takovou gramatickou konstrukci vidíte jen zřídka, pak tento dialog v televizním seriálu neopakujte. Pokud se vám zdá, že se s takovými gramatickými výrazy často setkáváte, pak si tento dialog v televizním seriálu ještě párkrát poslechněte. Zvláště pozorně poslouchejte slova v cizí řeči, která tvoří gramatické pravidlo, a zapamatujte si je jako jedno slovo, rým. Například, jako je výslovnost vašeho telefonního čísla. „1, 2, 3, 4, 5“ zní lépe než „5, 6, 2, 2“ nebo „56, 22“. Musíte poslouchat \"5, 6, 2, 2\" po dlouhou dobu, abyste toto gramatické pravidlo zautomatizovali. „Musí“, „Potřebuješ, protože“ jsou dvě různá slova.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ne. Přečtěte si titulky a pokračujte ve sledování televizního seriálu.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Nejtěžší část je za námi! Snažíme se mluvit cizím jazykem.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Pokud si myslíte, že máte dostatečnou úroveň na sledování jednoduchých televizních seriálů, pak stačí sledovat televizní seriály 1-2 hodiny denně, abyste si uchovali cizí jazyk v paměti. Během 1-2 let tak dosáhnete úrovně porozumění televizním kanálům. Pokud se ale chcete rychle dostat na nejvyšší úroveň, změňme trochu algoritmus.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Musíte neustále poslouchat slova v cizí řeči, která tvoří gramatiku cizího jazyka. Ale kvůli tomu klesá počet sledovaných epizod televizních seriálů, a proto se zastaví růst vaší slovní zásoby. Jak tento problém vyřešit?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Sledujte náročné televizní seriály, abyste si rozšířili slovní zásobu; Neanalyzujte gramatiku v těchto televizních seriálech; Věnujte 70 % svého času těmto televizním seriálům.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Ke studiu gramatiky používejte televizní seriály s malým počtem neznámých slov cizího jazyka; nepamatujte si slova při sledování těchto televizních seriálů; Věnujte těmto televizním seriálům 30 % svého času.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Na této úrovni můžete trénovat svou řeč. Pokud nerozumíte cizímu jazyku na úrovni, kterou chcete mluvit, budete se muset nadále učit slovní zásobu a gramatiku.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Na začátku byste měli mluvit bez koncovek podstatných jmen, slovesných časů, idiomů.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Používejte pouze slova a gramatická pravidla, která jste si zapamatovali během prvních 2-3 sekund!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Nepoužívejte učebnice a slovníky!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Nedělejte si starosti se správnou výslovností!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Chcete například říci frázi „Měli byste jít do obchodu a koupit mléko“:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ty. Tam. Velmi,\" je váš první pokus říct. Dále ukážete směrem k obchodu a směrem k prázdným lahvím mléka.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Mléko. Musíte\" - váš druhý pokus za týden.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"You. Sell. Shop. Milk\" - za tři týdny.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Není třeba se zde učit neznámá cizí slova a gramatická pravidla!  Musíte zkusit frázi vyslovit několikrát, pak ji řeknete automaticky.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Gratuluji! Nyní jste rodilý mluvčí. Poslech cizí řeči a mluvení cizím jazykem zpracovává váš mozek bez účasti vaší vědomé mysli.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Když se dostanete na úroveň obtížných televizních seriálů, neoddělujete televizní seriály pro gramatiku a televizní seriály pro slovní zásobu. Sledujte televizní seriály maximální rychlostí, snažte se méně pozastavovat, abyste sledovali co nejvíce televizních seriálů. Ale musíte porozumět většině dialogů v televizním seriálu, aby vás zaujal. Každé 2-5 minut si zapamatujte pouze nejčastější cizí slova v dialozích a každých 3-10 minut analyzujte gramatiku nesrozumitelných vět v televizním seriálu. Neustále zrychlujte, snažte se dělat méně zastávek...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Hlavním problémem této úrovně je, že se musíte neustále nutit učit se. Chcete si odpočinout a sledovat televizní seriály, ale nemůžete to udělat. Při sledování televizních seriálů musíte neustále pozorně poslouchat cizí řeč.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Když začnete rozumět složitým televizním seriálům, občas si zapněte zahraniční zpravodajské kanály. Jste připraveni přejít na nejtěžší úroveň - úroveň televizních kanálů? Měli byste rozumět většině dialogů na zahraničních zpravodajských kanálech.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Prvních pár dní budete strnulí kvůli tomu, že nerozumíte cizí řeči na zahraničních televizních kanálech. Počkejte trochu. Většina cizích slov, kterým nerozumíte a která slyšíte v televizi, jsou ta, která už vlastně znáte. Po chvíli budete mít pocit, že jste začali chápat. Algoritmus pro televizní kanály je stejný jako algoritmus pro složité televizní seriály. Jen se nedívejte na pomalé nebo obtížné televizní kanály, jako jsou „Discovery Channel“, „Sport“, „News World India“.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Výuka cizích jazyků je ukončena.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematický důkaz mé metody učení cizích jazyků.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Učte se vždy pouze jeden cizí jazyk.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Neučte se cizí jazyk dlouho.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Učte se cizí jazyk každý den.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Žluté čáry jsou zapomenutá slova. Čím méně se učíte cizí jazyk, tím větší je sklon křivky, tím více cizích slov zapomenete (délka lekce cizího jazyka je 2 hodiny, 1 hodina a 30 minut).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Červená plná čára je vaším cílem naučit se 1000 slov za 100 dní.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Zelená tečkovaná čára - délka lekce 1 hodina každý den; zapamatování 1000 slov za 150 dní (červená plná čára + žlutá čára 1 hodina).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Modrá tečkovaná čára - délka lekce je 0,5 hodiny každý den; zapamatování 1000 slov za 400 dní (červená plná čára + žlutá čára 30 minut).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikace</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Autorská aplikace pro výuku poslechu s porozuměním a mluvení v libovolném cizím jazyce.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android aplikace pro procvičování mluvení v cizím jazyce.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Více o aplikaci</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Hlavní problémy v učení</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Příliš mnoho zbytečných slov. Když se začnete učit, stačí slyšet a používat 100–300 nejběžnějších slov. Ale v běžném životě slyšíte celý cizí jazyk najednou. Díky tomu se učíte pomalu. 70–80 % slov není na začátku potřeba – narušují zapamatování důležitých slov. Naše aplikace odstraňuje zbytečná slova z cizí řeči.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Je těžké najít zajímavé texty. Je těžké najít knihy a webové stránky v jazyce, který se učíte. V této aplikaci můžete poslouchat jakékoli knihy a stránky. Mohou být dokonce napsány ve třetím jazyce, který vůbec neznáte.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Pohodlné trénovat na cestách. Řeč si nejlépe procvičíte při chůzi nebo cestou do práce. Abyste se nemuseli dívat na obrazovku, můžete aplikaci ovládat pomocí tlačítek na sluchátkách, telefonu, Bluetooth myši, dálkovém ovladači nebo joysticku.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Příprava na práci</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Vyberte velikost slovníku. Uveďte, kolik slov chcete trénovat. Například 100–300 slov. Nezapomeňte zapnout překlad AI. Bez něj se obejde běžný překladač (Google nebo Bing), který si neumí text zjednodušit.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Vyberte délku fráze. Zadejte minimální a maximální počet slov, která aplikace přečte najednou. Pro začátek je lepší zvolit 2-5 slov (nebo hieroglyfů).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Vyberte jazyky. Uveďte svůj rodný jazyk a cizí jazyk, který studujete.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Nastavte ovládací prvky. Přiřaďte tahy nebo tlačítka na telefonu a sluchátkách pro dvě akce: vyslovte aktuální frázi v cizím jazyce; přejděte na další frázi a vyslovte ji ve svém rodném jazyce (to je nejlepší způsob, jak si ji procvičit).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Jak trénovat</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klepněte kamkoli do textu na webu nebo v knize. Aplikace přečte první frázi ve vašem rodném jazyce.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Zkuste tuto frázi vyslovit nahlas v jazyce, který se učíte.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kliknutím na tlačítko uslyšíte tuto frázi v cizím jazyce. Porovnejte svou možnost s možností AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klikněte na další tlačítko. Aplikace přečte další frázi ve vašem rodném jazyce.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Funkce aplikace</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Otevírá weby na kartách a souborech ze zařízení (FB2, EPUB, DOCX, TXT a archivy).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Čte text v rodném a cizím jazyce různou rychlostí. Cizí řeč můžete zpomalit, abyste jí lépe rozuměli.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Překládá text pomocí vestavěných překladačů nebo pomocí AI dle vašeho výběru.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Podporuje služby kompatibilní s OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Funguje na pozadí. Obrazovku můžete vypnout, čtení a správa textu bude pokračovat.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Podporuje ovládání libovolných tlačítek: na telefonu, Bluetooth myši, dálkovém ovladači nebo klávesnici.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Rozšíření Chrome pro procvičování poslechu s porozuměním cizí řeči.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Více o aplikaci</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Hlavní problémy při výuce jazyků</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Na začátku tréninku by měl člověk slyšet pouze 100–300 nejčastějších slov. Ale v běžné řeči jsou slyšet všechna slova cizího jazyka. Z tohoto důvodu je učení velmi pomalé. Na začátku není potřeba 70–80 % slov. Zasahují pouze do zapamatování hlavních slov. Naše aplikace proto odstraňuje z řeči nepotřebná slova.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Existují naučná videa, kde zaznívají jen jednoduchá slova. Ale jsou velmi nudné a lidé přestávají studovat. Stále můžete najít zajímavá výuková videa pro pět nejpopulárnějších jazyků na světě. U jiných jazyků je to téměř nemožné. Lidé se však chtějí učit jazyky z jakéhokoli videa, například z těch, které sledují každý den.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Příprava</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Vyberte velikost slovníku. Uveďte, kolik slov chcete trénovat. Například od 100 do 300 slov.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Povolit překlad AI. To je nutnost. Bez umělé inteligence bude fungovat běžný překlad a hlasové ovládání od Googlu nebo Bingu.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Vyberte jazyky. Uveďte prosím svůj rodný jazyk a jazyk, který studujete.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Nastavte krok přetáčení. Vyberte čas převíjení vzad a vpřed. Pro začátečníky je nejlepší volba 1 sekunda.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Jak trénovat</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klepněte kamkoli do textu na webu nebo v knize. Aplikace přečte první frázi ve vašem rodném jazyce.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Zkuste tuto frázi vyslovit nahlas v jazyce, který se učíte.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kliknutím na tlačítko uslyšíte tuto frázi v cizím jazyce. Porovnejte svou možnost s možností AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klikněte na další tlačítko. Aplikace přečte další frázi ve vašem rodném jazyce.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Podpora</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Kniha a webové stránky jsou zdarma. Pokud vám metoda pomohla, řekněte o ní ostatním nebo napište autorovi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Rezervovat</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">„Jak se stát rodilým mluvčím cizích jazyků za 4 měsíce“</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontakty</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Jazyk stránek</h2>"
+    }
+  }
+}

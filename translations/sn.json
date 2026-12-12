@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "sn",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Enda kuzvitsauko zvemabhuku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Book</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Applications</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Support</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Maitiro ekuva mutauri wekunze wemitauro yekunze mumwedzi ye4</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Iyo inokurumidza nzira yekudzidza mitauro yekunze.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Pfungwa huru yeiyo nzira ndeyekukurumidza kuwana kunzwisisa kwekunzwa kweterevhizheni chiteshi, kunzwisisa zvazvinoreva, pasina kuongorora izvo. Bhuku rose riri pazasi: baya pachitsauko kuti uwedzere.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Verenga bhuku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Zvikumbiro zvemunyori</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Tsigira munyori</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Book</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Iyo inokurumidza nzira yekudzidza mitauro yekunze.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Pfungwa huru yenzira yangu ndeyekukurumidza kuwana nzwisiso yeaural yeterevhizheni chiteshi, kunzwisisa zvazvinoreva, pasina kunzwisisa zvakadzama. Iwe haudzidze mutauro wekunze, unova mutauri weimwe mutauro. Nhepfenyuro dzeTerevhizheni dzine kumhanya kwakanyanya uye yakakwira density yemutauro unotaurwa, izvo zvinokutendera iwe kuti uwane yakanyanya girama uye mazwi. Panhanho iyi, mutauro wekunze unochengetedzwa uye kukudziridzwa zvisingaite. Uye chinangwa chako ndechekusvika padanho iri, kana zvisina kudaro kudzidza mutauro wekunze kunotora zvachose.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Danho rinotevera nderekuona akawanda maTV, mabhaisikopo, uye zvirongwa zveTV zuva rega rega, uchiedza kunzwisisa zvese zvekutaura kwekunze. Mumwedzi mitanhatu iwe uchanzwisisa kusvika ku80 muzana yekutaura kwekunze.  Mumamwe makore mashoma, iwe uchanzwisisa kusvika ku95 muzana yekutaura kwekunze. Mushure mekunzwisisa nzira dzekunze dzeTV nenzeve, zvichava nyore kudzidza kuverenga, kunyora uye kutaura mumwe mutauro.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Usaverenge mabhuku kana zvinyorwa zvishoma mumutauro wekunze kana iwe usinganzwisise mutauro wekunze nenzeve.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Mabhuku, zvinyorwa zvidiki mitauro inotaurwa yakashandurwa kubva kuodhiyo system kuenda kune yekuona system. Zvakafanana nekushandura kunhuwa uye kuravira kuita zvinyorwa: \"Banana i mbatatisi uye shuga.\" Mutauro wakanyorwa ndeimwe yenzira dzekumanikidza uye kutumira mutauro unotaurwa, saka kudzidza mutauro wekunze nenzira iyi hazvigoneke. Semuenzaniso, enzanisa saizi yediki hurukuro mubhaisikopo rawakachengeta sevhidhiyo faira, redhiyo faira, uye chinyorwa faira. Musiyano uripo pakati pemafaira aya zviuru zvenguva - unofunga kuti iyi iruzivo rusina basa here?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Somuenzaniso, mutsara wokuti “Uri kuitei nhasi?” ndiyo chete nzira yaunganyora nayo. Mumutauro unotaurwa, mutsara uyu une zviuru zvemataurirwo. Zvinoenderana nehunhu hwemukurukuri:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Mutauro wechizvarwa</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Nzvimbo yekugara</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Mamiriro evanhu</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Kusagona kutaura, zvirwere</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Munhu anoganhurirwa nokuwanda kwomutauro wake waakaberekerwa, ndiko kuti, anotaura nokunzwa pane mamwe manzwi. Saizvozvo, chete pama frequency aya anogona kunzwa mitauro yekunze uye kutaura mitauro yekunze.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistics inoderedza mutauro usingaperi unotaurwa kusvika kumazwi mashoma uye mitemo yegirama. Panguva imwecheteyo, mitauro inonyatso kuomesa mutauro wakanyorwa, izvo zvinotiendesa kure kure nemutauro wepakutanga unotaurwa.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Chii chinonzi hieroglyphic kunyora? Apa ndipo panosiyana zviperengo zvezwi nekunyorwa kwaro. Uye zvinoitika kuti Chirungu neArabic zvakare mune chikamu hieroglyphic kunyora, semutauro weChinese. Zvinokwanisika sei kudzidza mumwe mutauro nenzira iyi?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Iwe unogona kuverenga mabhii ekunze sezvaunoda, akadai setsamba \"A\" setsamba \"B\", tsamba \"B\" se \"274\", tsamba \"C\" se \"ABC\" zvichingodaro! Asi izvi hazvizokutadzise kunzwisisa mutauro wekunze wakanyorwa. Nenzira iyi, iwe unogadzira yako yega vhezheni yemutauro wekunze, asi kana iwe uchida kutaurirana neakaberekerwa mutauri wemumwe mutauro, haugone kunzwisisa mumwe nemumwe. Izvi zvinoitika, semuenzaniso, kana iwe ukadzidza mutauro wekune imwe nyika nerubatsiro rwemabhuku ezvinyorwa, tutorials, uko mafonetiki emumwe mutauro anenge akatsanangurwa nemanzwi emutauro wako.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Zvinoita here kudzidzisa tsandanyama dzako nepfungwa chete? Sei uchifunga kuti nenzira iyi iwe unogona kudzidza kunzwisisa mutauro wekunze nenzeve (kufamba kweeardrums). Kana kudzidza kutaura mutauro wokumwe (kufamba kwemhasuru dzemiromo norurimi)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>\"Mutauro wekunze\" chaiwo unoreva kunzwa \"mutauro wekunze\" uye zvechokwadi kuona \"mutauro wekunze\". Kana iwe uchingoteerera kune imwe nyika kutaura, asi usingaone mamiriro akazara, saka iwe hauzive chaizvo zviri kuitika. Iwe unofanirwa kufungidzira zvese kubva mubhuku, asi hazvibviri kutsanangura zvese. Izvi zvinomutsa dambudziko rekusarudza shanduro chaiyo yezwi rekunze kubva pane zvakawanda zvingasarudzwa.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kana iwe ukadzidza mutauro wekunze kuburikidza neterevhizheni yakatevedzana ine subtitles mumutauro wekune imwe nyika, saka, chokwadi, uri kudzidza mitauro miviri yekunze panguva imwe chete - mutauro wakanyorwa uye mutauro unotaurwa. Uye nemhaka yokuti gadziriro yemaziso yomunhu ine simba rakapetwa kagumi kupfuura gadziriro yokunzwa, unorangarira shoko rechienzi semufananidzo wemavara akawanda edzimwe nyika, uye izwi rokuteerera rinotsikirirwa nemufananidzo uyu. Naizvozvo, zviri nyore zvikuru kudzidza kuverenga mumutauro wokumwe, uye hazvibviri kudzidza kuteerera nhevedzano yeterevhizheni mumutauro wokumwe.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Ndeapi mazwi ekunze aunofanira kubata nemusoro ikozvino, ndeapi mazwi gare gare, uye ndeapi mazwi ausingafaniri kuyeuka nemusoro.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Chinhu chakanyanya kuoma kana uchidzidza mutauro wekunze ndeye mazwi. Anenge ese mazwi ekunze awakaedza kurangarira, unokanganwa mushure mechinguva. Chikonzero cheizvi chiri nyore kwazvo, simba guru rehuropi kukanganwa. Mutauro wako wekuzvarwa unogara uchikanganikwa uye uchivandudzwa nekuti unogara uchiteerera, uchitaura uye uchifunga mumutauro wako. Ndiko kuti, kana uchiteerera zvishoma, kutaura uye kufunga mumutauro wako wekuzvarwa kana wekunze, ndiko kudiki kwemazwi ako.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Hazvibviri kuyeuka izwi rekunze kekutanga! Kuedza kwese kwaunoita kurangarira izwi rekunze (nguva inopedzwa ingangoita 5-30 masekonzi pashoko) kana kana iwe ukanzwa iri izwi rekunze mumafirimu kana zvinyorwa (pasi pesekondi pazwi) rinowedzera \"nguva yekuchengetedza\" yeshoko mundangariro mako.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Kuedza kwekutanga kurangarira izwi rekunze - \"hupenyu hwekuchengetera\" hweizwi rekunze mundangariro mako ingangoita maminetsi gumi nemashanu (tarisa Wikipedia \"Ebbinghaus Curve\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Kuedza kwechipiri kuyeuka izwi rekunze kana yekutanga kuzivikanwa kwezwi rekunze mufirimu kana chinyorwa.. 1 awa.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Kuedza kwechitatu kuyeuka izwi rekunze kana kuzivikanwa kwechipiri kwezwi rekunze mufirimu kana zvinyorwa.. 8 maawa.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Kuedza kwechina kuyeuka izwi rekunze kana kuzivikanwa kwechitatu kwezwi rekunze mufirimu kana chinyorwa.. Maawa makumi maviri nemana.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Ngwarira mutsauko wekuti zvinotora nguva yakareba sei kuyeuka izwi rekunze uye kuti zvinotora nguva yakareba sei kudzokorora izwi rekunze iri kamwe. Musiyano ndewe zana nguva, asi mhedzisiro yacho yakafanana !!! Naizvozvo, kuti usatambisa nguva nemusoro mazwi ekunze, unofanirwa kugara uchiongorora mazwi ako. Chii chingave chiri nani kupfuura chiteshi chenhau dzeTV chinodzokorora 100-300 mazwi paminiti kwauri?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Sei makadhi ane mazwi ekunze asina maturo? Ngatiti iwe unoda kurangarira izwi rekunze \"papaya\". Zuva rega rega unoverenga uye unonzwa chiuru chemazwi ekunze. Kuwanda kwezwi iri muchinyorwa kamwechete pamashoko e20,000, ndiko kuti, iwe uchaona izwi iri kamwe chete mavhiki matatu uye uchakanganwa izwi iri mushure memaminitsi gumi nemashanu. Une mazwi mangani akadaro? Zvinenge zvese...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ndicho chikonzero, mushure memakore akawanda ekudzidza mumwe mutauro, mazwi ako ane gumi nemaviri mazwi. Asi kana iwe ukatarisa chiteshi cheterevhizheni nekumhanya kwe100-200 mazwi paminiti kwemaawa akati wandei pazuva, saka unogona kuyeuka zvisingawanzo mazwi se \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Zvinoitika kuti izwi rimwe nerimwe rine kumhanya kwaro kana iwe uchigona kubata izwi iri nemusoro. Kana kukurumidza kwekunzwisisa kwako kwekuteerera kwakadzikira, saka uchakanganwa izwi iri.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Nzira yekudzidza izwi rekunze nenzira kwayo uye nekukurumidza.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Semuenzaniso, iwe unoda kuyeuka izwi rekunze \"shiri\". Mumutauro wako, izwi rekunze rinoita se \"muti\", \"tsvuku\", \"vhiri\". \"Shiri\" uye \"muti\" hazvina kunaka zvakakwana sarudzo dzekuyeuka izwi nemusoro. Imwezve kuedza. Zvinoita kwauri kuti izwi rekunze rinonzwika senge mazwi \"basa\", \"huku\" mumutauro wako. \"Chicken\" isarudzo huru yekubata nemusoro izwi rekunze.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Zvakaita sekuti hausi kudzidza mutauro wekunze, asi uri kuwedzera mutauro wako wekuzvarwa nemazwi akafanana. Uyezve nekuchinja mafambiro ako emukati, unochinja kubva kumutauro wako kuenda kune mumwe mutauro, sezvaunochinja kubva pamutauro wako kuenda kune unonyadzisa mutauro.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Ungapindura sei mubvunzo wekuti \"ha ha ha?\" (frequency yemumwe mutauro wekunze)? Ndinofunga mhinduro yako ingave \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammar inokutadzisa kudzidza mumwe mutauro.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Iwe unofanirwa kuongorora wakazvimirira kutaura kwekunze uye kubata nemusoro \"mutemo wegirama\" wega wega sezwi rimwe. Zvakanyanya kukosha, hapafanirwe kuve negirama: zvipauro, mazita, makumi maviri neshanu chimiro chechimiro chenguva yemberi. Paunotsanangura shoko rokuti “basa” sechiito, unozviremedza nemashoko asina basa anokutadzisa kudzidza mumwe mutauro. Chinangwa chako hachisi chekuziva nemusoro mutemo wegirama, asi kudzidzisa kusvika wanyatsoita, semumutauro wako unotaurwa.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammar is pseudoscience. Semuenzaniso, kana mumutauro wekutaura nhamba \"5\" inowanzowanikwa mushure me \"26,\" iyi ndiyo mutemo wegirama. Kana imwe nhamba ikaitika shure kwenhamba \"26\", ichi ndicho chisarudziro kana dimikira. Naizvozvo, girama inotsanangura chete 5-10% yemutauro unotaurwa. Kureva kuti, girama isvomhu, iro rine manhamba makumi maviri kusvika makumi matatu (a, m, s...), asi pano kaviri kaviri hakuenzane neina.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Kana zvisingafungidzike zvikaitika uye ukarangarira girama yese, saka haugone kutaurirana nevatauri venzvimbo. Waona here kuti vanhu vanononoka kutaura sei vachishandisa mabhuku egirama? Izvi zvinodaro nekuti mapurosesa ehuropi avo akaremerwa nemitemo yegirama. Sei vanhu ava vachizotaura vasina kumbomira? Nemhaka yokuti zvishoma nezvishoma vari kushandura girama yomutauro wokumwe. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Sei uchidzidzira nemusoro masvomhu ese emumwe mutauro. Iwe unogona kutanga kuita rhyming ipapo, zvishoma nezvishoma uchiwedzera kuoma kwemitemo yegirama.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Dzidza mutauro wekunze mumwe chete panguva.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Usave nemakaro! Usadzidze mitauro miviri kana kupfuura yekunze panguva imwe chete, zvikasadaro hauzodzidzi chero mutauro. Muenzaniso:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Kana iwe ukadzidza mitauro miviri yekunze zvakateerana, iwe unozopedza mwedzi mitanhatu pane yega yega mutauro wekunze.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Kana iwe ukadzidza mitauro miviri yekunze panguva imwe chete, iwe uchapedza makore maviri pairi. Kana iwe ukadzidza mitauro miviri yekunze panguva imwe chete, iwe uchapedza makore maviri pairi (nhamba yemitauro yekunze yakadzidziswa panguva imwe chete kune simba reviri).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Zuva rega rega panofanira kuva ne5-10 zvidzidzo zvemaminitsi 10-5.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Pakazara, nguva yemakirasi inofanira kunge iri awa kana kupfuura zuva rega rega! Wana nguva shoma pakati pezvidzidzo. Kana kumbomira pakati pemakirasi kwakareba, ndipo panobva panyanya kukanganwa mazwi ekunze (ona Wikipedia \"Ebbinghaus Curve\"). Zvidzidzo gumi zvemaminitsi mashanu chimwe nechimwe chiri nani pane zvidzidzo zvishanu zvemaminitsi gumi chimwe nechimwe. Kureba kwezvidzidzo, kunowedzera kubereka kwako ... Deredza nguva yechidzidzo kuti isapfuure 10-15 maminitsi. Kana iwe wakapfuura miganhu yenguva, iva nechokwadi chekumisa chidzidzo uye enda unodya, zorora, uye tamba. Iyo shoma yenguva yechidzidzo haina kuganhurirwa, semuenzaniso, enda kuchimbuzi uye woona yako yaunofarira TV nhepfenyuro ipapo panguva imwe chete. Muenzaniso:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Une chidzidzo chemaawa maviri mumutauro wokumwe kamwe pavhiki. Ngatiti wakabata mazwi zana mumusoro muchidzidzo chimwe chete. Iyo Ebbinghaus Curve inofungidzira kuti mushure mevhiki iwe uchakwanisa kuyeuka nezve gumi-20 mazwi. Asi nekuda kwekuedza kwako kubata nemusoro mazwi ekunze akawandisa panguva imwe uye chidzidzo chakareba kwazvo, unongokwanisa kurangarira mazwi 0-5.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Une zvidzidzo zvishanu zvemaminitsi mashanu zuva rega rega. Iwe unoyeuka gumi nemashanu mazwi ekunze ekunze pazuva uye unodzokorora mazwi ekunze kubva kune zvakapfuura zvidzidzo. Nokudaro, mukati mevhiki iwe uchayeuka 100 mazwi ekunze.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Mitauro yese yekune dzimwe nyika ine dambudziko rakafanana.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Imwe mhedzisiro inonakidza yenzira yangu ndeyekuti mitauro yese yekune dzimwe nyika ine dambudziko rakafanana. Chinese = Chirungu = Russian = Turkish uye zvichingodaro. Ngatiedzei kuverenga:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Huwandu hwemashoko mumitauro yese yekune dzimwe nyika hwakada kufanana.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kuoma kwemitauro yeEurope neAsia kwakada kufanana.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Mune ruzivo rwangu, vanhu vasina kudzidza vanodzidza mitauro yekunze nekukurumidza.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Chii chinoita kuti mitauro yekuMabvazuva iome kupfuura mimwe mitauro? Kunyora! Mumitauro yokuEurope, inzwi rimwe nerimwe rine vara raro, uye mumutauro wokuChina, shoko rimwe nerimwe rine mabhii aro, ayo akaoma kunzwisisa zvakapetwa kane chiuru. Kunyange pakudzidza mitauro “yakareruka” yokuEurope, kuverenga mumutauro wokumwe kunodzvinyirira zvachose kunzwisisa kwokuteerera; pakudzidza chiChinese, zvese zvinoshanduka kuita hope dzinotyisa...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Zvinoita sei kutaura mumwe mutauro, asi usinganzwisisi mutauro wokumwe nenzeve?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Wakambonzwa here kuti vanhu vakaberekwa vari matsi vanotaura zvisingawanzoitiki here? Kunyange zvazvo vachidzora kufamba kuri kwose kworurimi rwavo, miromo, kufema nokuda kwokududzwa “kwakarurama” kwenzwi riri rose, vara, shoko. Asi havana kumbonzwa kutaura! Naizvozvo, usaedza kutaura mutauro wokumwe usati wanzwisisa uyu mutauro wokumwe nenzeve. Vanhu mapenzi vanogadzira gangaidzo vachishandisa zvivakamutauro, apo munhu anogona “kutaura” mutauro wokumwe, asi asinganzwisisi mutauro wokumwe nenzeve.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Unoda chaizvoizvo kududzwa kwakarurama mumutauro wokumwe here? Kana hongu, saka teerera uye utaure zvakawanda mumutauro wekunze uye uropi hwako huchagadzirisa mataurirwo ako. Sei uchitaura mutauro wako usina matauriro?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Kuverenga mabhuku zvinonzwika kuti uvandudze mataurirwo ako mumutauro wokumwe kunofinha.  Uye nziyo ndiyo yakanakisa sarudzo! Ndakasarudza rap kudzidzira kududza. Iyo yakanyanya kunaka. Haufanire kubata nziyo dzakawanda nemusoro. Iwe unongoda kubata nemusoro rwiyo rumwe kana mbiri mumutauro wekune imwe nyika, nekuti isu tinodzidzisa rurimi rwedu nemiromo kutaura mafoni emumwe mutauro.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Nei uchifanira kuona mumwe munhu achitaura mumwe mutauro?  Paunoona kufamba kwemukurukuri, zviri nyore kwauri kuti unzwisise kutaura kwake. Gare gare, paunoedza kutaura mutauro wokumwe, unodzokorora usingazivi mafambiro aya emutauri.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Hausi kunzwa kana kunetseka kunzwa mamwe maphoneme emumwe mutauro here?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Unonetseka here kunzwa mamwe mabhii kana mazwi emumwe mutauro? Usanetseke, izvi hazvizokutadzisa kudzidza mumwe mutauro. Cherechedza, somuenzaniso, kuti iwe pachako unokanganisa sei mutauro wako wekuzvarwa. Usadzidze phonetics yemumwe mutauro.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Wakamboona kuyedza kunonakidza nemavara uko mavara ese mumazwi asina kurongeka, kunze kwemavara ekutanga neekupedzisira? Asi mashoko acho achiri kunzwisisika! Izvi zvinoitikawo kana uchidzidza mumwe mutauro. Mamwe mabhii emumwe mutauro unobva wangonzwa, mamwe mabhii unotanga kunzwa mushure memwedzi mishomanana chete.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Mimwe mitauro ine akawanda o, akadai seVietnamese. Kana kuti mabhii akawanda \"s\", semuenzaniso muchiRussia. Nzira yekutsanangura sei musiyano pakati pavo? Nzira chete yekubuda ndeyekutarisa uye kuteerera kune imwe mutauro kwenguva refu.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Unoda here kudzidza kugadzira motokari yako? Kashoma kuti ugadzirise mota yako, uye zvinotora nguva yakareba kuti udzidze. Naizvozvo, unofarira kubata chitoro chekugadzirisa mota. Unoda kudzidza kunyora here? Unogona here kunyora senge njere dzekugadzira? Aihwa..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Ndeipi mwero wemutauro wekunze unodiwa nemuchenesi nemushanduri?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Ndeipi level yemutauro wekunze yaunoda? Iwe unoda kushanda semuturikiri panguva imwe chete muChina kana kufamba uchitenderera France? Zvichida iwe unoda kushamisa munhu wese nemataurirwo ako akakwana, mazwi emamiriyoni zana emazwi? Kana iwe uchida mutauro wekunze wekukurukurirana kwemazuva ese, saka kudzidziswa uye kutsigirwa hakungakutore iwe nguva yakawanda.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Kana iwe uchida kushanda muSaudi Arabia kana China kwenguva pfupi, saka nei uchida Arabic kana Chinese? Nei ungapedza mwedzi mitanhatu uchidzidza mumwe mutauro kana uchingoda mumwe mutauro kwegore rimwe chete?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Kana iwe uchizokurumidza kuenda kunze kwenyika kwenguva yakareba, saka dzidzisa kunzwisisa kwako kwekuteerera kwekutaura kwekunze zvakanyanya sezvinobvira. Mwedzi mishomanana usati waenda kune imwe nyika, shandisa kutaura kwako kune imwe nyika.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Kana iwe uchizoenda mumakore 1-2, saka dzidzisawo kunzwisisa kwako kwekuteerera kwekutaura kwekunze zvakanyanya sezvinobvira. Uye kana iwe wasvika padanho rinodiwa remutauro wekune imwe nyika, saka iwe unofanirwa kuchengetedza mutauro wekunze mundangariro nerubatsiro rweTV chiteshi (standby mode). Uye zvakare, mwedzi mishoma usati waenda kune imwe nyika, mutsa kutaura kwako.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Zera rinogumira 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Kutaura kwokuti vana vanodzidza mumwe mutauro nokukurumidza kupfuura vakuru hakuna maturo. Vakuru vanoongorora girama nekukurumidza uye nemusoro mazwi ekunze nekukurumidza. Ndinofunga kuti ichi ndicho chikonzero vana vari pasi pemakore 14-15 havafaniri kudzidza mitauro yekunze. Vana vanopedza makore 7-10 vari munharaunda yemutauro wavo kuti vasvike padanho iro vanhu vakuru vanosvika mumwedzi mitanhatu. Kana vabereki kana vezera vasiri vatauri venzvimbo, saka vana havazozivi mutauro wokumwe. Usatambudza vana vako nendimi dzedzimwe nyika! Kana usina chokwadi chokuti vana vako vari kuenda kunodzidza kana kushanda kune imwe nyika, saka usavamanikidza kudzidza mumwe mutauro.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithms yekudzidzisa mazwi, girama, kuteerera mumutauro wekunze uye kutaura nemumwe mutauro.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kana iwe uchida kudzidza mutauro wekunze, usashandise mafirimu, podcasts, shandisa chete TV yakatevedzana, anime. Nekuti firimu rega rega, katuni ine yayo yakasarudzika mazwi. Uye iwe unofanirwa kuteerera kune akajairika mazwi emutauro wekunze kwenguva yakareba kuti uyeuke mazwi aya. Semuenzaniso, wakatarisa firimu nezvevanachiremba uye wakabata nemusoro izwi rekuti \"stethoscope\" mune imwe mutauro. Ipapo iwe unotarisa bhaisikopo nezve dinosaurs, uye izwi rekuti \"stethoscope\" rakakanganwa. Nekuda kweizvozvo, iwe wakarasikirwa ne10-30 masekonzi.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Haasi ese eTV akateedzana akakodzera kudzidza mutauro wekunze. Kana iwe uri kudzidza American English, wobva wafuratira ese maTV anoratidza neBritish neItalian accents. Izvi zvakafanana nekudzidza 2-3-4 mitauro yekunze panguva imwe chete. Kutanga iwe unofanirwa kudzidza American English, ipapo unogona kudzidza zviri nyore maBritish neIndia maredhiyo.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Nzira yangu inoshandisa subtitle imwe chete:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Manyoro ekutanga ndiwo madikidiki ekutanga, anoturikirwa chero nemushanduri wepamhepo (semuenzaniso, kushandura otomatiki kubva kuYouTube) kuenda mumutauro wako. Mushanduri Wepamhepo dzimwe nguva ane matambudziko negirama. Asi Online Translator anoita shandurudzo yakanaka yemazwi, achifunga nezve zvakajairika.  Izvi zvinotiponesa kubva mukufungidzira kududzirwa kwemazwi kubva pagumi-20 sarudzo muduramazwi. Uye kunyanya kuedza kwako kusina maturo kuyeuka sarudzo dzose dzekushandura kune izwi rekunze. Izvo zvakakosha kuti kurongeka kwemazwi akaturikirwa mune subtitle kwakada kufanana neiyo vhidhiyo yekutanga. Uye zvinonyanya kukosha, haugone kuverenga mumutauro wekune imwe nyika: maduramazwi, zvinyorwa zvidiki, mabhuku, kana usati wasvika padanho rekuteerera kunzwisisa kwevatorwa terevhizheni.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Yechipiri ma subtitles ndiwo ekutanga ma subtitles. Vashandise, semuenzaniso, kune bvunzo dzekupinda munyika.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Usati wadzidza mutauro wekunze, sarudza terevhizheni ine dhizaini yekurukurirano. Kana iri nhepfenyuro yeTV isingazivikanwe, tarisa zvishoma mumutauro wako wekuzvarwa kuti uongorore mhando, kuomarara uye kuwanda kwenhaurirano muTV yakatevedzana.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tafura inoratidza TV yakatevedzana yandaishandisa kudzidza Chirungu. Edza kudzikisa huwandu hwekuchinja kubva nyore terevhizheni kuenda kune yakaoma terevhizheni nzira. Asi zvishoma nezvishoma wedzera kuoma kwezvirongwa zveTV kuitira kuti pasave nemazwi matsva akawandisa uye mitemo yegirama.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vocabulary.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammar.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Kutaura.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Entry level.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV yakatevedzana Alf, Shamwari.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV yakatevedzana Alf uye Shamwari.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Avhareji mwero.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV yakatevedzana Baba veAmerica, Mhuri Guy, Makasangana Naamai Vako.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Two and a Half Men.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>series Two and a Half Men.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>High level.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV yakatevedzana The Simpsons, Iyo Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Kunyatsoteerera kunzwisiswa kwezviteshi zveterevhizheni.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Kana usati wawana akatevedzana kana anime mumutauro waunoda wekunze, saka shandisa chero vhidhiyo ine subtitles (Youtube, Netflix, artificial intelligence).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Hapana chikonzero chekuona terevhizheni kubva pakutanga kusvika mwaka wekupedzisira, kana kunyatsonzwisisa terevhizheni nenzeve. Dzimwe nguva tarisa zvakanyanya kuoma terevhizheni nhepfenyuro kana yekunze TV chiteshi; kana iwe uchinzwisisa zvazvinoreva zvenhaurirano, saka svetuka kune inotevera nhanho yekuoma kweterevhizheni. Semuenzaniso, mushure memwaka mina yeShamwari, unotanga kunzwisisa yakawanda yenhaurirano muThe Big Bang Theory, wobva wasvetuka kuti utarise The Big Bang Theory. Uye kana, mushure memwaka mishanu yeThe Simpsons, iwe watanga kunzwisisa vatauri vezvematongerwo enyika paCNN, saka enda kune yepamusoro-soro ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ndakanga ndakafinhwa nekudzidza mutauro wekune imwe nyika nerubatsiro rweimwe nhepfenyuro yeterevhizheni, saka ini panguva imwe chete ndakatarisa 3-5 terevhizheni yakatevedzana yakaoma yakaenzana, ndichichinja pakati pavo 2-5 maminetsi ega ega. Somuenzaniso, nhevedzano yeterevhizheni “Varume Vaviri Nehafu” yakaenzana mukuoma kunzwisisa nenhevedzano yeterevhizheni “Shamwari,” uye “Baba vokuAmerica” vanodokuenzana ne“Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Level \"Chaos\". Mukudzidza mutauro wekunze, mwedzi yekutanga 2-3 chete yakaoma.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Iwe unofanirwa kusarudza iyo iri nyore TV yakatevedzana kuti udzidze mitauro yekunze. Padanho iri, hatinzwisise kuti panotangira uye kupera kwemazwi mukutaura kwekunze. Kana iwe uchinzwisisa diki nhaurirano mumutambo weterevhizheni, saka iva nechokwadi chekuenderera mberi nekuona terevhizheni, hapana chikonzero chekutarisa mazwi ese ausinganzwisise muduramazwi. Kana iwe usinganzwisise nhaurirano, wozodzosera vhidhiyo yacho 1-2-3 nguva. Kamura nhaurirano refu kuita 1-2 sekondi zvikamu, sekunge apo mutambi anombomira kana kutora mweya. Inotevera ndiyo inotevera algorithm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Wanzwisisa nhaurirano mushure mekudzokorora ka1-2-3 here?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Ehe. Tinoenderera mberi nekuona TV series.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Kwete. Isu tinotevera algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Iwe unowanzonzwa izwi risinganzwisisike mumutauro wekune imwe nyika rinoumba izwi kana hafu yezwi kana mazwi akawanda mumutauro wekunze? Iri rinogona kuva izwi rekare (\"tafura\", \"isu\", \"tsvina\", \"ita\") kana izwi rinoshandurwa nemutemo wegirama (\"greener\", \"done\", \"mine\"). Bata nemusoro mazwi sezwi rinoshandiswa mumamiriro ezvinhu chaiwo, uye kwete sezwi riri muchimiro che“chiito chekare chisingaenzaniswi”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kukanganisa kwakafanana kunoitika pano paunobata nemusoro nhamba dzese panguva imwe chete. Uye paunoedza kutaura nhamba \"5\", unomanikidzwa kuverenga kubva panhamba \"1\" kusvika kunhamba \"5\".  Nhamba imwe neimwe inofanira kudzorwa nemusoro zvakasiyana; iwe uchasangana nenhamba \"0\" uye \"1\" mumwedzi wekutanga wekudzidza mutauro wekunze senhamba dzakajairika, uye nhamba \"9\" ichauya kwauri mushure memwedzi mishoma gare gare. Mazwi okuti \"ini\", \"wangu\", \"chair\", \"ini\" mazwi mana akasiyana, hapana chikonzero chekuaunganidza.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Sarudza chete mazwi anonyanya kuzivikanwa ekuziva nemusoro mukutaura kwekunze. Mushure mekuedza kwako kwekutanga kurangarira izwi mundangariro dzako, kana mukati memaminitsi gumi nemashanu ukasasangana neshoko iri munhepfenyuro yeterevhizheni zvakare, ipapo unokanganwa izwi iri. Mushure mekuedza kwako kwechipiri kuyeuka izwi, iwe uchave neinenge 1 awa yekusangana neshoko iri muTV yakatevedzana, yechitatu kuyedza maawa masere, yechina kuyedza maawa makumi maviri nemana. Ndiko kuti, izwi iri rinofanirwa kuoneka muterevhizheni kazhinji zvakakwana zvekuti hauzokanganwe izwi iri. Kana ndege ikasamhanya kupfuura makiromita 180 paawa, haife yakasimuka.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Ehe. Iwe zvechokwadi wakanzwa rimwe izwi risingazivikanwe mukutaura kwekunze kakawanda. Edza kutsvaga izwi iri mune subtitle mumutauro wako. Kana usina chokwadi chekuti wawana izwi chairo mune kadikidiki mumutauro wako, wobva wasvetuka izwi iro nguva inotevera. Kana uine chokwadi, saka teerera kune chikamu chehurukuro 1-2-3 nguva apo izwi iri riripo kuti unzwe uye uyeuke izwi iri zvakanaka. Kana iri izwi rakajairika mukutaura kwekunze, ipapo iwe uchaona izwi iri zvakare uye zvakare. Mushure mekusangana kwega kwega neshoko iri, nguva yekuchengetedza yezwi iri mundangariro yako ichawedzera. Usateerera kumashoko asingawanzoitiki! Rwisa chido chekuyeuka mazwi ese mumutauro wekunze wausinganzwisise! Hazvina basa! Kana usingakwanise kuwana izwi rakafanana rekurangarira izwi mukati memasekonzi gumi-20, wosiya izwi iri pane imwe nguva inotevera.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Kwete. Famba mberi uchitevedza algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Iwe unoziva anenge mazwi ose mumutauro wekunze, asi iwe haunzwisisi nhaurirano?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Ehe. Izvi zvinoreva kuti dambudziko rine chekuita negirama. Mukati 20-30 masekonzi unofanira kuongorora nhaurirano ari terevhizheni akatevedzana, ndeapi mazwi ekunze uye kuti mazwi aya anoumba sei mutemo wegirama (\"Kana .., ipapo ..\", \"Vanofanira kuva ..\", \".. yakavakwa..\"). Kana iwe uchinzwa kuti izvi zvakakuomera, saka svetuka iyi nhaurirano nguva inotevera.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Kana iwe uchinzwisisa kuti ndeapi mazwi ekunze anoumba chimiro chegirama yenhaurirano, ongorora kuti kangani iwe unosangana nemutemo uyu wegirama (\"Ndicha,\" \"hauzodaro\"). Kana iwe uchifunga kuti hauwanzoona kuvakwa kwegirama kwakadai, saka usadzokorora nhaurirano iyi munhepfenyuro yeterevhizheni. Kana zvichiita kwauri kuti unowanzosangana nemashoko egirama akadaro, saka teerera iyi kurukurirano munhevedzano yeterevhizheni kanoverengeka. Nyatsoteererai mashoko ari mumutauro wokumwe anoumba mutemo wegirama, uye muarangarire seshoko rimwe chete, rhyme. Semuenzaniso, semataurirwo enhamba yako yefoni. \"1, 2, 3, 4, 5\" inonzwika zviri nani pane \"5, 6, 2, 2\" kana \"56, 22.\" Iwe unofanirwa kuteerera ku \"5, 6, 2, 2\" kwenguva yakareba kuti uite mutemo uyu wegirama. “Anofanira”, “Unoda nekuti” mazwi maviri akasiyana.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Kwete. Verenga subtitle uye ramba uchiona TV yakatevedzana.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Chikamu chakanyanya kuoma chapera! Tiri kuedza kutaura mumwe mutauro.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Kana iwe uchifunga kuti une nhanho yakakwana yekuona yakapfava TV nhevedzano, saka ingoona TV yakatevedzana kwemaawa 1-2 pazuva kuchengetedza mutauro wekunze mundangariro yako. Saka, mukati memakore 1-2, iwe unosvika padanho rekunzwisisa kweterevhizheni chiteshi. Asi kana iwe uchida kukurumidza kusvika padanho repamusoro, saka ngatichinje algorithm zvishoma.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Unofanira kugara uchiteerera mashoko ari mumutauro wokumwe anoumba girama yomutauro wokumwe. Asi nekuda kweizvi, nhamba yezvikamu zveterevhizheni inotaridzwa inodzikira, uye nekudaro kukura kwemazwi ako kunomira. Nzira yekugadzirisa sei dambudziko iri?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Tarisa zvinonetsa TV nhepfenyuro kuti uwedzere mazwi ako; Usaongorora girama mune idzi nhevedzano dzeTV; Pedza 70% yenguva yako pane idzi TV series.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Kudzidza girama, shandisa nhepfenyuro yeterevhizheni ine nhamba shoma yemashoko asingazivikanwe emutauro wekunze; usayeuka mashoko paunenge uchiona nhevedzano dzeterevhizheni idzi; Shandisa 30% yenguva yako pane idzi TV series.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Panhanho iyi unogona kudzidzisa kutaura kwako. Kana iwe usinganzwisise mutauro wekunze padanho raunoda kutaura, unozofanirwa kuenderera mberi nekudzidza mazwi uye girama.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Pakutanga unofanira kutaura pasina magumo emazita, mazwi echiito, madimikira.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Shandisa mazwi chete nemitemo yegirama iyo yawakarangarira mukati mekutanga 2-3 seconds!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Usashandise mabhuku uye maduramazwi!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Usanetsekane nemataurirwo emashoko chaiwo!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Somuenzaniso, unoda kutaura mutsara wokuti \"Unofanira kuenda kuchitoro kunotenga mukaka\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Iwe. Hezvo.\" Kwazvo \"ndiko kuedza kwako kwekutanga kutaura. Zvadaro, unonongedza kwakananga kuchitoro uye wakananga kumabhodhoro emukaka asina chinhu.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Mukaka. Unofanira \"- kuedza kwako kwechipiri muvhiki.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Iwe. Tengesa. Tenga. Mukaka \"- mumavhiki matatu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Hapana chikonzero chekubata nemusoro mazwi asingazivikanwe ekunze uye mitemo yegirama pano!  Iwe unofanirwa kuedza kutaura mutsara kakawanda, uye iwe unozoutaura pachako.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Makorokoto! Wava mutauri wechizvarwa. Kuteerera kune imwe nyika kutaura uye kutaura mutauro wekunze kunogadziriswa nehuropi hwako pasina kutora chikamu kwepfungwa dzako dzinoziva.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Paunosvika padanho rekuoma kweTV, haupatsanure nhepfenyuro yeTV yegirama uye TV yakatevedzana yemazwi. Tarisa TV yakatevedzana nekumhanya kwakanyanya, edza kumbomira zvishoma kuti utarise akawanda TV akateedzana sezvinobvira. Asi iwe unofanirwa kunzwisisa yakawanda yenhaurirano muTV nhepfenyuro kuti ufarire. Bata nemusoro mazwi ekunze anowanzoitika munhaurirano maminetsi maviri kusvika mashanu uye ongorora girama yemitsara isinganzwisisike munhevedzano yeterevhizheni maminitsi matatu kusvika gumi ega ega. Gara uchimhanyisa, edza kuita mashoma kumira...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Dambudziko guru nedanho iri nderekuti iwe unofanirwa kugara uchizvimanikidza kudzidza. Iwe unoda kuzorora uye kuona TV yakatevedzana, asi iwe haugone kuzviita. Iwe unofanirwa kugara uchiteerera kune imwe nyika kutaura kana uchiona terevhizheni.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Paunotanga kunzwisisa yakaoma terevhizheni nhepfenyuro, dzimwe nguva batidza chiteshi chenhau dzekunze. Wakagadzirira kuenderera kune yakanyanya kuoma nhanho - iyo nhanho yeTV chiteshi? Iwe unofanirwa kunzwisisa yakawanda yenhaurirano pane ekunze nhau nzira.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Mazuva mashoma ekutanga iwe uchange uri muhope nekuda kwekuti haunzwisise kutaura kwekunze kune dzimwe nyika dzeTV. Mira zvishoma. Mazhinji emazwi ekunze ausinganzwisise aunonzwa paTV ndiwo aunotoziva. Mushure mechinguva iwe uchanzwa kuti watanga kunzwisisa. Iyo algorithm yeTV chiteshi yakafanana neiyo algorithm yeakaoma terevhizheni akateedzana. Usangotarisa zvishoma kana zvakaoma zviteshi zveTV, senge \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Kudzidza mutauro wokune dzimwe nyika kunopedzwa.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Uchapupu hwemasvomhu hwenzira yangu yekudzidza mitauro yedzimwe nyika.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Dzidza mutauro wekunze mumwe chete panguva.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Usadzidze mutauro wekunze kwenguva refu.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Dzidza mumwe mutauro mazuva ese.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Yellow mitsetse mazwi akakanganwa. Kana iwe uchidzidza zvishoma mutauro wekune imwe nyika, iyo yakakura kutsetseka kwecurve, mazwi ekunze anowedzera kukanganwa (nguva yechidzidzo chemumwe mutauro maawa maviri, 1 awa uye 30 maminetsi).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Mutsara mutsvuku wakasimba ndicho chinangwa chako chekudzidza mazwi e1000 mumazuva zana.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Green dotted line - nguva yechidzidzo 1 awa zuva rega rega; kubata nemusoro mazwi zana mumazuva zana nemakumi mashanu (mutsetse wakatsvuka wakasimba + yero mutsetse 1 awa).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mutsetse webhuruu une doti - nguva yechidzidzo maawa 0.5 zuva rega rega; kubata nemusoro mazwi zana mumazuva mazana mana (mutsetse wakatsvuka wakasimba + yero mutsetse 30 maminetsi).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Applications</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Zvikumbiro zvemunyori zvekudzidzisa kunzwisisa kwekuteerera uye kutaura mune chero mutauro wekunze.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android application yekudzidzira kutaura nemutauro wekunze.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zvimwe pamusoro pekushandisa</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Matambudziko makuru pakudzidza</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Mashoko akawanda asina basa. Paunotanga kudzidza, unongoda chete kunzwa uye kushandisa 100–300 mazwi anonyanya kuzivikanwa. Asi muupenyu hwemazuva ose, unonzwa mutauro wokumwe wose panguva imwe chete. Nokuda kweizvi, unodzidza zvishoma nezvishoma. 70–80% yemazwi haadiwe pakutanga - anokanganisa kurangarira mazwi akakosha. Chishandiso chedu chinobvisa mazwi asina basa kubva mukutaura kwekunze.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Zvakaoma kuwana zvinyorwa zvinonakidza. Zvakaoma kuwana mabhuku nemawebhusaiti mumutauro wauri kudzidza. Muchishandiso ichi unogona kuteerera chero mabhuku nemasaiti. Dzinogona kutonyorwa nemutauro wechitatu wausingatomboziva.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Yakanakira kudzidzisa paunenge uchienda. Nzira yakanakisisa yekudzidzira kutaura ndeyekufamba kana kuenda kubasa. Kuti usatarise skrini, unogona kudzora chishandiso uchishandisa mabhatani ari pamahedhifoni ako, foni, Bluetooth mbeva, kuremote control kana joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Kugadzirira basa</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Sarudza saizi yeduramazwi. Ratidza kuti mazwi mangani aunoda kudzidzisa. Somuenzaniso, 100-300 mazwi. Iva nechokwadi chekubatidza shanduro yeAI. Pasina iyo, mushanduri wenguva dzose (Google kana Bing) achashanda, uyo asingazivi nzira yekurerutsa zvinyorwa.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Sarudza urefu hwechirevo. Taura iwo mashoma uye epamusoro mazwi ayo application inozoverenga panguva imwe chete. Kutanga, zviri nani kusarudza 2-5 mazwi (kana hieroglyphs).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Sarudza mitauro. Ratidza mutauro wako uye mutauro wekunze wauri kudzidza.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Seta zvidzoreso. Ipa swipes kana mabhatani pafoni yako uye mahedhifoni ezviito zviviri: taura mutsara wazvino mumutauro wekunze; enda pamutsara unotevera woutaura mumutauro wako (iyi ndiyo nzira yakanakisa yekudzidzira).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Nzira yekudzidzisa</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Baya pese pane zvinyorwa pawebhusaiti kana mubhuku. Iyo app ichaverenga mutsara wekutanga mumutauro wako.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Edza kutaura chirevo ichi zvinonzwika mumutauro wauri kudzidza.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Baya bhatani kuti unzwe mutsara uyu mumutauro wemumwe mutauro. Enzanisa sarudzo yako nesarudzo yeAI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Baya bhatani rinotevera. Iyo app ichaverenga mutsara unotevera mumutauro wako.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Zvishandiso zvekushandisa</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Inovhura saiti mumatabu uye mafaera kubva kuchishandiso (FB2, EPUB, DOCX, TXT uye dura).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Inoverenga zvinyorwa mumitauro yemuno neyekunze nekumhanya kwakasiyana. Iwe unogona kunonoka kutaura kune dzimwe nyika kuti unzwisise zviri nani.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Inoshandura mavara kuburikidza nevashanduri vakazvivakwa kana kuburikidza neAI yesarudzo yako.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Inotsigira masevhisi anoenderana neOpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Inoshanda kumashure. Iwe unogona kudzima skrini, kuverenga uye kutonga kwemavara kunoenderera.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Inotsigira kutonga kwechero mabhatani: parunhare, Bluetooth mbeva, kure kure kana keyboard.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome yekuwedzera yekudzidzira kuteerera kunzwisisa kwekutaura kwekunze.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Zvimwe pamusoro pekushandisa</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Matambudziko makuru mukudzidza mitauro</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Pakutanga kwekudzidziswa, munhu anofanira kunzwa chete 100-300 mazwi akajairika. Asi mumutauro wemazuva ose mashoko ose omutauro wokumwe anonzwika. Nekuda kweizvi, kudzidza kunonoka. Pakutanga, 70-80% yemashoko haidiwi. Vanongokanganisa chete kurangarira mazwi makuru. Naizvozvo, kushandisa kwedu kunobvisa mazwi asina basa kubva mukutaura.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Kune mavhidhiyo edzidzo umo mazwi ari nyore chete anonzwika. Asi vanofinha zvikuru, uye vanhu vanorega kudzidza. Unogona kuwana mavhidhiyo anonakidza edzidzo emitauro mishanu inonyanya kufarirwa munyika. Kune mimwe mitauro izvi zvinenge zvisingaiti. Asi vanhu vanoda kudzidza mitauro kubva kune chero mhando yevhidhiyo, seyavanoona mazuva ese.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Kugadzirira</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Sarudza saizi yeduramazwi. Ratidza kuti mazwi mangani aunoda kudzidzisa. Somuenzaniso, kubva 100 kusvika 300 mazwi.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Bvisa shanduro yeAI. Izvi zvinofanirwa. Pasina AI, kushandura nguva dzose uye kuita izwi kubva kuGoogle kana Bing kuchashanda.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Sarudza mitauro. Tapota ratidza mutauro wako uye mutauro wauri kudzidza.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Isa danho rekudzosera kumashure. Sarudza nguva yekudzosera uye yekumberi. Kune vanotanga, sarudzo yakanakisa ndeye 1 sekondi.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Nzira yekudzidzisa</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Baya pese pane zvinyorwa pawebhusaiti kana mubhuku. Iyo app ichaverenga mutsara wekutanga mumutauro wako.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Edza kutaura chirevo ichi zvinonzwika mumutauro wauri kudzidza.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Baya bhatani kuti unzwe mutsara uyu mumutauro wemumwe mutauro. Enzanisa sarudzo yako nesarudzo yeAI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Baya bhatani rinotevera. Iyo app ichaverenga mutsara unotevera mumutauro wako.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Support</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Bhuku uye webhusaiti ndezvemahara. Kana nzira yacho yakakubatsira, udza vamwe nezvazvo kana kunyorera munyori.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Book</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Ungave sei mutauri wemitauro yekunze mumwedzi ye4\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Contacts</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Mutauro wepanzvimbo</h2>"
+    }
+  }
+}
