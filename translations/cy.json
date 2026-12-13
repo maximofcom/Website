@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "cy",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Ewch i benodau llyfrau</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Llyfr</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Ceisiadau</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Cefnogaeth</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Sut i ddod yn siaradwr brodorol ieithoedd tramor mewn 4 mis</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Y dull cyflymaf o ddysgu ieithoedd tramor.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Prif syniad y dull yw sicrhau dealltwriaeth glywedol o sianeli teledu yn gyflym, gan ddeall yr ystyr cyffredinol, heb ddadansoddi'r manylion. Mae'r llyfr cyfan isod: cliciwch ar bennod i'w ehangu.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Darllen llyfr</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Ceisiadau Awdwr</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Cefnogwch yr awdur</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Llyfr</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Y dull cyflymaf o ddysgu ieithoedd tramor.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Prif syniad fy null yw cyflawni dealltwriaeth glywedol o sianeli teledu yn gyflym, gan ddeall yr ystyr cyffredinol, heb ddeall y manylion. Nid ydych chi'n dysgu iaith dramor, rydych chi'n dod yn siaradwr brodorol iaith dramor. Mae gan sianeli teledu gyflymder uchel a dwysedd uchel o iaith lafar, a fydd yn caniatáu ichi gyflawni gramadeg a geirfa i'r eithaf. Ar y lefel hon, cynhelir a datblygir iaith dramor yn ddiymdrech. A'ch nod yw cyrraedd y lefel hon, fel arall bydd yn cymryd am byth ddysgu iaith dramor.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Y cam nesaf yw gwylio cymaint o gyfresi teledu, ffilmiau a sioeau teledu â phosib bob dydd, gan geisio deall manylion lleferydd tramor. Mewn chwe mis byddwch yn deall hyd at 80 y cant o lleferydd tramor.  Mewn ychydig flynyddoedd eto, byddwch yn deall hyd at 95 y cant o lleferydd tramor. Ar ôl deall sianeli teledu tramor yn ôl y glust, bydd yn hawdd dysgu darllen, ysgrifennu a siarad iaith dramor.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Peidiwch â darllen llyfrau neu isdeitlau mewn iaith dramor os nad ydych yn deall yr iaith dramor ar y glust.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Mae llyfrau, isdeitlau yn iaith lafar a drosir o'r system glywedol i'r system weledol. Mae fel trosi arogl a blas yn destun: \"Mae banana yn datws a siwgr.\" Iaith ysgrifenedig yw un o'r ffyrdd o gywasgu a throsglwyddo iaith lafar, felly mae dysgu iaith dramor yn y modd hwn yn amhosibl. Er enghraifft, cymharwch faint deialog fach mewn ffilm y gwnaethoch chi ei chadw fel ffeil fideo, ffeil sain, a ffeil testun. Mae'r gwahaniaeth rhwng y ffeiliau hyn filoedd o weithiau - ydych chi'n meddwl bod hwn yn wybodaeth ddiangen?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Er enghraifft, yr ymadrodd “Beth ydych chi'n ei wneud heddiw?” yw'r unig ffordd y gallwch ei ysgrifennu. Mewn iaith lafar, mae gan yr ymadrodd hwn filoedd o ynganiadau. Mae'n dibynnu ar nodweddion y siaradwr brodorol:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Iaith frodorol</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Man preswylio</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Statws cymdeithasol</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Namau lleferydd, clefydau</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Mae person wedi'i gyfyngu gan sbectrwm ei iaith frodorol, hynny yw, mae'n siarad ac yn clywed ar amleddau sain penodol. Yn unol â hynny, dim ond ar yr amleddau hyn y gall glywed ieithoedd tramor a siarad ieithoedd tramor.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Mae ieithyddiaeth yn lleihau'r iaith lafar ddiddiwedd i nifer fach o eiriau a rheolau gramadegol. Ar yr un pryd, mae ieithyddiaeth yn cymhlethu'r iaith ysgrifenedig yn benodol, sy'n ein symud hyd yn oed ymhellach oddi wrth yr iaith lafar wreiddiol.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Beth yw ysgrifennu hieroglyffig? Dyma pryd mae sillafu gair a'i drawsgrifiad yn wahanol i'w gilydd. Ac mae'n troi allan bod Saesneg ac Arabeg hefyd yn rhannol hieroglyffig ysgrifennu, fel yr iaith Tsieineaidd. Sut mae'n bosibl dysgu iaith dramor fel hyn?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Gallwch ddarllen llythyrau tramor ag y dymunwch, fel y llythyren \"A\" fel y llythyren \"B\", y llythyren \"B\" fel \"274\", y llythyren \"C\" fel \"ABC\" ac ati! Ond ni fydd hyn yn eich atal rhag deall iaith dramor ysgrifenedig. Yn y modd hwn, rydych chi'n creu eich fersiwn eich hun o iaith dramor, ond os ydych chi am gyfathrebu â siaradwr brodorol iaith dramor, ni fyddwch yn gallu deall eich gilydd. Mae hyn yn digwydd, er enghraifft, os ydych chi'n dysgu iaith dramor gyda chymorth gwerslyfrau, tiwtorialau, lle mae seineg iaith dramor yn cael ei disgrifio'n fras gan synau eich iaith frodorol.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>A yw'n bosibl hyfforddi'ch cyhyrau yn feddyliol yn unig? Pam ydych chi'n meddwl y gallwch chi ddysgu deall lleferydd tramor trwy'r glust fel hyn (symudiad drymiau'r glust). Neu ddysgu siarad iaith dramor (symudiad cyhyrau'r gwefusau a'r tafod)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Mae “iaith dramor” go iawn yn golygu clywed “iaith dramor” ac o reidrwydd gweld “iaith dramor”. Os ydych chi'n gwrando ar lefaru tramor yn unig, ond ddim yn gweld y cyd-destun llawn, yna nid ydych chi'n gwybod yn union beth sy'n digwydd. Rydych chi i fod i ddyfalu popeth o'r llyfr, ond mae'n amhosib disgrifio popeth. Mae hyn yn codi'r broblem o sut i ddewis y cyfieithiad cywir ar gyfer gair tramor o sawl opsiwn.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Os ydych chi'n dysgu iaith dramor trwy gyfresi teledu gydag isdeitlau mewn iaith dramor, yna mewn gwirionedd, rydych chi'n dysgu dwy iaith dramor wahanol ar yr un pryd - iaith ysgrifenedig ac iaith lafar. Ac oherwydd bod y system weledol ddynol ddeg gwaith yn fwy pwerus na'r system glywedol, rydych chi'n cofio gair tramor fel llun o sawl llythyren dramor, ac mae'r gair sain yn cael ei atal gan y llun hwn. Felly, mae'n hawdd iawn dysgu darllen mewn iaith dramor, ac mae'n amhosibl dysgu gwrando ar gyfresi teledu mewn iaith dramor.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Pa eiriau tramor y dylech eu cofio nawr, pa eiriau yn ddiweddarach, a pha eiriau na ddylech byth eu cofio.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Y peth anoddaf wrth ddysgu iaith dramor yw geirfa. Mae bron yr holl eiriau tramor y gwnaethoch geisio eu cofio, rydych chi'n anghofio ar ôl ychydig. Mae'r rheswm am hyn yn syml iawn, prif bŵer yr ymennydd yw anghofio. Mae eich iaith frodorol hefyd yn cael ei hanghofio a'i hadfywio'n gyson oherwydd eich bod yn gwrando, yn siarad ac yn meddwl yn gyson yn eich iaith frodorol. Hynny yw, po leiaf y byddwch yn gwrando, yn siarad ac yn meddwl yn eich iaith frodorol neu dramor, y lleiaf yw eich geirfa.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Mae'n amhosib cofio gair tramor y tro cyntaf! Mae pob ymdrech a wnewch i gofio gair tramor (amser a dreulir tua 5-30 eiliad y gair) neu os clywch y gair tramor hwn mewn ffilmiau neu destunau (llai nag eiliad y gair) yn cynyddu “amser storio” y gair yn eich cof.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Mae’r ymgais gyntaf i gofio gair tramor – “bywyd storio” gair tramor yn eich cof tua 15 munud (edrychwch ar Wikipedia “Ebbinghaus Curve”).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Yr ail ymgais i gofio gair tramor neu'r adnabyddiaeth gyntaf o air tramor mewn ffilm neu destun.. 1 awr.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Trydydd ymgais i gofio gair tramor neu ail adnabyddiaeth o air tramor mewn ffilm neu destun.. 8 awr.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Y bedwaredd ymgais i gofio gair tramor neu'r trydydd adnabyddiaeth o air tramor mewn ffilm neu destun.. 24 awr.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Rhowch sylw i'r gwahaniaeth o ran pa mor hir y mae'n ei gymryd i gofio un gair tramor a pha mor hir y mae'n ei gymryd i ailadrodd y gair tramor hwn unwaith. Mae'r gwahaniaeth 100 gwaith, ond mae'r effaith yr un peth!!! Felly, er mwyn peidio â gwastraffu amser yn cofio geiriau tramor, dylech adolygu'ch geirfa yn gyson. Beth allai fod yn well na sianeli newyddion teledu sy'n ailadrodd 100-300 gair y funud i chi?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Pam fod cardiau gyda geiriau tramor yn ddiwerth? Gadewch i ni ddweud eich bod am gofio'r gair tramor \"papaya\". Bob dydd rydych chi'n darllen ac yn clywed mil o eiriau tramor. Mae amlder y gair hwn yn y testun unwaith fesul 20,000 o eiriau, hynny yw, byddwch yn gweld y gair hwn unwaith bob tair wythnos a byddwch yn anghofio y gair hwn ar ôl 15 munud. Faint o eiriau o'r fath sydd gennych chi? Bron popeth...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Dyna pam, ar ôl blynyddoedd lawer o astudio iaith dramor, mae eich geirfa yn sawl dwsin o eiriau. Ond os ydych chi'n gwylio sianeli teledu ar gyflymder o 100-200 gair y funud am sawl awr y dydd, yna gallwch chi gofio geiriau mor brin â \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Mae'n ymddangos bod gan bob gair ei gyflymder ei hun pan allwch chi gofio'r gair hwn. Os yw eich cyflymder gwrando a deall yn is, yna byddwch yn bendant yn anghofio y gair hwn.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Sut i ddysgu gair tramor yn gywir ac yn gyflym.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Er enghraifft, rydych chi am gofio'r gair tramor \"adar\". Yn eich iaith frodorol, mae'r gair tramor hwn yn swnio'n fras fel “coed”, “coch”, “olwyn”. Nid yw \"Bird\" a \"choeden\" yn opsiynau digon da ar gyfer cofio'r gair. Un cynnig arall. Mae'n ymddangos i chi fod y gair tramor hwn yn swnio'n debyg i'r geiriau “gwaith”, “cyw iâr” yn eich iaith frodorol. Mae \"cyw iâr\" yn opsiwn gwych ar gyfer cofio gair tramor.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Mae fel nad ydych chi'n dysgu iaith dramor, ond rydych chi'n ehangu eich iaith frodorol gyda chyfystyron. Ac yna trwy newid eich amlder mewnol, rydych chi'n newid o'ch iaith frodorol i iaith dramor, yn union wrth i chi newid o'ch iaith frodorol i iaith anweddus.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Sut fyddech chi’n ateb y cwestiwn “ha ha ha?” (amlder iaith dramor benodol)? Rwy'n meddwl mai eich ateb fyddai \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Mae gramadeg yn eich atal rhag dysgu iaith dramor.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Rhaid i chi ddadansoddi lleferydd tramor yn annibynnol a chofio pob “rheol ramadegol” fel un gair. Pwysig iawn, ni ddylai fod unrhyw ramadeg: ansoddeiriau, enwau, pumed ffurf goddefol ar hugain o'r amser dyfodol. Pan fyddwch chi'n diffinio'r gair “gwaith” fel berf, rydych chi'n gorlwytho'ch hun â gwybodaeth ddiangen sy'n eich atal rhag dysgu iaith dramor. Nid cofio rheol ramadegol yw eich nod, ond hyfforddi nes iddi ddod yn gwbl awtomatig, fel yn eich iaith lafar frodorol.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Ffugwyddoniaeth yw gramadeg. Er enghraifft, os mewn lleferydd llafar mae'r rhif “5” i'w gael yn aml ar ôl y rhif “26,” yna rheol ramadegol yw hon. Os bydd rhif arall yn digwydd ar ôl y rhif \"26\", yna eithriad neu idiom yw hwn. Felly, dim ond 5-10% o'r iaith lafar y mae gramadeg yn ei ddisgrifio. Hynny yw, mathemateg yw gramadeg, sy'n cynnwys ugain i ddeg ar hugain o ddigidau (a, m, s...), ond yma nid yw dwy waith dau yn hafal i bedwar.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Os bydd yr annychmygol yn digwydd a'ch bod yn cofio'r holl ramadeg, yna ni fyddwch yn gallu cyfathrebu â siaradwyr brodorol. Ydych chi wedi gweld pa mor araf y mae pobl yn siarad wrth ddefnyddio llyfrau gramadeg? Mae hyn oherwydd bod proseswyr eu hymennydd wedi'u gorlwytho â rheolau gramadegol. Pam mae'r bobl hyn yn ddiweddarach yn siarad yn ddi-oed? Oherwydd eu bod yn raddol yn awtomeiddio gramadeg iaith dramor. \"Rapio\" \"Rhymio\" \"MCing.\" “La-la-la.” Pam dysgu holl fathemateg iaith dramor ar gof. Gallwch chi ddechrau odli ar unwaith, gan gynyddu cymhlethdod y rheolau gramadeg yn raddol.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Dysgwch un iaith dramor yn unig ar y tro.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Peidiwch â bod yn farus! Peidiwch â dysgu dwy neu fwy o ieithoedd tramor ar yr un pryd, fel arall ni fyddwch yn dysgu unrhyw iaith. Enghraifft:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Os byddwch yn dysgu dwy iaith dramor yn olynol, byddwch yn treulio chwe mis ar bob iaith dramor.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Os byddwch yn astudio dwy iaith dramor ar yr un pryd, byddwch yn treulio 2 flynedd arni. Os byddwch yn astudio dwy iaith dramor ar yr un pryd, yna byddwch yn treulio 2 flynedd arno (nifer yr ieithoedd tramor a astudiwyd ar yr un pryd i bŵer dwy).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Bob dydd dylai fod 5-10 gwers o 10-5 munud.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Yn gyfan gwbl, dylai hyd y dosbarthiadau fod yn awr neu fwy bob dydd! Cyflawni'r cyfnodau lleiaf rhwng gwersi. Po hiraf y saib rhwng dosbarthiadau, y mwyaf o eiriau tramor sy'n cael eu hanghofio (gweler Wikipedia “Ebbinghaus Curve”). Mae 10 gwers o 5 munud yr un yn well na 5 gwers o 10 munud yr un. Po hiraf y gwersi, y gwaethaf yw eich cynhyrchiant... Cyfyngwch hyd y wers i ddim mwy na 10-15 munud. Os ydych chi wedi mynd y tu hwnt i'r terfynau amser, gwnewch yn siŵr eich bod chi'n rhoi'r gorau i'r wers a mynd i fwyta, ymlacio a chwarae. Nid yw isafswm hyd y wers yn gyfyngedig, er enghraifft, ewch i'r toiled a gwyliwch eich hoff gyfres deledu yno ar yr un pryd. Enghraifft:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Mae gennych wers dwy awr mewn iaith dramor unwaith yr wythnos. Gadewch i ni ddweud ichi gofio 100 gair mewn un wers. Mae Cromlin Ebbinghaus yn amcangyfrif y byddwch chi'n gallu cofio tua 10-20 gair ar ôl wythnos. Ond oherwydd eich ymgais i gofio gormod o eiriau tramor ar yr un pryd a gwers hir iawn, dim ond 0-5 gair y byddwch chi'n gallu cofio.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Mae gennych bum gwers o bum munud bob dydd. Rydych chi'n cofio 15 gair tramor newydd y dydd ac yn ailadrodd geiriau tramor o wersi blaenorol. Felly, o fewn wythnos byddwch yn cofio 100 o eiriau tramor.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Mae pob iaith dramor yn cael yr un anhawster.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Effaith ffantastig arall fy null yw bod pob iaith dramor yn cael yr un anhawster. Tsieinëeg = Saesneg = Rwsieg = Twrceg ac ati. Gadewch i ni geisio cyfrifo:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Mae nifer y geiriau ym mhob iaith dramor bron yr un fath.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Mae cymhlethdod ieithoedd Ewropeaidd ac Asiaidd bron yr un fath.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Yn fy mhrofiad i, mae pobl heb addysg yn dysgu ieithoedd tramor yn gyflymach.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Beth sy'n gwneud ieithoedd y Dwyrain yn fwy anodd nag ieithoedd eraill? Ysgrifennu! Mewn ieithoedd Ewropeaidd, mae gan bob sain ei llythyren ei hun, ac yn Tsieinëeg, mae gan bob gair ei gymeriad ei hun, sydd fil gwaith yn fwy cymhleth. Hyd yn oed wrth astudio ieithoedd Ewropeaidd “hawdd”, mae darllen mewn iaith dramor yn atal y gwrando a deall yn llwyr; wrth ddysgu Tsieinëeg, mae'r cyfan yn troi'n hunllef ...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Sut mae'n bosibl siarad iaith dramor, ond peidio â deall yr iaith dramor ar y glust?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ydych chi wedi clywed pa mor anarferol y mae pobl a aned yn fyddar yn siarad? Er eu bod yn rheoli pob symudiad eu tafod, gwefusau, anadlu ar gyfer ynganiad “cywir” pob sain, llythyren, gair. Ond ni chlywsant yr araith erioed! Felly, peidiwch â cheisio siarad iaith dramor cyn y gallwch chi ddeall yr iaith dramor hon ar y glust. Mae pobl wirion yn creu paradocs gan ddefnyddio fformiwlâu gramadegol, pan fydd person yn gallu “siarad” iaith dramor, ond nid yw'n deall lleferydd tramor ar y glust.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Oes gwir angen ynganiad cywir mewn iaith dramor? Os felly, gwrandewch a siaradwch lawer mewn iaith dramor a bydd eich ymennydd yn tiwnio'ch ynganiad. Pam ydych chi'n siarad eich iaith frodorol heb acen?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Mae darllen llyfrau yn uchel i wella eich ynganiad mewn iaith dramor yn ddiflas.  A chaneuon yw'r opsiwn gorau! Dewisais i rap i ymarfer ynganu. Gorau po uchaf. Nid oes angen i chi gofio llawer o ganeuon. Dim ond un neu ddwy o ganeuon mewn iaith dramor sydd angen i chi eu dysgu ar y cof, oherwydd rydyn ni'n hyfforddi ein tafod a'n gwefusau i ynganu ffonemau iaith dramor.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Pam mae angen i chi weld rhywun yn siarad iaith dramor?  Pan welwch symudiadau'r siaradwr, mae'n haws i chi ddeall ei araith. Yn ddiweddarach, pan geisiwch siarad iaith dramor, byddwch yn ailadrodd symudiadau hyn y siaradwr yn anymwybodol.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Methu clywed neu gael anhawster clywed rhai ffonemau o iaith dramor?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ydych chi'n cael anhawster clywed rhai llythrennau neu eiriau o iaith dramor? Peidiwch â phoeni, ni fydd hyn yn eich atal rhag dysgu iaith dramor. Sylwch, er enghraifft, sut rydych chi'ch hun yn ystumio'ch iaith frodorol. Peidiwch ag astudio seineg iaith dramor.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Ydych chi wedi gweld arbrawf diddorol gyda thestun lle mae'r holl lythrennau mewn geiriau ar hap, heblaw am y llythrennau cyntaf a'r olaf? Ond erys y testun yn ddealladwy! Mae hyn hefyd yn digwydd wrth ddysgu iaith dramor. Rhai llythyrau o iaith dramor rydych chi'n eu clywed ar unwaith, rhai llythyrau rydych chi'n dechrau eu clywed dim ond ar ôl ychydig fisoedd.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Mae gan rai ieithoedd lluosog o's, fel Fietnameg. Neu sawl llythyren \"s\", fel er enghraifft yn Rwsieg. Sut i egluro'r gwahaniaeth rhyngddynt? Yr unig ffordd allan yw gwylio a gwrando ar iaith dramor am amser hir.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Hoffech chi ddysgu sut i atgyweirio eich car? Anaml y bydd angen i chi atgyweirio'ch car, ac mae'n cymryd amser hir i ddysgu. Felly, mae'n well gennych gysylltu â siop atgyweirio ceir. Ydych chi eisiau dysgu ysgrifennu? A allwch chi o leiaf ysgrifennu fel deallusrwydd artiffisial? Nac ydy..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Pa lefel o iaith dramor sydd ei hangen ar lanhawr a chyfieithydd?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Pa lefel o iaith dramor sydd ei hangen arnoch chi? Ydych chi eisiau gweithio fel cyfieithydd ar y pryd yn Tsieina neu deithio o gwmpas Ffrainc? Efallai eich bod am synnu pawb gyda'ch ynganiad perffaith, geirfa o 100 miliwn o eiriau? Os oes angen iaith dramor arnoch ar gyfer cyfathrebu bob dydd, ni fydd hyfforddiant a chymorth yn cymryd llawer o amser i chi.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Os ydych chi eisiau gweithio yn Saudi Arabia neu Tsieina am gyfnod byr o amser, yna pam mae angen Arabeg neu Tsieinëeg arnoch chi? Pam fyddech chi'n treulio chwe mis yn dysgu iaith dramor os mai dim ond am flwyddyn y mae angen iaith dramor?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Os ydych chi'n mynd i fynd dramor am amser hir cyn bo hir, yna hyfforddwch eich gallu i wrando a deall lleferydd tramor cymaint â phosib. Ychydig fisoedd cyn gadael am wlad arall, actifadwch eich araith dramor.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Os ydych chi'n mynd i adael mewn 1-2 flynedd, yna hyfforddwch hefyd eich gallu i wrando a deall lleferydd tramor cymaint â phosib. A phan fyddwch chi'n cyrraedd y lefel ddymunol o iaith dramor, yna rhaid i chi gynnal yr iaith dramor yn y cof gyda chymorth sianeli teledu (modd wrth gefn). A hefyd, ychydig fisoedd cyn gadael am wlad arall, actifadwch eich araith.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Terfyn oedran 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Mae'r honiad bod plant yn dysgu iaith dramor yn gynt nag oedolion yn nonsens. Mae oedolion yn dadansoddi gramadeg yn gyflymach ac yn cofio geiriau tramor yn gyflymach. Rwy’n meddwl mai dyma pam na ddylai plant o dan 14-15 oed ddysgu ieithoedd tramor. Mae plant yn treulio 7-10 mlynedd yn eu hamgylchedd iaith frodorol i gyrraedd y lefel y mae oedolion yn ei chyrraedd ymhen chwe mis. Os nad yw rhieni neu gyfoedion yn siaradwyr brodorol, yna ni fydd plant yn gwybod iaith dramor. Peidiwch â phoenydio'ch plant ag ieithoedd tramor! Os nad ydych yn siŵr bod eich plant yn mynd i astudio neu weithio mewn gwlad arall, yna peidiwch â'u gorfodi i ddysgu iaith dramor.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorithmau ar gyfer hyfforddi geirfa, gramadeg, gwrando mewn iaith dramor a siarad mewn iaith dramor.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Os ydych chi eisiau dysgu iaith dramor, peidiwch â defnyddio ffilmiau, podlediadau, defnyddiwch gyfres deledu yn unig, anime. Oherwydd bod gan bob ffilm, cartŵn ei eirfa unigryw ei hun. Ac mae'n rhaid i chi wrando ar eiriau mwyaf cyffredin iaith dramor am amser hir er mwyn cofio'r geiriau hyn. Er enghraifft, fe wnaethoch chi wylio ffilm am feddygon a dysgu'r gair “stethosgop” mewn iaith dramor ar gof. Yna rydych chi'n gwylio ffilm am ddeinosoriaid, ac mae'r gair \"stethosgop\" yn cael ei anghofio. O ganlyniad, colloch 10-30 eiliad.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nid yw pob cyfres deledu yn addas ar gyfer dysgu iaith dramor. Os ydych chi'n dysgu Saesneg Americanaidd, yna anwybyddwch bob cyfres deledu ag acenion Prydeinig ac Eidalaidd. Mae hyn yr un peth â dysgu 2-3-4 iaith dramor ar yr un pryd. Yn gyntaf mae angen i chi ddysgu Saesneg Americanaidd, yna gallwch chi ddysgu acenion Prydeinig ac Indiaidd yn hawdd.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Mae fy dull yn defnyddio un is-deitl yn unig:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Yr is-deitlau cyntaf yw'r isdeitlau gwreiddiol, sy'n cael eu cyfieithu gan unrhyw Gyfieithydd Ar-lein (er enghraifft, cyfieithu awtomatig o YouTube) i'ch iaith frodorol. Weithiau mae gan y Cyfieithydd Ar-lein broblemau gyda gramadeg. Ond mae Cyfieithydd Ar-lein yn gwneud cyfieithiad da o eiriau, gan ystyried y cyd-destun cyffredinol.  Mae hyn yn ein harbed rhag dyfalu cyfieithiad geiriau o 10-20 opsiwn yn y geiriadur. Ac yn enwedig eich ymdrechion diwerth i gofio'r holl opsiynau cyfieithu ar gyfer gair tramor. Mae'n bwysig iawn bod trefn y geiriau sydd wedi'u cyfieithu yn yr is-deitl bron yr un fath ag yn y fideo gwreiddiol. Ac yn bwysicaf oll, ni allwch ddarllen mewn iaith dramor: geiriaduron, is-deitlau gwreiddiol, llyfrau, os nad ydych wedi cyrraedd lefel gwrando a deall sianeli teledu tramor.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Yr ail isdeitlau yw'r isdeitlau gwreiddiol. Defnyddiwch nhw, er enghraifft, ar gyfer arholiadau mynediad rhyngwladol.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Cyn dysgu iaith dramor, dewiswch gyfresi teledu gyda dwysedd uchel o ddeialog. Os yw'n gyfres deledu anhysbys, yna gwyliwch hi ychydig yn eich iaith frodorol i werthuso ansawdd, cymhlethdod a dwysedd deialog yn y gyfres deledu.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Mae’r tabl yn dangos y gyfres deledu roeddwn i’n arfer dysgu Saesneg. Ceisiwch leihau nifer y trawsnewidiadau o gyfresi teledu syml i sianeli teledu cymhleth. Ond yn raddol cynyddwch anhawster cyfresi teledu fel nad oes gormod o eiriau a rheolau gramadeg newydd.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Geirfa.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramadeg.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Araith.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Lefel mynediad.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Cyfres deledu Alf, Friends.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Cyfres deledu Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Lefel gyfartalog.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Cyfres deledu American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>cyfres Dau Ddyn a Hanner.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>cyfres Dau Ddyn a Hanner.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Lefel uchel.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Cyfres deledu The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Dealltwriaeth gwrando rhugl o sianeli teledu.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Os nad ydych wedi dod o hyd i gyfres neu anime yn yr iaith dramor a ddymunir, yna defnyddiwch unrhyw fideo gydag is-deitlau (Youtube, Netflix, deallusrwydd artiffisial).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Does dim angen gwylio cyfresi teledu o’r dechrau tan y tymor olaf un, na deall cyfresi teledu ar y glust yn llawn. Weithiau gwyliwch gyfresi teledu mwy cymhleth neu sianeli teledu tramor; os ydych chi'n deall ystyr cyffredinol y deialogau, yna neidiwch i lefel nesaf cymhlethdod y gyfres deledu. Er enghraifft, ar ôl pedwar tymor o Gyfeillion, rydych chi'n dechrau deall y rhan fwyaf o'r ddeialog yn The Big Bang Theory, yna neidio i wylio The Big Bang Theory. Ac os, ar ôl pum tymor o The Simpsons, rydych chi wedi dechrau deall y sylwebwyr gwleidyddol ar CNN, yna symudwch ymlaen i'r lefel uchaf ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Roeddwn i wedi diflasu ar ddysgu iaith dramor gyda chymorth un gyfres deledu, felly ar yr un pryd gwyliais 3-5 cyfres deledu o gymhlethdod cyfartal, gan newid rhyngddynt bob 2-5 munud. Er enghraifft, mae'r gyfres deledu \"Two and a Half Men\" yn gyfartal o ran cymhlethdod â'r gyfres deledu \"Friends,\" ac mae \"American Dad\" fwy neu lai yn hafal i \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Lefel \"Anhrefn\". Wrth ddysgu iaith dramor, dim ond y 2-3 mis cyntaf sy'n anodd.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Dylech ddewis y gyfres deledu hawsaf i ddysgu ieithoedd tramor. Ar y lefel hon, nid ydym yn deall ble mae dechrau a diwedd geiriau mewn lleferydd tramor. Os ydych chi'n deall ychydig o ddeialog mewn cyfres deledu, yna gwnewch yn siŵr eich bod chi'n parhau i wylio'r gyfres deledu, nid oes angen edrych ar yr holl eiriau nad ydych chi'n eu deall yn y geiriadur. Os nad ydych chi'n deall y ddeialog, yna ailddirwyn y fideo 1-2-3 gwaith. Rhannwch ddeialogau hir yn segmentau 1-2 eiliad, fel lle mae'r actor yn oedi neu'n cymryd anadl. Nesaf mae'r algorithm canlynol:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. A wnaethoch chi ddeall y ddeialog ar ôl ailadrodd 1-2-3?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Oes. Rydym yn parhau i wylio'r gyfres deledu.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Na. Rydym yn dilyn yr algorithm.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. A ydych yn aml yn clywed gair annealladwy mewn araith estron sy'n ffurfio gair neu hanner gair neu sawl gair mewn araith estron? Gall hwn fod yn air safonol (\"tabl\", \"rydym\", \"budr\", \"gwneud\") neu air sy'n cael ei addasu gan reol ramadegol (\"gwyrddach\", \"gwnaed\", \"mwynglawdd\"). Cofiwch eiriau fel gair a ddefnyddir mewn sefyllfa benodol, ac nid fel gair yn y ffurf “ferf amser gorffennol afreolaidd”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Mae'r un camgymeriad yn digwydd yma pan fyddwch chi'n cofio'r holl rifau ar yr un pryd. A phan geisiwch ddweud y rhif \"5\", fe'ch gorfodir i gyfrif o'r rhif \"1\" i'r rhif \"5\".  Rhaid cofio pob rhif ar wahân; byddwch yn dod ar draws y rhifau “0” ac “1” yn y mis cyntaf o ddysgu iaith dramor fel y rhifau mwyaf cyffredin, a bydd y rhif “9” yn dod ar eich traws ychydig fisoedd yn ddiweddarach. Mae’r geiriau “Fi”, “fy”, “cadeir”, “fi” yn bedwar gair gwahanol, does dim angen eu grwpio.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Dewiswch y geiriau mwyaf cyffredin yn unig i'w cofio mewn lleferydd tramor. Ar ôl eich ymgais gyntaf i gofio gair yn eich cof, os na fyddwch yn dod ar draws y gair hwn eto mewn cyfres deledu o fewn 15 munud, yna byddwch yn anghofio'r gair hwn. Ar ôl eich ail ymgais i gofio gair, bydd gennych tua 1 awr i ddod ar draws y gair hwn mewn cyfres deledu, y trydydd ymgais yw 8 awr, y pedwerydd ymgais yw 24 awr. Hynny yw, dylai'r gair hwn ymddangos mewn cyfresi teledu yn ddigon aml na fyddwch chi'n anghofio'r gair hwn. Os na fydd yr awyren yn codi cyflymder uwch na 180 cilomedr yr awr, ni fydd byth yn codi.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Oes. Yn bendant, rydych chi wedi clywed gair anhysbys mewn lleferydd tramor sawl gwaith. Ceisiwch ddod o hyd i'r gair hwn yn yr is-deitl yn eich iaith frodorol. Os nad ydych yn siŵr eich bod wedi dod o hyd i’r gair cywir mewn is-deitl yn eich iaith frodorol, yna sgipiwch y gair hwnnw y tro nesaf. Os ydych chi'n siŵr, yna gwrandewch ar y rhan o'r ddeialog 1-2-3 gwaith lle mae'r gair hwn wedi'i leoli er mwyn clywed a chofio'r gair hwn yn dda. Os yw'n air cyffredin iawn mewn lleferydd tramor, yna fe welwch y gair hwn dro ar ôl tro. Ar ôl pob cyfarfod â'r gair hwn, bydd cyfnod storio'r gair hwn yn eich cof yn cynyddu. Peidiwch â thalu sylw i eiriau prin! Ymladdwch â'r ysfa i gofio'r holl eiriau mewn iaith dramor nad ydych chi'n ei deall! Nid yw'n ddefnydd! Os na allwch ddod o hyd i gyfystyr i gofio gair o fewn 10-20 eiliad, gadewch y gair hwn ar gyfer y tro nesaf.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Symud ymhellach ar hyd yr algorithm.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Rydych chi'n gwybod bron pob gair mewn iaith dramor, ond nid ydych chi'n deall y deialogau?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Oes. Mae hyn yn golygu bod y broblem yn gysylltiedig â gramadeg. O fewn 20-30 eiliad mae angen i chi ddadansoddi'r ddeialog yn y gyfres deledu, pa eiriau tramor a sut mae'r geiriau hyn yn ffurfio rheol ramadegol (“Os..., yna ..”, “Dylent fod wedi..”, “adeiladwyd ...”). Os ydych chi'n teimlo bod hyn yn rhy anodd i chi, yna sgipiwch y ddeialog hon y tro nesaf.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Os ydych chi'n deall pa eiriau tramor sy'n ffurfio strwythur gramadegol deialog, gwerthuswch pa mor aml rydych chi'n dod ar draws y rheol ramadegol hon (\"Fe wnaf,\" \"ni fyddwch\"). Os ydych chi'n meddwl mai anaml y byddwch chi'n gweld lluniad gramadegol o'r fath, yna peidiwch ag ailadrodd y ddeialog hon mewn cyfres deledu. Os yw'n ymddangos i chi eich bod yn aml yn dod ar draws ymadroddion gramadegol o'r fath, yna gwrandewch ar y ddeialog hon yn y gyfres deledu ychydig mwy o weithiau. Gwrandewch yn arbennig o ofalus ar y geiriau mewn lleferydd tramor sy'n ffurfio rheol ramadegol, a chofiwch nhw fel un gair, sef rhigwm. Er enghraifft, fel ynganiad eich rhif ffôn. Mae \"1, 2, 3, 4, 5\" yn swnio'n well na \"5, 6, 2, 2\" neu \"56, 22.\" Mae'n rhaid i chi wrando ar \"5, 6, 2, 2\" am amser hir i awtomeiddio'r rheol ramadeg hon. Mae “Rhaid iddo”, “Mae angen oherwydd” yn ddau air gwahanol.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Darllenwch yr is-deitl a pharhau i wylio'r gyfres deledu.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Mae'r rhan anoddaf drosodd! Rydym yn ceisio siarad iaith dramor.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Os ydych chi'n meddwl bod gennych chi ddigon o lefel i wylio cyfresi teledu syml, yna dim ond gwylio cyfresi teledu am 1-2 awr y dydd i gadw iaith dramor yn eich cof. Felly, o fewn 1-2 flynedd, byddwch yn cyrraedd lefel o ddealltwriaeth o sianeli teledu. Ond os ydych chi am gyrraedd y lefel uchaf yn gyflym, yna gadewch i ni newid yr algorithm ychydig.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Rhaid i chi wrando'n gyson ar y geiriau mewn lleferydd tramor sy'n ffurfio gramadeg iaith dramor. Ond oherwydd hyn, mae nifer y penodau o gyfresi teledu a wylir yn lleihau, ac felly mae twf eich geirfa yn stopio. Sut i ddatrys y broblem hon?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Gwyliwch gyfresi teledu heriol i gynyddu eich geirfa; Peidiwch â dadansoddi gramadeg y cyfresi teledu hyn; Treuliwch 70% o'ch amser ar y cyfresi teledu hyn.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>I astudio gramadeg, defnyddiwch gyfresi teledu gyda nifer fach o eiriau anhysbys o iaith dramor; peidiwch â dysgu geiriau ar gof wrth wylio'r cyfresi teledu hyn; Treuliwch 30% o'ch amser ar y cyfresi teledu hyn.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ar y lefel hon gallwch chi hyfforddi eich lleferydd. Os nad ydych yn deall iaith dramor ar y lefel yr ydych am ei siarad, bydd angen i chi barhau i ddysgu geirfa a gramadeg.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Ar y dechrau dylech siarad heb derfynau enwau, amserau berfol, idiomau.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Defnyddiwch eiriau a rheolau gramadeg yn unig y gwnaethoch chi eu cofio o fewn y 2-3 eiliad cyntaf!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Peidiwch â defnyddio gwerslyfrau a geiriaduron!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Peidiwch â phoeni am yr ynganiad cywir!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Er enghraifft, rydych chi eisiau dweud yr ymadrodd \"Dylech fynd i'r siop a phrynu llaeth\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Chi. yno. iawn\" yw eich ymgais gyntaf i ddweud. Nesaf, rydych chi'n pwyntio i gyfeiriad y storfa ac at y poteli llaeth gwag.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Llaeth. Rhaid i chi\" - eich ail ymgais mewn wythnos.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Chi. Gwerthu. Siop. Llaeth\" - mewn tair wythnos.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Nid oes angen cofio geiriau tramor anhysbys a rheolau gramadeg yma!  Mae angen i chi geisio dweud yr ymadrodd sawl gwaith, yna byddwch chi'n ei ddweud yn awtomatig.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Llongyfarchiadau! Rydych chi bellach yn siaradwr brodorol. Mae gwrando ar leferydd tramor a siarad iaith dramor yn cael ei brosesu gan eich ymennydd heb gyfranogiad eich meddwl ymwybodol.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Pan fyddwch chi'n cyrraedd lefel cyfresi teledu anodd, nid ydych chi'n gwahanu cyfresi teledu ar gyfer gramadeg a chyfresi teledu ar gyfer geirfa. Gwyliwch gyfresi teledu ar y cyflymder uchaf, ceisiwch oedi llai i wylio cymaint o gyfresi teledu â phosib. Ond mae'n rhaid i chi ddeall y rhan fwyaf o'r ddeialog mewn cyfres deledu i fod â diddordeb. Cofiwch dim ond y geiriau tramor mwyaf cyffredin mewn deialogau bob 2-5 munud a dadansoddi gramadeg brawddegau annealladwy mewn cyfres deledu bob 3-10 munud. Cyflymwch yn gyson, ceisiwch wneud llai o stopiau...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Y brif broblem gyda'r lefel hon yw bod yn rhaid i chi orfodi'ch hun yn gyson i ddysgu. Rydych chi eisiau ymlacio a gwylio cyfresi teledu, ond ni allwch wneud hynny. Rhaid gwrando'n ofalus yn gyson ar iaith dramor wrth wylio cyfresi teledu.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Pan ddechreuwch ddeall cyfresi teledu cymhleth, trowch sianeli newyddion tramor ymlaen weithiau. Ydych chi'n barod i symud ymlaen i'r lefel anoddaf - lefel y sianeli teledu? Dylech ddeall y rhan fwyaf o'r ddeialog ar sianeli newyddion tramor.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Yr ychydig ddyddiau cyntaf byddwch mewn stupor oherwydd y ffaith nad ydych yn deall lleferydd tramor ar sianeli teledu tramor. Arhoswch ychydig. Mae'r rhan fwyaf o'r geiriau tramor nad ydych chi'n eu deall ac rydych chi'n eu clywed ar y teledu yn rhai rydych chi'n eu gwybod yn barod. Ar ôl ychydig byddwch chi'n teimlo eich bod chi wedi dechrau deall. Mae'r algorithm ar gyfer sianeli teledu yr un fath â'r algorithm ar gyfer cyfresi teledu cymhleth. Peidiwch â gwylio sianeli teledu araf neu anodd, fel “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Mae dysgu ieithoedd tramor wedi'i gwblhau.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Prawf mathemategol o fy null o ddysgu ieithoedd tramor.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Dysgwch un iaith dramor yn unig ar y tro.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Peidiwch ag astudio iaith dramor am amser hir.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Dysgwch iaith dramor bob dydd.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Geiriau anghofiedig yw llinellau melyn. Po leiaf y byddwch yn astudio iaith dramor, y mwyaf yw llethr y gromlin, y mwyaf o eiriau tramor y byddwch yn eu hanghofio (hyd gwers iaith dramor yw 2 awr, 1 awr a 30 munud).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Y llinell solet goch yw eich nod i ddysgu 1000 o eiriau mewn 100 diwrnod.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Llinell ddotiog werdd - hyd y wers 1 awr bob dydd; cofio 1000 o eiriau mewn 150 diwrnod (llinell goch solet + llinell felen 1 awr).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Llinell ddotiog las - hyd y wers yw 0.5 awr y dydd; cofio 1000 o eiriau mewn 400 diwrnod (llinell goch solet + llinell felen 30 munud).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Ceisiadau</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Ceisiadau awdur ar gyfer addysgu gwrando a deall a siarad mewn unrhyw iaith dramor.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Cymhwysiad Android ar gyfer ymarfer siarad mewn iaith dramor.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mwy am y cais</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Y prif broblemau mewn dysgu</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Gormod o eiriau diangen. Pan fyddwch chi'n dechrau dysgu, dim ond y 100-300 o eiriau mwyaf cyffredin sydd angen i chi eu clywed a'u defnyddio. Ond mewn bywyd cyffredin, rydych chi'n clywed yr iaith dramor gyfan ar unwaith. Oherwydd hyn, rydych chi'n dysgu'n araf. Nid oes angen 70–80% o eiriau ar y dechrau – maent yn amharu ar gofio geiriau pwysig. Mae ein cymhwysiad yn dileu geiriau diangen o araith dramor.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Mae'n anodd dod o hyd i destunau diddorol. Mae'n anodd dod o hyd i lyfrau a gwefannau yn yr iaith rydych chi'n ei dysgu. Yn y cais hwn gallwch wrando ar unrhyw lyfrau a gwefannau. Gellir hyd yn oed eu hysgrifennu mewn trydedd iaith nad ydych chi'n ei hadnabod o gwbl.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Cyfleus i hyfforddi wrth fynd. Y ffordd orau o ymarfer lleferydd yw wrth gerdded neu ar y ffordd i'r gwaith. Er mwyn osgoi edrych ar y sgrin, gallwch reoli'r rhaglen gan ddefnyddio botymau ar eich clustffonau, ffôn, llygoden Bluetooth, teclyn rheoli o bell neu ffon reoli.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Paratoi ar gyfer gwaith</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Dewiswch faint y geiriadur. Nodwch faint o eiriau rydych chi am eu hyfforddi. Er enghraifft, 100-300 o eiriau. Byddwch yn siwr i droi cyfieithu AI ymlaen. Hebddo, bydd cyfieithydd rheolaidd (Google neu Bing) yn gweithio, nad yw'n gwybod sut i symleiddio'r testun.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Dewiswch hyd yr ymadrodd. Nodwch y geiriau lleiaf ac uchaf y bydd y cais yn eu darllen ar yr un pryd. I ddechrau, mae'n well dewis 2-5 gair (neu hieroglyffau).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Dewiswch ieithoedd. Nodwch eich iaith frodorol a'r iaith dramor rydych chi'n ei hastudio.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Gosod rheolyddion. Neilltuo swipes neu fotymau ar eich ffôn a chlustffonau ar gyfer dwy weithred: lleisio'r ymadrodd cyfredol mewn iaith dramor; symud ymlaen i'r ymadrodd nesaf a'i leisio yn eich iaith frodorol (dyma'r ffordd orau o ymarfer).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Sut i hyfforddi</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Cliciwch unrhyw le yn y testun ar wefan neu mewn llyfr. Bydd yr ap yn darllen yr ymadrodd cyntaf yn eich iaith frodorol.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Ceisiwch ddweud yr ymadrodd hwn yn uchel yn yr iaith rydych chi'n ei dysgu.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Cliciwch y botwm i glywed yr ymadrodd hwn mewn iaith dramor. Cymharwch eich opsiwn ag opsiwn yr AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Cliciwch ar y botwm nesaf. Bydd yr ap yn darllen yr ymadrodd nesaf yn eich iaith frodorol.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Nodweddion cais</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Yn agor gwefannau mewn tabiau a ffeiliau o'r ddyfais (FB2, EPUB, DOCX, TXT ac archifau).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Yn darllen testun mewn ieithoedd brodorol a thramor ar gyflymder gwahanol. Gallwch chi arafu lleferydd tramor i'w ddeall yn well.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Yn cyfieithu testun trwy gyfieithwyr adeiledig neu drwy AI o'ch dewis.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Yn cefnogi gwasanaethau sy'n gydnaws ag OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Yn gweithio yn y cefndir. Gallwch ddiffodd y sgrin, bydd darllen a rheoli testun yn parhau.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Yn cefnogi rheolaeth ar unrhyw fotymau: ar y ffôn, llygoden Bluetooth, teclyn rheoli o bell neu fysellfwrdd.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Estyniad Chrome ar gyfer ymarfer gwrando a deall lleferydd tramor.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Mwy am y cais</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Y prif broblemau wrth ddysgu ieithoedd</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Ar ddechrau'r hyfforddiant, dim ond y 100-300 o eiriau mwyaf cyffredin y dylai person eu clywed. Ond mewn lleferydd cyffredin clywir holl eiriau iaith dramor. Oherwydd hyn, mae dysgu yn araf iawn. Ar y dechrau, nid oes angen 70–80% o eiriau. Maent ond yn ymyrryd â chofio'r prif eiriau. Felly, mae ein cais yn dileu geiriau diangen o leferydd.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Mae yna fideos addysgol lle clywir geiriau syml yn unig. Ond maen nhw'n ddiflas iawn, ac mae pobl yn rhoi'r gorau i astudio. Gallwch chi ddod o hyd i fideos addysgol diddorol o hyd ar gyfer y pum iaith fwyaf poblogaidd yn y byd. Ar gyfer ieithoedd eraill mae hyn bron yn amhosibl. Ond mae pobl eisiau dysgu ieithoedd o unrhyw fath o fideo, fel y rhai maen nhw'n eu gwylio bob dydd.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Paratoi</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Dewiswch faint y geiriadur. Nodwch faint o eiriau rydych chi am eu hyfforddi. Er enghraifft, rhwng 100 a 300 o eiriau.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Galluogi cyfieithu AI. Mae hyn yn hanfodol. Heb AI, bydd cyfieithu rheolaidd ac actio llais gan Google neu Bing yn gweithio.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Dewiswch ieithoedd. Nodwch eich iaith frodorol a'r iaith yr ydych yn ei hastudio.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Gosodwch y cam ailddirwyn. Dewiswch yr amser ailddirwyn ac ymlaen. Ar gyfer dechreuwyr, yr opsiwn gorau yw 1 eiliad.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Sut i hyfforddi</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Cliciwch unrhyw le yn y testun ar wefan neu mewn llyfr. Bydd yr ap yn darllen yr ymadrodd cyntaf yn eich iaith frodorol.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Ceisiwch ddweud yr ymadrodd hwn yn uchel yn yr iaith rydych chi'n ei dysgu.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Cliciwch y botwm i glywed yr ymadrodd hwn mewn iaith dramor. Cymharwch eich opsiwn ag opsiwn yr AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Cliciwch ar y botwm nesaf. Bydd yr ap yn darllen yr ymadrodd nesaf yn eich iaith frodorol.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Cefnogaeth</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Mae'r llyfr a'r wefan yn rhad ac am ddim. Os oedd y dull o gymorth i chi, dywedwch wrth eraill amdano neu ysgrifennwch at yr awdur.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Llyfr</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Sut i ddod yn siaradwr brodorol ieithoedd tramor mewn 4 mis”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Cysylltiadau</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Iaith y safle</h2>"
+    }
+  }
+}

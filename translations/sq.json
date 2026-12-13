@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "sq",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Shkoni te kapitujt e librit</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Libër</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikacionet</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Mbështetje</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Si të bëheni folës amtare i gjuhëve të huaja në 4 muaj</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Mënyra më e shpejtë për të mësuar gjuhë të huaja.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ideja kryesore e metodës është të arrihet shpejt një kuptim dëgjimor i kanaleve televizive, duke kuptuar kuptimin e përgjithshëm, pa analizuar detajet. I gjithë libri është më poshtë: klikoni mbi një kapitull për ta zgjeruar.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Lexoni një libër</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplikimet e autorit</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Mbështetni autorin</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Libër</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Mënyra më e shpejtë për të mësuar gjuhë të huaja.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ideja kryesore e metodës sime është të arrij shpejt një kuptim zanor të kanaleve televizive, duke kuptuar kuptimin e përgjithshëm, pa kuptuar detajet. Nuk mëson një gjuhë të huaj, bëhesh folës i një gjuhe të huaj. Kanalet televizive kanë shpejtësi të lartë dhe densitet të lartë të gjuhës së folur, gjë që do t'ju lejojë të arrini gramatikën dhe fjalorin maksimal. Në këtë nivel, një gjuhë e huaj mbahet dhe zhvillohet pa mundim. Dhe qëllimi juaj është të arrini këtë nivel, përndryshe mësimi i një gjuhe të huaj do të marrë përgjithmonë.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Hapi tjetër është të shikoni sa më shumë seriale, filma dhe shfaqje televizive çdo ditë, duke u përpjekur të kuptoni detajet e fjalës së huaj. Në gjashtë muaj do të kuptoni deri në 80 për qind të të folurit të huaj.  Pas disa vitesh do të kuptoni deri në 95 për qind të të folurit të huaj. Pasi të kuptoni kanalet e huaja televizive me vesh, do të jetë e lehtë të mësoni të lexoni, shkruani dhe flisni një gjuhë të huaj.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Mos lexoni libra ose titra në një gjuhë të huaj nëse nuk e kuptoni gjuhën e huaj me vesh.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Librat, titrat janë gjuha e folur e konvertuar nga sistemi dëgjimor në sistemin vizual. Është njësoj si shndërrimi i aromës dhe shijes në tekst: “Banana është patate dhe sheqer”. Gjuha e shkruar është një nga mënyrat e ngjeshjes dhe transmetimit të gjuhës së folur, prandaj mësimi i një gjuhe të huaj në këtë mënyrë është i pamundur. Për shembull, krahasoni madhësitë e një dialogu të vogël në një film që keni ruajtur si skedar video, skedar audio dhe skedar teksti. Dallimi midis këtyre skedarëve është mijëra herë - a mendoni se ky është informacion i panevojshëm?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Për shembull, shprehja \"Çfarë po bën sot?\" është e vetmja mënyrë që mund ta shkruani. Në gjuhën e folur, kjo frazë ka mijëra shqiptime. Varet nga karakteristikat e folësit amtare:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Gjuha amtare</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Vendbanimi</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Statusi social</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Defekte të të folurit, sëmundje</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Një person është i kufizuar nga spektri i gjuhës së tij amtare, domethënë ai flet dhe dëgjon në frekuenca të caktuara të zërit. Prandaj, vetëm në këto frekuenca ai mund të dëgjojë gjuhë të huaja dhe të flasë gjuhë të huaja.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Gjuhësia e redukton gjuhën e folur të pafund në një numër të vogël fjalësh dhe rregullash gramatikore. Në të njëjtën kohë, gjuhësia e ndërlikon në mënyrë specifike gjuhën e shkruar, gjë që na largon edhe më shumë nga gjuha origjinale e folur.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Çfarë është shkrimi hieroglifik? Kjo është kur drejtshkrimi i një fjale dhe transkriptimi i saj ndryshojnë nga njëri-tjetri. Dhe rezulton se anglishtja dhe arabishtja janë gjithashtu shkrime pjesërisht hieroglifike, si gjuha kineze. Si është e mundur të mësosh një gjuhë të huaj në këtë mënyrë?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Ju mund t'i lexoni shkronjat e huaja si të doni, si shkronja \"A\" si shkronja \"B\", shkronja \"B\" si \"274\", shkronja \"C\" si \"ABC\" e kështu me radhë! Por kjo nuk do t'ju pengojë të kuptoni një gjuhë të huaj të shkruar. Në këtë mënyrë, ju krijoni versionin tuaj të një gjuhe të huaj, por nëse dëshironi të komunikoni me një folës amtare të një gjuhe të huaj, nuk do të jeni në gjendje të kuptoni njëri-tjetrin. Kjo ndodh, për shembull, nëse mësoni një gjuhë të huaj me ndihmën e teksteve, mësimeve, ku fonetika e një gjuhe të huaj përshkruhet afërsisht nga tingujt e gjuhës tuaj amtare.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>A është e mundur të stërvitni muskujt tuaj vetëm mendërisht? Pse mendoni se në këtë mënyrë mund të mësoni të kuptoni të folurit e huaj me vesh (lëvizja e daulleve të veshit). Apo mësoni të flisni një gjuhë të huaj (lëvizja e muskujve të buzëve dhe gjuhës)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Një \"gjuhë e huaj\" e vërtetë do të thotë të dëgjosh një \"gjuhë të huaj\" dhe domosdoshmërisht të shohësh një \"gjuhë të huaj\". Nëse dëgjoni vetëm fjalime të huaja, por nuk e shihni kontekstin e plotë, atëherë nuk e dini saktësisht se çfarë po ndodh. Ju supozohet të merrni me mend gjithçka nga libri, por është e pamundur të përshkruash gjithçka. Kjo ngre problemin se si të zgjidhni përkthimin e saktë për një fjalë të huaj nga disa opsione.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Nëse mësoni një gjuhë të huaj përmes serialeve televizive me titra në një gjuhë të huaj, atëherë në fakt, po mësoni dy gjuhë të huaja të ndryshme në të njëjtën kohë - një gjuhë të shkruar dhe një gjuhë të folur. Dhe për shkak se sistemi vizual i njeriut është dhjetë herë më i fuqishëm se sistemi i dëgjimit, ju e mbani mend një fjalë të huaj si një figurë e disa shkronjave të huaja dhe fjala audio shtypet nga kjo figurë. Prandaj, është shumë e lehtë të mësosh të lexosh në një gjuhë të huaj dhe është e pamundur të mësosh të dëgjosh seriale televizive në një gjuhë të huaj.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Cilat fjalë të huaja duhet të mësoni përmendësh tani, cilat fjalë më vonë dhe cilat fjalë kurrë nuk duhet të mësoni përmendësh.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Gjëja më e vështirë kur mësoni një gjuhë të huaj është fjalori. Pothuajse të gjitha fjalët e huaja që keni provuar të mbani mend, i harroni pas një kohe. Arsyeja për këtë është shumë e thjeshtë, superfuqia kryesore e trurit është të harrojë. Gjuha juaj amtare gjithashtu harrohet dhe rigjenerohet vazhdimisht sepse vazhdimisht dëgjoni, flisni dhe mendoni në gjuhën tuaj amtare. Kjo do të thotë, sa më pak të dëgjoni, flisni dhe mendoni në gjuhën tuaj amtare ose të huaj, aq më i vogël është fjalori juaj.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Është e pamundur të kujtosh një fjalë të huaj herën e parë! Çdo përpjekje që bëni për të kujtuar një fjalë të huaj (koha e shpenzuar afërsisht 5-30 sekonda për fjalë) ose nëse e dëgjoni këtë fjalë të huaj në filma ose tekste (më pak se një sekondë për fjalë) rrit \"kohën e ruajtjes\" së fjalës në kujtesën tuaj.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Përpjekja e parë për të kujtuar një fjalë të huaj - \"jeta e ruajtjes\" e një fjale të huaj në kujtesën tuaj është rreth 15 minuta (shiko Wikipedia \"Kurba Ebbinghaus\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Përpjekja e dytë për të kujtuar një fjalë të huaj ose njohja e parë e një fjale të huaj në një film ose tekst.. 1 orë.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Përpjekja e tretë për të kujtuar një fjalë të huaj ose njohja e dytë e një fjale të huaj në një film ose tekst.. 8 orë.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Përpjekja e katërt për të kujtuar një fjalë të huaj ose njohja e tretë e një fjale të huaj në një film ose tekst.. 24 orë.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Kushtojini vëmendje ndryshimit në sa kohë duhet për të kujtuar një fjalë të huaj dhe sa kohë duhet për të përsëritur një herë këtë fjalë të huaj. Diferenca është 100 herë, por efekti është i njëjtë!!! Prandaj, për të mos humbur kohë duke mësuar përmendësh fjalë të huaja, duhet të rishikoni vazhdimisht fjalorin tuaj. Çfarë mund të jetë më mirë se kanalet televizive të lajmeve që përsërisin 100-300 fjalë në minutë për ju?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Pse kartat me fjalë të huaja janë të padobishme? Le të themi se dëshironi të mbani mend fjalën e huaj \"papaya\". Çdo ditë lexon dhe dëgjon një mijë fjalë të huaja. Frekuenca e kësaj fjale në tekst është një herë në 20,000 fjalë, domethënë, ju do ta shihni këtë fjalë një herë në tre javë dhe do ta harroni këtë fjalë pas 15 minutash. Sa fjalë të tilla keni? Pothuajse gjithçka...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Kjo është arsyeja pse, pas shumë vitesh studimi të një gjuhe të huaj, fjalori juaj është disa dhjetëra fjalë. Por nëse shikoni kanale televizive me një shpejtësi prej 100-200 fjalësh në minutë për disa orë në ditë, atëherë mund të mbani mend fjalë të tilla të rralla si \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Rezulton se çdo fjalë ka shpejtësinë e vet kur mund ta mësosh përmendësh këtë fjalë. Nëse shpejtësia juaj e të kuptuarit të dëgjimit është më e ulët, atëherë patjetër që do ta harroni këtë fjalë.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Si të mësoni saktë dhe shpejt një fjalë të huaj.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Për shembull, ju dëshironi të mbani mend fjalën e huaj \"zog\". Në gjuhën tuaj amtare, kjo fjalë e huaj tingëllon afërsisht si \"pemë\", \"e kuqe\", \"rrotë\". \"Zog\" dhe \"pema\" nuk janë opsione mjaft të mira për të mësuar përmendësh fjalën. Edhe një përpjekje. Ju duket se kjo fjalë e huaj tingëllon afërsisht si fjalët \"punë\", \"pulë\" në gjuhën tuaj amtare. \"Pulë\" është një mundësi e shkëlqyer për të mësuar përmendësh një fjalë të huaj.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Është sikur nuk po mëson një gjuhë të huaj, por po e zgjeron gjuhën tënde amtare me sinonime. Dhe më pas, duke ndryshuar frekuencën tuaj të brendshme, kaloni nga gjuha juaj amtare në një gjuhë të huaj, ashtu siç kaloni nga gjuha juaj amtare në një gjuhë të turpshme.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Si do t'i përgjigjeshit pyetjes \"ha ha ha?\" (frekuenca e një gjuhe të huaj të caktuar)? Unë mendoj se përgjigja juaj do të ishte \"la la la\".</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramatika ju pengon të mësoni një gjuhë të huaj.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Ju duhet të analizoni në mënyrë të pavarur fjalimin e huaj dhe të mësoni përmendësh çdo \"rregull gramatikor\" si një fjalë. Shumë e rëndësishme, nuk duhet të ketë gramatikë: mbiemra, emra, forma e njëzet e pestë pasive e kohës së ardhshme. Kur e përcaktoni fjalën \"punë\" si folje, mbingarkoni veten me informacione të panevojshme që ju pengojnë të mësoni një gjuhë të huaj. Qëllimi juaj nuk është të mësoni përmendësh një rregull gramatikor, por të stërviteni derisa të bëhet plotësisht automatik, si në gjuhën tuaj të folur amtare.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramatika është një pseudoshkencë. Për shembull, nëse në fjalimin bisedor numri \"5\" gjendet shpesh pas numrit \"26\", atëherë ky është një rregull gramatikor. Nëse një numër tjetër ndodh pas numrit \"26\", atëherë ky është një përjashtim ose një idiomë. Prandaj, gramatika përshkruan vetëm 5-10% të gjuhës së folur. Domethënë, gramatika është matematika, e cila përbëhet nga njëzet deri në tridhjetë shifra (a, m, s...), por këtu dy herë dy nuk janë katër.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Nëse ndodh e paimagjinueshme dhe ju mbani mend të gjithë gramatikën, atëherë nuk do të jeni në gjendje të komunikoni me folësit amtare. A e keni parë se sa ngadalë flasin njerëzit duke përdorur libra gramatikore? Kjo për shkak se përpunuesit e trurit të tyre janë të mbingarkuar me rregulla gramatikore. Pse këta njerëz më vonë flasin pa pushim? Sepse gradualisht po automatizojnë gramatikën e një gjuhe të huaj. \"Rapping\" \"Riming\" \"MCing\". \"La-la-la.\" Pse të mësoni përmendësh të gjithë matematikën e një gjuhe të huaj. Mund të filloni të rimoni menjëherë, duke rritur gradualisht kompleksitetin e rregullave gramatikore.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Mësoni vetëm një gjuhë të huaj në të njëjtën kohë.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Mos u bëni të pangopur! Mos mësoni dy ose më shumë gjuhë të huaja në të njëjtën kohë, përndryshe nuk do të mësoni asnjë gjuhë. Shembull:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Nëse mësoni dy gjuhë të huaja në mënyrë sekuenciale, do të kaloni gjashtë muaj për secilën gjuhë të huaj.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Nëse studioni dy gjuhë të huaja në të njëjtën kohë, do të kaloni 2 vjet për të. Nëse studioni dy gjuhë të huaja në të njëjtën kohë, atëherë do të kaloni 2 vjet në të (numri i gjuhëve të huaja të studiuara njëkohësisht në fuqinë e dy).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Çdo ditë duhet të ketë 5-10 mësime nga 10-5 minuta.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Në total, kohëzgjatja e orëve duhet të jetë një orë ose më shumë çdo ditë! Arritni intervale minimale ndërmjet mësimeve. Sa më e gjatë të jetë pauza midis klasave, aq më shumë fjalë të huaja harrohen (shih Wikipedia \"Korba Ebbinghaus\"). 10 mësime nga 5 minuta secila janë më të mira se 5 mësime nga 10 minuta secila. Sa më të gjata të jenë mësimet, aq më i keq është produktiviteti juaj... Kufizoni kohëzgjatjen e mësimit në jo më shumë se 10-15 minuta. Nëse i keni tejkaluar kufijtë kohorë, sigurohuni që ta ndaloni mësimin dhe të shkoni të hani, të relaksoheni dhe të luani. Kohëzgjatja minimale e mësimit nuk është e kufizuar, për shembull, shkoni në tualet dhe shikoni serialin tuaj të preferuar televiziv në të njëjtën kohë. Shembull:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Një herë në javë keni dy orë mësim në një gjuhë të huaj. Le të themi se keni mësuar përmendësh 100 fjalë në një mësim. Kurba Ebbinghaus vlerëson se pas një jave do të jeni në gjendje të kujtoni rreth 10-20 fjalë. Por për shkak të përpjekjes suaj për të mësuar përmendësh shumë fjalë të huaja në të njëjtën kohë dhe një mësim shumë të gjatë, ju do të jeni në gjendje të mbani mend vetëm 0-5 fjalë.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Ju keni pesë mësime nga pesë minuta çdo ditë. Ju mësoni përmendësh 15 fjalë të reja të huaja në ditë dhe përsëritni fjalë të huaja nga mësimet e mëparshme. Kështu, brenda një jave do të mbani mend 100 fjalë të huaja.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Të gjitha gjuhët e huaja kanë të njëjtën vështirësi.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Një tjetër efekt fantastik i metodës sime është se të gjitha gjuhët e huaja kanë të njëjtën vështirësi. Kinezisht = anglisht = rusisht = turqisht e kështu me radhë. Le të përpiqemi të llogarisim:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Numri i fjalëve në të gjitha gjuhët e huaja është pothuajse i njëjtë.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kompleksiteti i gjuhëve evropiane dhe aziatike është pothuajse i njëjtë.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Në përvojën time, njerëzit e paarsimuar mësojnë më shpejt gjuhët e huaja.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Çfarë i bën gjuhët lindore më të vështira se gjuhët e tjera? Shkrimi! Në gjuhët evropiane, çdo tingull ka shkronjën e vet, dhe në kinezisht, çdo fjalë ka karakterin e saj, i cili është një mijë herë më i ndërlikuar. Edhe kur studioni gjuhë të “lehta” evropiane, leximi në një gjuhë të huaj e shtyp plotësisht të kuptuarit e dëgjimit; Kur mësoni kinezisht, gjithçka kthehet në një makth...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Si është e mundur të flasësh një gjuhë të huaj, por të mos e kuptosh gjuhën e huaj me vesh?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>A keni dëgjuar se si flasin në mënyrë të pazakontë njerëzit që kanë lindur të shurdhër? Edhe pse ata kontrollojnë çdo lëvizje të gjuhës, buzëve, frymëmarrjes për shqiptimin \"korrekt\" të çdo tingulli, shkronje, fjale. Por ata kurrë nuk e dëgjuan fjalimin! Prandaj, mos u përpiqni të flisni një gjuhë të huaj para se ta kuptoni këtë gjuhë të huaj me vesh. Njerëzit budallenj krijojnë një paradoks duke përdorur formula gramatikore, kur një person mund të \"flasë\" një gjuhë të huaj, por nuk e kupton fjalimin e huaj me vesh.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>A keni vërtet nevojë për shqiptim të saktë në një gjuhë të huaj? Nëse po, atëherë dëgjoni dhe flisni shumë në një gjuhë të huaj dhe truri juaj do të akordojë shqiptimin tuaj. Pse e flisni gjuhën tuaj amtare pa theks?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Leximi i librave me zë të lartë për të përmirësuar shqiptimin tuaj në një gjuhë të huaj është i mërzitshëm.  Dhe këngët janë alternativa më e mirë! Zgjodha repin për të praktikuar shqiptimin. Sa me te larte aq me mire. Ju nuk keni nevojë të mësoni përmendësh shumë këngë. Mjafton të mësoni përmendësh vetëm një ose dy këngë në një gjuhë të huaj, sepse ne stërvitim gjuhën dhe buzët për të shqiptuar fonemat e një gjuhe të huaj.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Pse keni nevojë të shihni dikë që flet një gjuhë të huaj?  Kur shihni lëvizjet e folësit, është më e lehtë për ju të kuptoni fjalimin e tij. Më vonë, kur përpiqeni të flisni një gjuhë të huaj, në mënyrë të pandërgjegjshme do t'i përsërisni këto lëvizje të folësit.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Nuk mund të dëgjoni ose keni vështirësi të dëgjoni disa fonema të një gjuhe të huaj?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Keni vështirësi të dëgjoni disa shkronja apo fjalë të një gjuhe të huaj? Mos u shqetësoni, kjo nuk do t'ju pengojë të mësoni një gjuhë të huaj. Vini re, për shembull, se si ju vetë e shtrembëroni gjuhën tuaj amtare. Mos studio fonetikën e një gjuhe të huaj.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>A keni parë një eksperiment interesant me tekstin ku të gjitha shkronjat në fjalë janë të rastësishme, përveç shkronjave të para dhe të fundit? Por teksti mbetet ende i kuptueshëm! Kjo ndodh edhe kur mësoni një gjuhë të huaj. Disa shkronja të një gjuhe të huaj i dëgjoni menjëherë, disa shkronja filloni t'i dëgjoni vetëm pas disa muajsh.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Disa gjuhë kanë shumë o, siç është Vietnamishtja. Ose disa shkronja \"s\", si për shembull në rusisht. Si të shpjegohet ndryshimi midis tyre? E vetmja rrugëdalje është të shikosh dhe dëgjosh një gjuhë të huaj për një kohë të gjatë.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Dëshironi të mësoni se si të riparoni makinën tuaj? Rrallëherë keni nevojë të riparoni makinën tuaj dhe kërkon shumë kohë për të mësuar. Prandaj, preferoni të kontaktoni një dyqan riparimi makinash. Dëshironi të mësoni të shkruani? Mund të shkruani të paktën si një inteligjencë artificiale? Jo..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Çfarë niveli të gjuhës së huaj i duhet një pastruesi dhe përkthyesi?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Çfarë niveli të gjuhës së huaj ju nevojitet? Dëshironi të punoni si përkthyes simultan në Kinë apo të udhëtoni nëpër Francë? Ndoshta dëshironi të befasoni të gjithë me shqiptimin tuaj të përsosur, një fjalor prej 100 milionë fjalësh? Nëse keni nevojë për një gjuhë të huaj për komunikimin e përditshëm, atëherë trajnimi dhe mbështetja nuk do t'ju marrë shumë kohë.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Nëse dëshironi të punoni në Arabinë Saudite ose Kinë për një periudhë të shkurtër kohore, atëherë pse keni nevojë për gjuhën arabe apo kineze? Pse do të kalonit gjashtë muaj për të mësuar një gjuhë të huaj nëse keni nevojë për një gjuhë të huaj vetëm për një vit?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Nëse së shpejti do të shkoni jashtë vendit për një kohë të gjatë, atëherë stërvitni sa më shumë të jetë e mundur të kuptuarit e të folurit të huaj. Disa muaj para se të niseni për në një vend tjetër, aktivizoni fjalimin tuaj të huaj.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Nëse do të largoheni pas 1-2 vjetësh, atëherë stërvitni sa më shumë të jetë e mundur të kuptuarit e të folurit të huaj. Dhe kur të arrini nivelin e dëshiruar të një gjuhe të huaj, atëherë duhet ta ruani gjuhën e huaj në kujtesë me ndihmën e kanaleve televizive (modaliteti i gatishmërisë). Dhe gjithashtu, disa muaj para se të niseni për në një vend tjetër, aktivizoni fjalimin tuaj.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Kufiri i moshës 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Pretendimi se fëmijët mësojnë një gjuhë të huaj më shpejt se të rriturit është absurditet. Të rriturit analizojnë gramatikën më shpejt dhe mësojnë përmendësh më shpejt fjalët e huaja. Mendoj se kjo është arsyeja pse fëmijët nën 14-15 vjeç nuk duhet të mësojnë gjuhë të huaja. Fëmijët kalojnë 7-10 vjet në mjedisin e gjuhës amtare për të arritur nivelin që të rriturit arrijnë në gjashtë muaj. Nëse prindërit ose bashkëmoshatarët nuk janë folës amtare, atëherë fëmijët nuk do të dinë një gjuhë të huaj. Mos i mundoni fëmijët tuaj me gjuhë të huaja! Nëse nuk jeni të sigurt se fëmijët tuaj do të studiojnë ose punojnë në një vend tjetër, atëherë mos i detyroni ata të mësojnë një gjuhë të huaj.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritme për trajnimin e fjalorit, gramatikës, dëgjimit në një gjuhë të huaj dhe të folurit në një gjuhë të huaj.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Nëse dëshironi të mësoni një gjuhë të huaj, mos përdorni filma, podkaste, përdorni vetëm seriale televizive, anime. Sepse çdo film, film vizatimor ka fjalorin e tij unik. Dhe ju duhet të dëgjoni fjalët më të zakonshme të një gjuhe të huaj për një kohë të gjatë në mënyrë që të mbani mend këto fjalë. Për shembull, keni parë një film për mjekët dhe keni mësuar përmendësh fjalën \"stetoskop\" në një gjuhë të huaj. Pastaj shikoni një film për dinosaurët dhe fjala \"stetoskop\" harrohet. Si rezultat, keni humbur 10-30 sekonda.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Jo të gjitha serialet televizive janë të përshtatshme për të mësuar një gjuhë të huaj. Nëse po mësoni anglisht amerikane, atëherë injoroni të gjitha serialet televizive me thekse britanike dhe italiane. Kjo është njësoj si të mësosh 2-3-4 gjuhë të huaja në të njëjtën kohë. Së pari ju duhet të mësoni anglisht amerikane, pastaj mund të mësoni lehtësisht thekse britanike dhe indiane.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Metoda ime përdor vetëm një nëntitull:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Titrat e para janë titrat origjinale, të cilat përkthehen nga çdo Përkthyes Online (për shembull, përkthim automatik nga YouTube) në gjuhën tuaj amtare. Përkthyesi Online ndonjëherë ka probleme me gramatikën. Por Online Translator bën një përkthim të mirë të fjalëve, duke marrë parasysh kontekstin e përgjithshëm.  Kjo na kursen nga hamendja e përkthimit të fjalëve nga 10-20 opsione në fjalor. Dhe veçanërisht përpjekjet tuaja të kota për të kujtuar të gjitha opsionet e përkthimit për një fjalë të huaj. Është shumë e rëndësishme që rendi i fjalëve të përkthyera në titra të jetë pothuajse i njëjtë si në videon origjinale. Dhe më e rëndësishmja, nuk mund të lexoni në një gjuhë të huaj: fjalorë, titra origjinale, libra, nëse nuk keni arritur nivelin e të kuptuarit të dëgjimit të kanaleve televizive të huaja.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Titrat e dyta janë titrat origjinale. Përdorni ato, për shembull, për provimet pranuese ndërkombëtare.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Përpara se të mësoni një gjuhë të huaj, zgjidhni seritë televizive me një densitet të lartë dialogu. Nëse është një serial i panjohur televiziv, atëherë shikojeni pak në gjuhën tuaj amtare për të vlerësuar cilësinë, kompleksitetin dhe dendësinë e dialogut në serialin televiziv.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabela tregon serialin televiziv që kam mësuar anglisht. Përpiquni të zvogëloni numrin e kalimeve nga seritë e thjeshta televizive në kanale televizive komplekse. Por gradualisht rrisni vështirësinë e serialeve në mënyrë që të mos ketë shumë fjalë të reja dhe rregulla gramatikore.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Fjalori.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>të folurit.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Niveli i hyrjes.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Seriali Alf, Miqtë.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Seriali Alf and Friends.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Niveli mesatar.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Seriali televiziv amerikan Dad, Family Guy, How I Met Mother Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seria Dy burra e gjysmë.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seria Dy burra e gjysmë.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Niveli i lartë.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Seriali televiziv The Simpsons, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Të kuptuarit e rrjedhshëm të dëgjimit të kanaleve televizive.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Nëse nuk keni gjetur një seri ose anime në gjuhën e huaj të dëshiruar, atëherë përdorni çdo video me titra (Youtube, Netflix, inteligjencë artificiale).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Nuk ka nevojë të shikoni serialet televizive nga fillimi deri në sezonin e fundit, ose të kuptoni plotësisht serialet televizive me vesh. Ndonjëherë shikoni seri televizive më komplekse ose kanale televizive të huaja; nëse e kuptoni kuptimin e përgjithshëm të dialogëve, atëherë kaloni në nivelin tjetër të kompleksitetit të serialit televiziv. Për shembull, pas katër sezoneve të Friends, ju filloni të kuptoni pjesën më të madhe të dialogut në The Big Bang Theory, pastaj kaloni te shikoni The Big Bang Theory. Dhe nëse, pas pesë sezoneve të The Simpsons, keni filluar të kuptoni komentuesit politikë në CNN, atëherë kaloni në nivelin më të lartë...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>U mërzita të mësoja një gjuhë të huaj me ndihmën e një serie televizive, kështu që ndoqa njëkohësisht 3-5 seriale televizive me kompleksitet të njëjtë, duke i ndërruar ato çdo 2-5 minuta. Për shembull, seriali televiziv \"Two and a Half Men\" është i barabartë në kompleksitet me serialin televiziv \"Friends\" dhe \"American Dad\" është afërsisht i barabartë me \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Niveli \"Kaos\". Në mësimin e një gjuhe të huaj, vetëm 2-3 muajt e parë janë të vështirë.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Duhet të zgjidhni serialin më të lehtë televiziv për të mësuar gjuhë të huaja. Në këtë nivel, ne nuk kuptojmë se ku është fillimi dhe fundi i fjalëve në të folurit e huaj. Nëse kuptoni një dialog të vogël në një serial televiziv, atëherë sigurohuni që të vazhdoni të shikoni serialin televiziv, nuk ka nevojë të kërkoni të gjitha fjalët që nuk i kuptoni në fjalor. Nëse nuk e kuptoni dialogun, atëherë kthejeni videon 1-2-3 herë. Ndani dialogët e gjatë në segmente 1-2 sekondash, si p.sh. aty ku aktori ndalon ose merr frymë. Më tej është algoritmi i mëposhtëm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. A e kuptuat dialogun pas 1-2-3 përsëritjeve?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>po. Vazhdojmë të shikojmë serialet.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Jo. Ne ndjekim algoritmin.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. A dëgjoni shpesh një fjalë të pakuptueshme në një fjalim të huaj që formon një fjalë ose gjysmë fjale ose disa fjalë në një fjalim të huaj? Kjo mund të jetë një fjalë standarde (\"tavolinë\", \"ne\", \"i pistë\", \"bëj\") ose një fjalë që modifikohet nga një rregull gramatikor (\"më e gjelbër\", \"e bërë\", \"e imja\"). Mësoni përmendësh fjalët si fjalë të përdorura në një situatë specifike, dhe jo si fjalë në formën \"folje të parregullt të kohës së kaluar\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>I njëjti gabim ndodh këtu kur i mësoni përmendësh të gjithë numrat në të njëjtën kohë. Dhe kur përpiqeni të thoni numrin \"5\", jeni të detyruar të numëroni nga numri \"1\" në numrin \"5\".  Çdo numër duhet të memorizohet veçmas; numrat “0” dhe “1” do t’i hasni në muajin e parë të mësimit të një gjuhe të huaj si numrat më të zakonshëm dhe numri “9” do t’ju ​​hasë disa muaj më vonë. Fjalët \"unë\", \"ime\", \"karrige\", \"unë\" janë katër fjalë të ndryshme, nuk ka nevojë t'i grupojmë.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Zgjidhni vetëm fjalët më të zakonshme për të mësuar përmendësh në fjalimin e huaj. Pas përpjekjes tuaj të parë për të kujtuar një fjalë në kujtesën tuaj, nëse brenda 15 minutash nuk e ndeshni përsëri këtë fjalë në një serial televiziv, atëherë do ta harroni këtë fjalë. Pas përpjekjes tuaj të dytë për të kujtuar një fjalë, do të keni rreth 1 orë për ta hasur këtë fjalë në një seri televizive, përpjekja e tretë është 8 orë, përpjekja e katërt është 24 orë. Kjo do të thotë, kjo fjalë duhet të shfaqet në serialet televizive aq shpesh sa të mos e harroni këtë fjalë. Nëse avioni nuk ka shpejtësi mbi 180 kilometra në orë, ai nuk do të ngrihet kurrë.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>po. Ju patjetër keni dëgjuar disa herë ndonjë fjalë të panjohur në të folur të huaj. Mundohuni ta gjeni këtë fjalë në nëntitull në gjuhën tuaj amtare. Nëse nuk jeni të sigurt se keni gjetur fjalën e duhur në një nëntitull në gjuhën tuaj amtare, atëherë kalojeni atë fjalë herën tjetër. Nëse jeni të sigurt, atëherë dëgjoni 1-2-3 herë pjesën e dialogut ku ndodhet kjo fjalë në mënyrë që ta dëgjoni dhe ta mbani mend mirë këtë fjalë. Nëse është një fjalë vërtet e zakonshme në të folurit e huaj, atëherë do ta shihni këtë fjalë përsëri dhe përsëri. Pas çdo takimi me këtë fjalë, periudha e ruajtjes së kësaj fjale në kujtesën tuaj do të rritet. Mos u kushtoni vëmendje fjalëve të rralla! Luftoni dëshirën për të mësuar përmendësh të gjitha fjalët në një gjuhë të huaj që nuk i kuptoni! Nuk ka dobi! Nëse nuk mund të gjeni një sinonim për të kujtuar një fjalë brenda 10-20 sekondave, atëherë lëreni këtë fjalë për herën tjetër.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Jo. Lëvizni më tej përgjatë algoritmit.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. I dini pothuajse të gjitha fjalët në një gjuhë të huaj, por nuk i kuptoni dialogët?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>po. Kjo do të thotë se problemi lidhet me gramatikën. Brenda 20-30 sekondave ju duhet të analizoni dialogun në serialin televiziv, cilat fjalë të huaja dhe si këto fjalë formojnë një rregull gramatikor (\"Nëse.., atëherë...\", \"Duhet të kenë..\", \".. u ndërtua...\"). Nëse mendoni se kjo është shumë e vështirë për ju, atëherë kaloni këtë dialog herën tjetër.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Nëse e kuptoni se cilat fjalë të huaja formojnë strukturën gramatikore të një dialogu, vlerësoni sa shpesh e hasni këtë rregull gramatikor (\"Unë do\", \"ju nuk do\"). Nëse mendoni se rrallë shihni një ndërtim të tillë gramatikor, atëherë mos e përsërisni këtë dialog në një seri televizive. Nëse ju duket se shpesh hasni shprehje të tilla gramatikore, atëherë dëgjoni këtë dialog në serialin televiziv edhe disa herë. Dëgjoni veçanërisht me kujdes fjalët në të folurit e huaj që formojnë një rregull gramatikor dhe mbani mend ato si një fjalë, një rimë. Për shembull, si shqiptimi i numrit tuaj të telefonit. \"1, 2, 3, 4, 5\" tingëllon më mirë se \"5, 6, 2, 2\" ose \"56, 22\". Ju duhet të dëgjoni \"5, 6, 2, 2\" për një kohë të gjatë për të automatizuar këtë rregull gramatikor. \"Ai duhet\", \"Ti duhet sepse\" janë dy fjalë të ndryshme.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Jo. Lexoni titrat dhe vazhdoni të shikoni serialin.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Pjesa më e vështirë ka mbaruar! Ne po përpiqemi të flasim një gjuhë të huaj.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Nëse mendoni se keni një nivel të mjaftueshëm për të parë seriale të thjeshta, atëherë thjesht shikoni seriale televizive për 1-2 orë në ditë për të ruajtur një gjuhë të huaj në kujtesën tuaj. Kështu, brenda 1-2 viteve, do të arrini një nivel të të kuptuarit të kanaleve televizive. Por nëse doni të arrini shpejt nivelin më të lartë, atëherë le të ndryshojmë pak algoritmin.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Ju duhet të dëgjoni vazhdimisht fjalët në të folur të huaj që përbëjnë gramatikën e një gjuhe të huaj. Por për shkak të kësaj, numri i episodeve të serive televizive të shikuara zvogëlohet, dhe për këtë arsye rritja e fjalorit tuaj ndalon. Si të zgjidhet ky problem?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Shikoni seriale sfiduese televizive për të rritur fjalorin tuaj; Mos analizoni gramatikën në këto seriale televizive; Kaloni 70% të kohës suaj në këto seriale televizive.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Për të studiuar gramatikën, përdorni seri televizive me një numër të vogël fjalësh të panjohura të një gjuhe të huaj; mos mësoni përmendësh fjalët kur shikoni këto seri televizive; Kaloni 30% të kohës suaj në këto seriale televizive.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Në këtë nivel ju mund të stërvitni fjalimin tuaj. Nëse nuk e kuptoni gjuhën e huaj në nivelin që dëshironi të flisni, do t'ju duhet të vazhdoni të mësoni fjalorin dhe gramatikën.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Në fillim duhet të flisni pa mbaresa emrash, kohësh foljesh, idiomash.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Përdorni vetëm fjalët dhe rregullat gramatikore që keni mbajtur mend brenda 2-3 sekondave të para!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Mos përdorni tekste dhe fjalorë!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Mos u shqetësoni për shqiptimin e saktë!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Për shembull, ju dëshironi të thoni frazën \"Duhet të shkoni në dyqan dhe të blini qumësht\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ju. Atje. Shumë\" është përpjekja juaj e parë për të thënë. Më pas, tregoni drejtimin e dyqanit dhe drejt shisheve të zbrazëta të qumështit.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Qumështi. Duhet\" - përpjekja juaj e dytë brenda një jave.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Ju. Shisni. Blini. Qumësht\" - në tre javë.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Nuk ka nevojë të mësoni përmendësh fjalë të huaja të panjohura dhe rregullat gramatikore këtu!  Duhet të përpiqeni ta thoni frazën disa herë, pastaj do ta thoni automatikisht.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">urime! Tani jeni një folës amtare. Dëgjimi i të folurit të huaj dhe të folurit e një gjuhe të huaj përpunohet nga truri juaj pa pjesëmarrjen e mendjes suaj të ndërgjegjshme.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kur arrin në nivelin e serialeve të vështira, nuk i ndan serialet për gramatikë dhe serialet për fjalor. Shikoni serialet me shpejtësi maksimale, përpiquni të ndaloni më pak për të parë sa më shumë seriale televizive. Por ju duhet të kuptoni pjesën më të madhe të dialogut në një serial televiziv për t'u interesuar. Mësoni përmendësh vetëm fjalët e huaja më të shpeshta në dialog çdo 2-5 minuta dhe analizoni gramatikën e fjalive të pakuptueshme në një seri televizive çdo 3-10 minuta. Përshpejtoni vazhdimisht, përpiquni të bëni më pak ndalesa...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Problemi kryesor me këtë nivel është se ju duhet vazhdimisht ta detyroni veten të mësoni. Ju dëshironi të relaksoheni dhe të shikoni seriale, por nuk mund ta bëni këtë. Ju duhet vazhdimisht të dëgjoni me kujdes fjalimin e huaj kur shikoni seri televizive.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kur filloni të kuptoni seriale komplekse televizive, ndonjëherë ndizni kanalet e huaja të lajmeve. A jeni gati për të kaluar në nivelin më të vështirë - nivelin e kanaleve televizive? Ju duhet të kuptoni pjesën më të madhe të dialogut në kanalet e huaja të lajmeve.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Ditët e para do të jeni në hutim për faktin se nuk kuptoni fjalimin e huaj në kanalet televizive të huaja. Prisni pak. Shumica e fjalëve të huaja që nuk i kuptoni dhe i dëgjoni në TV janë ato që në fakt i dini tashmë. Pas një kohe do të ndjeni se keni filluar të kuptoni. Algoritmi për kanalet televizive është i njëjtë me algoritmin për seritë komplekse televizive. Thjesht mos shikoni kanale televizive të ngadalta ose të vështira, të tilla si \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Mësimi i gjuhëve të huaja ka përfunduar.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Dëshmi matematikore e metodës sime të të mësuarit të gjuhëve të huaja.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Mësoni vetëm një gjuhë të huaj në të njëjtën kohë.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Mos studioni një gjuhë të huaj për një kohë të gjatë.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Mësoni një gjuhë të huaj çdo ditë.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Vijat e verdha janë fjalë të harruara. Sa më pak të studioni një gjuhë të huaj, sa më e madhe të jetë pjerrësia e kurbës, aq më shumë fjalë të huaja harroni (kohëzgjatja e një mësimi të gjuhës së huaj është 2 orë, 1 orë e 30 minuta).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Vija e kuqe e fortë është qëllimi juaj për të mësuar 1000 fjalë në 100 ditë.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Vija e gjelbër me pika - kohëzgjatja e mësimit 1 orë çdo ditë; memorizimi i 1000 fjalëve në 150 ditë (vija e kuqe e fortë + vija e verdhë 1 orë).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Vija me pika blu - kohëzgjatja e mësimit është 0,5 orë çdo ditë; memorizimi i 1000 fjalëve në 400 ditë (vija e kuqe e fortë + vija e verdhë 30 minuta).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikacionet</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplikacionet e autorit për mësimin e të kuptuarit të dëgjimit dhe të folurit në çdo gjuhë të huaj.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikacion Android për ushtrimin e të folurit në një gjuhë të huaj.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Më shumë rreth aplikacionit</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Problemet kryesore në mësim</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Shumë fjalë të panevojshme. Kur filloni të mësoni, ju duhet vetëm të dëgjoni dhe përdorni 100–300 fjalët më të zakonshme. Por në jetën e zakonshme, ju dëgjoni të gjithë gjuhën e huaj menjëherë. Për shkak të kësaj, ju mësoni ngadalë. 70–80% e fjalëve nuk nevojiten në fillim - ato ndërhyjnë në kujtimin e fjalëve të rëndësishme. Aplikacioni ynë heq fjalët e panevojshme nga fjalimi i huaj.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Është e vështirë të gjesh tekste interesante. Është e vështirë të gjesh libra dhe faqe interneti në gjuhën që po mëson. Në këtë aplikacion mund të dëgjoni çdo libër dhe sajt. Ato mund të shkruhen edhe në një gjuhë të tretë që ju nuk e dini fare.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>I përshtatshëm për t'u stërvitur në lëvizje. Mënyra më e mirë për të praktikuar fjalimin është gjatë ecjes ose rrugës për në punë. Për të shmangur shikimin në ekran, mund ta kontrolloni aplikacionin duke përdorur butonat në kufje, telefon, miun Bluetooth, telekomandë ose levë.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Përgatitja për punë</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Zgjidhni madhësinë e fjalorit. Tregoni sa fjalë dëshironi të stërvitni. Për shembull, 100-300 fjalë. Sigurohuni që të aktivizoni përkthimin e AI. Pa të, do të funksionojë një përkthyes i rregullt (Google ose Bing), i cili nuk di të thjeshtojë tekstin.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Zgjidhni gjatësinë e frazës. Specifikoni fjalët minimale dhe maksimale që aplikacioni do të lexojë në të njëjtën kohë. Për të filluar, është më mirë të zgjidhni 2-5 fjalë (ose hieroglife).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Zgjidhni gjuhët. Tregoni gjuhën tuaj amtare dhe gjuhën e huaj që po studioni.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Vendosni kontrollet. Caktoni rrëshqitje ose butona në telefonin dhe kufjet tuaja për dy veprime: shprehni frazën aktuale në një gjuhë të huaj; kaloni te fraza tjetër dhe shpreheni atë në gjuhën tuaj amtare (kjo është mënyra më e mirë për të praktikuar).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Si të stërviteni</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klikoni kudo në tekst në një faqe interneti ose në një libër. Aplikacioni do të lexojë frazën e parë në gjuhën tuaj amtare.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Provoni ta thoni këtë frazë me zë të lartë në gjuhën që po mësoni.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klikoni butonin për të dëgjuar këtë frazë në një gjuhë të huaj. Krahasoni opsionin tuaj me opsionin e AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klikoni butonin tjetër. Aplikacioni do të lexojë frazën tjetër në gjuhën tuaj amtare.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Karakteristikat e aplikimit</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Hap faqet në skeda dhe skedarë nga pajisja (FB2, EPUB, DOCX, TXT dhe arkivat).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Lexon tekstin në gjuhët amtare dhe të huaja me shpejtësi të ndryshme. Ju mund të ngadalësoni të folurit e huaj për ta kuptuar më mirë.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Përkthen tekst përmes përkthyesve të integruar ose përmes AI sipas zgjedhjes suaj.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Mbështet shërbimet e pajtueshme me OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Punon në sfond. Mund të fikni ekranin, leximi dhe menaxhimi i tekstit do të vazhdojë.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Mbështet kontrollin e çdo butoni: në telefon, miun Bluetooth, telekomandë ose tastierë.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Zgjerim Chrome për praktikimin e të kuptuarit të dëgjimit të të folurit të huaj.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Më shumë rreth aplikacionit</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Problemet kryesore në mësimin e gjuhëve</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Në fillim të trajnimit, një person duhet të dëgjojë vetëm 100-300 fjalët më të zakonshme. Por në fjalimin e zakonshëm dëgjohen të gjitha fjalët e një gjuhe të huaj. Për shkak të kësaj, mësimi është shumë i ngadaltë. Në fillim, 70-80% e fjalëve nuk nevojiten. Ata vetëm ndërhyjnë në kujtimin e fjalëve kryesore. Prandaj, aplikacioni ynë heq fjalët e panevojshme nga fjalimi.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ka video edukative ku dëgjohen vetëm fjalë të thjeshta. Por ata janë shumë të mërzitshëm, dhe njerëzit e braktisin studimin. Ende mund të gjeni video interesante edukative për pesë gjuhët më të njohura në botë. Për gjuhët e tjera kjo është pothuajse e pamundur. Por njerëzit duan të mësojnë gjuhë nga çdo lloj video, siç janë ato që shikojnë çdo ditë.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Përgatitja</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Zgjidhni madhësinë e fjalorit. Tregoni sa fjalë dëshironi të stërvitni. Për shembull, nga 100 në 300 fjalë.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktivizo përkthimin e AI. Kjo është një domosdoshmëri. Pa AI, përkthimi i rregullt dhe aktrimi zanor nga Google ose Bing do të funksionojnë.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Zgjidhni gjuhët. Ju lutemi tregoni gjuhën tuaj amtare dhe gjuhën që po studioni.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Vendosni hapin e kthimit prapa. Zgjidhni kohën e kthimit prapa dhe përpara. Për fillestarët, opsioni më i mirë është 1 sekondë.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Si të stërviteni</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klikoni kudo në tekst në një faqe interneti ose në një libër. Aplikacioni do të lexojë frazën e parë në gjuhën tuaj amtare.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Provoni ta thoni këtë frazë me zë të lartë në gjuhën që po mësoni.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klikoni butonin për të dëgjuar këtë frazë në një gjuhë të huaj. Krahasoni opsionin tuaj me opsionin e AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klikoni butonin tjetër. Aplikacioni do të lexojë frazën tjetër në gjuhën tuaj amtare.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Mbështetje</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Libri dhe faqja e internetit janë falas. Nëse metoda ju ka ndihmuar, tregoni të tjerëve për të ose shkruajini autorit.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Libër</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Si të bëheni folës amtare i gjuhëve të huaja në 4 muaj\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontaktet</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Gjuha e faqes</h2>"
+    }
+  }
+}

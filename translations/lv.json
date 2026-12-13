@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "lv",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Dodieties uz grāmatu nodaļām</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Grāmata</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Lietojumprogrammas</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Atbalsts</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kā 4 mēnešu laikā kļūt par svešvalodu runātāju</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Ātrākā svešvalodu apguves metode.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Metodes galvenā ideja ir ātri sasniegt skaņas izpratni par televīzijas kanāliem, izprotot vispārējo nozīmi, neanalizējot detaļas. Visa grāmata ir zemāk: noklikšķiniet uz nodaļas, lai to izvērstu.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Izlasi grāmatu</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Autora pieteikumi</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Atbalsti autoru</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Grāmata</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Ātrākā svešvalodu apguves metode.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Manas metodes galvenā ideja ir ātri sasniegt skaņas izpratni par televīzijas kanāliem, izprotot vispārējo nozīmi, neizprotot detaļas. Tu nemācās svešvalodu, tu kļūsti par svešvalodas runātāju. Televīzijas kanāliem ir liels ātrums un augsts runātās valodas blīvums, kas ļaus sasniegt maksimālu gramatiku un vārdu krājumu. Šajā līmenī svešvaloda tiek uzturēta un attīstīta bez piepūles. Un jūsu mērķis ir sasniegt šo līmeni, pretējā gadījumā svešvalodas apguve prasīs mūžīgi.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Nākamais solis ir katru dienu skatīties pēc iespējas vairāk seriālu, filmu un TV šovu, cenšoties izprast svešās runas detaļas. Sešu mēnešu laikā jūs sapratīsit līdz 80 procentiem svešvalodas.  Vēl pēc dažiem gadiem jūs sapratīsit līdz pat 95 procentiem svešvalodas. Pēc ārzemju TV kanālu saprašanas no auss būs viegli iemācīties lasīt, rakstīt un runāt svešvalodā.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Nelasiet grāmatas vai subtitrus svešvalodā, ja nesaprotat svešvalodu no auss.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Grāmatas, subtitri ir runātā valoda, kas tiek pārveidota no dzirdes sistēmas uz vizuālo sistēmu. Tas ir tāpat kā smaržas un garšas pārvēršana tekstā: \"Banāns ir kartupeļi un cukurs.\" Rakstu valoda ir viens no runātās valodas saspiešanas un pārraidīšanas veidiem, tāpēc svešvalodas apguve šādā veidā nav iespējama. Piemēram, salīdziniet maza dialoga izmērus filmā, kuru saglabājāt kā video failu, audio failu un teksta failu. Atšķirība starp šiem failiem ir tūkstošiem reižu — vai jūs domājat, ka tā ir nevajadzīga informācija?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Piemēram, frāze “Ko tu šodien dari?” ir vienīgais veids, kā jūs varat to uzrakstīt. Runas valodā šai frāzei ir tūkstošiem izrunu. Tas ir atkarīgs no dzimtās valodas runātāja īpašībām:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Dzimtā valoda</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Dzīvesvieta</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sociālais statuss</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Runas defekti, slimības</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Cilvēks ir ierobežots ar savas dzimtās valodas spektru, tas ir, viņš runā un dzird noteiktās skaņas frekvencēs. Attiecīgi tikai šajās frekvencēs viņš var dzirdēt svešvalodas un runāt svešvalodās.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingvistika reducē nebeidzamo runāto valodu līdz nelielam skaitam vārdu un gramatikas likumiem. Tajā pašā laikā valodniecība īpaši sarežģī rakstu valodu, kas mūs vēl vairāk attālina no oriģinālās runātās valodas.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kas ir hieroglifu rakstīšana? Tas ir tad, kad vārda rakstība un tā transkripcija atšķiras viena no otras. Un izrādās, ka arī angļu un arābu valoda ir daļēji hieroglifu rakstība, tāpat kā ķīniešu valoda. Kā šādā veidā iespējams apgūt svešvalodu?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Jūs varat lasīt svešus burtus, kā jums patīk, piemēram, burtu \"A\" kā burtu \"B\", burtu \"B\" kā \"274\", burtu \"C\" kā \"ABC\" un tā tālāk! Bet tas netraucēs saprast rakstītu svešvalodu. Tādā veidā jūs izveidojat savu svešvalodas versiju, bet, ja vēlaties sazināties ar svešvalodas runātāju, jūs nevarēsiet viens otru saprast. Tā notiek, piemēram, ja svešvalodu apgūst ar mācību grāmatu, pamācību palīdzību, kur svešvalodas fonētiku aptuveni raksturo tavas dzimtās valodas skaņas.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Vai ir iespējams trenēt muskuļus tikai garīgi? Kāpēc jūs domājat, ka tādā veidā jūs varat iemācīties saprast svešu runu pēc auss (bungādiņu kustība). Vai arī iemācīties runāt svešvalodā (lūpu un mēles muskuļu kustība)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Īsta \"svešvaloda\" nozīmē dzirdēt \"svešvalodu\" un obligāti redzēt \"svešvalodu\". Ja tu klausies tikai ārzemju runu, bet neredzi pilnu kontekstu, tad īsti nezini, kas notiek. No grāmatas vajadzētu uzminēt visu, taču visu aprakstīt nav iespējams. Tas rada problēmu, kā izvēlēties pareizo tulkojumu svešvārdam no vairākām iespējām.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ja jūs apgūstat svešvalodu, izmantojot televīzijas seriālus ar subtitriem svešvalodā, tad patiesībā jūs vienlaikus mācāties divas dažādas svešvalodas - rakstu valodu un runāto valodu. Un tā kā cilvēka vizuālā sistēma ir desmit reizes jaudīgāka par dzirdes sistēmu, jūs atceraties svešvārdu kā vairāku svešu burtu attēlu, un šis attēls nomāc audio vārdu. Tāpēc ir ļoti viegli iemācīties lasīt svešvalodā, un nav iespējams iemācīties klausīties televīzijas seriālus svešvalodā.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kurus svešvārdus jums vajadzētu iegaumēt tagad, kādus vārdus vēlāk un kurus nekad nevajadzētu iegaumēt.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Visgrūtākais, apgūstot svešvalodu, ir vārdu krājums. Gandrīz visi svešvārdi, kurus mēģinājāt atcerēties, pēc kāda laika aizmirstas. Iemesls tam ir ļoti vienkāršs, galvenais smadzeņu superspēks ir aizmirst. Arī jūsu dzimtā valoda tiek pastāvīgi aizmirsta un atjaunota, jo jūs pastāvīgi klausāties, runājat un domājat savā dzimtajā valodā. Tas ir, jo mazāk jūs klausāties, runājat un domājat savā dzimtajā vai svešvalodā, jo mazāks ir jūsu vārdu krājums.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Svešvārdu ar pirmo reizi atcerēties nav iespējams! Katrs mēģinājums atcerēties svešvārdu (apmēram 5-30 sekundes vienam vārdam) vai ja šo svešvārdu dzirdat filmās vai tekstos (mazāk par sekundi uz vārdu), vārda “glabāšanas laiks” jūsu atmiņā palielinās.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Pirmais mēģinājums atcerēties svešvārdu - svešvārda “glabāšanas laiks” jūsu atmiņā ir aptuveni 15 minūtes (skatieties Vikipēdijā “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Otrais mēģinājums atcerēties svešvārdu vai pirmā svešvārda atpazīšana filmā vai tekstā.. 1 stunda.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Trešais mēģinājums atcerēties svešvārdu vai otrā svešvārda atpazīšana filmā vai tekstā.. 8 stundas.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ceturtais mēģinājums atcerēties svešvārdu vai trešais svešvārda atpazīšana filmā vai tekstā.. 24 stundas.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Pievērsiet uzmanību atšķirībai, cik ilgs laiks nepieciešams, lai atcerētos vienu svešvārdu, un cik ilgs laiks nepieciešams, lai šo svešvārdu atkārtotu vienu reizi. Atšķirība ir 100 reizes, bet efekts tāds pats!!! Tāpēc, lai netērētu laiku svešvārdu iegaumēšanai, pastāvīgi jāpārskata savs vārdu krājums. Kas varētu būt labāks par TV ziņu kanāliem, kas atkārto 100-300 vārdus minūtē?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Why are cards with foreign words useless? Pieņemsim, ka vēlaties atcerēties svešvārdu \"papaija\". Katru dienu jūs lasāt un dzirdat tūkstoš svešvārdu. Šī vārda biežums tekstā ir vienu reizi uz 20 000 vārdiem, tas ir, jūs redzēsiet šo vārdu reizi trīs nedēļās un aizmirsīsit šo vārdu pēc 15 minūtēm. How many such words do you have? Gandrīz viss...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Tāpēc pēc daudziem svešvalodas studiju gadiem jūsu vārdu krājums ir vairāki desmiti vārdu. Bet, ja vairākas stundas dienā skatāties televīzijas kanālus ar ātrumu 100–200 vārdi minūtē, tad varat atcerēties tādus retus vārdus kā “papaija”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Izrādās, ka katram vārdam ir savs ātrums, kad šo vārdu var iegaumēt. Ja jūsu klausīšanās izpratnes ātrums ir mazāks, jūs noteikti aizmirsīsit šo vārdu.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kā pareizi un ātri iemācīties svešvārdu.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Piemēram, jūs vēlaties atcerēties svešvārdu \"putns\". Jūsu dzimtajā valodā šis svešvārds aptuveni izklausās kā “koks”, “sarkans”, “ritenis”. \"Putns\" un \"koks\" nav pietiekami labas iespējas vārda iegaumēšanai. Vēl viens mēģinājums. Jums šķiet, ka šis svešvārds jūsu dzimtajā valodā izklausās aptuveni kā vārdi “darbs”, “vista”. \"Cālis\" ir lieliska iespēja svešvārda iegaumēšanai.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>It kā tu nemācās svešvalodu, bet paplašina savu dzimto valodu ar sinonīmiem. Un tad, mainot savu iekšējo frekvenci, jūs pārslēdzaties no savas dzimtās valodas uz svešvalodu, tāpat kā jūs pārejat no dzimtās valodas uz neķītru valodu.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kā jūs atbildētu uz jautājumu \"ha ha ha?\" (noteiktas svešvalodas biežums)? Es domāju, ka jūsu atbilde būtu \"la la la\".</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramatika neļauj apgūt svešvalodu.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Jums patstāvīgi jāanalizē svešruna un jāiegaumē katrs “gramatikas likums” kā viens vārds. Ļoti svarīgi, lai nebūtu gramatikas: īpašības vārdi, lietvārdi, divdesmit piektā nākotnes laika pasīvā forma. Definējot vārdu “darbs” kā darbības vārdu, jūs pārslogojat sevi ar nevajadzīgu informāciju, kas neļauj apgūt svešvalodu. Jūsu mērķis nav iegaumēt gramatikas likumu, bet gan apmācīt, līdz tas kļūst pilnīgi automātiski, kā tas ir jūsu dzimtajā runātajā valodā.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramatika ir pseidozinātne. Piemēram, ja sarunvalodā skaitlis “5” bieži tiek atrasts aiz skaitļa “26”, tad tas ir gramatikas noteikums. Ja aiz skaitļa \"26\" parādās cits skaitlis, tas ir izņēmums vai idioma. Tāpēc gramatika apraksta tikai 5-10% runas valodas. Tas ir, gramatika ir matemātika, kas sastāv no divdesmit līdz trīsdesmit cipariem (a, m, s...), bet šeit divi reiz divi nav vienādi ar četriem.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Ja notiek neiedomājamais un jūs atceraties visu gramatiku, tad jūs nevarēsit sazināties ar tiem, kuriem tā ir dzimtā valoda. Vai esat redzējuši, cik lēni cilvēki runā, izmantojot gramatikas grāmatas? Tas ir tāpēc, ka viņu smadzeņu procesori ir pārslogoti ar gramatikas likumiem. Kāpēc šie cilvēki vēlāk runā bez pauzes? Jo viņi pamazām automatizē svešvalodas gramatiku. \"Repēšana\" \"Rhyming\" \"MCing\". \"La-la-la.\" Kāpēc iegaumēt visu svešvalodas matemātiku. Jūs varat sākt atskaņot uzreiz, pakāpeniski palielinot gramatikas noteikumu sarežģītību.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Vienlaicīgi apgūstiet tikai vienu svešvalodu.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Neesiet mantkārīgs! Nemācieties divas vai vairākas svešvalodas vienlaikus, pretējā gadījumā jūs neiemācīsities nevienu valodu. Piemērs:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Ja jūs apgūstat divas svešvalodas secīgi, katrai svešvalodai tiks veltīti seši mēneši.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Ja jūs vienlaikus mācāties divas svešvalodas, jūs tam pavadīsit 2 gadus. Ja jūs vienlaikus mācāties divas svešvalodas, tad tam pavadīsit 2 gadus (vienlaikus apgūstamo svešvalodu skaits ir divu).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Katru dienu vajadzētu būt 5-10 nodarbībām pa 10-5 minūtēm.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Kopumā nodarbību ilgumam katru dienu jābūt stundai vai vairāk! Ievērojiet minimālos intervālus starp nodarbībām. Jo ilgāka pauze starp nodarbībām, jo ​​vairāk svešvārdu tiek aizmirsts (skat. Wikipedia “Ebbinghaus Curve”). 10 nodarbības pa 5 minūtēm katra ir labākas nekā 5 mācības pa 10 minūtēm katra. Jo garākas nodarbības, jo sliktāka ir jūsu produktivitāte... Ierobežojiet nodarbības ilgumu līdz ne vairāk kā 10-15 minūtēm. Ja esat pārsniedzis laika ierobežojumus, noteikti pārtrauciet nodarbību un dodieties ēst, atpūsties un spēlēt. Nodarbības minimālais ilgums nav ierobežots, piemēram, ej uz tualeti un tajā pašā laikā skaties savu mīļāko seriālu. Piemērs:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Reizi nedēļā jums ir divu stundu nodarbība svešvalodā. Pieņemsim, ka vienā nodarbībā iegaumējāt 100 vārdus. Ebbinghaus Curve lēš, ka pēc nedēļas jūs varēsiet atsaukt atmiņā apmēram 10-20 vārdus. Bet, ņemot vērā jūsu mēģinājumu iegaumēt pārāk daudz svešvārdu vienlaikus un ļoti garu mācību stundu, jūs varēsiet atcerēties tikai 0–5 vārdus.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Katru dienu jums ir piecas piecu minūšu nodarbības. Jūs dienā iegaumējat 15 jaunus svešvārdus un atkārtojat svešvārdus no iepriekšējām nodarbībām. Tādējādi nedēļas laikā jūs atcerēsities 100 svešvārdus.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Visām svešvalodām ir vienādas grūtības.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Vēl viens fantastisks manas metodes efekts ir tas, ka visām svešvalodām ir vienādas grūtības. ķīniešu = angļu = krievu = turku un tā tālāk. Mēģināsim aprēķināt:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Vārdu skaits visās svešvalodās ir gandrīz vienāds.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Eiropas un Āzijas valodu sarežģītība ir gandrīz vienāda.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Mana pieredze liecina, ka neizglītoti cilvēki svešvalodas apgūst ātrāk.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Kas padara austrumu valodas grūtākas nekā citas valodas? Rakstīšana! Eiropas valodās katrai skaņai ir savs burts, un ķīniešu valodā katram vārdam ir savs raksturs, kas ir tūkstoš reižu sarežģītāks. Pat studējot “vieglās” Eiropas valodas, lasīšana svešvalodā pilnībā nomāc klausīšanās izpratni; mācoties ķīniešu valodu, tas viss pārvēršas murgā...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kā ir iespējams runāt svešvalodā, bet nesaprast svešvalodu no auss?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Vai esat dzirdējuši, cik neparasti runā cilvēki, kas dzimuši kurli? Lai gan viņi kontrolē katru savas mēles, lūpu kustību, elpošanu, lai katrai skaņai, burtam, vārdam būtu “pareiza” izruna. Bet viņi nekad nav dzirdējuši runu! Tāpēc nemēģiniet runāt svešvalodā, pirms neesat sapratis šo svešvalodu no auss. Stulbi cilvēki, izmantojot gramatiskās formulas, rada paradoksu, kad cilvēks prot “runāt” svešvalodā, bet svešu runu no auss nesaprot.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Vai jums tiešām ir nepieciešama pareiza izruna svešvalodā? Ja jā, tad klausieties un daudz runājiet svešvalodā, un jūsu smadzenes noregulēs jūsu izrunu. Kāpēc tu runā savā dzimtajā valodā bez akcenta?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Skaļi lasīt grāmatas, lai uzlabotu izrunu svešvalodā, ir garlaicīgi.  Un dziesmas ir labākais risinājums! Es izvēlējos repu, lai praktizētu izrunu. Jo skaļāk, jo labāk. Jums nav jāiegaumē daudzas dziesmas. Vajag tikai iegaumēt vienu vai divas dziesmas svešvalodā, jo mēs trenējam mēli un lūpas izrunāt svešvalodas fonēmas.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Kāpēc jums ir jāredz kāds, kas runā svešvalodā?  Redzot runātāja kustības, jums ir vieglāk saprast viņa runu. Vēlāk, mēģinot runāt svešvalodā, jūs neapzināti atkārtosiet šīs runātāja kustības.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Vai nedzirdat vai jums ir grūtības dzirdēt dažas svešvalodas fonēmas?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Vai jums ir grūtības sadzirdēt dažus burtus vai vārdus svešvalodā? Neuztraucieties, tas neatturēs jūs no svešvalodas apguves. Ievērojiet, piemēram, kā jūs pats kropļojat savu dzimto valodu. Nemācieties svešvalodas fonētiku.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Vai esat redzējuši interesantu eksperimentu ar tekstu, kur visi burti vārdos ir nejauši, izņemot pirmo un pēdējo burtu? Bet teksts tik un tā paliek saprotams! Tas notiek arī mācoties svešvalodu. Dažus svešvalodas burtus jūs dzirdat uzreiz, dažus burtus sākat dzirdēt tikai pēc dažiem mēnešiem.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Dažās valodās ir vairāki o, piemēram, vjetnamiešu valodā. Vai arī vairāki burti \"s\", kā piemēram krievu valodā. Kā izskaidrot atšķirību starp tām? Vienīgā izeja ir ilgi skatīties un klausīties svešvalodu.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Vai vēlaties uzzināt, kā salabot savu automašīnu? Automašīna ir jāremontē reti, un tas prasa ilgu laiku, lai to iemācītos. Tāpēc labāk ir sazināties ar autoservisu. Vai vēlaties iemācīties rakstīt? Vai tu vismaz vari rakstīt kā mākslīgais intelekts? Nē..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Kāds svešvalodas līmenis ir nepieciešams apkopējai un tulkotājam?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Kāds svešvalodas līmenis jums ir nepieciešams? Vai vēlaties strādāt par sinhrono tulku Ķīnā vai ceļot pa Franciju? Varbūt vēlaties pārsteigt visus ar savu perfekto izrunu, 100 miljonu vārdu krājumu? Ja ikdienas saziņai nepieciešama svešvaloda, tad apmācība un atbalsts neaizņems daudz laika.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Ja vēlaties īsu laiku strādāt Saūda Arābijā vai Ķīnā, tad kāpēc jums ir vajadzīgas arābu vai ķīniešu valodas? Kāpēc jūs pavadītu sešus mēnešus, mācoties svešvalodu, ja jums svešvaloda ir nepieciešama tikai vienu gadu?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Ja drīzumā gatavojaties doties uz ārzemēm uz ilgu laiku, pēc iespējas vairāk trenējiet svešvalodas dzirdes izpratni. Dažus mēnešus pirms došanās uz citu valsti aktivizējiet savu ārzemju runu.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Ja grasies aizbraukt pēc 1-2 gadiem, tad iespēju robežās trenē arī svešrunas dzirdes izpratni. Un, kad jūs sasniedzat vēlamo svešvalodas līmeni, jums ir jāuztur svešvaloda atmiņā ar TV kanālu palīdzību (gaidīšanas režīms). Un arī dažus mēnešus pirms došanās uz citu valsti aktivizējiet savu runu.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Vecuma ierobežojums 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Apgalvojums, ka bērni svešvalodu apgūst ātrāk nekā pieaugušie, ir absurds. Pieaugušie ātrāk analizē gramatiku un ātrāk iegaumē svešvārdus. Es domāju, ka tāpēc bērniem līdz 14-15 gadu vecumam nevajadzētu mācīties svešvalodas. Bērni savā dzimtajā valodā pavada 7-10 gadus, lai sasniegtu līmeni, kādu pieaugušie sasniedz sešos mēnešos. Ja vecākiem vai vienaudžiem nav dzimtā valoda, tad bērni svešvalodu nezinās. Nemokiet savus bērnus ar svešvalodām! Ja neesat pārliecināts, ka jūsu bērni dodas mācīties vai strādāt citā valstī, tad nepiespiediet viņus mācīties svešvalodu.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmi vārdu krājuma, gramatikas apmācībai, klausīšanai svešvalodā un runāšanai svešvalodā.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Ja vēlaties apgūt svešvalodu, neizmantojiet filmas, podkāstus, izmantojiet tikai seriālus, anime. Jo katrai filmai, multfilmai ir savs unikāls vārdu krājums. Un, lai šos vārdus atcerētos, ir ilgi jāklausās visbiežāk sastopamajos svešvalodas vārdos. Piemēram, jūs skatījāties filmu par ārstiem un iegaumējāt vārdu “stetoskops” svešvalodā. Tad jūs skatāties filmu par dinozauriem, un vārds \"stetoskops\" tiek aizmirsts. Rezultātā jūs zaudējāt 10-30 sekundes.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ne visi seriāli ir piemēroti svešvalodas apguvei. Ja jūs mācāties amerikāņu angļu valodu, tad ignorējiet visus seriālus ar britu un itāļu akcentiem. Tas ir tas pats, kas vienlaikus apgūt 2-3-4 svešvalodas. Vispirms jāiemācās amerikāņu angļu valoda, tad viegli var apgūt britu un indiešu akcentus.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Mana metode izmanto tikai vienu apakšvirsrakstu:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Pirmie subtitri ir oriģinālie subtitri, kurus jebkurš tiešsaistes tulkotājs tulko (piemēram, automātiskais tulkojums no YouTube) jūsu dzimtajā valodā. Tiešsaistes tulkotājam dažreiz ir problēmas ar gramatiku. Taču tiešsaistes tulkotājs labi tulko vārdus, ņemot vērā vispārējo kontekstu.  Tas mūs neļauj uzminēt vārdu tulkojumu no 10–20 vārdnīcas iespējām. Un jo īpaši jūsu bezjēdzīgie mēģinājumi atcerēties visas svešvārda tulkošanas iespējas. Ir ļoti svarīgi, lai tulkoto vārdu secība subtitros būtu gandrīz tāda pati kā oriģinālajā video. Un pats galvenais, jūs nevarat lasīt svešvalodā: vārdnīcas, oriģinālos subtitrus, grāmatas, ja neesat sasniedzis ārzemju televīzijas kanālu klausīšanās izpratnes līmeni.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Otrie subtitri ir oriģinālie subtitri. Izmantojiet tos, piemēram, starptautiskos iestājeksāmenos.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Pirms svešvalodas apguves izvēlieties televīzijas seriālus ar augstu dialoga blīvumu. Ja tas ir nezināms seriāls, tad noskatieties to nedaudz savā dzimtajā valodā, lai novērtētu seriāla dialoga kvalitāti, sarežģītību un blīvumu.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabulā ir parādīti seriāli, kurus izmantoju, lai mācītos angļu valodu. Centieties samazināt pāreju skaitu no vienkāršiem televīzijas seriāliem uz sarežģītiem televīzijas kanāliem. Bet pakāpeniski palieliniet seriālu sarežģītību, lai nebūtu pārāk daudz jaunu vārdu un gramatikas noteikumu.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vārdu krājums.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Runa.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Ieejas līmenis.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Seriāls Alfs, draugi.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Seriāls Alfs un draugi.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Vidējais līmenis.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Seriāls Amerikāņu tētis, Ģimenes puisis, Kā es satiku tavu māti.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sērija Divarpus vīri.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sērija Divarpus vīri.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Augsts līmenis.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Seriāls Simpsoni, Lielā sprādziena teorija.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Teicama televīzijas kanālu klausīšanās izpratne.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ja neesat atradis seriālu vai anime vēlamajā svešvalodā, izmantojiet jebkuru video ar subtitriem (Youtube, Netflix, mākslīgais intelekts).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Nav nepieciešams skatīties televīzijas seriālus no sākuma līdz pēdējai sezonai vai pilnībā saprast televīzijas seriālus no auss. Dažreiz skatīties sarežģītākus televīzijas seriālus vai ārzemju TV kanālus; ja saprotat dialogu vispārējo nozīmi, pārejiet uz nākamo televīzijas seriāla sarežģītības līmeni. Piemēram, pēc četrām Draugu sezonām jūs sākat saprast lielāko daļu dialoga Lielā sprādziena teorijā, pēc tam pārejiet uz Lielā sprādziena teorijas skatīšanos. Un, ja pēc piecām Simpsonu sezonām esat sācis saprast CNN politiskos komentētājus, tad pārejiet uz augstāko līmeni...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Man bija garlaicīgi mācīties svešvalodu ar viena televīzijas seriāla palīdzību, tāpēc es vienlaikus skatījos 3-5 vienādas sarežģītības televīzijas sērijas, pārslēdzoties starp tām ik pēc 2-5 minūtēm. Piemēram, televīzijas seriāls “Divarpus vīri” pēc sarežģītības ir līdzvērtīgs televīzijas seriālam “Draugi”, un “Amerikāņu tētis” ir aptuveni vienāds ar “Ģimenes puisis”.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Līmenis \"Haoss\". Mācoties svešvalodu, grūti ir tikai pirmie 2-3 mēneši.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Svešvalodu apguvei jāizvēlas vieglākais seriāls. Šajā līmenī mēs nesaprotam, kur svešrunā ir vārdu sākums un beigas. Ja jūs saprotat nelielu dialogu televīzijas seriālā, tad noteikti turpiniet skatīties televīzijas seriālu, un nav jāmeklē vārdnīcā visi nesaprotamie vārdi. Ja nesaprotat dialogu, attiniet video 1-2-3 reizes. Sadaliet garos dialogus 1–2 sekunžu segmentos, piemēram, vietās, kur aktieris ietur pauzi vai ievelk elpu. Nākamais ir šāds algoritms:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Vai sapratāt dialogu pēc 1-2-3 atkārtojumiem?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Jā. Turpinām skatīties seriālus.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nē. Mēs sekojam algoritmam.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Vai svešrunā bieži dzirdat nesaprotamu vārdu, kas svešā runā veido vārdu vai pusvārdu vai vairākus vārdus? Tas var būt standarta vārds (\"galds\", \"mēs\", \"netīrs\", \"darīt\") vai vārds, kas ir modificēts ar gramatisku likumu (\"zaļāks\", \"pabeigts\", \"mans\"). Iegaumējiet vārdus kā vārdu, ko lieto konkrētā situācijā, nevis kā vārdu “neregulāra pagātnes laika darbības vārda” formā.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Tāda pati kļūda notiek šeit, kad jūs vienlaikus iegaumējat visus skaitļus. Un, mēģinot pateikt skaitli \"5\", jūs esat spiests skaitīt no skaitļa \"1\" līdz skaitlim \"5\".  Katrs numurs ir jāiegaumē atsevišķi; skaitļus “0” un “1” jūs sastapsit pirmajā svešvalodas apguves mēnesī kā visbiežāk sastopamos skaitļus, un skaitli “9” sastapsiet pāris mēnešus vēlāk. Vārdi “es”, “mans”, “krēsls”, “es” ir četri dažādi vārdi, tos nav nepieciešams grupēt.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Izvēlieties tikai visbiežāk sastopamos vārdus, ko iegaumēt svešvalodā. Ja pēc pirmā mēģinājuma atcerēties kādu vārdu savā atmiņā, ja 15 minūšu laikā jūs vairs nesaskarsities ar šo vārdu televīzijas seriālā, jūs aizmirsīsit šo vārdu. Pēc otrā mēģinājuma atcerēties vārdu, jums būs aptuveni 1 stunda, lai sastaptos ar šo vārdu seriālā, trešais mēģinājums ir 8 stundas, ceturtais mēģinājums ir 24 stundas. Tas ir, šim vārdam televīzijas seriālos vajadzētu parādīties pietiekami bieži, lai jūs neaizmirstu šo vārdu. Ja lidmašīna neuzņems ātrumu virs 180 kilometriem stundā, tā nekad nepacelsies.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Jā. Jūs noteikti vairākas reizes esat dzirdējuši svešvārdā kādu nezināmu vārdu. Mēģiniet atrast šo vārdu apakšvirsrakstā savā dzimtajā valodā. Ja neesat pārliecināts, ka esat atradis pareizo vārdu subtitros savā dzimtajā valodā, nākamreiz izlaidiet šo vārdu. Ja esat pārliecināts, tad 1-2-3 reizes klausieties dialoga daļu, kurā atrodas šis vārds, lai labi dzirdētu un atcerētos šo vārdu. Ja tas ir patiešām izplatīts vārds svešvārdā, tad jūs redzēsiet šo vārdu atkal un atkal. Pēc katras tikšanās ar šo vārdu šī vārda uzglabāšanas laiks jūsu atmiņā palielināsies. Nepievērsiet uzmanību retajiem vārdiem! Cīnies ar vēlmi iegaumēt visus vārdus svešvalodā, ko nesaproti! Nav jēgas! Ja nevarat atrast sinonīmu vārda iegaumēšanai 10–20 sekunžu laikā, atstājiet šo vārdu nākamajai reizei.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nē. Pārejiet tālāk pa algoritmu.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Jūs zināt gandrīz visus vārdus svešvalodā, bet nesaprotat dialogus?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Jā. Tas nozīmē, ka problēma ir saistīta ar gramatiku. 20-30 sekunžu laikā jāanalizē dialogs televīzijas seriālā, kādi svešvārdi un kā šie vārdi veido gramatikas likumu (“Ja..., tad..”, “Viņiem vajadzēja būt..”, “.. tika uzbūvēts..”). Ja jūtat, ka tas jums ir pārāk grūti, nākamreiz izlaidiet šo dialogu.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Ja saprotat, kuri svešvārdi veido dialoga gramatisko struktūru, novērtējiet, cik bieži jūs saskaraties ar šo gramatisko likumu (\"es darīšu\", \"jūs to nedarīsit\"). Ja domājat, ka reti redzat šādu gramatisko konstrukciju, neatkārtojiet šo dialogu televīzijas seriālā. Ja jums šķiet, ka jūs bieži saskaraties ar šādiem gramatiskiem izteicieniem, tad klausieties šo dialogu televīzijas seriālā vēl dažas reizes. Īpaši uzmanīgi klausieties vārdus svešrunā, kas veido gramatikas likumu, un atcerieties tos kā vienu vārdu, atskaņu. Piemēram, jūsu tālruņa numura izruna. “1, 2, 3, 4, 5” izklausās labāk nekā “5, 6, 2, 2” vai “56, 22”. Lai automatizētu šo gramatikas noteikumu, jums ilgi jāklausās \"5, 6, 2, 2\". “Viņam ir”, “Jums vajag, jo” ir divi dažādi vārdi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nē. Izlasiet subtitrus un turpiniet skatīties seriālu.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Grūtākā daļa ir beigusies! Mēs cenšamies runāt svešvalodā.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Ja uzskatāt, ka jums ir pietiekami daudz līmeņa, lai skatītos vienkāršus seriālus, tad vienkārši skatieties seriālus 1-2 stundas dienā, lai saglabātu atmiņā svešvalodu. Tādējādi 1-2 gadu laikā jūs sasniegsiet izpratnes līmeni par televīzijas kanāliem. Bet, ja vēlaties ātri sasniegt augstāko līmeni, tad nedaudz pamainīsim algoritmu.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Jums pastāvīgi jāklausās vārdos svešrunā, kas veido svešvalodas gramatiku. Taču šī iemesla dēļ samazinās skatīto televīzijas seriālu sēriju skaits, un tāpēc jūsu vārdu krājuma pieaugums apstājas. Kā atrisināt šo problēmu?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Skatieties izaicinošus seriālus, lai papildinātu savu vārdu krājumu; Don't analyze the grammar in these TV series; Pavadiet 70% sava laika šiem seriāliem.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Lai apgūtu gramatiku, izmantojiet televīzijas seriālus ar nelielu skaitu nezināmu svešvalodu vārdu; neiegaumējiet vārdus, skatoties šīs televīzijas sērijas; Pavadiet 30% sava laika šiem seriāliem.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Šajā līmenī jūs varat apmācīt savu runu. Ja jūs nesaprotat svešvalodu tādā līmenī, kādā vēlaties runāt, jums būs jāturpina apgūt vārdu krājumu un gramatiku.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Sākumā jārunā bez lietvārdu galotnēm, darbības vārdu laikiem, idiomām.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Izmantojiet tikai vārdus un gramatikas noteikumus, kurus atcerējāties pirmajās 2-3 sekundēs!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Neizmantojiet mācību grāmatas un vārdnīcas!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Neuztraucieties par pareizu izrunu!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Piemēram, jūs vēlaties pateikt frāzi “Jums jāiet uz veikalu un jānopērk piens”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Tu. Tur. Ļoti\" ir jūsu pirmais mēģinājums pateikt. Tālāk jūs norādāt veikala virzienā un uz tukšajām piena pudelēm.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Piens. Jums ir\" — jūsu otrais mēģinājums nedēļas laikā.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Tu. Pārdod. Veikals. Piens\" - pēc trim nedēļām.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Šeit nav jāiegaumē nezināmi svešvārdi un gramatikas noteikumi!  Jums ir jāmēģina frāze pateikt vairākas reizes, tad jūs to pateiksit automātiski.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Apsveicam! Tagad jums ir dzimtā valoda. Svešas runas klausīšanās un svešvalodas runāšana tiek apstrādāta jūsu smadzenēs bez jūsu apzinātā prāta līdzdalības.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kad jūs nonākat līdz sarežģītu seriālu līmenim, jūs nešķirat seriālus gramatikas un seriālus vārdu krājuma dēļ. Skatieties seriālus maksimālā ātrumā, mēģiniet mazāk pauzēt, lai skatītos pēc iespējas vairāk seriālu. Bet jums ir jāsaprot lielākā daļa televīzijas seriāla dialoga, lai jūs interesētu. Ik pēc 2-5 minūtēm iegaumējiet tikai visbiežāk sastopamos svešvārdus dialogos un ik pēc 3-10 minūtēm analizējiet nesaprotamu teikumu gramatiku televīzijas seriālā. Pastāvīgi paātriniet, mēģiniet veikt mazāk apstāšanās...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Galvenā šī līmeņa problēma ir tā, ka jums pastāvīgi jāpiespiež sevi mācīties. Gribas atpūsties un skatīties seriālus, bet to nevar izdarīt. Skatoties televīzijas seriālus, jums pastāvīgi rūpīgi jāklausās svešā runā.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kad sākat saprast sarežģītus televīzijas seriālus, dažreiz ieslēdziet ārzemju ziņu kanālus. Vai esat gatavs pāriet uz visgrūtāko līmeni - televīzijas kanālu līmeni? Jums vajadzētu saprast lielāko daļu dialoga ārzemju ziņu kanālos.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Pirmajās dienās jūs būsiet stuporā, jo nesaprotat svešvalodu ārzemju TV kanālos. Pagaidiet mazliet. Lielākā daļa svešvārdu, kurus jūs nesaprotat un ko dzirdat televīzijā, ir tie, kurus jūs jau zināt. Pēc kāda laika jutīsi, ka esi sācis saprast. TV kanālu algoritms ir tāds pats kā sarežģītu televīzijas seriālu algoritms. Vienkārši neskatieties lēnus vai sarežģītus TV kanālus, piemēram, “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Svešvalodu apguve ir pabeigta.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matemātisks pierādījums manai svešvalodu apguves metodei.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Vienlaicīgi apgūstiet tikai vienu svešvalodu.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ilgi nemācās svešvalodu.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Katru dienu mācieties svešvalodu.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Dzeltenās līnijas ir aizmirsti vārdi. Jo mazāk jūs mācāties svešvalodu, jo lielāks ir līknes slīpums, jo vairāk svešvārdu aizmirstat (svešvalodas stundas ilgums ir 2 stundas, 1 stunda un 30 minūtes).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Sarkanā nepārtrauktā līnija ir jūsu mērķis iemācīties 1000 vārdus 100 dienās.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Zaļa punktēta līnija - nodarbības ilgums 1 stunda katru dienu; 1000 vārdu iegaumēšana 150 dienās (sarkana nepārtraukta līnija + dzeltena līnija 1 stundā).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Zila punktēta līnija - nodarbības ilgums ir 0,5 stundas katru dienu; 1000 vārdu iegaumēšana 400 dienās (sarkana nepārtraukta līnija + dzeltena līnija 30 minūtes).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Lietojumprogrammas</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Autora pieteikumi klausīšanās izpratnes un runas mācīšanai jebkurā svešvalodā.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android lietojumprogramma, lai praktizētu runāšanu svešvalodā.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Vairāk par pieteikumu</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Galvenās problēmas mācībās</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Pārāk daudz nevajadzīgu vārdu. Kad sākat mācīties, jums ir jādzird un jāizmanto tikai 100–300 visizplatītākie vārdi. Bet parastajā dzīvē jūs dzirdat visu svešvalodu uzreiz. Pateicoties tam, jūs mācāties lēnām. 70–80% vārdu sākumā nav vajadzīgi – tie traucē atcerēties svarīgus vārdus. Mūsu lietojumprogramma no svešvalodas noņem nevajadzīgus vārdus.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Ir grūti atrast interesantus tekstus. Ir grūti atrast grāmatas un tīmekļa vietnes valodā, kuru mācāties. Šajā lietojumprogrammā varat klausīties jebkuras grāmatas un vietnes. Tos var pat rakstīt trešajā valodā, kuru tu nemaz nezini.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Ērti trenēties ceļā. Labākais veids, kā praktizēt runu, ir ejot vai ceļā uz darbu. Lai neskatītos ekrānā, varat vadīt lietojumprogrammu, izmantojot austiņu, tālruņa, Bluetooth peles, tālvadības pults vai kursorsviras pogas.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Gatavošanās darbam</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Izvēlieties vārdnīcas izmēru. Norādiet, cik vārdus vēlaties apmācīt. Piemēram, 100–300 vārdu. Noteikti ieslēdziet AI tulkošanu. Bez tā darbosies parasts tulkotājs (Google vai Bing), kurš neprot tekstu vienkāršot.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Izvēlieties frāzes garumu. Norādiet minimālo un maksimālo vārdu skaitu, ko lietojumprogramma lasīs vienlaikus. Sākumā labāk izvēlēties 2-5 vārdus (vai hieroglifus).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Izvēlieties valodas. Norādiet savu dzimto valodu un svešvalodu, kuru mācāties.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Iestatiet vadīklas. Piešķiriet tālruņa un austiņu vilkšanu vai pogas divām darbībām: izrunājiet pašreizējo frāzi svešvalodā; pārejiet pie nākamās frāzes un izrunājiet to savā dzimtajā valodā (tas ir labākais veids, kā praktizēt).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kā trenēties</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Noklikšķiniet jebkurā teksta vietā vietnē vai grāmatā. Programma nolasīs pirmo frāzi jūsu dzimtajā valodā.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Mēģiniet pateikt šo frāzi skaļi valodā, kuru mācāties.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Noklikšķiniet uz pogas, lai dzirdētu šo frāzi svešvalodā. Salīdziniet savu iespēju ar AI opciju.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Noklikšķiniet uz nākamās pogas. Nākamo frāzi lietotne nolasīs jūsu dzimtajā valodā.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Lietojumprogrammas funkcijas</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Atver vietnes cilnēs un failos no ierīces (FB2, EPUB, DOCX, TXT un arhīvi).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Lasa tekstu dzimtajā un svešvalodās dažādos ātrumos. Jūs varat palēnināt svešvalodu, lai to labāk saprastu.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Tulko tekstu, izmantojot iebūvētos tulkotājus vai AI pēc jūsu izvēles.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Atbalsta pakalpojumus, kas ir saderīgi ar OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Darbojas fonā. Varat izslēgt ekrānu, lasīšana un teksta pārvaldība turpināsies.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Atbalsta jebkuru pogu vadību: uz tālruņa, Bluetooth peles, tālvadības pults vai tastatūras.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome paplašinājums svešrunas klausīšanās izpratnes trenēšanai.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Vairāk par pieteikumu</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Galvenās problēmas valodu apguvē</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>At the beginning of training, a person should hear only the 100–300 most common words. But in ordinary speech all the words of a foreign language are heard. Šī iemesla dēļ mācīšanās notiek ļoti lēni. Sākumā 70–80% vārdu nav vajadzīgi. They only interfere with remembering the main words. Therefore, our application removes unnecessary words from speech.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ir izglītojoši video, kuros skan tikai vienkārši vārdi. Bet viņi ir ļoti garlaicīgi, un cilvēki pārtrauc mācības. Jūs joprojām varat atrast interesantus izglītojošus videoklipus piecām populārākajām valodām pasaulē. Citām valodām tas ir gandrīz neiespējami. Taču cilvēki vēlas mācīties valodas no jebkura veida videoklipiem, piemēram, tiem, kurus viņi skatās katru dienu.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Sagatavošana</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Izvēlieties vārdnīcas izmēru. Norādiet, cik vārdus vēlaties apmācīt. Piemēram, no 100 līdz 300 vārdiem.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Iespējot AI tulkošanu. Tas ir obligāti. Bez AI darbosies regulāra tulkošana un balss darbība no Google vai Bing.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Izvēlieties valodas. Lūdzu, norādiet savu dzimto valodu un valodu, kuru mācāties.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Iestatiet attīšanas soli. Izvēlieties attīšanas un pārtīšanas laiku. Iesācējiem labākais risinājums ir 1 sekunde.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kā trenēties</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Noklikšķiniet jebkurā teksta vietā vietnē vai grāmatā. Programma nolasīs pirmo frāzi jūsu dzimtajā valodā.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Mēģiniet pateikt šo frāzi skaļi valodā, kuru mācāties.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Noklikšķiniet uz pogas, lai dzirdētu šo frāzi svešvalodā. Salīdziniet savu iespēju ar AI opciju.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Noklikšķiniet uz nākamās pogas. Nākamo frāzi lietotne nolasīs jūsu dzimtajā valodā.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Atbalsts</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Grāmata un vietne ir bezmaksas. Ja metode jums palīdzēja, pastāstiet par to citiem vai rakstiet autoram.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Grāmata</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Kā 4 mēnešos kļūt par svešvalodu runātāju”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontakti</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Vietnes valoda</h2>"
+    }
+  }
+}

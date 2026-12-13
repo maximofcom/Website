@@ -28,6 +28,7 @@ def build_metadata(code, translate, base_url):
         return cache[text]
 
     replacements = []
+    untranslated = []
     for pair in template["replacements"]:
         source = pair["source"]
         target = source
@@ -36,7 +37,10 @@ def build_metadata(code, translate, base_url):
             values = json.loads(source[len(prefix):-len(";</script>")])
             values["lang"] = code
             for key in ("loadError", "themeToDark", "themeToLight"):
-                values[key] = translate_text(values[key])
+                original = values[key]
+                values[key] = translate_text(original)
+                if values[key] == html.unescape(original):
+                    untranslated.append(original)
             target = prefix + json.dumps(values, ensure_ascii=False, separators=(",", ":")) + ";</script>"
         elif RUSSIAN.search(source):
             def replace_value(match):
@@ -44,6 +48,8 @@ def build_metadata(code, translate, base_url):
                 if not RUSSIAN.search(value):
                     return value
                 translated = translate_text(value)
+                if translated == html.unescape(value):
+                    untranslated.append(value)
                 if source.startswith('"'):
                     return json.dumps(translated, ensure_ascii=False)[1:-1]
                 return html.escape(translated, quote=True)
@@ -56,8 +62,11 @@ def build_metadata(code, translate, base_url):
             if 'property="og:locale"' in source:
                 # Omit an unknown regional locale rather than invent one.
                 target = ""
-        if RUSSIAN.search(target):
-            raise ValueError("Russian text remains in metadata: " + source)
+        # Cyrillic letters are normal in many target languages (uk, ky, mk...),
+        # so only an echo of the Russian source counts as a failed translation.
+        if untranslated or (RUSSIAN.search(target) and target == source):
+            raise ValueError("Russian text remains in metadata: "
+                             + (untranslated[0] if untranslated else source))
         replacements.append({"source": source, "target": target})
     return {"version": 1, "language": code, "source": "ru", "replacements": replacements}
 

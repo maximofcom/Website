@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "et",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Minge raamatu peatükkide juurde</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Raamat</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Rakendused</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Toetus</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kuidas saada 4 kuuga võõrkeeli emakeelena kõnelejaks</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Kiireim viis võõrkeelte õppimiseks.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Meetodi põhiidee on kiiresti saavutada telekanalite foneetiline mõistmine, mõistes üldist tähendust, ilma detaile analüüsimata. Kogu raamat on allpool: klõpsake peatükil selle laiendamiseks.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Lugege raamatut</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Autori rakendused</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Toetage autorit</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Raamat</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Kiireim viis võõrkeelte õppimiseks.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Minu meetodi põhiidee on kiiresti saavutada telekanalite foneetiline mõistmine, mõistes üldist tähendust, mõistmata üksikasju. Võõrkeelt ei õpi, vaid saab võõrkeelt emakeelena kõnelejaks. Telekanalitel on suur kõnekeele kiirus ja tihedus, mis võimaldab teil saavutada maksimaalse grammatika ja sõnavara. Sellel tasemel hoitakse ja arendatakse võõrkeelt pingevabalt. Ja sinu eesmärk on jõuda sellele tasemele, muidu võtab võõrkeele õppimine igaviku.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Järgmine samm on vaadata iga päev võimalikult palju telesarju, filme ja telesaateid, püüdes mõista võõrkeelse kõne üksikasju. Kuue kuuga saate aru kuni 80 protsendist võõrkeelsest kõnest.  Veel mõne aasta pärast saate võõrkeelsest kõnest aru kuni 95 protsendist. Pärast välismaiste telekanalite kõrva järgi mõistmist on teil lihtne õppida võõrkeelt lugema, kirjutama ja rääkima.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ärge lugege võõrkeelseid raamatuid ega subtiitreid, kui te võõrkeelest kõrva järgi aru ei saa.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Raamatud, subtiitrid on kõnekeel, mis teisendatakse kuulmissüsteemist visuaalseks süsteemiks. See on nagu lõhna ja maitse teisendamine tekstiks: \"Banaan on kartul ja suhkur.\" Kirjakeel on üks kõnekeele tihendamise ja edastamise viise, seega on võõrkeele õppimine sellisel viisil võimatu. Võrrelge näiteks väikese dialoogi suurusi filmis, mille olete salvestanud video-, heli- ja tekstifailina. Nende failide erinevus on tuhandeid kordi – kas see on teie arvates tarbetu teave?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Näiteks fraas \"Mida sa täna teed?\" on ainus viis, kuidas saate seda kirjutada. Kõnekeeles on sellel fraasil tuhandeid hääldusi. See sõltub emakeelena kõneleja omadustest:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Emakeel</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Elukoht</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Sotsiaalne staatus</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Kõnehäired, haigused</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Inimest piirab tema emakeele spekter, see tähendab, et ta räägib ja kuuleb teatud helisagedustel. Seetõttu kuuleb ta võõrkeeli ja räägib võõrkeeli ainult nendel sagedustel.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingvistika taandab lõputu kõnekeele vähesele hulgale sõnadele ja grammatikareeglitele. Samas muudab keeleteadus konkreetselt kirjakeele keeruliseks, mis viib meid algsest kõnekeelest veelgi kaugemale.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Mis on hieroglüüfiline kirjutamine? See on siis, kui sõna õigekiri ja selle transkriptsioon erinevad üksteisest. Ja selgub, et inglise ja araabia keel on samuti osaliselt hieroglüüfiline kiri, nagu hiina keel. Kuidas on võimalik niimoodi võõrkeelt õppida?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Võõrtähti saate lugeda nii nagu soovite, näiteks tähte \"A\" tähena \"B\", tähte \"B\" kui \"274\", tähte \"C\" kui \"ABC\" ja nii edasi! Kuid see ei takista teil kirjalikust võõrkeelest aru saama. Nii loote võõrkeelest oma versiooni, kuid kui soovite suhelda võõrkeelt emakeelena kõnelejaga, ei saa te üksteisest aru. See juhtub näiteks siis, kui õpid võõrkeelt õpikute, õpetuste abil, kus võõrkeele foneetikat kirjeldavad ligikaudselt sinu emakeele häälikud.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Kas lihaseid on võimalik ainult vaimselt treenida? Miks arvate, et nii saate õppida võõrkeelsest kõnest aru saama kõrva järgi (kõrmeliikumine). Või õppida rääkima võõrkeelt (huulte ja keele lihaste liigutamine)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Tõeline \"võõrkeel\" tähendab \"võõrkeele\" kuulmist ja tingimata \"võõrkeele\" nägemist. Kui kuulad ainult võõrkõnet, aga ei näe täit konteksti, siis sa ei tea täpselt, mis toimub. Raamatust eeldatakse kõike, kuid kõike on võimatu kirjeldada. See tõstatab probleemi, kuidas valida mitme võimaluse hulgast võõrsõnale õige tõlge.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kui õpite võõrkeelt võõrkeelsete subtiitritega teleseriaalide kaudu, siis tegelikult õpite korraga kahte erinevat võõrkeelt - kirjakeelt ja kõnekeelt. Ja kuna inimese visuaalne süsteem on kümme korda võimsam kui kuulmissüsteem, siis jääb võõrsõna meelde mitme võõrtähe pildina ja helisõna surub see pilt alla. Seetõttu on väga lihtne õppida võõrkeeles lugema ja võõrkeelseid telesarju kuulama on võimatu.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Milliseid võõrsõnu tuleks pähe õppida praegu, milliseid hiljem ja milliseid mitte kunagi.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Võõrkeele õppimisel on kõige keerulisem sõnavara. Peaaegu kõik võõrsõnad, mida proovisite meelde jätta, ununevad mõne aja pärast. Põhjus selleks on väga lihtne, aju peamine supervõime on unustamine. Ka teie emakeel unustatakse ja uueneb pidevalt, kuna kuulate, räägite ja mõtlete pidevalt oma emakeeles. See tähendab, et mida vähem kuulate, räägite ja mõtlete oma emakeeles või võõrkeeles, seda väiksem on teie sõnavara.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Võõrsõna on esimese korraga võimatu meelde jätta! Iga võõrsõna meeldejätmise katse (aeg umbes 5-30 sekundit sõna kohta) või selle võõrsõna kuulmine filmides või tekstides (alla sekund sõna kohta) pikendab selle sõna \"salvestusaega\" teie mälus.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Esimene katse võõrsõna meelde jätta - võõrsõna \"säilitusaeg\" teie mälus on umbes 15 minutit (vaadake Wikipediast \"Ebbinghausi kõver\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Teine katse jätta meelde võõrsõna või esimene võõrsõna äratundmine filmis või tekstis.. 1 tund.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Kolmas katse jätta meelde võõrsõna või teine ​​võõrsõna äratundmine filmis või tekstis.. 8 tundi.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Neljas katse jätta meelde võõrsõna või kolmas võõrsõna äratundmine filmis või tekstis.. 24 tundi.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Pöörake tähelepanu sellele, kui kaua kulub ühe võõrsõna meeldejätmiseks ja selle võõrsõna ühekordseks kordamiseks. Vahe on 100-kordne, aga efekt on sama!!! Seega, et mitte raisata aega võõrsõnade päheõppimisele, tuleks pidevalt oma sõnavara üle vaadata. Mis võiks olla teie jaoks parem kui teleuudistekanalid, mis kordavad 100–300 sõna minutis?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Miks on võõrsõnadega kaardid kasutud? Oletame, et soovite meelde jätta võõrsõna \"papaya\". Iga päev loed ja kuuled tuhat võõrsõna. Selle sõna esinemissagedus tekstis on üks kord 20 000 sõna kohta, see tähendab, et näete seda sõna kord kolme nädala jooksul ja unustate selle sõna 15 minuti pärast. Kui palju sul selliseid sõnu on? Peaaegu kõik...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Sellepärast on pärast paljude aastate pikkust võõrkeele õppimist teie sõnavara mitukümmend sõna. Kuid kui vaatate telekanaleid kiirusega 100–200 sõna minutis mitu tundi päevas, võite meeles pidada selliseid haruldasi sõnu nagu \"papaya\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Selgub, et igal sõnal on oma kiirus, kui suudate selle sõna pähe õppida. Kui su kuulmise mõistmise kiirus on väiksem, siis unustad selle sõna kindlasti.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kuidas õppida võõrsõna õigesti ja kiiresti.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Näiteks soovite meelde jätta võõrsõna \"lind\". Teie emakeeles kõlab see võõrsõna umbes nagu \"puu\", \"punane\", \"ratas\". \"Lind\" ja \"puu\" ei ole sõna meeldejätmiseks piisavalt head võimalused. Veel üks katse. Teile tundub, et see võõrsõna kõlab teie emakeeles umbes nagu sõnad \"töö\", \"kana\". \"Kana\" on suurepärane võimalus võõrsõna meeldejätmiseks.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sa justkui ei õpiks võõrkeelt, vaid avardad oma emakeelt sünonüümidega. Ja siis, muutes oma sisemist sagedust, lülitute oma emakeelelt võõrkeelele, nagu ka oma emakeelelt nilbele keelele.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kuidas vastaksite küsimusele \"ha ha ha?\" (teatud võõrkeele sagedus)? Ma arvan, et teie vastus oleks \"la la la\".</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Grammatika takistab võõrkeele õppimist.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Peate iseseisvalt analüüsima võõrkõnet ja jätma iga \"grammatikareegli\" ühe sõnana meelde. Väga oluline, grammatikat ei tohiks olla: omadussõnad, nimisõnad, tulevikuaja kahekümne viies passiivne vorm. Kui defineerite sõna \"töö\" tegusõnana, koormate end üle ebavajaliku teabega, mis takistab võõrkeele õppimist. Teie eesmärk ei ole grammatikareeglit pähe õppida, vaid treenida, kuni see muutub täiesti automaatseks, nagu teie emakeeles.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Grammatika on pseudoteadus. Näiteks kui kõnekeeles leitakse number \"5\" sageli pärast numbrit \"26\", siis on see grammatika reegel. Kui pärast numbrit \"26\" on mõni muu number, on see erand või idioom. Seetõttu kirjeldab grammatika ainult 5-10% kõnekeelest. See tähendab, et grammatika on matemaatika, mis koosneb kahekümnest kuni kolmekümnest numbrist (a, m, s...), kuid siin kaks korda kaks ei võrdu neljaga.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Kui juhtub midagi mõeldamatut ja mäletate kogu grammatikat, ei saa te emakeelena kõnelejatega suhelda. Kas olete näinud, kui aeglaselt inimesed grammatikaraamatuid kasutades räägivad? Seda seetõttu, et nende ajuprotsessorid on grammatiliste reeglitega üle koormatud. Miks need inimesed hiljem ilma pausita räägivad? Sest nad automatiseerivad järk-järgult võõrkeele grammatikat. \"Räppimine\" \"Riimimine\" \"MCing\". \"La-la-la.\" Milleks kogu võõrkeele matemaatika pähe õppida. Võite kohe hakata riimima, suurendades järk-järgult grammatikareeglite keerukust.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Õppige korraga ainult ühte võõrkeelt.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ära ole ahne! Ärge õppige kahte või enamat võõrkeelt korraga, muidu ei õpi te ühtegi keelt. Näide:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Kui õpid järjestikku kahte võõrkeelt, kulutad igale võõrkeelele kuus kuud.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Kui õpite korraga kahte võõrkeelt, kulutate sellele 2 aastat. Kui õpite korraga kahte võõrkeelt, kulutate sellele 2 aastat (üheaegselt õpitud võõrkeelte arv kahe astmega).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Iga päev peaks olema 5-10 õppetundi 10-5 minutit.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Kokku peaks tundide kestvus olema iga päev tund või rohkem! Saavutage õppetundide vahelised minimaalsed intervallid. Mida pikem on paus tundide vahel, seda rohkem võõrsõnu ununeb (vt Vikipeedia “Ebbinghausi kõver”). 10 5-minutilist õppetundi on parem kui 5 10-minutilist õppetundi. Mida pikemad on tunnid, seda halvem on teie produktiivsus... Piirake tunni kestust mitte rohkem kui 10-15 minutiga. Kui olete ajapiiranguid ületanud, katkestage tund ja minge sööma, lõõgastuma ja mängima. Tunni minimaalne kestus ei ole piiratud, näiteks mine tualetti ja vaata seal samal ajal oma lemmikseriaali. Näide:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Kord nädalas on teil kahetunnine võõrkeeletund. Oletame, et õppisite ühes õppetükis 100 sõna pähe. Ebbinghausi kõver prognoosib, et nädala pärast suudate meenutada umbes 10-20 sõna. Kuid kuna proovite korraga pähe õppida liiga palju võõrsõnu ja väga pikka õppetundi, suudate meelde jätta vaid 0–5 sõna.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Teil on iga päev viis viieminutilist õppetundi. Õpid pähe 15 uut võõrsõna päevas ja kordad eelmiste tundide võõrsõnu. Seega jääb nädalaga meelde 100 võõrsõna.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Kõigil võõrkeeltel on sama raskusaste.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Teine minu meetodi fantastiline efekt on see, et kõigil võõrkeeltel on sama raskusaste. hiina = inglise = vene = türgi ja nii edasi. Proovime arvutada:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Sõnade arv kõigis võõrkeeltes on peaaegu sama.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Euroopa ja Aasia keelte keerukus on peaaegu sama.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Minu kogemuse järgi õpivad harimatud inimesed võõrkeeli kiiremini.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Mis teeb ida keeled teistest keeltest keerulisemaks? Kirjutamine! Euroopa keeltes on igal helil oma täht ja hiina keeles on igal sõnal oma märk, mis on tuhat korda keerulisem. Isegi “lihtsaid” Euroopa keeli õppides pärsib võõrkeelne lugemine kuuldust arusaamist täielikult; hiina keelt õppides muutub see kõik õudusunenäoks...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kuidas on võimalik võõrkeelt rääkida, aga võõrkeelt kõrva järgi mitte mõista?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Kas olete kuulnud, kui ebatavaliselt kurdina sündinud inimesed räägivad? Kuigi nad kontrollivad oma keele, huulte ja hingamise iga liigutust iga heli, tähe, sõna \"õige\" häälduse nimel. Kuid nad ei kuulnud kunagi kõnet! Seetõttu ärge proovige rääkida võõrkeelt enne, kui olete sellest võõrkeelest kõrva järgi aru saanud. Rumalad inimesed loovad grammatiliste valemite abil paradoksi, kui inimene oskab võõrkeelt “rääkida”, aga võõrkeelest kõrva järgi aru ei saa.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Kas teil on tõesti vaja võõrkeeles õiget hääldust? Kui jah, siis kuulake ja rääkige palju võõrkeeles ning teie aju häälestab teie hääldust. Miks sa räägid oma emakeelt ilma aktsendita?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Võõrkeeles häälduse parandamiseks raamatute valjusti lugemine on igav.  Ja laulud on parim valik! Häälduse harjutamiseks valisin räpi. Mida valjem, seda parem. Pole vaja palju laule pähe õppida. Peate pähe õppima vaid ühe või kaks võõrkeelset laulu, sest me treenime oma keelt ja huuli võõrkeele foneeme hääldama.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Miks peate nägema kedagi võõrkeelt rääkimas?  Kui näed kõneleja liigutusi, on sul tema kõnest lihtsam aru saada. Hiljem, kui proovite võõrkeelt rääkida, kordate alateadlikult kõneleja neid liigutusi.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Kas te ei kuule või teil on raskusi mõne võõrkeele foneemiga?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Kas teil on raskusi mõne võõrkeelse tähe või sõna kuulmisega? Ärge muretsege, see ei takista teil võõrkeele õppimist. Pane tähele näiteks, kuidas sa ise oma emakeelt moonutad. Ärge uurige võõrkeele foneetikat.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Kas olete näinud huvitavat katset tekstiga, kus kõik sõnade tähed on juhuslikud, välja arvatud esimene ja viimane täht? Aga tekst jääb siiski arusaadavaks! Seda juhtub ka võõrkeele õppimisel. Mõnda võõrkeelset tähte kuulete kohe, mõnda tähte hakkate kuulma alles mõne kuu pärast.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Mõnel keelel on mitu o-d, näiteks vietnami keeles. Või mitu \"s\" tähte, nagu näiteks vene keeles. Kuidas selgitada nende erinevust? Ainus väljapääs on pikka aega võõrkeelt vaadata ja kuulata.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Kas soovite õppida oma autot remontima? Autot tuleb harva remontida ja selle õppimine võtab kaua aega. Seetõttu eelistate pöörduda autoremonditöökoja poole. Kas sa tahad õppida kirjutama? Kas sa suudad vähemalt kirjutada nagu tehisintellekt? Ei..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Millisel tasemel võõrkeelt vajab koristaja ja tõlkija?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Millisel tasemel võõrkeelt vajate? Kas soovite töötada Hiinas sünkroontõlgina või reisida mööda Prantsusmaad? Võib-olla soovite üllatada kõiki oma täiusliku hääldusega, 100 miljonist sõnast koosneva sõnavaraga? Kui vajate võõrkeelt igapäevaseks suhtluseks, siis koolitus ja tugi ei võta teilt palju aega.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Kui soovite töötada Saudi Araabias või Hiinas lühikest aega, siis milleks on teil vaja araabia või hiina keelt? Miks peaksite kulutama kuus kuud võõrkeele õppimisele, kui vajate võõrkeelt ainult üheks aastaks?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Kui kavatsete peagi pikemaks ajaks välismaale sõita, treenige nii palju kui võimalik oma võõrkeelse kõne mõistmist. Paar kuud enne teise riiki lahkumist aktiveerige oma võõrkõne.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Kui kavatsete lahkuda 1-2 aasta pärast, siis treenige võimaluste piires ka oma võõrkõne kuuldust. Ja kui saavutate võõrkeele soovitud taseme, peate telekanalite abil võõrkeelt mälus hoidma (ooterežiim). Ja paar kuud enne teise riiki lahkumist aktiveerige oma kõne.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Vanusepiirang 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Väide, et lapsed õpivad võõrkeele kiiremini kui täiskasvanud, on jama. Täiskasvanud analüüsivad grammatikat kiiremini ja jätavad võõrsõnad kiiremini meelde. Arvan, et see on põhjus, miks alla 14-15-aastased lapsed ei peaks võõrkeeli õppima. Lapsed veedavad oma emakeelekeskkonnas 7-10 aastat, et jõuda tasemele, mille täiskasvanud saavutavad kuue kuuga. Kui vanemad või eakaaslased ei räägi emakeelt, siis lapsed ei oska võõrkeelt. Ärge piinake oma lapsi võõrkeeltega! Kui te pole kindel, et teie lapsed lähevad teise riiki õppima või tööle, siis ärge sundige neid võõrkeelt õppima.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmid sõnavara, grammatika, võõrkeele kuulamise ja võõrkeeles rääkimise treenimiseks.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kui soovite õppida võõrkeelt, ärge kasutage filme, taskuhäälingusaateid, kasutage ainult telesarju, anime. Sest igal filmil, multifilmil on oma ainulaadne sõnavara. Ja nende sõnade meelde jätmiseks peate pikka aega kuulama levinumaid võõrkeele sõnu. Näiteks vaatasite filmi arstidest ja õppisite pähe võõrkeelse sõna \"stetoskoop\". Siis vaatate filmi dinosaurustest ja sõna \"stetoskoop\" unustatakse. Selle tulemusena kaotasite 10-30 sekundit.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Kõik telesarjad ei sobi võõrkeele õppimiseks. Kui õpite Ameerika inglise keelt, siis ignoreerige kõiki Briti ja Itaalia aktsendiga telesarju. See on sama, mis 2-3-4 võõrkeele õppimine samal ajal. Kõigepealt peate õppima Ameerika inglise keelt, seejärel saate hõlpsalt õppida Briti ja India aktsente.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Minu meetod kasutab ainult ühte alapealkirja:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Esimesed subtiitrid on originaalsubtiitrid, mille tõlgib iga võrgutõlkija (nt automaatne tõlge YouTube'ist) teie emakeelde. Interneti-tõlkijal on mõnikord probleeme grammatikaga. Kuid Online Translator tõlgib sõnu hästi, võttes arvesse üldist konteksti.  See säästab meid sõnade tõlke arvamisest 10–20 sõnastiku valiku põhjal. Ja eriti teie asjatud katsed jätta meelde kõik võõrsõna tõlkevõimalused. On väga oluline, et tõlgitud sõnade järjekord subtiitrites oleks peaaegu sama, mis originaalvideos. Ja mis kõige tähtsam, te ei saa lugeda võõrkeeles: sõnaraamatuid, originaalsubtiitreid, raamatuid, kui te pole jõudnud välismaiste telekanalite kuuldavuse tasemele.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Teised subtiitrid on originaalsubtiitrid. Kasutage neid näiteks rahvusvahelistel sisseastumiskatsetel.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Enne võõrkeele õppimist valige suure dialoogitihedusega telesarjad. Kui tegemist on tundmatu telesarjaga, siis vaadake seda veidi oma emakeeles, et hinnata teleseriaali dialoogi kvaliteeti, keerukust ja tihedust.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabelis on telesarjad, mida kasutasin inglise keele õppimiseks. Proovige vähendada lihtsatelt teleseriaalidelt keerukatele telekanalitele üleminekute arvu. Kuid järk-järgult suurendage telesarjade raskusastet, et poleks liiga palju uusi sõnu ja grammatikareegleid.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Sõnavara.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Grammatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Kõne.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Algtase.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Telesari Alf, sõbrad.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Telesari Alf ja sõbrad.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Keskmine tase.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Telesari Ameerika isa, Peremees, Kuidas ma kohtusin teie emaga.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sari Kaks ja pool meest.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sari Kaks ja pool meest.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Kõrge tase.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Telesari Simpsonid, Suure Paugu teooria.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Telekanalite ladus kuulmine.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Kui te pole soovitud võõrkeelset sarja või animet leidnud, kasutage subtiitritega videot (Youtube, Netflix, tehisintellekt).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Pole vaja vaadata telesarju algusest kuni viimase hooajani või teleseriaale täielikult kõrva järgi mõista. Mõnikord vaadake keerukamaid telesarju või välismaiseid telekanaleid; kui saate aru dialoogide üldisest tähendusest, siis hüpake telesarja järgmisele keerukuse tasemele. Näiteks pärast nelja hooaega „Sõbrad“ hakkate mõistma suuremat osa Suure Paugu teooria dialoogist, seejärel jätkate „Suure paugu teooria“ vaatamist. Ja kui olete pärast viit Simpsonite hooaega hakanud mõistma CNN-i poliitilisi kommentaatoreid, siis liikuge kõrgeimale tasemele...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Mul oli ühe teleseriaali abil võõrkeele õppimisest igav, nii et vaatasin korraga 3-5 võrdse keerukusega telesarja, vahetades neid iga 2-5 minuti järel. Näiteks telesari “Kaks ja pool meest” on keerukuse poolest võrdne telesarjaga “Sõbrad” ja “Ameerika isa” on ligikaudu samaväärne sarjaga “Peremees”.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Tase \"Kaos\". Võõrkeele õppimisel on rasked vaid esimesed 2-3 kuud.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Võõrkeelte õppimiseks peaksite valima kõige lihtsama telesarja. Sellel tasemel me ei saa aru, kus on võõrkeeles sõnade algus ja lõpp. Kui mõistate telesarjas väikest dialoogi, jätkake kindlasti teleseriaalide vaatamist, ilma et peaksite sõnastikust otsima kõiki sõnu, millest te aru ei saa. Kui te dialoogist aru ei saa, kerige videot 1-2-3 korda tagasi. Jagage pikad dialoogid 1-2 sekundilisteks osadeks, näiteks kus näitleja teeb pausi või võtab hinge. Järgmine on järgmine algoritm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Kas sa said dialoogist aru pärast 1-2-3 kordust?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Jah. Jätkame telesarjade vaatamist.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ei. Me järgime algoritmi.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Kas kuulete võõrkõnes sageli arusaamatut sõna, mis moodustab võõrkõnes sõna või poolsõna või mitu sõna? See võib olla standardsõna (\"tabel\", \"meie\", \"määrdunud\", \"teha\") või sõna, mida on muudetud grammatikareeglitega (\"rohelisem\", \"tehtud\", \"minu\"). Jäta sõnad meelde konkreetses olukorras kasutatava sõnana, mitte sõnana „ebaregulaarses minevikuvormis tegusõnas”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Sama viga juhtub ka siin, kui jätad kõik numbrid korraga pähe. Ja kui proovite öelda numbrit \"5\", olete sunnitud lugema arvust \"1\" numbrini \"5\".  Iga number tuleb eraldi meelde jätta; Võõrkeele õppimise esimesel kuul kohtab sagedasemate numbritena numbreid “0” ja “1” ning paar kuud hiljem tuleb vastu number “9”. Sõnad “mina”, “minu”, “tool”, “mina” on neli erinevat sõna, neid pole vaja rühmitada.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Valige võõrkeeles meeldejätmiseks ainult kõige levinumad sõnad. Kui pärast esimest katset sõna meelde jätta, kui te 15 minuti jooksul seda sõna telesarjas enam ei kohta, siis unustate selle sõna. Pärast teist katset sõna meelde jätta on teil umbes 1 tund aega selle sõnaga telesarjas kokku puutuda, kolmas katse on 8 tundi, neljas katse 24 tundi. See tähendab, et see sõna peaks teleseriaalides ilmuma piisavalt sageli, et te seda sõna ei unustaks. Kui lennuk ei võta kiirust üle 180 kilomeetri tunnis, ei tõuse see kunagi õhku.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Jah. Kindlasti olete korduvalt kuulnud võõrkeeles mõnda tundmatut sõna. Proovige leida see sõna oma emakeele alapealkirjast. Kui te pole kindel, et leidsite oma emakeeles olevast subtiitrist õige sõna, jätke see sõna järgmisel korral vahele. Kui oled kindel, siis kuula 1-2-3 korda dialoogi seda osa, kus see sõna asub, et seda sõna hästi kuulda ja meelde jätta. Kui see on tõesti levinud sõna võõrkeeles, siis näete seda sõna ikka ja jälle. Pärast iga kohtumist selle sõnaga pikeneb selle sõna säilivusaeg teie mälus. Ärge pöörake tähelepanu haruldastele sõnadele! Võitle sooviga õppida pähe kõik võõrkeelsed sõnad, millest sa aru ei saa! Sellest pole kasu! Kui te ei leia 10–20 sekundi jooksul sünonüümi sõna meeldejätmiseks, jätke see sõna järgmiseks korraks.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ei. Liikuge algoritmi järgi edasi.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Teate peaaegu kõiki võõrkeele sõnu, kuid te ei saa dialoogidest aru?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Jah. See tähendab, et probleem on seotud grammatikaga. 20-30 sekundi jooksul peate analüüsima telesarjas peetavat dialoogi, millised võõrsõnad ja kuidas need sõnad moodustavad grammatikareegli (\"Kui..., siis..\", \"Neil peaks olema..\", \".. ehitati..\"). Kui tunnete, et see on teie jaoks liiga raske, jätke see dialoog järgmisel korral vahele.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Kui mõistate, millised võõrsõnad moodustavad dialoogi grammatilise struktuuri, hinnake, kui sageli te selle grammatikareegliga kokku puutute (\"ma hakkan\", \"sa ei tee\"). Kui arvate, et näete sellist grammatilist konstruktsiooni harva, siis ärge korrake seda dialoogi telesarjas. Kui teile tundub, et kohtate sageli selliseid grammatilisi väljendeid, siis kuulake seda dialoogi telesarjas veel paar korda. Eriti tähelepanelikult kuulake võõrkeeles sõnu, mis moodustavad grammatikareegli, ja jätke need meelde ühe sõnana, riimina. Näiteks teie telefoninumbri hääldus. \"1, 2, 3, 4, 5\" kõlab paremini kui \"5, 6, 2, 2\" või \"56, 22\". Selle grammatikareegli automatiseerimiseks peate kuulama pikka aega \"5, 6, 2, 2\". \"Ta peab\", \"Sul on vaja, sest\" on kaks erinevat sõna.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ei. Lugege subtiitreid ja jätkake telesarja vaatamist.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Raskeim osa on möödas! Püüame rääkida võõrkeelt.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Kui arvad, et sul on piisavalt taset lihtsate seriaalide vaatamiseks, siis vaata seriaale 1-2 tundi päevas, et võõrkeel mälus säiliks. Seega saavutate 1-2 aasta jooksul telekanalite mõistmise taseme. Aga kui tahad kiiresti kõrgeimale tasemele jõuda, siis muudame veidi algoritmi.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Peate pidevalt kuulama võõrkeeles esinevaid sõnu, mis moodustavad võõrkeele grammatika. Kuid seetõttu väheneb teleseriaalide vaadatud osade arv ja seetõttu peatub teie sõnavara kasv. Kuidas seda probleemi lahendada?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Vaadake oma sõnavara suurendamiseks väljakutseid pakkuvaid telesarju; Ärge analüüsige nende telesarjade grammatikat; Kuluta 70% oma ajast nendele teleseriaalidele.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Grammatika õppimiseks kasutage telesarju vähese hulga tundmatute võõrkeelsete sõnadega; ärge jätke neid telesarju vaadates sõnu meelde; Kulutage nendele teleseriaalidele 30% oma ajast.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Sellel tasemel saate oma kõnet treenida. Kui te ei mõista võõrkeelt sellel tasemel, mida soovite rääkida, peate jätkama sõnavara ja grammatika õppimist.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Alguses peaksite rääkima ilma nimisõnade, verbi ajavormide, idioomide lõppudeta.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Kasutage ainult sõnu ja grammatikareegleid, mis teile esimese 2-3 sekundi jooksul meelde jäid!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ärge kasutage õpikuid ja sõnaraamatuid!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ärge muretsege õige häälduse pärast!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Näiteks soovite öelda fraasi \"Sa peaksid minema poodi ja ostma piima\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Sina. Seal. Väga\" on teie esimene katse öelda. Edasi näitad näpuga poe suunas ja tühjade piimapudelite poole.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Piim. Peate\" – teie teine ​​katse nädala jooksul.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Sina. Müü. Pood. Piim\" – kolme nädala pärast.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Siin pole vaja tundmatuid võõrsõnu ja grammatikareegleid pähe õppida!  Peate proovima seda fraasi mitu korda öelda, siis ütlete selle automaatselt.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Palju õnne! Olete nüüd emakeelena kõneleja. Võõrkõne kuulamist ja võõrkeele rääkimist töötleb teie aju ilma teie teadliku meele osaluseta.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kui jõuad raskete seriaalide tasemele, ei eralda sa grammatika ja sõnavara jaoks telesarju. Vaadake telesarju maksimaalse kiirusega, proovige vähem pause teha, et võimalikult palju telesarju vaadata. Kuid peate mõistma suuremat osa telesarja dialoogist, et olla huvitatud. Õppige dialoogides iga 2-5 minuti järel pähe ainult kõige sagedasemad võõrsõnad ja analüüsige iga 3-10 minuti järel teleseriaalide arusaamatute lausete grammatikat. Kiirendage pidevalt, proovige teha vähem peatusi...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Selle taseme põhiprobleem on see, et pead end pidevalt õppima sundima. Tahad lõõgastuda ja telesarju vaadata, aga seda ei saa. Teleseriaale vaadates peate pidevalt kuulama võõrast kõnet.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kui hakkate mõistma keerulisi telesarju, lülitage mõnikord sisse välismaised uudistekanalid. Kas olete valmis liikuma edasi kõige keerulisemale tasemele - telekanalite tasemele? Peaksite aru saama enamikust välismaiste uudistekanalite dialoogist.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Esimestel päevadel olete stuuporis, kuna te ei saa aru võõrkeelsest kõnest välismaistes telekanalites. Oota natuke. Enamik võõrsõnu, millest sa aru ei saa ja mida teles kuulete, on need, mida te tegelikult juba teate. Mõne aja pärast tunnete, et olete hakanud aru saama. Telekanalite algoritm on sama, mis keerukate teleseriaalide algoritm. Lihtsalt ärge vaadake aeglaseid või keerulisi telekanaleid, nagu \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Võõrkeeleõpe on lõpetatud.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matemaatiline tõestus minu võõrkeelte õppimise meetodi kohta.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Õppige korraga ainult ühte võõrkeelt.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ärge õppige pikka aega võõrkeelt.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Õppige iga päev võõrkeelt.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Kollased jooned on unustatud sõnad. Mida vähem võõrkeelt õpid, seda suurem on kõvera kalle, seda rohkem võõrsõnu ununeb (võõrkeeletunni kestus on 2 tundi, 1 tund ja 30 minutit).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Punane pidev joon on teie eesmärk õppida 100 päeva jooksul 1000 sõna.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Roheline punktiirjoon – tunni kestus 1 tund iga päev; 1000 sõna meeldejätmine 150 päeva jooksul (punane pidev joon + kollane joon 1 tund).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Sinine punktiirjoon – õppetunni kestus on iga päev 0,5 tundi; 1000 sõna meeldejätmine 400 päeva jooksul (punane pidev joon + kollane joon 30 minutit).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Rakendused</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Autorirakendused kuulmise mõistmise ja rääkimise õpetamiseks mis tahes võõrkeeles.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Androidi rakendus võõrkeeles rääkimise harjutamiseks.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Täpsemalt rakendusest</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Peamised probleemid õppimisel</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Liiga palju tarbetuid sõnu. Kui hakkate õppima, peate kuulma ja kasutama ainult 100–300 levinumat sõna. Kuid tavaelus kuulete kogu võõrkeelt korraga. Tänu sellele õpid aeglaselt. 70–80% sõnadest pole alguses vaja - need segavad oluliste sõnade meeldejätmist. Meie rakendus eemaldab võõrkeelsest kõnest mittevajalikud sõnad.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Huvitavaid tekste on raske leida. Õpitavas keeles raamatuid ja veebisaite on raske leida. Selles rakenduses saate kuulata mis tahes raamatuid ja saite. Neid võib kirjutada isegi kolmandas keeles, mida sa üldse ei oska.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Mugav treenida liikvel olles. Parim viis kõne harjutamiseks on kõndides või teel tööle. Ekraanile vaatamise vältimiseks saate rakendust juhtida kõrvaklappide, telefoni, Bluetooth-hiire, kaugjuhtimispuldi või juhtkangi nuppude abil.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Tööks valmistumine</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Valige sõnastiku suurus. Märkige, mitu sõna soovite treenida. Näiteks 100–300 sõna. Kindlasti lülitage AI tõlge sisse. Ilma selleta töötab tavaline tõlkija (Google või Bing), kes ei tea, kuidas teksti lihtsustada.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Valige fraasi pikkus. Määrake minimaalsed ja maksimaalsed sõnad, mida rakendus korraga loeb. Alustuseks on parem valida 2–5 sõna (või hieroglüüfi).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Valige keeled. Märkige oma emakeel ja võõrkeel, mida õpite.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Seadistage juhtnupud. Määrake oma telefonil ja kõrvaklappidel pühkimine või nupud kaheks toiminguks: hääletage praegune fraas võõrkeeles; liikuge järgmise fraasi juurde ja esitage see oma emakeeles (see on parim viis harjutamiseks).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kuidas treenida</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klõpsake veebisaidil või raamatus tekstis. Rakendus loeb esimese fraasi teie emakeeles.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Proovige see fraas valjusti öelda selles keeles, mida õpite.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Selle fraasi võõrkeeles kuulamiseks klõpsake nuppu. Võrrelge oma valikut tehisintellekti valikuga.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klõpsake nuppu järgmine. Rakendus loeb järgmist fraasi teie emakeeles.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Rakenduse funktsioonid</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Avab saidid seadme vahekaartidel ja failides (FB2, EPUB, DOCX, TXT ja arhiivid).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Loeb ema- ja võõrkeelset teksti erineva kiirusega. Saate võõrkeelset kõnet aeglustada, et seda paremini mõista.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Tõlgib teksti sisseehitatud tõlkijate või teie valitud AI kaudu.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Toetab OpenAI-ga ühilduvaid teenuseid: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Töötab taustal. Saate ekraani välja lülitada, lugemine ja tekstihaldus jätkub.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Toetab mis tahes nuppude juhtimist: telefonil, Bluetooth-hiirel, kaugjuhtimispuldil või klaviatuuril.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome'i laiendus võõrkeelse kõne kuulamise mõistmise harjutamiseks.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Täpsemalt rakendusest</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Peamised probleemid keelte õppimisel</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Treeningu alguses peaks inimene kuulma ainult 100–300 levinumat sõna. Kuid tavakõnes kõlavad kõik võõrkeelsed sõnad. Seetõttu on õppimine väga aeglane. Alguses pole 70–80% sõnadest vaja. Need segavad ainult peamiste sõnade meeldejätmist. Seetõttu eemaldab meie rakendus kõnest mittevajalikud sõnad.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>On õpetlikke videoid, kus kõlavad vaid lihtsad sõnad. Kuid need on väga igavad ja inimesed jätavad õppimise pooleli. Endiselt leiate huvitavaid õppevideoid viie maailma populaarseima keele jaoks. Teiste keelte puhul on see peaaegu võimatu. Kuid inimesed tahavad keeli õppida mis tahes videost, näiteks nendest, mida nad iga päev vaatavad.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Ettevalmistus</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Valige sõnastiku suurus. Märkige, mitu sõna soovite treenida. Näiteks 100 kuni 300 sõna.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Lubage AI tõlge. See on kohustuslik. Ilma tehisintellektita töötab Google'i või Bingi tavaline tõlge ja häälkäsitlus.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Valige keeled. Palun märkige oma emakeel ja keel, mida õpite.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Määrake tagasikerimise samm. Valige tagasi- ja edasikerimise aeg. Algajatele on parim valik 1 sekund.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kuidas treenida</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klõpsake veebisaidil või raamatus tekstis. Rakendus loeb esimese fraasi teie emakeeles.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Proovige see fraas valjusti öelda selles keeles, mida õpite.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Selle fraasi võõrkeeles kuulamiseks klõpsake nuppu. Võrrelge oma valikut tehisintellekti valikuga.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klõpsake nuppu järgmine. Rakendus loeb järgmist fraasi teie emakeeles.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Toetus</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Raamat ja veebisait on tasuta. Kui meetod teid aitas, rääkige sellest teistele või kirjutage autorile.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Raamat</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Kuidas saada 4 kuuga võõrkeeli emakeelena kõnelejaks\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontaktid</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Saidi keel</h2>"
+    }
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ban",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Bukak bab buku</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikasi</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Dukungan</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Carane dadi penutur asli basa asing ring 4 bulan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Metode sane pinih gelis malajah basa asing.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Pikayunan utama saking metode puniki inggih punika mangda gelis ngamolihang pangresepan aural saluran televisi, ngresepang teges umum, tanpa nyelehin rinciannyane. Makasami buku punika wenten ring sor puniki: klik ring bab mangda prasida nglimbakang.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Wacén buku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplikasi Panyurat</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Dukung pangawi</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Metode sane pinih gelis malajah basa asing.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Pikayunan utama saking metode titiang inggih punika mangda gelis ngamolihang pangresepan aural indik saluran televisi, ngresepang teges umum, nenten ngresepang rinciannyane. Cening tusing malajah basa asing, cening dadi penutur asli basa asing. Saluran televisi madue kecepatan sane tegeh lan kepadatan basa lisan sane tegeh, sane pacang ngawinang semeton prasida ngamolihang tata basa lan kosa basa sane maksimal. Ring undagan puniki, basa asing punika kapiara lan kalimbakang tanpa upaya. Lan tatujon semetone mangda prasida nyujur tingkat puniki, yening nenten malajah basa asing pacang ngambil galah salami-laminipun.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Salanturnyane inggih punika nonton serial TV, film, lan acara TV sane akeh nyabran rahina, mautsaha ngresepang rincian bebaosan asing. Ring nem sasih ragane pacang ngresepang ngantos 80 persen bebaosan asing.  Makudang-kudang warsa malih, ragane pacang ngresepang ngantos 95 persen bebaosan asing. Sesampune ngresepang saluran TV asing antuk kuping, pacang dangan malajah ngwacen, nyurat lan mabebaosan antuk basa asing.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Sampunang ngwacen buku utawi subtitle sane nganggen basa asing yening nenten ngresepang basa asing punika antuk kuping.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Buku, subjudul inggih punika basa tutur sane kauwah saking sistem auditori dados sistem visual. Puniki sakadi nguwah ambu miwah rasa dados teks: \"Pisang inggih punika kentang miwah gula.\" Basa sesuratan inggih punika silih sinunggil cara sane kaanggen kompres lan ngirimang basa tutur, mawinan malajah basa asing antuk cara puniki nenten prasida. Minakadi, bandingang ukuran dialog alit ring film sané sampun kasimpen dados file video, file audio, lan file teks. Pabinayan berkas-berkas puniki sampun panyiuan kali - napike manut semeton puniki informasi sane nenten perlu?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Upaminyane, frasa “Napi sane laksanayang ragane rahinane mangkin?” wantah cara sane prasida kasurat. Ring basa tutur, frasa puniki madue panyiuan sebutan. Punika manut ring ceciren sang sane mabasa asli:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Basa asli</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Genah meneng</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Status sosial</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Cacat bebaosan, gering</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Jadma kawatesin olih spektrum basa ibunyane, inggih punika ipun mawicara lan mirengang ring frekuensi suara sane sampun katentuang. Manut punika, wantah ring frekuensi-frekuensi punika dane prasida mirengang basa asing lan mabebaosan basa asing.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistik ngirangin basa tutur sane nenten wenten watesnyane dados kruna-kruna sane akidik lan uger-uger tata basa. Rikala punika taler, linguistik khususnyane ngawinang meweh basa sane kasurat, sane ngawinang iraga sayan doh saking basa tutur asli.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Napi sane kabaos sesuratan hieroglif? Puniki ritatkala pasang aksara kruna lan transkripsinyane mabinayan sareng sane lianan. Lan ternyata basa Inggris lan basa Arab taler wenten sesuratan hieroglif, sakadi basa Cina. Sapunapi antuk malajah basa asing antuk cara puniki?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Sameton dados ngwacen huruf asing sakadi kayun semetone, minakadi huruf \"A\" dados huruf \"B\", huruf \"B\" dados \"274\", huruf \"C\" dados \"ABC\" miwah sane lianan! Nanging indike punika nenten pacang ngawinang semeton ngresepang basa asing sane kasurat. Antuk cara puniki, ragane ngaryanin versi basa asing ragane padidi, nanging yening ragane jagi mabebaosan sareng penutur asli basa asing, ragane nenten pacang prasida saling ngresepang. Indike punika mamargi, umpaminyane yening malajah basa asing antuk wantuan buku teks, tutorial, ring dija fonetik basa asing punika kirang langkung katlatarang olih suara-suara basa asli druene.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Napike prasida melatih otot-otot wantah mental kemanten? Napi mawinan semeton mikayunin yening antuk cara puniki semeton prasida malajah ngresepang bebaosan asing antuk kuping (gerakan gendang telinga). Utawi malajah mabasa asing (gerakan otot bibih lan lidah)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Basa asing” sane sujati maartos mirengang “basa asing” tur pastika nyingakin “basa asing”. Yening wantah mirengang pidarta asing, nanging nenten nyingakin konteks sane jangkep, sinah nenten uning napi sane pastika. Cening patutne nebak makejang uli bukune, nanging tusing nyidayang nelatarang makejang. Indike puniki ngawetuang pikobet indik sapunapi milih terjemahan sane patut majeng ring kruna asing saking makudang-kudang pilihan.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yening ragane malajah basa asing malarapan antuk serial televisi sane madaging subtitle ring basa asing, sinah sujatine, ragane malajah kalih basa asing sane matiosan ring galah sane pateh – basa sane kasurat lan basa sane kabaosang. Lan krana sistem visual manusa dasa kali lebih kuat tekening sistem auditori, ragane inget teken kruna asing pinaka gambar makudang-kudang huruf asing, lan kruna audio punika kateken olih gambar puniki. Punika mawinan dangan pisan malajah ngwacen antuk basa asing, taler nenten prasida malajah mirengang serial televisi sane nganggen basa asing.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kruna asing sane encen sane patut apal mangkin, kruna sane encen salanturnyane, lan kruna sane encen sane nenten dados naenin apal.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Sane pinih meweh ritatkala malajahin basa asing inggih punika kosabasa. Akeh kruna-kruna asing sane sampun indayang ragane ingetang, ragane lali risampune suwe. Sane ngawinang indike punika sederhana pisan, kekuatan super utama otak inggih punika lali. Basa asli semetone taler tan mari kaengsapang tur karegenerasi santukan semeton tan mari mirengang, mabebaosan lan mapikayun nganggen basa asli druene. Tegesnyane, sayan kidik semeton mirengang, mabebaosan lan mapikayun nganggen basa asli utawi basa asing, sayan alit kosa basa semetone.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Tan sida antuk ngelingang kruna asing sane kapertama! Sabilang utsaha sane kalaksanayang mangda prasida ngelingang kruna asing (galah sane kaanggen kirang langkung 5-30 detik per kruna) utawi yening semeton mirengang kruna asing puniki ring film utawi teks (kirang saking detik per kruna) nincapang “waktu penyimpanan” kruna punika ring memori semetone.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Utsaha kapertama ngelingang kruna asing - “kahuripan penyimpanan” kruna asing ring ingatan iraga inggih punika sawatara 15 menit (cingak ring Wikipedia “Kurva Ebbinghaus”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Utsaha sane kaping kalih ngelingang kruna asing utawi pengenalan kapertama kruna asing ring film utawi teks.. 1 jam.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Utsaha kaping tiga ngelingang kruna asing utawi kaping kalih pengenalan kruna asing ring film utawi teks.. 8 jam.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Utsaha sane kaping pat ngelingang kruna asing utawi sane kaping tiga ngenalin kruna asing ring film utawi teks.. 24 jam.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Uratiang pabinayan galah sane kaanggen ngelingang kruna asing asiki lan galah sane kaanggen ngulang kruna asing puniki apisan. Pabinayannyane 100 kali, nanging efeknyane pateh!!! Punika mawinan, mangda nenten nelasang galah ngapal kruna-kruna asing, patut tan maren nincapang kosabasa druene. Napi sane becikan saking saluran berita TV sane ngulang 100-300 kruna per menit antuk semeton?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Napi mawinan kartu sane madaging kruna asing nenten mawiguna? Ngiring baosang semeton jagi ngelingang kruna asing \"pepaya\". Nyabran rahina semeton maosang tur miragi siu kruna asing. Frekuensi kruna puniki ring teks inggih punika apisan per 20.000 kruna, inggih punika, ragane pacang nyingakin kruna puniki apisan nyabran tigang minggu lan pacang lali ring kruna puniki sesampun 15 menit. Sapunapi kruna-kruna sakadi punika sane wenten ring semeton? Akeh samian...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Punika mawinan, risampune makudang-kudang warsa malajah basa asing, kosa basa druene sampun makudang-kudang puluhan kruna. Nanging yening nonton saluran televisi antuk kecepatan 100-200 kruna per menit makudang-kudang jam sedina, sinah prasida eling ring kruna-kruna langka sakadi “pepaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ternyata soang-soang kruna madue kecepatan soang-soang ritatkala prasida ngapal kruna puniki. Yening kecepatan pangresepan mirengang semetone kirang, sinah semeton pastika pacang lali ring kruna puniki.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Carane malajah kruna asing sane patut lan gelis.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Minakadi, semeton jagi ngelingang kruna asing \"kedis\". Ring basa asli druene, kruna asing puniki kasarnyane suarannyane sakadi “pohon”, “merah”, “roda”. “Kedis” lan “pohon” nenten dados pilihan sane becik anggen ngapal kruna punika. Indayang malih siki. Kaden cening kruna asing ene munyinne kirang langkung cara kruna “karya”, “ayam” di basa asli ceninge. “Ayam” inggih punika pilihan sane becik anggen ngapal kruna asing.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sakadi ragane nenten malajah basa asing, nanging ragane nglimbakang basa asli ragane antuk sinonim. Lan selanturnyane antuk ngubah frekuensi internal ragane, ragane ngalih saking basa asli ragane ka basa asing, pateh sakadi ragane ngalih saking basa asli ragane ka basa sane cabul.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Sapunapi jagi nyawis pitaken “ha ha ha?” (frekuensi basa asing sane sampun pastika)? Tiang makeneh pasaut ceninge lakar “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Tata basa ngawinang semeton nenten mrasidayang malajah basa asing.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Sameton patut mandiri nyelehin bebaosan asing lan ngapal soang-soang “uger-uger tata basa” dados asiki kruna. Sane pinih mabuat, mangda nenten wenten tata basa: kruna kahanan, kruna aran, wangun pasif kaping duang dasa lima saking masa sane jagi rauh. Yening ragane nelatarang kruna “karya” pinaka kruna kria, ragane nglebihin raga antuk informasi sane nenten perlu sane ngawinang ragane nenten prasida malajah basa asing. Tetujon semetone nenten ja ngapal uger-uger tata basa, nanging melatih kantos dados otomatis sajangkepnyane, sakadi ring basa lisan asli semetone.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Tata basa punika wantah ilmu semu. Minakadi, yening ring bebaosan sedina-dina angka “5” sering kapanggihin ring ungkur angka “26,” sinah puniki pinaka uger-uger tata basa. Yening wenten angka sane lianan sesampun angka \"26\", sinah puniki wantah pengecualian utawi idiom. Dadosnyane, anggah-ungguhing basa nelatarang wantah 5-10% saking basa tutur. Tegesnyane, tata basa inggih punika matematika, sane kawangun antuk duang dasa ngantos tigang dasa angka (a, m, s...), nanging iriki kalih kali kalih nenten pateh sareng patpat.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Yening sane nenten kapikayunin punika mamargi tur semeton eling ring tata basa sami, sinah semeton nenten pacang prasida mabebaosan sareng penutur asli. Napike sampun nyingakin sapunapi alon-alon anake mabebaosan nganggen buku tata basa? Punika santukan prosesor otak ipun sampun kalintang muatan antuk uger-uger tata basa. Napi mawinan jadmane puniki salanturnyane matur tan jeda? Santukan ipun saka kidik otomatis tata basa basa asing. \"Merap\" \"Masajak\" \"MCing.\" “La-la-la.” Napi mawinan ngapal samian matematika basa asing. Sameton prasida ngawitin masajak langsung, saka kidik nincapang kompleksitas uger-uger tata basa.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Wantah malajah basa asing asiki ring galah sane pateh.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Sampunangja semeton loba! Sampunang malajah kalih utawi lebih basa asing ring galah sane pateh, yening nenten, ragane nenten pacang malajah basa napi-napi. Conto:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Yening ragane malajah kalih basa asing manut urutan, ragane pacang nelasang galah nem sasih ring soang-soang basa asing.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Yening semeton malajah kalih basa asing ring galah sane pateh, semeton pacang nelasang galah 2 warsa antuk punika. Yening semeton malajah kalih basa asing ring galah sane pateh, sinah semeton pacang nelasang galah 2 warsa ring indike punika (jumlah basa asing sane kaplajahin sinarengan ngantos daya kalih).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Sabilang wai patut wenten 5-10 paplajahan sane galahnyane 10-5 menit.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Pamuputne, galah kelas mangda jam utawi lebih nyabran rahina! Ngamolihang interval sane pinih kidik pantaraning paplajahan. Sayan suwe jeda pantaraning kelas, sayan akeh kruna-kruna asing sane lali (cingak Wikipedia “Kurva Ebbinghaus”). 10 paplajahan sane soang-soang 5 menit becikan ring 5 paplajahan sane soang-soang 10 menit. Sayan suwe paplajahan, sayan kaon produktivitas ragane... Watesin galah paplajahan mangda nenten lewih saking 10-15 menit. Yening sampun nglintangin wates galah, pastika sampun ngreredang paplajahan lan lunga ngajeng, masandekan, lan maplalian. Durasi minimal peplajahan nenten kawatesin, umpaminyane, lunga ka jamban lan nonton serial TV favorit irika ring galah sane pateh. Conto:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Sameton polih paplajahan basa asing kalih jam saminggu apisan. Ngiring baosang ragane sampun ngapal 100 kruna ring asiki paplajahan. Kurva Ebbinghaus ngawedarang yening sampun awuku ragane pacang prasida ngelingang sawatara 10-20 kruna. Nanging sangkaning utsaha semetone ngapal kruna asing sane akeh pisan ring galah sane pateh lan paplajahan sane dahat suwe, semeton wantah pacang prasida ngelingang 0-5 kruna.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Sameton madue limang paplajahan limang menit nyabran rahina. Sameton ngapal 15 kruna asing anyar nyabran rahina lan ngulang kruna asing saking paplajahan sane sampun lintang. Asapunika, ring sajeroning awuku ragane pacang eling ring 100 kruna asing.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Makasami basa asing madue pikobet sane pateh.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Efek fantastis sane tiosan saking metode titiang inggih punika samian basa asing madue kesulitan sane pateh. Basa Cina = Inggris = Rusia = Turki miwah sane lianan. Ngiring indayang ngitungang:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Akeh kruna ring makasami basa asing punika meh-mehan pateh.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kompleksitas basa Eropa lan Asia sampun meh-mehan pateh.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Ring pengalaman tiange, anake sane nenten madue pendidikan gelisan malajah basa asing.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Napi sane ngawinang basa kangin meweh yening saihang sareng basa sane lianan? Tulisan! Ring basa Eropa, soang-soang suara madue aksara soang-soang, lan ring basa Cina, soang-soang kruna madue aksara soang-soang, sane siu kalih kompleks. Yadiastun ritatkala malajahin basa Eropa sane “dangan”, ngwacen nganggen basa asing jangkep neken pangresepan mirengang; rikala malajah basa Cina, samian punika mauwah dados mimpi buruk...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Sapunapiang mangda prasida mabasa asing, nanging nenten ngresepang basa asing punika antuk kuping?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Napike semeton sampun miragi sapunapi luar biasa anake sane embas pekak mabaos? Yadiastun ipun ngontrol sabilang gerak lidah, bibih, angkihannyane antuk sebutan sane “patut” saking sabilang suara, huruf, kruna. Nanging ipun nenten naenin miragi pidarta punika! Punika mawinan sampunang pisan mautsaha mabebaosan antuk basa asing sadurung prasida ngresepang basa asing puniki antuk kuping. Anak belog ngae paradoks nganggen rumus gramatikal, rikala jadma prasida “mabebaosan” basa asing, nanging nenten ngresepang bebaosan asing antuk kuping.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Napike semeton sujati merluang sebutan sane patut ring basa asing? Yening inggih, raris pirengang tur akeh mabebaosan nganggen basa asing lan otak ragane pacang nyetel sebutan ragane. Napi mawinan ragane mabasa asli tanpa aksen?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Maosang buku antuk suara sane keras mangda prasida nincapang sebutan ring basa asing punika membosankan.  Lan tembang-tembang punika pilihan sane pinih becik! Tiang milih rap anggen latihan ngucapang. Sayan keras sayan becik. Cening tusing perlu ngapal lagu ane liu. Sameton wantah perlu ngapal asiki utawi kalih tembang sane nganggen basa asing, santukan iraga melatih lidah lan bibih iraga ngucapang fonem-fonem basa asing.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Napi mawinan perlu nyingakin anak sane mabasa asing?  Yening ragane nyingakin gerak-gerik sang sane mapidarta, dangan antuk ragane ngresepang bebaosannyane. Benjang pungkur, ritatkala ragane nyobak mabebaosan antuk basa asing, ragane nenten sadar pacang ngulang-ulang gerak-gerik sang sane mabebaosan punika.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Nenten prasida mirengang utawi meweh mirengang makudang-kudang fonem basa asing?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Napike semeton meweh mirengang makudang-kudang aksara utawi kruna-kruna basa asing? Sampunang jejeh, indike puniki nenten pacang ngawinang semeton nenten malih malajah basa asing. Uratiang, umpaminyane, sapunapi ragane ngraga ngrusak basa asli ragane. Sampunang malajahin fonetik basa asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Napike sampun nyingakin eksperimen sane menarik antuk teks sane makasami aksara ring kruna-kruna punika acak, sajabaning aksara sane kapertama lan sane kaping untat? Nanging teksne tetep tetep karesepang! Indike punika taler mamargi ritatkala malajahin basa asing. Wenten aksara basa asing sane langsung kapireng, wenten aksara sane ngawit kapireng wantah sesampun makudang-kudang sasih.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Makudang-kudang basa madue makudang-kudang o, sakadi basa Vietnam. Utawi makudang-kudang aksara \"s\", sakadi imba ring basa Rusia. Sapunapi antuk nlatarang pabinayannyane? Pamargi sane prasida medal wantah nonton lan mirengang basa asing sane sue.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Napike semeton meled malajah cara mecikang mobil semetone? Ragane arang pisan perlu mecikang mobil, tur perlu galah sane suwe anggen malajah. Punika mawinan, semeton seneng ngubungin bengkel mobil. Napike semeton jagi malajah nyurat? Napike semeton paling ten prasida nyurat sakadi kecerdasan buatan? Ten..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Tingkat basa asing napi sane kabuatang olih tukang bersih lan penerjemah?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Tingkat basa asing napi sane kabuatang? Napike semeton meled makarya dados juru basa serentak ring Cina utawi malancaran ring sawewengkon Prancis? Minab ragane jagi ngawinang makesiab sareng sami antuk sebutan ragane sane paripurna, kosakata sane 100 yuta kruna? Yening semeton merluang basa asing anggen komunikasi sarahina, sinah latihan lan dukungan nenten pacang ngambil galah sane akeh.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Yening semeton jagi makarya ring Arab Saudi utawi Cina antuk galah sane cendet, napi mawinan semeton perlu basa Arab utawi basa Cina? Napi mawinan ragane pacang nelasang galah nem sasih malajah basa asing yening ragane wantah merluang basa asing salami awarsa?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Yening gelis pacang lunga ka dura negara antuk galah sane suwe, rarisang latihang pangresepan mirengang bebaosan asing mangda prasida. Makudang-kudang sasih sadurung budal ka panegara tiosan, aktifang pidarta asing druene.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Yening jagi matilar ring 1-2 warsa, raris taler latihang pangresepan mirengang bebaosan asing sekancan sane prasida. Lan ritatkala sampun rauh ring tingkat sane kaaptiang saking basa asing, sinah iraga patut nyaga basa asing punika ring memori antuk wantuan saluran TV (mode siaga). Lan taler, makudang-kudang sasih sadurung budal ka panegara sane lianan, aktifang pidarta semetone.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Wates yusa 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Klaim sane maosang alit-alite gelisan malajah basa asing tekening anak kelih punika wantah omong kosong. Anak dewasa gelis nyelehin tata basa lan gelis ngapal kruna asing. Titiang ngamanahin indike punika mawinan alit-alit sane mayusa kirang saking 14-15 tiban nenten dados malajah basa asing. Alit-alite nelasang galah 7-10 warsa ring lingkungan basa aslinyane mangda prasida nyujur undagan sane kacunduk sareng anak dewasa ring nem sasih. Yening rerama utawi timpal-timpalnyane nenten dados penutur asli, sinah alit-alite nenten pacang uning basa asing. Sampunang nyiksa pianak semetone antuk basa asing! Yening ragane durung pastika pianak ragane jagi malajah utawi makarya ring panegara sane lianan, sinah sampunang paksa ipun malajah basa asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritma anggen melatih kosabasa, tata basa, mirengang basa asing lan mabebaosan nganggen basa asing.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yening jagi malajah basa asing, sampunang nganggen film, podcast, nganggen serial TV, anime manten. Santukan sabilang film, kartun madue kosa kata sane unik. Lan semeton patut mirengang kruna-kruna sane pinih lumrah saking basa asing antuk galah sane suwe mangda prasida ngelingang kruna-kruna punika. Contonyane, ragane nonton film indik dokter lan ngapal kruna “stetoskop” nganggen basa asing. Raris semeton nonton pilem indik dinosaurus, lan kruna “stetoskop” punika lali. Akibatne, ragane ilang 10-30 detik.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nenten samian serial TV punika cocok anggen malajah basa asing. Yening semeton malajah basa Inggris Amerika, rarisang runguang samian acara TV sane madue aksen Inggris lan Italia. Indike punika pateh sakadi malajah 2-3-4 basa asing ring galah sane pateh. Kapertama semeton patut malajah basa Inggris Amerika, salanturnyane semeton prasida dangan malajah aksen Inggris lan India.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Metode tiangé wantah nganggén subjudul asiki:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Subjudul sané kapertama inggih punika subjudul asli, sané katerjemahang olih Penerjemah Online napi manten (contonyané, terjemahan otomatis saking YouTube) ka basa asli Sameton. Penerjemah Online punika kadang-kadang madue pikobet ring tata basa. Nanging Penerjemah Online ngamargiang terjemahan kruna sane becik, ngitungang konteks umum.  Indike punika ngranayang iraga nenten prasida nebak terjemahan kruna saking 10-20 pilihan ring kamus. Lan napi malih utsaha semetone sane nenten mawiguna ngelingang samian pilihan terjemahan antuk kruna asing. Sane mabuat pisan mangda urutan kruna sane katerjemahang ring subjudul punika meh-mehan pateh sakadi ring video aslinyane. Lan sane pinih utama, nenten dados ngwacen antuk basa asing: kamus, subtitle asli, buku, yening durung ngantos ring tingkat pengertian mirengang saluran televisi asing.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Subtitle sane kaping kalih inggih punika subtitle asli. Anggen ipun, umpaminyane, antuk ujian masuk internasional.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sadurung malajah basa asing, pilih serial televisi sane madue kepadatan dialog sane tegeh. Yening punika serial TV sane nenten kauningin, raris tonton akidik antuk basa asli druene mangda prasida ngajiang kualitas, kompleksitas lan kepadatan dialog ring serial TV punika.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabel punika nyinahang serial TV sane dumun tiang malajah basa Inggris. Indayang ngirangin akehnyane transisi saking serial televisi sane sederhana nuju saluran televisi sane kompleks. Nanging saka kidik nincapang mewehnyane serial TV mangda nenten akeh kruna-kruna lan uger-uger tata basa sane anyar.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Kosakata.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Anggah-ungguhing basa.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Pidato.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Tingkat ngranjing.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serial TV sane Alf, Timpal-timpal.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serial TV sane Alf lan timpal-timpalnyane.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Tingkat rata-rata.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serial TV Bapa Amerika, Cowok Keluarga, Cara Tiang Matemu sareng Ibu Ragane.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serial Kalih lan Setengah Lanang.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serial Kalih lan Setengah Lanang.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Tingkat sane tegeh.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serial TV sane marupa Simpson, Teori Ledakan Besar.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Lancar mirengang pangresepan saluran televisi.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Yening durung manggihin serial utawi anime ring basa asing sane kaaptiang, rarisang nganggen video napi manten sane madaging subtitle (Youtube, Netflix, kecerdasan buatan).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Nenten perlu nonton serial televisi saking pangawit ngantos musim sane pinih untat, utawi mangda jangkep ngresepang serial televisi antuk kuping. Kadang-kadang nonton serial televisi sane lebih kompleks utawi saluran TV asing; yening sampun ngresepang teges umum dialog-dialog punika, raris mecelep ka tingkat kompleksitas serial televisi selanturnyane. Contonyane, sesampun petang musim Friends, ragane ngawit ngresepang akehan dialog ring Teori Big Bang, lantas mecelep ka nonton Teori Big Bang. Lan yening, sesampun limang musim The Simpsons, ragane sampun ngawit ngresepang komentator politik ring CNN, lantas nglanturang ka tingkat sane pinih tegeh...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Tiang bosan malajah basa asing antuk wantuan serial televisi asiki, mawinan tiang sinarengan nonton 3-5 serial televisi sane kompleksitasnyane pateh, ngalih-alihin nyabran 2-5 menit. Minakadi, serial televisi “Two and a Half Men” pateh kompleksitasnyane sareng serial televisi “Sawitra,” lan “Ayah Amerika” kirang langkung pateh sareng “Family Guy.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Tingkat \"Kacau\". Ring sajeroning malajahin basa asing, wantah 2-3 sasih kapertama sane meweh.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Sameton patut milih serial TV sane pinih dangan antuk malajah basa asing. Ring undagan puniki, iraga nenten ngresepang ring dija genah pangawit lan pamuput kruna ring bebaosan asing. Yening sampun ngresepang akidik dialog ring serial televisi, sinah pastika nglanturang nonton serial televisi punika, nenten perlu ngrereh samian kruna sane nenten karesepang ring kamus. Yening nenten ngresepang dialognyane, rarisang mundur video punika 1-2-3 kali. Kepah dialog sane dawa dados segmen 1-2 detik, minakadi ring dija aktor punika jeda utawi ngambil angkihan. Selanturnyané inggih punika algoritma sekadi ring sor puniki:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Napike sampun ngresepang dialog sesampun 1-2-3 pangulangan?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Nggih. Iraga terus nonton serial TV punika.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Nénten. Tiang nginutin algoritma.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Napike semeton sering mirengang kruna sane nenten karesepang ring bebaosan asing sane ngawentuk kruna utawi atengah kruna utawi makudang-kudang kruna ring bebaosan asing? Puniki prasida dados kruna standar (\"meja\", \"iraga\", \"leteh\", \"laksanayang\") utawi kruna sane kauwah antuk uger-uger tata basa (\"lebih hijau\", \"sampun\", \"tambang\"). Ngapal kruna-kruna pinaka kruna sane kaanggen ring kahanan sane sampun katentuang, lan nenten pinaka kruna sane marupa “kruna masa lalu sane nenten teratur”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kaiwangan sane pateh kemargiang iriki ritatkala ngapal samian angka ring galah sane pateh. Lan ritatkala ragane nyobak ngucapang angka \"5\", ragane kapaksa ngitung saking angka \"1\" ngantos angka \"5\".  Soang-soang angka punika patut kaapal mabinayan; semeton pacang matemu sareng angka “0” lan “1” ring sasih kapertama malajah basa asing pinaka angka sane pinih lumrah, lan angka “9” pacang matemu sareng semeton makudang-kudang sasih salanturnyane. Kruna “tiang”, “tiang”, “kursi”, “tiang” punika patpat kruna sane matiosan, nenten perlu kakelompokang.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pilih wantah kruna-kruna sane pinih lumrah kaanggen ngapal ring bebaosan asing. Sesampune utsaha kapertama semetone ngelingang kruna ring ingatan semetone, yening ring galah 15 menit semetone nenten matemu sareng kruna puniki ring serial televisi malih, sinah semeton pacang lali ring kruna puniki. Sesampune utsaha kaping kalih semetone ngelingang kruna, semeton pacang madue galah sawatara 1 jam matemu sareng kruna puniki ring serial TV, utsaha kaping tiga inggih punika 8 jam, utsaha kaping pat inggih punika 24 jam. Tegesnyane, kruna puniki patut medal ring serial televisi sane cukup sering mangda semeton nenten pacang lali ring kruna puniki. Yening pesawat nenten ngambil kecepatan sane lintangan saking 180 kilometer per jam, pesawat punika nenten pacang naenin makeber.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Nggih. Sameton pastika sampun miragi makudang-kudang kruna sane nenten kauningin ring basa asing makudang-kudang kali. Indayang rereh kruna puniki ring subjudul basa asli druene. Yéning Sameton nénten pastika sampun manggihin kruna sané patut ring subjudul ring basa asli Sameton, raris lewatin kruna punika ring galah sané jagi rauh. Yening sampun pastika, rarisang pirengang bagian dialog 1-2-3 kali ring dija genah kruna puniki mangda prasida mirengang lan ngelingang kruna puniki becik. Yening sampun yukti-yukti kruna sane lumrah ring bebaosan asing, sinah pacang malih-malih kacingak kruna puniki. Risampune soang-soang matemu sareng kruna puniki, masa penyimpanan kruna puniki ring ingatan ragane pacang sayan nincap. Sampunang nguratiang kruna-kruna sane langka! Lawan rasa dot ngapal makejang kruna-kruna ane ada di basa asing ane tusing karesepang! Tusing ada gunane! Yening nenten prasida manggihin sinonim anggen ngelingang kruna ring galah 10-20 detik, rarisang tinggalin kruna puniki antuk galah sane jagi rauh.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Nénten. Mamargi salanturnyané ring salantang algoritma.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Cening suba nawang meh-mehan makejang kruna-kruna ane ada di basa asing, nanging cening tusing ngerti teken dialog-dialogne?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Nggih. Tegesnyane pikobet punika mapaiketan sareng tata basa. Ring sajeroning 20-30 detik semeton patut nyelehin dialog ring serial televisi punika, kruna asing napi lan sapunapi kruna-kruna punika ngawentuk uger-uger tata basa (“Yening.., raris..”, “Ipun patut madue..”, “.. kawangun..”). Yening semeton merasa indike puniki kaliwat meweh antuk semeton, rarisang lewatin dialog puniki ring galah sane jagi rauh.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Yening sampun ngresepang kruna asing sane encen sane ngawangun struktur tata basa dialog, evaluasi sering pisan semeton matemu sareng uger-uger tata basa puniki (“I will,” “you won’t”). Yening semeton mikayunin arang pisan nyingakin konstruksi gramatikal sakadi punika, sinah sampunang malih ngulang dialog puniki ring serial televisi. Yening kacingak ring semeton sering kapanggihin ungkapan tata basa sakadi punika, rarisang pirengang malih dialog ring serial televisi puniki makudang-kudang kali. Mirengang utamannyane becik-becik kruna-kruna ring bebaosan asing sane ngawentuk uger-uger tata basa, tur elingang dados kruna asiki, sajak. Minakadi, sakadi sebutan nomer telpon semetone. \"1, 2, 3, 4, 5\" suarané becikan saking \"5, 6, 2, 2\" utawi \"56, 22.\" Sameton patut mirengang \"5, 6, 2, 2\" antuk galah sane suwe mangda prasida otomatis uger-uger tata basa puniki. “Ida pastika”, “Ragane perlu santukan” punika kalih kruna sane matiosan.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Nenten.. Wacen subtitle lan lanturang nonton serial TV punika.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Bagian sane pinih sukil sampun puput! Iraga mautsaha mabasa asing.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Yening semeton mikayunin yening semeton sampun madue tingkat sane cukup anggen nonton serial TV sederhana, sinah nonton kemanten serial TV 1-2 jam sedina mangda tetep wenten basa asing ring ingatan semetone. Dadosnyane, ring sajeroning 1-2 warsa, ragane pacang nyujur tingkat pengertian saluran televisi. Nanging yening jagi gelis rauh ring tingkat sane pinih tegeh, raris ngiring ubah algoritmanyane akidik.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Sameton patut tan mari mirengang kruna-kruna ring bebaosan asing sane ngawangun tata basa basa asing. Nanging sangkaning punika, akeh episode serial televisi sane katon sayan rered, lan mawinan punika pertumbuhan kosa kata semetone suud. Sapunapi carane muputang pikobet puniki?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Tonton serial TV sane nantangin mangda prasida nincapang kosakata; Sampunang nyelehin tata basa ring serial TV puniki; Nelasang 70% galah Sametoné ring serial TV puniki.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Mangda prasida malajahin tata basa, nganggen serial televisi sane akidik kruna-kruna sane nenten kauningin saking basa asing; sampunang ngapal kruna-kruna ritatkala nonton serial televisi puniki; Nelasang 30% galah Sametoné ring serial TV puniki.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Ring undagan puniki semeton prasida melatih pidarta. Yening nenten ngresepang basa asing ring undagan sane jagi kabaosang, pastika pacang perlu nglanturang malajah kosa basa lan tata basa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Ring pangawit semeton patut mabebaosan tanpa pamuput kruna aran, kruna kria, idiom.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Anggen wantah kruna lan uger-uger tata basa sane sampun kaelingang ring 2-3 detik pertama!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Sampunang nganggen buku teks miwah kamus!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Sampunang jejeh ring sebutan sane patut!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Contonyane, ragane jagi ngucapang frasa “Ragane patut ka toko tur numbas susu”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Cening. Ditu. Sanget” ento utsaha ceninge ane pertama ngorahang. Selanturnyane, ragane nujuang arah toko lan nuju botol susu sane suwung.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Susu. Cening musti” - utsaha ceninge ane kaping kalih ring saminggu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Cening. Ngadol. Mablanja. Susu\" - ring tigang wuku.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Nenten perlu ngapal kruna asing sane nenten kauningin lan uger-uger tata basa iriki!  Sameton patut mautsaha ngucapang frasa punika makudang-kudang kali, raris semeton pacang ngucapang otomatis.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Rahajeng! Sameton mangkin dados penutur asli. Mirengang bebaosan asing lan mabebaosan antuk basa asing punika kaproses olih otak ragane tanpa nyarengin pikayunan ragane sane eling.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Yening sampun rauh ring tingkat serial TV sane meweh, ragane nenten misahang serial TV antuk tata basa lan serial TV antuk kosakata. Nonton serial TV antuk kecepatan maksimal, indayang kirang jeda mangda prasida nonton serial TV sane akeh. Nanging semeton patut ngresepang akehan dialog ring serial TV mangda prasida tertarik. Ngapal wantah kruna asing sane pinih sering ring dialog nyabran 2-5 menit lan nyelehin tata basa lengkara sane nenten karesepang ring serial televisi nyabran 3-10 menit. Tan maren ngebut, indayang mangda akidik mararian...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Pikobet sane utama ring undagan puniki inggih punika iraga mangda tan mari maksa raga mangda malajah. Cening dot malila cita tur nonton serial TV, nanging cening tusing nyidaang nglaksanayang ento. Sameton patut tan maren mirengang becik-becik bebaosan asing ritatkala nonton serial televisi.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Yening sampun ngawit ngresepang serial televisi sane kompleks, kadang-kadang ngidupang saluran berita asing. Napike semeton sampun sayaga jagi nglanturang ring tingkat sane pinih meweh - tingkat saluran TV? Sameton patut ngresepang akehan dialog ring saluran berita asing.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Rahina-rahina kapertama ragane pacang bengong sangkaning ragane nenten ngresepang pidarta asing ring saluran TV asing. Antosang ajebos. Akeh kruna asing sane nenten karesepang sane kapireng ring TV punika sujatine sampun kauningin. Sasubane makelo cening lakar ngrasayang mungguing cening suba ngawitin ngresep. Algoritma sane kaanggen ring saluran TV pateh sareng algoritma sane kaanggen ring serial televisi sane kompleks. Sampunang ja nonton saluran TV sane alon utawi meweh, sakadi “Saluran Penemuan”, “Olahraga”, “Berita Dunia India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Peplajahan basa asing sampun puput.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Bukti matematika indik tata cara titiang malajah basa asing.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Wantah malajah basa asing asiki ring galah sane pateh.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Sampunang makelo malajahin basa asing.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Sabilang wai malajah basa asing.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Garis kuning punika kruna sane sampun lali. Sayan kidik malajah basa asing, sayan ageng kemiringan kurva, sayan akeh kruna asing sane lali (durasi peplajahan basa asing inggih punika 2 jam, 1 jam lan 30 menit).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Garis padat barak punika tatujon semetone mangda prasida malajah 1000 kruna ring 100 rahina.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Garis titik-titik hijau - galah paplajahan 1 jam nyabran rahina; ngapal 1000 kruna ring 150 rahina (garis padat barak + garis kuning 1 jam).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Garis titik-titik biru - galah paplajahan inggih punika 0,5 jam nyabran rahina; ngapal 1000 kruna ring 400 rahina (garis padat barak + garis kuning 30 menit).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikasi</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplikasi pangawi anggen ngajahin pangresepan mirengang lan mabebaosan antuk basa asing napi kemanten.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikasi Android sane kaanggen latihan mabebaosan nganggen basa asing.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Sajangkepnyané indik aplikasi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Pikobet sane utama ring sajeroning paplajahan .</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Kaliwat akeh kruna sane nenten perlu. Ritatkala ngawitin malajah, wantah perlu mirengang lan nganggen 100-300 kruna sane pinih lumrah. Nanging ring kahuripan biasa, ragane mirengang makasami basa asing punika apisan. Ulian keto, cening malajah alon-alon. 70-80% kruna nenten kabuatang ring pangawit - ipun ngganggu ngelingang kruna-kruna sane mabuat. Aplikasi titiange ngicalang kruna-kruna sane nenten perlu saking bebaosan asing.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Meweh pisan ngrereh teks sane menarik. Meweh pisan ngerereh buku lan situs web sane nganggen basa sane kaplajahin. Ring aplikasi puniki semeton prasida mirengang buku lan situs napi kemanten. Malah prasida kasurat antuk basa kaping tiga sane nenten kauningin pisan.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Nyaman antuk melatih ring perjalanan. Cara sane pinih becik anggen mlajahin pidarta inggih punika ritatkala mamargi utawi ring margi nuju makarya. Mangda nenten nyingakin layar, semeton prasida ngontrol aplikasi punika nganggen tombol ring headphone, ponsel, mouse Bluetooth, remote control utawi joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Nyayagayang pakaryan</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pilih ukuran kamus. Cihnayang makudang-kudang kruna sane jagi kalatih. Upaminyané, 100-300 kruna. Pastikayang ngaktipang terjemahan AI. Tan wenten punika, penerjemah biasa (Google utawi Bing) pacang mamargi, sane nenten uning carane nyederhanayang teks.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pilih panjang frasa punika. Tentuang kruna-kruna minimal lan maksimal sane pacang kawacen aplikasi ring galah sane pateh. Kapertama, becikan yening milih 2-5 kruna (utawi hieroglif).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pilih basa. Cihnayang basa asli lan basa asing sane kaplajahin.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Setél kontrol Tetepang gesekan utawi tombol ring ponsél lan headphone Sameton antuk kalih tindakan: suarayang frasa sané mangkin nganggén basa asing; nglanturang ka frasa selanturnyane lan suarayang antuk basa asli druene (niki cara sane pinih becik anggen latihan).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Carane melatih</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik ring dija ja ring teks ring situs wéb utawi ring buku. Aplikasi puniki pacang ngwacén frasa kapertama nganggén basa asli Sametoné.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Indayang ucapang frasa puniki antuk suara sané keras nganggén basa sané kaplajahin.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol mangda prasida mirengang frasa puniki ring basa asing. Bandingang opsi Sametoné sareng opsi AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol selanturnyané. Aplikasi puniki pacang ngwacén frasa selanturnyané nganggén basa asli Sametoné.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Fitur aplikasi</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Mungkah situs ring tab lan berkas saking piranti (FB2, EPUB, DOCX, TXT lan arsip).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Ngwacen teks nganggen basa asli miwah asing antuk kecepatan sane matiosan. Sameton prasida ngambekang bebaosan asing mangda sayan ngresepang.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Nerjemahang teks nganggén penerjemah built-in utawi nganggén AI sané kapilih.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Mendukung layanan sané manut sareng OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Karya ring latar belakang. Sameton dados matiang layar, ngwacén lan ngatur teks pacang kalanturang.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Mendukung kontrol tombol napi manten: ring telpon, mouse Bluetooth, kontrol jarak jauh utawi papan tombol.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ekstensi Chrome anggén latihan mirengang pangresepan bebaosan asing.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Sajangkepnyané indik aplikasi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Pikobet sane utama ring sajeroning malajahin basa .</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Ring pangawit latihan, jadma patut mirengang wantah 100-300 kruna sane pinih lumrah. Nanging ring bebaosan sane lumrah samian kruna-kruna basa asing punika kapireng. Duaning asapunika, paplajahan punika alon pisan. Ring pangawit, 70-80% kruna nenten kabuatang. Ipun wantah nglangkungin ngelingang kruna-kruna sane utama. Punika mawinan, aplikasi iraga ngicalang kruna-kruna sane nenten perlu saking bebaosan.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Wenten video pendidikan sane wantah kruna-kruna sane sederhana sane kapireng. Nanging ipun banget membosankan, tur anake suud malajah. Sameton kantun prasida manggihin video pendidikan sane menarik antuk limang basa sane pinih kaloktah ring jagate. Antuk basa sane lianan indike puniki meh-mehan nenten prasida. Nanging jadmane meled malajah basa saking video napi kemanten, sakadi sane kacingak nyabran rahina.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Parsiapan</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pilih ukuran kamus. Cihnayang makudang-kudang kruna sane jagi kalatih. Upaminyane, saking 100 ngantos 300 kruna.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktipang terjemahan AI. Puniki sane patut. Tanpa AI, terjemahan lan akting suara biasa saking Google utawi Bing pacang mamargi.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pilih basa. Cihnayang basa ibu miwah basa sané kaplajahin.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Atur langkah mundur. Pilih galah mundur lan maju. Majeng ring pangawit, pilihan sane pinih becik inggih punika 1 detik.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Carane melatih</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik ring dija ja ring teks ring situs wéb utawi ring buku. Aplikasi puniki pacang ngwacén frasa kapertama nganggén basa asli Sametoné.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Indayang ucapang frasa puniki antuk suara sané keras nganggén basa sané kaplajahin.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol mangda prasida mirengang frasa puniki ring basa asing. Bandingang opsi Sametoné sareng opsi AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol selanturnyané. Aplikasi puniki pacang ngwacén frasa selanturnyané nganggén basa asli Sametoné.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Dukungan</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku lan situs web punika gratis. Yening tata cara punika prasida ngwantu semeton, uningang ring anak tiosan indik punika utawi tulis ring pangawi.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Cara dados penutur asli basa asing ring 4 bulan”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Basa situs</h2>"
+    }
+  }
+}

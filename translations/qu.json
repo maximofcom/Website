@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "qu",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Libro capitulokunaman riy</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Maytu</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplicaciones nisqakuna</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Yanapakuy</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Imaynatataq 4 killamanta hawa simikunata nativo rimaq kayta atisunman</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Hawa simikunata yachanapaq aswan utqaylla ruway.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Método nisqapa hatun yuyayninqa, usqayllam canales de televisión nisqamanta hamutay uyarinapaq, significado general nisqamanta hamutaspa, mana detallekunata qawarispa. Llapan libron uraypi kashan: huk capitulota ñit’iy mast’arinaykipaq.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Huk librota leey</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Qillqaqpa Aplicacionninkuna</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Qillqaqta yanapay</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Maytu</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Hawa simikunata yachanapaq aswan utqaylla ruway.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Métodoypa hatun yuyayninqa, usqhaylla huk uyarinapaq hamut’ay canales de televisión nisqamanta, entiendespa significado general nisqamanta, mana detallekunata entiendespa. Mana hawa simita yachankichu, wak simita nativo rimaqman tukunki. Televisión canalkunaqa ancha utqaylla hinaspa hatun densidad rimasqa simiyuqmi, chaymi aswan gramatica hinaspa vocabulario nisqaman chayanaykipaq yanapasunki. Kay patapiqa, huk hawa simiqa mana kallpachakuywan waqaychasqa, wiñachisqa ima. Hinaspa metaykiqa kay pataman chayaymi, mana chayqa huk simita yachayqa wiñaypaqmi apakunqa.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Qatiqnin ruwayqa sapa punchawmi achka televisionpi seriekunata, peliculakunata hinaspa televisionpi programakunata qawana, chaynapi huk law nacionmanta rimasqankumanta allinta entiendenapaq. Soqta killamantaqa pachakmanta pusaq chunkakama hawa llaqtamanta rimaykunata entiendenki.  Iskay kinsa watakunapiraqmi huk nacionkunamanta rimasqankuta pachakmanta 95kama entiendenki. Hawa llaqtamanta TV canalkunata rinriwan hamut’aspaqa, mana sasachu kanqa huk simita ñawinchayta, qillqayta, rimaytapas.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Huk simipi librokunata nitaq subtítulos nisqakunatapas ama leeychu, sichus mana rinriwanchu huk simita entiendenki chayqa.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Librokuna, subtítulos nisqakunaqa rimasqa simim uyariy sistemamanta rikuy sistemaman tikrasqa. Asnayta, sabortapas qillqaman tikray hinam: \"Plátanoqa papam, azúcarmi\". Qillqasqa simiqa rimasqa simita ñit’ispa apachinapaq hukninmi, chaymi huk hawa simita chhaynata yachayqa mana atikunmanchu. Ejemplopaq, huk peliculapi huch’uy rimanakuypa sayayninta tupachiy, chaytan waqaychanki video archivo hina, uyarinapaq archivo hina, texto archivo hina. Kay willañiqikunap chiqan kayninqa waranqa kuti - ¿yuyankichu kayqa mana necesario willay kananpaq?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Ejemplopaq, “¿Imatan kunan ruwashanki?” nisqallanmi qillqayta atiwaq. Rimasqa simipiqa kay rimayqa waranqa waranqa t’uqyaykunayuqmi. Chayqa mama rimaqpa imayna kayninmantam kanqa:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Mama simi</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Maypi tiyasqan</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Estado social nisqa</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Rimaypi mana allinkuna, unquykuna</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Runaqa mama simip espectro nisqawanmi hark'asqa, chaymi wakin t'uqyay frecuenciakunapi riman, uyarinpas. Chayman hinaqa, chay sapa kutillapim huk simikunata uyarinman, huk simikunatapas rimayta atin.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Simi yachayqa mana tukukuq rimasqa simita pisi simikunaman, gramatica kamachiykunaman ima pisiyachin. Chaypachallapitaqmi, lingüística nisqapas qillqasqa simita específicamente sasachan, chaymi aswan karunchawanchik ñawpaq rimasqa simimanta.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>¿Imataq jeroglífico nisqa qillqay? Kayqa huk simip qillqayninpas, qillqasqanpas hukniray kaptin. Hinaspapas rikukunmi inglés simipas árabe simipas huk chikanpi jeroglífico nisqa qelqa kasqan, chino simi hina. ¿Imaynatataq huk simita chhaynata yachayta atikunman?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Hawa llaqta qillqakunataqa munasqaykiman hinam ñawinchayta atinki, ahinataq \"A\" qillqa \"B\" qillqa hina, \"B\" qillqa \"274\" hina, \"C\" qillqa \"ABC\" hina hukkunapas! Ichaqa manan chaywanqa hark’asunkichu huk qelqasqa huk simita entiendenaykipaq. Chay hinaqa, huk hawa simita kikiykiq versión nisqatan ruwanki, ichaqa huk simita nativo rimaqwan rimayta munaspaqa manan entiendenakunkichischu. Kayqa pasakun, ejemplopaq, sichus huk simita yachanki librokunaq yanapayninwan, yachachikuykunawan, chaypin huk simiq fonética nisqa yaqa willakun nacesqayki simiq t’oqyayninwan.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>¿Atikunmanchu yuyayniykipi aychaykikunata entrenayta? Imaraykutaq yuyanki kayhinata huk hawa rimayta rinriwan hamut’ayta yachayta (tamp’ukuna kuyuchiy). Icha, huk simita rimayta yachay (simipa, qallupa aychakunapa kuyuynin)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Chiqap “huk simi” nisqa simiqa “huk simita” uyariymi, “huk simita” rikuypuni. Sichus hawa llaqtamanta rimayllata uyarinki, ichaqa mana hunt’asqa contextota rikunkichu chayqa, manan allintachu yachanki imachus pasashasqanmanta. Libromantaqa tukuy imatam adivinanayki, ichaqa manam tukuy imamanta willakuyqa atikunchu. Kaymi achka akllanakunamanta huk hawa simipaq allin tikrayta akllanamanta sasachakuyta hatarichin.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sichus huk hawa simita yachanki televisión seriekunawan huk hawa simipi subtítulos nisqawan, hinaqa, chiqapmantaqa, iskay chikan hawa simikunatam huk kutillapi yachachkanki - qillqasqa simita, rimasqa simitapas. Hinaspapas runaq rikusqan sisteman uyarinapaq sistemamanta chunka kuti aswan atiyniyoq kasqanraykun huk hawa simita yuyarinki askha hawa llaqtayoq letrakunaq siq’inta hina, uyarinapaq simitaq kay siq’iwan hark’asqa. Chayraykum huk simipi ñawinchayta yachayqa ancha facil, manataqmi huk simipi televisionpi seriekunata uyariyta yachayqa atikunchu.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Mayqin hawa simikunatataq kunan umaykipi hap’inayki, mayqin simikunatataq qhipaman, mayqin simikunatataq mana jayk’aq umaykipi hap’inaykichu.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Huk simita yachaspaqa aswan sasaqa simikuna rimaymi. Yaqa llapan hawa llaqtamanta simikunata yuyariyta munasqayki, huk tiempomanta qonqapunki. Kaypa razonninqa ancha sasan, umanchikpa hatun atiyninqa qunqaymi. Mama simiykipas sapa kuti qunqasqa, musuqmanta paqarichisqa kachkan, sapa kuti mama simiykipi uyarisqaykirayku, rimasqaykirayku, yuyaykusqaykirayku ima. Chayqa, mama simiykipi utaq hawa simipi pisillata uyarispa, rimaspa, yuyaykuspaykiqa, aswan pisi simiykipas.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>¡Manan atikunmanchu huk hawa simita yuyariy ñawpaq kutipi! Sapa kuti huk hawa simita yuyarinaykipaq kallpachakusqayki (tiempo yaqa 5-30 segundos sapa simipi) utaq sichus kay hawa simita uyarinki peliculakunapi utaq textokunapi (aswan pisi huk segundo sapa simipi) yapan “waqaychay pacha” simita yuyariyniykipi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Ñawpaq kuti huk hawa simita yuyarinapaq kallpachakuy - huk hawa simip “waqaychasqa kawsaynin” yuyayniykipi yaqa 15 minutu (qhaway Wikipidiyapi “Ebbinghaus Curve”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Iskay kaq kallpachakuy huk hawa simita yuyarinapaq utaq ñawpaq kutita huk hawa simita riqsiy huk peliculapi utaq qillqasqapi.. 1 hora.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Kimsa kaq kallpachakuy huk hawa simita yuyarinapaq utaq iskay kaq hawa llaqta simita riqsiy peliculapi utaq qillqasqapi.. 8 horas.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Tawa kaq kallpachakuy huk hawa simita yuyarinapaq utaq kimsa kaq hawa simita riqsiy peliculapi utaq qillqasqapi.. 24 horas.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Huk hawa simita yuyarinapaq hayk’a tiempo kasqanmanta, kay hawa simita huk kutita yapamanta rimanapaq hayk’a tiempo kasqanmantapas hukniray kasqankuta qhawariy. Chay diferenciaqa 100 kuti, ichaqa efecton kaqlla!!! Chayrayku, wak simikunata umaykipi mana usuchinaykipaqqa, sapa kuti simiykikunata qhawarinayki tiyan. ¿Imataq aswan allin kanman TVpi noticiakuna willaq canalkunamanta, chaykunaqa sapa minutopi 100-300 simikunata yapamanta rimanku?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>¿Imanasqataq mana imapaqpas valenchu ​​huk nacionmanta rimayniyuq tarjetakuna? Hawa llaqtamanta \"papaya\" nisqa simita yuyariyta munanki nispa nisunman. Sapa punchawmi waranqa hawa simikunata ñawinchaspa uyarinki. Qelqapi sapa kuti kay simiqa sapa 20.000 simikunamanta huk kutilla, chaymi sapa kimsa semanamanta huk kutita kay simita rikunki, 15 minutumantataq kay simita qunqanki. ¿Hayka chayna simikunayuqtaq kanki? Yaqa tukuy ima...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Chayraykun, askha watakuna huk simita estudiasqayki qhepaman, simiykikunaqa askha chunka simikunan. Ichaqa sichus sapa p’unchay askha horata sapa minuto 100-200 simikunata televisionpi qhawanki chayqa, yuyariwaqmi “papaya” nisqa mana ancha rikusqa simikunata.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Kay simita umaykipi hap’iyta atispaqa sapa simiqa kikin usqaylla kasqanmi rikukun. Sichus uyariy hamut’ayniyki aswan pisi kan chayqa, chaymantaqa kay simita qunqankipuni.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Imaynatataq wak simita allinta, usqhayllata yachana.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Ejemplopaq, \"pisqu\" hawa llaqta simita yuyariyta munanki. Mama simiykipiqa kay hawa simiqa yaqapaschá “sach’a”, “puka”, “rueda” hina uyarikun. \"Pisqu\" chaymanta \"sach'a\" mana allin akllanakunachu simita umapi hap'inapaq. Huk kutitawan kallpanchakuy. Qanpaqqa kay hawa simiqa yaqapaschá uyarikun “llamk’ay”, “wallpa” nisqa simikuna hina, mama simiykipi. \"Wallpa\" nisqaqa huk hawa simita umapi hap'inapaq ancha allinmi.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Mana huk simita yachachkankichu hina, ichaqa mama simiykita mast'arichkanki sinónimos nisqawan. Hinaspa chaymanta ukhupi frecuenciaykita cambiaspaqa, mama simiykimanta wak simiman tikrakunki, imaynatachus mama simiykimanta qhelli simiman tikrakunki.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>¿Imaynatataq kutichiwaq “ha ha ha?” (frecuencia de una cierta extranjera)? Yuyaykuni kutichisqaykiqa “la la la” kanman.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramática nisqa hark’asunki huk simita yachanaykipaq.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Sapallanmi hawa llaqta rimaykunata t’aqwirinayki, sapa “regla gramática” nisqatapas huk simi hina umaykipi hap’inayki. Ancha importante, manan kanan gramatica: adjetivokuna, sutikuna, iskay chunka phisqayoq forma pasiva hamuq pacha. “Llank’ay” simita verbo hina sut’inchaspaqa, mana necesario willakuykunawanmi nishuta cargakunki, chaymi hark’asunki huk simita yachanaykipaq. Metaykiqa manan gramaticamanta kamachikuyta umaykipi hap’inaykipaqchu, aswanpas entrenanaykin llapan kikillanmanta kanankama, imaynan nacesqayki simipi hina.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramática nisqaqa yanqa yachaymi. Ejemplopaq, sichus coloquial rimaypi “5” yupayqa sapa kutilla tarikun “26” yupaypa qhepanpi chayqa, kayqa gramaticamanta kamachikuymi. Sichus huk yupay \"26\" yupaymanta qhipaman rikhurin, chaymanta kayqa huk excepción utaq huk idioma. Chayraykum gramatica nisqa rimasqa simimanta 5-10% nisqallata willakun. Chayqa, gramatica nisqa yupay yachaymi, iskay chunkamanta kimsa chunkakama yupayniyuq (a, m, s...), ichaqa kaypi iskay kuti iskay mana tawawan tupanchu.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Sichus mana yuyay atiy pasakun hinaspa llapa gramatica yuyarinki chayqa, manan atiwaqchu rimayta nativo rimaqkunawan. ¿Qhawarqankichu gramatica librokunata utilizaspa runakuna pisi-pisimanta rimasqankuta? Chayqa kanman umankupi procesadorkuna gramaticamanta kamachikuykunawan llumpay cargasqa kasqanraykum. ¿Imanasqataq chay runakunaqa qipaman mana samaspa rimanku? Imaraykuchus pisi pisimanta wak simip gramaticanta automatizachkanku. \"Rap\" \"Rima\" “MCing.” “La-la-la” nispa. Imaraykutaq huk simipi llapa matematicakunata umaykipi hap’ina. Chay ratopachan rimayta qallariwaq, pisi-pisimantan gramatica kamachikuykunata yapawaq.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Huk kutillapi huk hawa simillata yachay.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>¡Ama munapayaychu! Ama iskay otaq aswan hawa simikunata huk kutillapi yachaychu, mana chayqa manan ima simitapas yachankichu. Qatina:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Iskay hawa simikunata qatiqninpi yachanki chayqa, soqta killatan sapa hawa simipi rimanki.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Iskay hawa simikunata huk kutillapi estudianki chayqa, 2 watatan chaypi estudianki. Sichus iskay hawa simikunata huk kutillapi estudianki chayqa, chaymantaqa 2 watatan chaypi t’aqanki (hayka hawa simikunatachus huk kutillapi estudianki iskaypa atisqanman hina).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Sapa punchawmi 5-10 yachachikuykuna kanan, 10-5 minutuyuq.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>¡Llapanpiqa, sapa punchawmi clasekuna huk hora utaq aswan unay kanan! Yachachiykunapura aswan pisi intervalos nisqakunata aypay. Aswan unayta clasekuna chawpipi samay kaptinqa, hawa llaqtamanta simikunaqa aswan qunqasqam (qhaway Wikipidiyapi “Ebbinghaus Curva”). Sapakama 5 minutoyuq 10 yachachikuyqa aswan allinmi sapakama 10 minutoyuq 5 yachachikuymantaqa. Aswan unay yachachikuykuna kaptinqa, aswan mana allinmi ruruchiyniyki... Yachachiypa unayniyuq kaynintaqa mana 10-15 minutomanta aswan unaytachu limitay. Sichus tiempota pasarqanki chayqa, ama hina kaspa yachachikuyta saqespa mikhuq, samariy, pukllaq riy. Yachachiypa aswan pisi unayniyuq kayninqa manam pisillachu, ejemplopaq, bañoman riy hinaspa chaypi qaway munasqayki seriekunata TVpi kaq horallapi. Qatina:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Semanapi huk kutitan iskay horata huk simipi yachachinki. Huk yachachikuyllapi pachak simikunata umaykipi hap’isqaykita nisunman. Curva Ebbinghaus nisqa willakun huk semanamanta yaqa 10-20 simikunata yuyariyta atisqaykita. Ichaqa huk kutillapi askha hawa llaqta simikunata umaykipi hap’iyta munasqaykirayku, ancha unay yachachikusqaykirayku ima, 0-5 simikunallata yuyariyta atinki.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Pichqa yachachikuyniyuqmi kanki sapa punchaw pichqa minutoyuq. Sapa p’unchaymi 15 mosoq hawa simikunata umaykipi hap’inki, ñawpaq yachachikuykunamantataq yapamanta rimanki. Chhaynapin huk semana ukhupi pachak hawa llaqta simikunata yuyarinki.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Llapan hawa simikuna kaqlla sasachakuyniyuqmi.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Huk fantastico efecton métodoypa, llapa hawa simikuna kaqlla sasachakuyniyuq kasqan. Chino = Inglés = Ruso = Turco chaymanta hukkunapas. Kaykunata yupanapaq kallpachakusun:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Llapan hawa simikunapi simikuna yaqa kaqlla.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Europamanta, Asiamanta simikunap sasachakuyninqa yaqa kaqllam.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Experienciaypiqa mana educacionniyuq runakunaqa aswan utqayllam huk rimaykunata yachanku.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>¿Imataq inti lluqsimuy ladupi rimaykunata wak simikunamanta aswan sasata ruwan? Qillqay! Iwrupa simikunapiqa sapa t’uqyaymi sapanka letrayoq, chino simipitaq sapa simiqa sapankankuq caracternin, chaymi waranqa kuti aswan sasachakuyniyoq. Europapi “facil” simikunata estudiaspapas, huk simipi leeyqa uyariy entiendeyta llapantan hark’an; chino simita yachaspaqa, tukuy imapas millay musquyman tikrakun...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">¿Imaynatataq huk simita rimayta atikunman, ichaqa mana rinriwan hawa simita entiendeyta?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>¿Uyarirqankichu mana costumbreman hina naceq runakuna mana uyariq runakuna rimasqankuta? Sapa t’uqyay, letra, simi “allin” rimanapaq qallunku, siminku, samayninkuta sapa kuyuyninta kamachiptinkupas. ¡Ichaqa manan hayk’aqpas chay discursotaqa uyarirqankuchu! Chayrayku, ama huk simita rimayta kallpachakuychu, manaraq kay wak simita ninriwan entiendechkaspa. Sonso runakunaqa fórmulas gramaticales nisqawanmi paradoja nisqa paqarichimunku, chaypin huk runa huk simita “rimayta” atin, ichaqa manan rinriwan hawa simita entiendenchu.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>¿Cheqaqtachu necesitanki huk simipi allinta t’oqyachiyta? Sichus arí chayqa, uyariy hinaspa huk simipi askhata rimay hinaspa umayki sintonizanqa pronunciacionniykita. ¿Imaraykutaq mana acentoyuqchu mama simiykita rimanki?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Huk simipi allinta t’oqyachinaykipaq librokunata kallpawan leeyqa aburrikunapaqmi.  Hinaspa takikuna aswan allin akllana! Rap nisqa takiyta akllarqani pronunciacionta practicanaypaq. Aswan kallpawanqa aswan allinmi. Manan askha takikunata umaykipi hap’inaykichu. Huk simipi huk iskay takikunallata umaykipi hap’inayki tiyan, imaraykuchus qallunchikta, siminchikta ima yachachinchik wak simip fonemankunata t’uqyachinapaq.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>¿Imanasqataq huk rimayta rimaq runata qawanayki?  Discurso qoqpa kuyusqanta rikuspaykiqa aswan facilmi rimasqanta entiendenki. Qhepamanmi huk simita rimayta munaspaqa mana musyakuspalla rimaqpa kay kuyuyninkunata yapamanta rimanki.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">¿Manachu uyariyta atiwaq utaq sasachakunki huk hawa simimanta wakin fonemakunata uyariyta?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>¿Sasachakunkichu huk simipi wakin letrakunata otaq palabrakunata uyarinaykipaq? Ama llakikuychu, kayqa manam harkasunkichu huk simita yachanaykipaq. Ejemplopaq, reparay imaynatas qan kikiyki nacesqayki simita waqllichisqaykita. Ama huk simip fonética nisqamanta yachaychu.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>¿Rikurqankichu huk sumaq experimentota textowan, chaypim palabrakunapi llapa letrakuna random kachkanku, punta kaq hinaspa qipa letrakunallamanta aswanqa? ¡Ichaqa chay textoqa entiendenapaq hinaraqmi! Chayqa huk simita yachaspapas pasakunmi. Huk simimanta wakin letrakunataqa chaylla uyarinki, wakin letrakunatataq pisi killakunallamanta uyariyta qallarinki.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Wakin simikunaqa achka o nisqayuqmi, ahinataq Vietnam simi. Utaq achka qillqakuna \"s\", ahinataq rus simipi. ¿Imaynatataq sut’inchasunman mana kaqlla kasqankuta? Chaypaqqa huk simita unayta qhawaspa uyariymi.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>¿Munawaqchu carroykita imayna allichayta yachayta? Pisillapim carroykita allichanayki, chaytaqa unay tiempom yachanayki. Chayraykun aswan allinta munanki carrokuna allichaq wasiman rimay. ¿Qillqayta yachayta munankichu? ¿Atiwaqchu qillqayta al menos huk inteligencia artificial hina? Manam..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">¿Ima nivel hawa simitataq necesitan huk ch’uya, t’ikraq?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>¿Ima nivel hawa simitataq necesitanki? ¿China suyupi intérprete simultáneo hina llamk’ayta munankichu icha Francia suyupi puriyta munankichu? Ichapas llapa runakunata admirachiyta munanki allin rimasqaykiwan, 100 millon palabrayuq vocabulariowan? Sichus sapa p’unchay rimanakuypaq huk simita necesitanki chayqa, yachachikuypas yanapakuypas manan askha tiempotachu hap’isunki.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Sichus Arabia Saudita otaq Chinapi pisi tiempolla llank’ayta munanki chayqa, ¿imaraykutaq necesitanki árabe otaq chino simita? ¿Imaraykun soqta killata huk simita yachawaq huk watallapaq huk simita necesitaspaykiqa?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Sichus pisi tiempollamanta unay tiempo hawa llaqtakunaman rinki chayqa, atisqaykiman hinan huk nacionmanta rimaykunata uyarispa entiendenaykipaq yachachiy. Huk nacionman ripushaspa iskay kinsa killakuna kashaqtinmi huk nacionmanta rimasqaykita activay.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Sichus 1-2 watamanta ripunki chayqa, chaymantapas yachachiy uyariy entiendesqaykita hawa simimanta atisqaykiman hina. Hinallataq huk hawa simip munasqa nivelninman chayaspaykiqa, chaymanta hawa simita yuyariypi waqaychanayki tiyan canales de TV yanapayninwan (modo de espera). Hinallataq, iskay kinsa killakuna manaraq huk suyuman ripushaspa, rimayniykita activay.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Edadpa limite 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Wawakunaqa kuraq runakunamanta aswan usqhayllan huk simita yachanku, nisqankuqa yanqapaqmi. Kuraq runakunaqa gramaticata aswan utqaylla t’aqwirinku, hawa llaqtamanta simikunatataq aswan usqhayta umapi hap’inku. Kayraykum yuyani manaraq 14-15 watayuq warmakunaqa hawa simikunata mana yachanankupaq. Wawakunaqa 7-10 watatam llaqtankupi rimanku, chaynapi kuraq runakuna suqta killapi chayasqankuman chayanankupaq. Sichus tayta-mamakuna otaq compañerokuna mana nativo rimaqchu kanku chayqa, wawakunaqa manan huk simita yachanqakuchu. ¡Ama wak simikunawan wawaykikunata ñak'arichiychu! Sichus mana segurochu kanki wawaykikuna huk nacionpi estudianankupaq otaq llank’anankumanta chayqa, ama obligaychu huk simita yachanankupaq.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmos nisqakuna, simikunata, simikunata, huk simipi uyarinapaq, hawa simipi rimanapaq yachachinapaq.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Huk simita yachayta munanki chayqa, ama peliculakunata, podcastkunata, TV seriekunata, anime nisqakunatalla llamk'achiy. Imaraykuchus sapa pelicula, dibujo animado nisqa, sapan simikunayuq. Hinaspapas chay simikunata yuyarinaykipaqqa unaytan uyarinayki huk simipi aswan reqsisqa simikunata. Ejemplopaq, doctorkunamanta rimaq peliculata qhawaspa huk simipi “estetoscopio” nisqa simita umaykipi hap’irqanki. Chaymantataq dinosauriokunamanta peliculata qhawanki, “estetoscopio” nisqa simitaq qonqapun. Chayraykum 10-30 segundota chinkachirqanki.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Mana tukuy televisionpi seriekunachu allin kanku huk simita yachanapaq. Sichus inglés americano yachashanki chayqa, mana uyariychu llapa TV seriekunata acento británico hinallataq italiano nisqawan. Kayqa kikinmi 2-3-4 hawa simikunata huk pachallapi yachaywan. Ñawpaqtaqa inglés americano nisqatan yachanayki, chaymantataqmi facil-llata yachawaq acento británico, indio nisqakunata.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Métodoyqa huk subtítulollatam servichikun:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Ñawpaq subtítulos nisqakunaqa original subtítulos nisqakunam, chaykunam mayqin Online Traductor nisqapas (kayhina, YouTube nisqamanta kikillanmanta tikray) mama simiykiman tikrasqa. Internetpi tikraq runaqa wakin kutipiqa gramaticamanta sasachakuyniyuqmi. Ichaqa Online Translator allinta t’ikrayta ruwan simikunata, llapan contextota qhawarispa.  Kaymi qispichiwanchik simi pirwapi 10-20 akllanakunamanta simikunapa tikrakuyninta adivinanapaq. Hinaspa astawanqa mana imapaqpas valeq kallpachakusqayki huk hawa simipaq llapa t’ikray akllanakunata yuyarinaykipaq. Ancha importanten subtítulo nisqapi t’ikrasqa simikunaq ordennin yaqa kaqlla original videopi hina kasqan. Hinallataq aswan allinqa, manan hawa simipi ñawinchayta atiwaqchu: diccionariokuna, subtítulos originales, librokuna, sichus mana chayarqankichu hawa llaqtamanta televisión canalkunaq uyariy comprensión nisqaman.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Iskay kaq subtítulos nisqakunaqa original subtítulos nisqakunam. Chaykunata utilizay, ejemplopaq, examenes de ingreso internacional nisqapaq.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Manaraq huk simita yachachkaspa, televisión seriekunata akllay, achka rimanakuyniyuq. Sichus mana riqsisqa TV serie kan, chaymanta qhaway pisillata mama simiykipi chaninchaypaq calidad, complejidad chaymanta densidad rimanakuy serie TV kaqpi.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Chay tablapin rikukun inglés simita yachanaypaq televisionpi seriekuna. Kallpanchakuy pisiyachinaykipaq achka transiciones nisqakunata, serie de televisión simple nisqamanta, canales de televisión complejos nisqaman. Ichaqa pisi-pisimantan televisionpi seriekunaq sasachakuyninta yapay, chhaynapin manaña askhachu mosoq simikuna, gramaticamanta kamachikuykunapas.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Rimaykuna.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramática.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Rimay.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Yaykuna pata.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serie de TV Alf, Amigos nisqa.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serie de TV Alf y Amigos.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Chawpi nivel.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serie de TV Papá Americano, Chico Familiar, Imaynatataq mamaykita riqsirqani.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Iskay Kuskan Qharikuna.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Iskay Kuskan Qharikuna.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Alto nivel.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV serie The Simpsons, Hatun t'uqyay teoría.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Televisión canalkunata allinta uyarispa hamut’ay.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Sichus mana tarirqankichu huk serieta utaq anime munasqayki hawa simipi, chaymanta mayqin videotapas subtítulos kaqwan llamk’achiy (Youtube, Netflix, inteligencia artificial).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Manan necesariochu qallariymantapacha qhepa kaq temporadakama televisionpi seriekunata qhawana, nitaqmi ninriwan televisionpi seriekunata allinta entiendenachu. Wakin kutiqa aswan sasachakuyniyuq televisionpi seriekunata utaq hawa llaqtamanta TV canalkunata qaway; sichus entiendenki chay diálogokunaq significado generalninta chayqa, saltay qatiqnin nivel de complejidad nisqaman serie televisión nisqamanta. Ejemplopaq, tawa pacha Amigos nisqamanta qhipaman, The Big Bang Theory nisqapi yaqa llapan rimanakuykunata entiendeyta qallarinki, chaymantataq The Big Bang Theory nisqa qhawayman saltanki. Hinaspa sichus, pichqa temporada The Simpsons nisqamanta, CNN nisqapi político comentaristakunata entiendeyta qallarirqanki chayqa, aswan hatun nivelman pasay...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Huk televisionpa serienpa yanapayninwan huk simita yachaspaymi aburrisqa karqani, chaymi huk kutillapi 3-5 television seriekunata qawarqani kaqlla complejidadniyuq, sapa 2-5 minutomanta huknin hukninman cambiaq. Ejemplopaq, “Iskay qhari kuskan” nisqa televisionpi serieqa “Amigos” nisqa televisionpi seriewanmi kaqlla, “Papá americano” nisqataq yaqa “Family Guy” nisqawan.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivel \"Chaos\" nisqa. Huk simita yachaypiqa, ñawpaq 2-3 killakunallam sasa.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Huk simikunata yachanaykipaqqa aswan facil televisionpi seriekunatan akllakunayki. Kay patapiqa, hawa rimaypi simikunap qallariynin, tukukuynin maypi kasqanmanta mana entiendenchikchu. Sichus huk televisión seriepi pisi rimanakuyta entiendenki chayqa, ama hina kaspa qhaway televisión serieta, manan necesitankichu maskhanayki llapa mana entiendesqayki simikunata diccionariopi. Sichus mana entiendenkichu rimanakuyta chayqa, videota 1-2-3 kutita qhepaman kutichiy. Unay rimanakuykunata 1-2 iskay kaq t’aqakunapi t’aqay, ahinataq maypichus actor huk rato sayan otaq samarin. Qatiqninpiqa kay algoritmo nisqa:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. ¿1-2-3 kuti-kutirispa rimanakuyta entienderqankichu?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Arí. Hinallam qawachkanchik chay televisionpi serieta.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Manan, algoritmo nisqatan qatikunchis.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. ¿Sapa kutichu uyarinki huk hawa rimaypi mana entiendey atina simita, huk simita otaq kuskan simita otaq askha simikunata huk hawa rimaypi ruwaq? Kayqa huk kamachiy simi (\"mesa\", \"ñuqayku\", \"qhilli\", \"ruray\") icha huk simi huk gramatica kamachiywan tikrasqa (\"aswan q'umir\", \"rurasqa\", \"ñuqap\") kanman. Simikunata umaykipi hap’iy huk situacionpi utilizasqa simi hina, amataq “verbo de tiempo pasado irregular” nisqa simi hinachu.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kaypipas kaqlla pantaymi kan llapa yupaykunata huk kutillapi umaykipi hap’ispayki. Hinaspa \"5\" yupayta niyta munaspaqa \"1\" yupaymanta \"5\" yupaykama yupanaykipaq hikutasqa kanki.  Sapa yupayqa sapankama umapi hap’ina; hawa simita yachasqaykimanta qallariy killapi “0”, “1” yupaykunawanmi tupanki aswan riqsisqa yupay hina, “9” yupaytaq iskay kimsa killamanta tupasunki. “Ñuqa”, “ñuqa”, “silla”, “ñuqa” nisqa simikunaqa tawa chikan simikuna, mana qutuchakuyqa kanchu.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Huk llaqta rimaypi umaykipi hap’inaykipaq aswan riqsisqa simikunallata akllay. Ñawpaq kuti yuyariyniykipi huk simita yuyariyta munasqayki qhepaman, sichus 15 minutollapi manaña hukmanta kay simiwan tupankichu huk serie televisionpi chayqa, kay simitan qonqapunki. Iskay kaq kutita huk simita yuyarinaykipaq kallpachakusqayki qhepamanmi yaqa 1 hora kanqa kay simiwan tupanaykipaq huk serie de TV nisqapi, kinsa kaq kallpachakuyqa 8 horas, tawa kaq intentotaq 24 horas. Chayqa, kay simiqa televisión seriekunapi sapa kuti rikhurinan tiyan, mana kay simita qunqanaykipaq. Sichus avion mana 180 kilómetro masnintachu sapa horata hoqarinqa chayqa, manan hayk’aqpas phawanqachu.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Arí. Yaqapaschá askha kutita uyarirqanki huk mana reqsisqa simita hawa llaqta rimaypi. Kallpanchakuy kay simita tarinaykipaq subtítulo nisqapi mama simiykipi. Sichus mana segurochu kanki nacesqayki simipi subtítulo nisqapi allin simita tarisqaykimanta chayqa, qhepa kutipi chay simita saltay. Sichus seguro kanki chayqa, chaymanta uyariy rimanakuypa partenta 1-2-3 kutita maypichus kay simi tarikun chayta, kay simita allinta uyarinaykipaq, yuyarinaykipaqpas. Sichus cheqaqtapuni hawa simipi común simi kanman chayqa, chaymantaqa kay simitan sapa kutilla rikunki. Sapa kuti kay simiwan tupasqaykimanta, kay simip yuyayniykipi waqaychay pachanqa yapakunqa. ¡Ama qhawariychu mana ancha rikusqa simikunata! ¡Maqanakuy mana entiendesqayki huk simipi llapa simikunata umaykipi hap’inaykipaq! ¡Manan imapaqpas valenchu! Sichus mana tarinkichu sinónimota huk simita yuyarinaykipaq 10-20 segundos ukhupi, chaymanta kay simita saqey hamuq kutipaq.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Manan Algoritmo nisqawan aswan karuman puriy.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Yaqa llapan simikunata huk simipi yachanki, ichaqa manan entiendenkichu rimanakuykunata?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Arí. Kayqa niyta munan chay sasachakuyqa gramaticawan tinkuchisqa kasqanmanta. 20-30 segundos ukhupin t’aqwirinayki chay serie de televisión nisqapi rimanakuykunata, ima hawa llaqta simikunatan, imaynatas kay simikuna huk kamachikuy gramaticata ruwanku (“Si.., hinaqa..”, “Kananku karqan..”, “.. hatarichisqa karqan..”). Sichus kay qampaq ancha sasa kaqta yuyanki, chaymanta kay rimanakuyta qhipa kutipi saltay.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Sichus entiendenki mayqen hawa simikunan huk rimanakuypa estructura gramatical nisqa ruwayninta ruwan chayqa, chaninchay hayk’a kutitan kay gramatica kamachikuywan tupanki (“ñuqa ruwasaqmi”, “manan ruwankichu”). Sichus yuyanki pisillapi chay hina gramatica ruwayta rikusqaykita chayqa, ama kay rimanakuyta yapamanta ruwaychu televisionpi seriepi. Sichus sapa kuti chay hina gramatical expresionkunawan tupasqaykiman hina rikch’asunki chayqa, huk iskay kinsa kutitawan uyariy kay rimanakuyta serie de televisión nisqapi. Astawanqa uyariy hawa rimaykunapi simikunata, chaykunan huk kamachikuy simita ruwan, hinaspa yuyariy huk similla hina, rimay hina. Ejemplopaq, imaynan telefono numeroykiq t’oqyachisqan hina. \"1, 2, 3, 4, 5\" aswan allinta uyarikun \"5, 6, 2, 2\" utaq \"56, 22\" nisqamanta. \"5, 6, 2, 2\" nisqa takikunata unayta uyarinayki tiyan kay gramatica kamachiyta automatizananpaq. “Payqa”, “Necesitanki imaraykuchus” iskay simikuna.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Manan, subtítulo nisqa qelqata leey hinaspa televisionpi serieta qhawashallay.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">¡Aswan sasa kaqmi tukusqaña! Huk simita rimanapaqmi kallpanchakuchkanchik.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Sichus yuyanki suficiente nivelniyuq kasqaykita qhawanaykipaq simples series de TV, chaymanta qhawaylla TV series 1-2 horas p’unchawpi huk hawa simita yuyarinaykipaq. Chaynapim 1-2 watallapi televisionpa canalninkunata entiendenaykipaq chayanki. Ichaqa sichus usqhaylla aswan hatun pataman chayayta munanki, chaymanta algoritmota huk chhikanta tikrasun.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Sapa kutim uyarinayki hawa rimaypi huk simipa gramaticanta ruwaq simikunata. Ichaqa chayraykun pisiyan televisionpi seriekuna qhawasqayki episodiokuna, chaymi vocabularioykiq wiñaynin sayapun. ¿Imaynatataq kay sasachakuy allichana?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Qhaway sasachakuykunata TV seriekunata, simiykikunata yapanaykipaq; Ama kay TV seriekunapi gramatica nisqamanta t’aqwiychu; 70% tiempoykita kay serie de TV nisqapi pasay.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Gramática nisqamanta yachanapaqqa, televisionpi seriekunata apaykachana, wak simimanta pisi mana riqsisqa simikunawan; kay televisionpi seriekunata qhawaspaqa ama simikunata umaykipi hap’iychu; 30% tiempoykita kay serie de TV nisqapi pasay.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Kay nivelpiqa rimayniykita yachachiyta atinki. Sichus mana hawa simita entiendenkichu rimay munasqayki nivelpi chayqa, hinallataqmi yachanayki kanqa simikunata, gramaticatapas.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Qallariypiqa mana sutikuna, rimay pachakuna, idiomakuna tukukuyniyuq rimanayki tiyan.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>¡Ñawpaq 2-3 segundos ukhupi yuyarisqayki simikunallata, gramática kamachiykunata ima apaykachay!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>¡Ama librokunata, diccionariokunatapas utilizaychu!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>¡Ama llakikuychu allin pronunciacionmanta!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Ejemplopaq, “Tiendaman rispa lecheta rantinayki” niyta munanki:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Qan. Chaypi. Ancha” nisqa ñawpaq kuti niyta munasqayki. Chaymantataq tiendaq ladonta señalanki, ch’usaq leche botellakunamanpas.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Leche. Qamqa kanki” - iskay kaq kutita huk semanamanta.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Qan. Vende. Tienda. Leche\" - kimsa semanamanta.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>¡Manan kaypi mana reqsisqa hawa llaqta simikunata, gramatica kamachikuykunatapas umaykipi hap’inaykichu!  Askha kutitan kallpachakunayki chay rimayta ninaykipaq, chaymantataq kikillanmanta rimanki.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">¡Ancha kusisqa! Kunanqa mama simita rimaqmi kanki. Huk rimaykunata uyariypas, huk simita rimaypas umaykiq ruwasqanmi, mana yuyayniykiq yanapayninwan.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Sasa TV seriekunapa nivelninman chayaspaykiqa, manam rakinkichu serie de TV nisqakunata gramaticapaq, serie de TV nisqakunatapas vocabulario nisqapaq. Television seriekunata qhaway aswan utqaylla, kallpachakuy pisita samarinaykipaq aswan achka TV seriekunata qhawanaykipaq. Ichaqa huk serie de TV nisqapi yaqa llapan rimanakuykunatan entiendenayki interesakunaykipaq. Sapa 2-5 minutomanta rimanakuykunapi aswan sapa kuti hawa llaqta simikunallata umaykipi hap’iy, sapa 3-10 minutotaq televisionpi seriepi mana entiendey atina rimaykunaq gramaticanta t’aqwiriy. Sapa kuti utqaylla puriy, kallpachakuy pisi sayaykunata ruwanaykipaq...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Kay patamanta hatun sasachakuyqa sapa kutim kallpanchakunayki yachanaykipaq. Samariyta munanki hinaspa televisionpi seriekunata qawayta munanki, ichaqa manam chaytaqa ruwayta atiwaqchu. Televisionpi seriekunata qhawaspaqa sapa kutillanmi huk nacionkunamanta rimaykunata allinta uyarinayki.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Complejas serie de televisión nisqakunata entiendeyta qallarispaykiqa, mayninpiqa huk nacionkunamanta noticiakuna willaq canalkunatan llank’achiy. ¿Listochu kachkanki aswan sasa nivelman - TV canalkuna nivelman rinaykipaq? Hawa llaqtakunamanta willakuy canalkunapi yaqa llapan rimanakuykunatan entiendenayki.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Ñawpaq p’unchaykunan huk estupor nisqapi kanki hawa llaqtamanta TV canalkunapi hawa llaqtamanta rimaykunata mana entiendesqaykirayku. Suyay huk chikanta. Televisionpi uyarisqayki mana entiendesqayki hawa llaqtamanta simikunaqa yaqa llapanmi cheqaptapuni yachasqaykiña. Pisi tiempomantaqa entiendeyta qallaykusqaykita hinan sientekunki. TV canalkunapaq algoritmoqa kikinmi algoritmowan complejo televisión seriekunapaq. Ichaqa ama qhawaychu pisilla otaq sasa TV canalkunata, ahinataq “Discovery Channel”, “Sport”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Hawa simi yachayqa tukusqañam.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Prueba matemática nisqa hawa simikunata yachanaypaq imayna ruwasqaymanta.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Huk kutillapi huk hawa simillata yachay.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ama unaytachu huk simita estudiay.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Sapa punchaw huk hawa simita yachay.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Q’illu chirukunaqa qunqasqa simikuna. Huk simita pisillata estudiaspaqa, aswan hatunmi kurvapa pendientenqa, aswan achka hawa simikunatam qunqanki (huk simipi yachachikuypa unayniyuq kayninqa 2 hora, 1 hora, 30 minuto).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Puka takyasqa chiruqa 100 punchawpi 1000 simikunata yachanaykipaqmi.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Q’umir ch’iku chiru - yachachiypa unayniyuq sapa p’unchaw 1 hora; 150 p’unchawpi 1000 simikunata umapi hap’iy (puka sinchi chiru + q’illu chiru 1 hora).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Azul ch’iku chiru - yachachiypa unayniyuq kayninqa sapa p’unchaw 0,5 pacha; 400 p’unchawpi 1000 simikunata umapi hap’iy (puka sinchi chiru + q’illu chiru 30 minutu).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplicaciones nisqakuna</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Uyariy hamutay yachachinapaq, mayqin hawa simipipas rimayta qillqaqpa mañakuyninkuna.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android nisqa aplicación hawa simipi rimayta practicanapaq.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Astawan aplicacionmanta</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Yachaypi hatun llakikuna</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Nishu achka mana necesario rimaykuna. Yachayta qallarispaqa, 100–300 aswan riqsisqa simikunallata uyarinayki tiyan, apaykachanayki tiyan. Ichaqa común kawsaypiqa huk kutillapin uyarinki llapan hawa simita. Chayraykum pisi-pisimanta yachanki. 70–80% simikunaqa qallariypiqa manan necesitakunchu - importante simikunata yuyarinapaqmi hark’an. Aplicacionniykuqa hawa llaqta rimaymanta mana necesario simikunatam hurqun.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Sasam sumaq qillqakunata tariyqa. Sasam yachasqayki simipi librokunata, web nisqakunata tariyqa. Kay aplicacionpiqa uyariwaqmi ima librokunatapas, sitiokunatapas. Chaykunataqa kimsa kaq simipipas qillqachwanmi, chaytaqa manam imallapipas yachankichu.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Allinmi purichkaspa entrenanapaq. Rimayta yachanapaqqa aswan allinqa purishaspa otaq llank’anaman rina ñanpin. Pantalla mana qhawanaykipaq, auriculares, telefono, Bluetooth mouse, control remoto utaq joystick kaqpi botones kaqwan ruwayta kamachiyta atikunki.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Llamkanapaq wakichiy</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Diccionariopa sayayninta akllay. Hayka simikunata yachachiyta munasqaykita qawachiy. Ejemplopaq, 100–300 simikuna. Aswan allinta AI tikrayta llank’achiy. Mana chaywanqa, sapa kuti tikraq (Google utaq Bing) llamkanqa, chaytaq mana yachanchu imaynatachus qillqasqata pisiyachiyta.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Frasepa largonta akllay. Huk kutillapi aplicacionpa ñawinchanan aswan pisi simikunata, aswan hatun simikunatapas niy. Qallarinapaq, aswan allinmi 2-5 simikunata (utaq jeroglíficos) akllay.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Simikunata akllay. Mama rimaynikita, yachasqayki huk simitawan willay.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Controles nisqakunata churay. Assign swipes or buttons on your phone and headphones for two actions: voice the current phrase in a foreign language; move on to the next phrase and voice it in your native language (this is the best way to practice).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Imaynatataq yachachina</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Web nisqapi otaq libropi maypipas qelqapi ñit’iy. Chay app nisqa ñawpaq kaq rimayta nacesqayki simipi leenqa.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Kay rimayta kallpawan rimayta kallpachakuy yachasqayki simipi.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kay rimayta huk simipi uyarinaykipaq ñit’iy. Akllasqaykita AI akllanawan tupachiy.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Qatiqnin botonpi ñitiy. Chay app nisqataqmi qatiqnin rimayta nacesqayki simipi leenqa.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Yanapakuypa ruwayninkuna</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Sitikunata kichan tablakunapi chaymanta archivokunapi dispositivomanta (FB2, EPUB, DOCX, TXT chaymanta waqaychasqakuna).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Mama simikunapi, hawa simikunapipas qillqakunata hukniray utqaylla ñawinchan. Huk lawmanta rimaykunataqa pisiyachiwaqmi aswan allinta entiendenaykipaq.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Qillqata tikran ruwasqa tikraqkunawan utaq akllasqayki AI kaqnintakama.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>OpenAI kaqwan tupaq yanapakuykunata yanapan: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Qhipaman llamk’an. Pantalla wañuchiyta atikunki, ñawiriy chaymanta qillqa kamachiyqa hinalla kanqa.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Yanapakun control mayqin botones kaqmanta: telefono kaqpi, Bluetooth mouse kaqpi, karu kamachiypi utaq teclado kaqpi.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome mast'ariy hawa rimaymanta uyariy hamut'ayta practicanapaq.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Astawan aplicacionmanta</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Simikuna yachaypi hatun llakikuna</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Yachachiy qallariypiqa, runaqa 100–300 aswan riqsisqa simikunallata uyarinan tiyan. Ichaqa común rimaypiqa huk simipi llapa rimaykunan uyarikun. Chayna kasqanraykum yachayqa ancha pisilla. Qallariypiqa 70–80% simikuna mana necesitakunchu. Paykunaqa hatun simikunata yuyarinallapin hark’anku. Chayraykum aplicacionninchikqa rimaymanta mana necesario palabrakunata hurqun.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Kanmi yachachinapaq videokuna, chaypin uyarikun facil simikunalla. Ichaqa sinchi aburrikuqmi kanku, chaymi runakunaqa estudiayta saqepunku. Kunankamapas tariwaqmi kay pachapi pichqa aswan riqsisqa rimaykunapaq sumaq yachachinapaq videokunata. Huk simikunapaqqa yaqa mana atikuqmi kayqa. Ichaqa runakunaqa ima clase videomantapas rimaykunata yachayta munanku, sapa p’unchay qhawasqanku videokunamantapas.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Ruwana</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Diccionariopa sayayninta akllay. Hayka simikunata yachachiyta munasqaykita qawachiy. Ejemplopaq, 100 palabramanta 300 palabrakama.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>AI tikrayta atichiy. Kayqa huk ruwanapunim. Mana AI kaqwan, sapa kuti tikray chaymanta kunka ruway Google utaq Bing kaqmanta llamkanqa.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Simikunata akllay. Ama hina kaspa, nacesqayki simita, estudiasqayki simitapas willay.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Kutichiy llamkayta churay. Akllay kutiy hinaspa ñawpaqman kutichiy pachata. Qallariykunapaq, aswan allin akllana 1 segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Imaynatataq yachachina</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Web nisqapi otaq libropi maypipas qelqapi ñit’iy. Chay app nisqa ñawpaq kaq rimayta nacesqayki simipi leenqa.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Kay rimayta kallpawan rimayta kallpachakuy yachasqayki simipi.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kay rimayta huk simipi uyarinaykipaq ñit’iy. Akllasqaykita AI akllanawan tupachiy.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Qatiqnin botonpi ñitiy. Chay app nisqataqmi qatiqnin rimayta nacesqayki simipi leenqa.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Yanapakuy</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Libropas, web nisqapas gratismi. Sichus chay método yanapasurqanki chayqa, hukkunaman willay otaq qelqaqman qelqay.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Maytu</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Imaynatataq 4 killamanta wak simikunata nativo rimaqman tukusunman”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Contactos nisqakuna</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Siti simi</h2>"
+    }
+  }
+}

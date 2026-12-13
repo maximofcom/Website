@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "sl",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Pojdite na poglavja knjige</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Knjiga</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikacije</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Podpora</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kako postati materni govorec tujih jezikov v 4 mesecih</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Najhitrejši način učenja tujih jezikov.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Glavna ideja metode je hitro doseči slušno razumevanje televizijskih kanalov, razumevanje splošnega pomena, brez analiziranja podrobnosti. Celotna knjiga je spodaj: kliknite na poglavje, da ga razširite.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Preberi knjigo</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Avtorske prijave</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Podprite avtorja</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Knjiga</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Najhitrejši način učenja tujih jezikov.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Glavna ideja moje metode je hitro doseči slušno razumevanje televizijskih kanalov, razumevanje splošnega pomena, brez razumevanja podrobnosti. Ne naučiš se tujega jezika, postaneš naravni govorec tujega jezika. Televizijski kanali imajo visoko hitrost in visoko gostoto govorjenega jezika, kar vam bo omogočilo doseganje največje slovnice in besedišča. Na tej ravni se tuji jezik ohranja in razvija brez napora. In vaš cilj je doseči to raven, sicer bo učenje tujega jezika trajalo večno.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Naslednji korak je, da vsak dan gledate čim več televizijskih serij, filmov in televizijskih oddaj ter poskušate razumeti podrobnosti tujega govora. V šestih mesecih boste razumeli do 80 odstotkov tujega govora.  Čez nekaj let boste razumeli do 95 odstotkov tujega govora. Po razumevanju tujih televizijskih kanalov na posluh se bo enostavno naučiti brati, pisati in govoriti tuji jezik.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ne berite knjig ali podnapisov v tujem jeziku, če tujega jezika ne razumete na posluh.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Knjige, podnapisi so govorjeni jezik, pretvorjen iz slušnega sistema v vidni sistem. Kot da bi vonj in okus pretvorili v besedilo: \"Banana je krompir in sladkor.\" Pisani jezik je eden od načinov stiskanja in prenosa govorjenega jezika, zato je učenje tujega jezika na ta način nemogoče. Na primer, primerjajte velikosti majhnega dialoga v filmu, ki ste ga shranili kot video datoteko, zvočno datoteko in besedilno datoteko. Razlika med temi datotekami je tisočkrat - ali menite, da so to nepotrebne informacije?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Na primer stavek \"Kaj počneš danes?\" je edini način, da to napišeš. V govorjenem jeziku ima ta stavek na tisoče izgovorov. Odvisno je od značilnosti maternega govorca:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Materni jezik</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Kraj bivanja</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Socialni status</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Govorne napake, bolezni</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Človek je omejen s spektrom svojega maternega jezika, torej govori in sliši na določenih zvočnih frekvencah. Skladno s tem lahko samo na teh frekvencah sliši tuje jezike in govori tuje jezike.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Jezikoslovje reducira neskončni govorjeni jezik na majhno število besed in slovničnih pravil. Hkrati pa jezikoslovje pisni jezik posebej zapleta, kar nas še bolj oddaljuje od izvirnega govorjenega jezika.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kaj je hieroglifska pisava? Takrat se črkovanje besede in njen prepis razlikujeta. In izkazalo se je, da sta tudi angleščina in arabščina deloma hieroglifska pisava, kot kitajski jezik. Kako se je mogoče na ta način naučiti tujega jezika?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Tuje črke lahko berete, kot želite, na primer črko \"A\" kot črko \"B\", črko \"B\" kot \"274\", črko \"C\" kot \"ABC\" in tako naprej! Vendar vam to ne bo preprečilo razumevanja pisnega tujega jezika. Na ta način ustvarite svojo različico tujega jezika, če pa želite komunicirati z maternim govorcem tujega jezika, se ne boste razumeli. To se zgodi na primer, če se tujega jezika učite s pomočjo učbenikov, vadnic, kjer fonetiko tujega jezika približno opisujejo glasovi vašega maternega jezika.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Ali je mogoče mišice trenirati le miselno? Zakaj misliš, da se na ta način naučiš razumeti tuji govor na uho (premikanje bobničev). Ali se naučiti govoriti tuj jezik (gibanje mišic ustnic in jezika)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Pravi »tuji jezik« pomeni slišati »tuji jezik« in nujno videti »tuji jezik«. Če poslušate samo tujo govorico, vendar ne vidite celotnega konteksta, potem ne veste točno, kaj se dogaja. Iz knjige naj bi vse uganil, vsega pa je nemogoče opisati. Pri tem se pojavi problem, kako med več možnostmi izbrati pravi prevod za tujo besedo.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Če se tujega jezika učite preko televizijskih serij s podnapisi v tujem jeziku, potem se dejansko učite dveh različnih tujih jezikov hkrati - pisnega in govorjenega jezika. In ker je človeški vidni sistem desetkrat močnejši od slušnega, si tujo besedo zapomnite kot sliko več tujih črk, zvočno besedo pa ta slika potlači. Zato se je brati v tujem jeziku zelo enostavno naučiti, poslušati televizijske serije v tujem jeziku pa se je nemogoče.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Katere tuje besede si morate zapomniti zdaj, katere besede pozneje in katerih besed si ne smete zapomniti nikoli.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Najtežja stvar pri učenju tujega jezika je besedišče. Skoraj vse tuje besede, ki ste se jih poskušali spomniti, čez nekaj časa pozabite. Razlog za to je zelo preprost, glavna supermoč možganov je pozabljanje. Tudi vaš materni jezik se nenehno pozablja in obnavlja, ker nenehno poslušate, govorite in razmišljate v svojem maternem jeziku. Se pravi, manj ko poslušaš, govoriš in razmišljaš v svojem maternem ali tujem jeziku, manjši je tvoj besedni zaklad.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Tuje besede si je nemogoče zapomniti prvič! Vsak poskus, da se spomnite tuje besede (čas, porabljen približno 5-30 sekund na besedo) ali če to tujo besedo slišite v filmih ali besedilih (manj kot sekunda na besedo), poveča \"čas shranjevanja\" besede v vašem spominu.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Prvi poskus zapomnitve tuje besede - \"življenjska doba\" tuje besede v vašem spominu je približno 15 minut (poglejte Wikipedijo \"Ebbinghausova krivulja\".)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Drugi poskus zapomnitve tuje besede ali prvo prepoznavanje tuje besede v filmu ali besedilu.. 1 ura.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Tretji poskus pomnjenja tuje besede ali drugo prepoznavanje tuje besede v filmu ali besedilu.. 8 ur.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Četrti poskus pomnjenja tuje besede ali tretje prepoznavanje tuje besede v filmu ali besedilu.. 24 ur.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Bodite pozorni na razliko v tem, koliko časa traja, da si zapomnite eno tujo besedo in koliko časa traja, da to tujo besedo enkrat ponovite. Razlika je 100x, učinek pa enak!!! Da ne bi izgubljali časa s pomnjenjem tujih besed, bi morali nenehno pregledovati svoj besedni zaklad. Kaj je lahko boljšega od televizijskih novic, ki vam ponavljajo 100–300 besed na minuto?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Zakaj so kartice s tujimi besedami neuporabne? Recimo, da si želite zapomniti tujo besedo \"papaja\". Vsak dan prebereš in slišiš tisoč tujih besed. Pogostost te besede v besedilu je enkrat na 20.000 besed, to pomeni, da boste to besedo videli enkrat na tri tedne in jo pozabili po 15 minutah. Koliko takšnih besed imate? Skoraj vse...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Zato je po dolgih letih učenja tujega jezika vaš besedni zaklad sestavljen iz več deset besed. Če pa gledate televizijske kanale s hitrostjo 100-200 besed na minuto več ur na dan, potem se lahko spomnite tako redkih besed, kot je \"papaja\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Izkazalo se je, da ima vsaka beseda svojo hitrost, ko si jo lahko zapomnite. Če je vaša hitrost slušnega razumevanja nižja, potem boste to besedo zagotovo pozabili.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kako se pravilno in hitro naučiti tuje besede.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Na primer, želite si zapomniti tujo besedo \"ptica\". V vašem maternem jeziku ta tuja beseda približno zveni kot \"drevo\", \"rdeča\", \"kolo\". \"Ptica\" in \"drevo\" nista dovolj dobri možnosti za zapomnitev besede. Še en poskus. Zdi se vam, da ta tuja beseda zveni približno tako kot besedi \"delo\", \"piščanec\" v vašem maternem jeziku. \"Piščanec\" je odlična možnost za zapomnitev tuje besede.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kot da se ne učiš tujega jezika, ampak svoj materni jezik širiš s sinonimi. In potem s spremembo notranje frekvence preklopite iz svojega maternega jezika v tuji jezik, tako kot preklopite iz svojega maternega jezika v nespodobni jezik.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kako bi odgovorili na vprašanje \"ha ha ha?\" (pogostnost določenega tujega jezika)? Mislim, da bi bil vaš odgovor \"la la la.\"</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Slovnica vam preprečuje učenje tujega jezika.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Samostojno morate analizirati tuji govor in si zapomniti vsako \"slovnično pravilo\" kot eno besedo. Zelo pomembno, ne sme biti slovnice: pridevniki, samostalniki, petindvajseta pasivna oblika prihodnjika. Ko besedo »delo« opredelite kot glagol, se preobremenite z nepotrebnimi informacijami, ki vam onemogočajo učenje tujega jezika. Vaš cilj ni zapomniti slovničnega pravila, ampak trenirati, dokler ne postane popolnoma samodejno, kot v vašem maternem govorjenem jeziku.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Slovnica je psevdoznanost. Na primer, če v pogovornem govoru številko \"5\" pogosto najdemo za številko \"26\", potem je to slovnično pravilo. Če se za številko \"26\" pojavi druga številka, potem je to izjema ali idiom. Zato slovnica opisuje le 5-10 % govorjenega jezika. Se pravi, slovnica je matematika, ki je sestavljena iz dvajsetih do tridesetih števk (a, m, s...), pri nas pa dva krat dva ni enako štiri.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Če se zgodi nepredstavljivo in si zapomnite vso slovnico, potem ne boste mogli komunicirati z naravnimi govorci. Ste videli, kako počasi ljudje govorijo z uporabo slovnic? To je zato, ker so njihovi možganski procesorji preobremenjeni s slovničnimi pravili. Zakaj ti ljudje kasneje govorijo brez premora? Ker postopoma avtomatizirajo slovnico tujega jezika. \"Rapping\" \"Rhyming\" \"MCing.\" \"La-la-la.\" Zakaj bi se naučili na pamet vso matematiko tujega jezika. Rimati lahko začnete takoj in postopoma povečujete kompleksnost slovničnih pravil.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Učite se samo enega tujega jezika naenkrat.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ne bodi požrešen! Ne učite se dveh ali več tujih jezikov hkrati, sicer se ne boste naučili nobenega jezika. primer:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Če se učite dva tuja jezika zaporedoma, boste za vsak tuji jezik porabili šest mesecev.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Če se učite dva tuja jezika hkrati, boste za to porabili 2 leti. Če se učite dva tuja jezika hkrati, potem boste za to porabili 2 leti (število tujih jezikov, ki se učijo hkrati na potenco dveh).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Vsak dan naj bo 5-10 lekcij po 10-5 minut.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Skupno trajanje pouka naj bo vsak dan uro ali več! Dosežite minimalne intervale med lekcijami. Daljši kot je premor med razredi, več tujih besed se pozabi (glej Wikipedijo “Ebbinghausova krivulja”). 10 lekcij po 5 minut je boljših od 5 lekcij po 10 minut. Daljše kot so lekcije, slabša je vaša produktivnost ... Trajanje lekcije omejite na največ 10-15 minut. Če ste prekoračili časovne omejitve, obvezno ustavite lekcijo in pojdite jesti, se sprostiti in igrati. Minimalno trajanje pouka ni omejeno, na primer pojdite na stranišče in tam hkrati gledajte svojo najljubšo televizijsko serijo. primer:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Enkrat tedensko imate dve uri pouka tujega jezika. Recimo, da ste se v eni lekciji naučili 100 besed. Ebbinghausova krivulja ocenjuje, da se boste po enem tednu lahko spomnili približno 10-20 besed. Toda zaradi vašega poskusa, da bi si zapomnili preveč tujih besed naenkrat in zelo dolge lekcije, si boste lahko zapomnili le 0-5 besed.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Vsak dan imate pet lekcij po pet minut. Na dan si zapomniš 15 novih tujih besed in ponavljaš tuje besede iz prejšnjih lekcij. Tako si boste v enem tednu zapomnili 100 tujih besed.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Vsi tuji jeziki imajo enake težave.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Še en fantastičen učinek moje metode je, da imajo vsi tuji jeziki enako težavnost. kitajščina = angleščina = ruščina = turščina itd. Poskusimo izračunati:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Število besed v vseh tujih jezikih je skoraj enako.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kompleksnost evropskih in azijskih jezikov je skoraj enaka.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Po mojih izkušnjah se neizobraženi ljudje hitreje naučijo tujih jezikov.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Zakaj so vzhodni jeziki težji od drugih jezikov? Pisanje! V evropskih jezikih ima vsak glas svojo črko, v kitajščini pa ima vsaka beseda svoj značaj, ki je tisočkrat bolj zapleten. Tudi pri študiju »lahkih« evropskih jezikov branje v tujem jeziku popolnoma zatre slušno razumevanje; pri učenju kitajščine se vse spremeni v nočno moro...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kako je mogoče govoriti tuj jezik, a tujega jezika ne razumeti na posluh?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ste slišali, kako nenavadno govorijo ljudje, ki so bili rojeni gluhi? Čeprav nadzorujejo vsako gibanje svojega jezika, ustnic, dihanja za \"pravilno\" izgovorjavo vsakega zvoka, črke, besede. Toda nikoli niso slišali govora! Zato ne poskušajte govoriti tujega jezika, preden tega tujega jezika ne razumete na posluh. Neumni ljudje s slovničnimi formulami ustvarijo paradoks, ko človek lahko \"govori\" tuji jezik, vendar ne razume tujega govora na posluh.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ali res potrebujete pravilno izgovorjavo v tujem jeziku? Če da, potem veliko poslušajte in govorite v tujem jeziku in vaši možgani bodo uglasili vašo izgovorjavo. Zakaj govorite svoj materni jezik brez naglasa?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Branje knjig na glas, da bi izboljšali svojo izgovorjavo v tujem jeziku, je dolgočasno.  In pesmi so najboljša možnost! Za urjenje izgovorjave sem izbral rap. Čim glasneje, tem bolje. Ni vam treba zapomniti veliko pesmi. Zapomniti si je treba le eno ali dve pesmi v tujem jeziku, saj jezik in ustnice urimo v izgovarjavi fonemov tujega jezika.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Zakaj morate videti nekoga, ki govori tuj jezik?  Ko vidite govorčeve gibe, lažje razumete njegov govor. Kasneje, ko boste poskušali govoriti tuj jezik, boste nezavedno ponavljali te gibe govorca.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ne slišite ali težko slišite nekaterih fonemov tujega jezika?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ali težko slišite nekatere črke ali besede tujega jezika? Brez skrbi, to vas ne bo ustavilo pri učenju tujega jezika. Opazite na primer, kako sami izkrivljate svoj materni jezik. Ne učite se fonetike tujega jezika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Ste videli zanimiv eksperiment z besedilom, kjer so vse črke v besedah ​​naključne, razen prve in zadnje črke? A besedilo še vedno ostaja razumljivo! To se dogaja tudi pri učenju tujega jezika. Nekatere črke tujega jezika slišiš takoj, nekatere črke začneš slišati šele po nekaj mesecih.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Nekateri jeziki imajo več o-jev, na primer vietnamščina. Ali več črk \"s\", kot na primer v ruščini. Kako razložiti razliko med njima? Edini izhod je dolgo gledanje in poslušanje tujega jezika.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Bi se radi naučili popraviti svoj avto? Redko potrebujete popravilo svojega avtomobila in traja veliko časa, da se naučite. Zato se raje obrnite na avtoservis. Se želite naučiti pisati? Znaš vsaj pisati kot umetna inteligenca? št.</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Kakšno stopnjo znanja tujega jezika potrebujeta čistilec in prevajalec?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Kakšno raven znanja tujega jezika potrebujete? Ali želite delati kot simultani tolmač na Kitajskem ali potovati po Franciji? Morda želite vse presenetiti s svojo popolno izgovorjavo, besediščem 100 milijonov besed? Če potrebujete tuji jezik za vsakodnevno komunikacijo, potem vam usposabljanje in podpora ne bosta vzela veliko časa.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Če želite delati v Savdski Arabiji ali na Kitajskem za kratek čas, zakaj potem potrebujete arabščino ali kitajščino? Zakaj bi porabili šest mesecev za učenje tujega jezika, če potrebujete tuj jezik le eno leto?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Če se boste kmalu odpravili v tujino za dlje časa, potem čim bolj trenirajte svoje slušno razumevanje tujega govora. Nekaj ​​mesecev pred odhodom v drugo državo aktivirajte svoj tuji govor.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Če se boste čez 1-2 leti odpravili, potem čim bolj trenirajte tudi slušno razumevanje tujega govora. In ko dosežete želeno raven tujega jezika, potem morate tuj jezik vzdrževati v spominu s pomočjo TV kanalov (stanje pripravljenosti). In tudi nekaj mesecev pred odhodom v drugo državo aktivirajte svoj govor.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Starostna omejitev 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Trditev, da se otroci tujega jezika naučijo hitreje kot odrasli, je nesmisel. Odrasli hitreje analizirajo slovnico in si hitreje zapomnijo tuje besede. Mislim, da se zato otroci, mlajši od 14-15 let, ne bi smeli učiti tujih jezikov. Otroci preživijo 7-10 let v maternem jeziku, da dosežejo raven, ki jo odrasli dosežejo v šestih mesecih. Če starši ali vrstniki niso materni govorci, potem otroci ne bodo znali tujega jezika. Ne mučite svojih otrok s tujimi jeziki! Če niste prepričani, da bodo vaši otroci študirali ali delali v drugi državi, jih ne silite v učenje tujega jezika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmi za urjenje besedišča, slovnice, poslušanja v tujem jeziku in govorjenja v tujem jeziku.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Če se želite naučiti tujega jezika, ne uporabljajte filmov, podcastov, uporabljajte samo TV serije, anime. Ker ima vsak film, risanka svoj edinstven besednjak. In najpogostejše besede tujega jezika morate dolgo poslušati, da si jih zapomnite. Na primer, gledali ste film o zdravnikih in si zapomnili besedo »stetoskop« v tujem jeziku. Potem gledate film o dinozavrih in beseda \"stetoskop\" je pozabljena. Posledično ste izgubili 10-30 sekund.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Niso vse serije primerne za učenje tujega jezika. Če se učite ameriške angleščine, potem ignorirajte vse televizijske serije z britanskim in italijanskim naglasom. To je enako kot učenje 2-3-4 tujih jezikov hkrati. Najprej se morate naučiti ameriške angleščine, nato pa se zlahka naučite britanskih in indijskih naglasov.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Moja metoda uporablja samo en podnaslov:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Prvi podnapisi so izvirni podnapisi, ki jih kateri koli spletni prevajalnik (na primer avtomatski prevod iz YouTuba) prevede v vaš materni jezik. Spletni prevajalnik ima včasih težave s slovnico. Toda spletni prevajalnik dobro prevede besede, pri čemer upošteva splošni kontekst.  To nam prihrani ugibanje prevoda besed iz 10-20 možnosti v slovarju. In še posebej vaši neuporabni poskusi, da bi si zapomnili vse možnosti prevoda tuje besede. Zelo pomembno je, da je vrstni red prevedenih besed v podnapisu skoraj enak kot v izvirnem videu. In kar je najpomembneje, ne morete brati v tujem jeziku: slovarjev, izvirnih podnapisov, knjig, če niste dosegli ravni slušnega razumevanja tujih televizijskih kanalov.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Drugi podnapisi so originalni podnapisi. Uporabite jih na primer za mednarodne sprejemne izpite.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Pred učenjem tujega jezika izberite televizijske serije z visoko gostoto dialoga. Če gre za neznano serijo, si jo oglejte malo v domačem jeziku, da ocenite kakovost, kompleksnost in gostoto dialoga v seriji.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabela prikazuje TV serije, s katerimi sem se učila angleščine. Poskusite zmanjšati število prehodov s preprostih televizijskih serij na zapletene televizijske kanale. Toda postopoma povečujte težavnost televizijskih serij, da ne bo preveč novih besed in slovničnih pravil.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Besednjak.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Slovnica.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Govor.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Začetna raven.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>TV serija Alf, prijatelji.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>TV serija Alf in prijatelji.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Povprečna raven.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>TV serija Ameriški očka, Družinski tip, Kako sem spoznal vašo mamo.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serija Dva moža in pol.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serija Dva moža in pol.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Visok nivo.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>TV serija Simpsonovi, Teorija velikega poka.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Tekoče slušno razumevanje televizijskih kanalov.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Če niste našli serije ali animeja v želenem tujem jeziku, potem uporabite katerikoli video s podnapisi (Youtube, Netflix, umetna inteligenca).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Televizijskih serij ni treba gledati od začetka do zadnje sezone ali popolnoma razumeti televizijskih serij na posluh. Včasih si oglejte kompleksnejše televizijske serije ali tuje TV kanale; če razumete splošni pomen dialogov, potem skočite na naslednjo stopnjo zahtevnosti televizijske serije. Na primer, po štirih sezonah Prijateljev začnete razumeti večino dialoga v Teoriji velikega poka, nato pa skočite k gledanju Teorije velikega poka. In če ste po petih sezonah Simpsonovih začeli razumeti politične komentatorje na CNN, potem pojdite na najvišjo raven ...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Dolgočasilo me je učenje tujega jezika s pomočjo ene televizijske serije, zato sem hkrati gledal 3-5 enako zahtevnih televizijskih serij in med njimi preklapljal vsakih 2-5 minut. Na primer, televizijska serija \"Dva moža in pol\" je po kompleksnosti enaka televizijski seriji \"Prijatelji\", \"Ameriški očka\" pa je približno enaka \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Stopnja \"Kaos\". Pri učenju tujega jezika so težki samo prvi 2-3 meseci.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Za učenje tujih jezikov bi morali izbrati najlažje televizijske serije. Na tej ravni ne razumemo, kje je začetek in konec besed v tujem govoru. Če razumete malo dialoga v televizijski seriji, potem ne pozabite nadaljevati z gledanjem televizijske serije, vseh besed, ki jih ne razumete, vam ni treba iskati v slovarju. Če ne razumete dialoga, previjte video 1-2-3 krat nazaj. Dolge dialoge razdelite na 1-2-sekundne segmente, na primer tam, kjer se igralec ustavi ali si vzame sapo. Sledi naslednji algoritem:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ali ste razumeli dialog po 1-2-3 ponovitvah?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>ja Še naprej gledamo TV serijo.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ne. Sledimo algoritmu.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Ali pogosto slišite v tujem govoru nerazumljivo besedo, ki v tujem govoru tvori besedo ali pol besede ali več besed? To je lahko standardna beseda (\"table\", \"mi\", \"dirty\", \"do\") ali beseda, ki je spremenjena s slovničnim pravilom (\"greener\", \"done\", \"moje\"). Zapomnite si besede kot besedo, uporabljeno v določeni situaciji, in ne kot besedo v obliki »nepravilnega preteklega glagola«.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ista napaka se zgodi tukaj, ko si zapomnite vse številke hkrati. In ko poskušate izgovoriti številko \"5\", ste prisiljeni šteti od številke \"1\" do številke \"5\".  Vsako številko si je treba zapomniti posebej; Števili »0« in »1« se boste srečali v prvem mesecu učenja tujega jezika kot najpogostejši števili, število »9« pa nekaj mesecev kasneje. Besede \"jaz\", \"moj\", \"stol\", \"jaz\" so štiri različne besede, ni jih treba združevati.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Izberite samo najpogostejše besede za zapomnitev v tujem govoru. Po prvem poskusu, da se spomnite besede v svojem spominu, če v 15 minutah ne naletite več na to besedo v televizijski seriji, potem boste to besedo pozabili. Po drugem poskusu, da se spomnite besede, boste imeli približno 1 uro časa, da to besedo srečate v televizijski seriji, tretji poskus traja 8 ur, četrti poskus traja 24 ur. To pomeni, da se mora ta beseda pojavljati v televizijskih serijah dovolj pogosto, da je ne boste pozabili. Če letalo ne doseže hitrosti nad 180 kilometrov na uro, ne bo nikoli vzletelo.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>ja Zagotovo ste že večkrat slišali kakšno neznano besedo v tujem govoru. Poskusite najti to besedo v podnaslovu v vašem maternem jeziku. Če niste prepričani, da ste našli pravo besedo v podnapisu v vašem maternem jeziku, jo naslednjič preskočite. Če ste prepričani, potem 1-2-3 krat poslušajte del dialoga, kjer se nahaja ta beseda, da boste to besedo dobro slišali in si zapomnili. Če je to res pogosta beseda v tujem govoru, potem jo boste vedno znova videli. Po vsakem srečanju s to besedo se bo čas shranjevanja te besede v vašem spominu povečal. Ne bodite pozorni na redke besede! Borite se proti želji, da bi si zapomnili vse besede v tujem jeziku, ki jih ne razumete! Ni za kaj! Če v 10-20 sekundah ne najdete sinonima, da bi si zapomnili besedo, pustite to besedo za naslednjič.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ne. Nadaljujte po algoritmu.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Poznaš skoraj vse besede v tujem jeziku, ne razumeš pa dialogov?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>ja To pomeni, da je težava povezana s slovnico. V 20-30 sekundah morate analizirati dialog v televizijski seriji, katere tuje besede in kako te besede tvorijo slovnično pravilo (»Če.., potem..«, »Morali bi imeti..«, ».. je bilo zgrajeno..«). Če menite, da je to za vas pretežko, naslednjič ta dialog preskočite.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Če razumete, katere tuje besede tvorijo slovnično strukturo dialoga, ocenite, kako pogosto se srečujete s tem slovničnim pravilom (»bom«, »ne boš«). Če menite, da redko vidite takšno slovnično konstrukcijo, potem tega dialoga ne ponavljajte v televizijski seriji. Če se vam zdi, da pogosto naletite na takšne slovnične izraze, potem še nekajkrat poslušajte ta dialog v televizijski seriji. Posebej pozorno poslušajte besede v tujem govoru, ki tvorijo slovnično pravilo, in si jih zapomnite kot eno besedo, rimo. Na primer izgovorjava vaše telefonske številke. \"1, 2, 3, 4, 5\" se sliši bolje kot \"5, 6, 2, 2\" ali \"56, 22.\" Dolgo morate poslušati \"5, 6, 2, 2\", da avtomatizirate to slovnično pravilo. \"Mora\", \"Potrebuješ, ker\" sta dve različni besedi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ne. Preberi podnapis in nadaljuj z gledanjem serije.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Najtežji del je mimo! Poskušava govoriti tuji jezik.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Če menite, da imate dovolj ravni za gledanje preprostih televizijskih serij, potem samo gledajte televizijske serije 1-2 uri na dan, da ohranite tuji jezik v svojem spominu. Tako boste v 1-2 letih dosegli raven razumevanja televizijskih kanalov. Če pa želite hitro doseči najvišjo raven, potem nekoliko spremenimo algoritem.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Nenehno morate poslušati besede v tujem govoru, ki sestavljajo slovnico tujega jezika. A zaradi tega se zmanjša število gledanih epizod televizijskih serij in zato se ustavi rast vašega besednega zaklada. Kako rešiti ta problem?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Oglejte si zahtevne televizijske serije, da povečate svoj besedni zaklad; Ne analizirajte slovnice v teh televizijskih serijah; Porabite 70% svojega časa za te TV serije.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Za učenje slovnice uporabite televizijske serije z majhnim številom neznanih besed tujega jezika; ne zapomnite si besed, ko gledate te televizijske serije; Porabite 30% svojega časa za te TV serije.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Na tej ravni lahko trenirate svoj govor. Če tujega jezika ne razumete na ravni, ki jo želite govoriti, boste morali nadaljevati z učenjem besedišča in slovnice.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Na začetku bi morali govoriti brez končnic samostalnikov, glagolskih časov, idiomov.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Uporabljajte samo besede in slovnična pravila, ki ste si jih zapomnili v prvih 2-3 sekundah!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ne uporabljajte učbenikov in slovarjev!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ne skrbite za pravilno izgovorjavo!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Na primer, želite izgovoriti stavek \"Moral bi iti v trgovino in kupiti mleko\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Ti. Tukaj. Zelo\" je vaš prvi poskus reči. Nato pokažete v smeri trgovine in proti praznim steklenicam mleka.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Mleko. Moraš\" - vaš drugi poskus v enem tednu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Vi. Prodaja. Trgovina. Mleko\" - čez tri tedne.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Tu vam ni treba zapomniti neznanih tujih besed in slovničnih pravil!  Besedno zvezo morate poskusiti izgovoriti večkrat, nato jo boste izgovorili samodejno.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">čestitke! Zdaj ste naravni govorec. Poslušanje tujega govora in govorjenje tujega jezika obdelujejo vaši možgani brez sodelovanja vaše zavesti.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Ko prideš na raven težkih TV serij, ne ločiš TV serij za slovnico in TV serij za besedišče. Glejte TV-serije z največjo hitrostjo, poskušajte narediti manj pavz, da bi gledali čim več TV-serij. Vendar moraš razumeti večino dialoga v televizijski seriji, da te zanima. Zapomnite si samo najpogostejše tuje besede v dialogih vsakih 2-5 minut in analizirajte slovnico nerazumljivih stavkov v televizijski seriji vsakih 3-10 minut. Nenehno pospešujte, poskušajte se manj ustavljati ...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Glavna težava te stopnje je, da se morate nenehno siliti k učenju. Radi bi se sprostili in gledali nadaljevanke, a tega ne morete. Med gledanjem televizijskih serij morate nenehno pozorno poslušati tuji govor.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Ko začnete razumeti zapletene televizijske serije, včasih vključite tuje kanale z novicami. Ali ste pripravljeni prestopiti na najtežjo raven - raven televizijskih kanalov? Morali bi razumeti večino dialoga na tujih novičarskih kanalih.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Prvih nekaj dni boste v omami zaradi dejstva, da ne razumete tujega govora na tujih televizijskih kanalih. Počakajte malo. Večino tujih besed, ki jih ne razumete in jih slišite na televiziji, dejansko že poznate. Čez nekaj časa boste začutili, da ste začeli razumeti. Algoritem za TV kanale je enak algoritmu za kompleksne televizijske serije. Samo ne glejte počasnih ali zahtevnih televizijskih kanalov, kot so \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Učenje tujih jezikov je zaključeno.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematični dokaz moje metode učenja tujih jezikov.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Učite se samo enega tujega jezika naenkrat.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ne učite se dolgo časa tujega jezika.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Vsak dan se učite tujega jezika.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Rumene črte so pozabljene besede. Manj kot se učite tujega jezika, večji kot je naklon krivulje, več tujih besed pozabite (trajanje pouka tujega jezika je 2 uri, 1 ura in 30 minut).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Polna rdeča črta je vaš cilj naučiti se 1000 besed v 100 dneh.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Zelena pikčasta črta - trajanje pouka 1 ura vsak dan; zapomniti si 1000 besed v 150 dneh (polna rdeča črta + rumena črta 1 ura).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Modra pikčasta črta - trajanje lekcije je 0,5 ure vsak dan; zapomniti si 1000 besed v 400 dneh (polna rdeča črta + rumena črta 30 minut).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikacije</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Avtorske aplikacije za poučevanje slušnega razumevanja in govorjenja v katerem koli tujem jeziku.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android aplikacija za vadbo govora v tujem jeziku.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Več o prijavi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Glavne težave pri učenju</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Preveč nepotrebnih besed. Ko se začnete učiti, morate slišati in uporabiti le 100–300 najpogostejših besed. Toda v običajnem življenju slišiš ves tuji jezik naenkrat. Zaradi tega se učiš počasi. 70–80 % besed na začetku ni potrebnih – ovirajo pomnjenje pomembnih besed. Naša aplikacija odstrani nepotrebne besede iz tujega govora.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Težko je najti zanimiva besedila. Težko je najti knjige in spletna mesta v jeziku, ki se ga učite. V tej aplikaciji lahko poslušate katere koli knjige in spletna mesta. Lahko so napisane celo v tretjem jeziku, ki ga sploh ne poznate.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Priročno za treniranje na poti. Najboljši način za vadbo govora je med hojo ali na poti v službo. Da se izognete gledanju v zaslon, lahko aplikacijo upravljate z gumbi na slušalkah, telefonu, Bluetooth miški, daljinskem upravljalniku ali igralni palčki.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Priprave na delo</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Izberite velikost slovarja. Določite, koliko besed želite trenirati. Na primer 100–300 besed. Ne pozabite vklopiti prevajanja z umetno inteligenco. Brez njega bo deloval navaden prevajalnik (Google ali Bing), ki ne zna poenostaviti besedila.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Izberite dolžino fraze. Določite najmanjše in največje število besed, ki jih bo aplikacija prebrala hkrati. Za začetek je bolje izbrati 2-5 besed (ali hieroglifov).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Izberite jezike. Navedite svoj materni jezik in tuji jezik, ki se ga učite.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Nastavite kontrole. Dodelite poteze ali gumbe na telefonu in slušalkah za dve dejanji: izgovorite trenutni stavek v tujem jeziku; pojdite na naslednji stavek in ga izgovorite v svojem maternem jeziku (to je najboljši način za vajo).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kako trenirati</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kliknite kjer koli v besedilu na spletni strani ali v knjigi. Aplikacija bo prebrala prvo frazo v vašem maternem jeziku.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Poskusite na glas izgovoriti ta stavek v jeziku, ki se ga učite.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kliknite gumb, če želite slišati ta stavek v tujem jeziku. Primerjajte svojo možnost z možnostjo AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kliknite naslednji gumb. Aplikacija bo prebrala naslednji stavek v vašem maternem jeziku.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Lastnosti aplikacije</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Odpre spletna mesta v zavihkih in datoteke iz naprave (FB2, EPUB, DOCX, TXT in arhivi).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Bere besedilo v maternem in tujem jeziku z različnimi hitrostmi. Tuji govor lahko upočasnite, da ga bolje razumete.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Prevede besedilo z vgrajenimi prevajalniki ali z AI po vaši izbiri.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Podpira storitve, združljive z OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Deluje v ozadju. Zaslon lahko izklopite, branje in upravljanje besedila se bosta nadaljevala.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Podpira upravljanje vseh gumbov: na telefonu, Bluetooth miški, daljinskem upravljalniku ali tipkovnici.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome razširitev za vadbo slušnega razumevanja tujega govora.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Več o prijavi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Glavne težave pri učenju jezikov</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Na začetku usposabljanja mora oseba slišati le 100–300 najpogostejših besed. Toda v navadnem govoru se slišijo vse besede tujega jezika. Zaradi tega je učenje zelo počasno. Na začetku je 70–80 % besed nepotrebnih. Motijo ​​le zapomniti si glavne besede. Zato naša aplikacija odstrani nepotrebne besede iz govora.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Obstajajo izobraževalni videoposnetki, kjer se slišijo le preproste besede. Vendar so zelo dolgočasni in ljudje nehajo študirati. Še vedno lahko najdete zanimive izobraževalne videe za pet najbolj priljubljenih jezikov na svetu. Za druge jezike je to skoraj nemogoče. Toda ljudje se želijo učiti jezikov iz kakršnega koli videoposnetka, kot so tisti, ki jih gledajo vsak dan.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Priprava</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Izberite velikost slovarja. Določite, koliko besed želite trenirati. Na primer od 100 do 300 besed.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Omogoči prevajanje AI. To je nujno. Brez umetne inteligence bo delovalo običajno prevajanje in glasovno predvajanje iz Googla ali Binga.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Izberite jezike. Navedite svoj materni jezik in jezik, ki ga študirate.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Nastavite korak previjanja nazaj. Izberite čas previjanja nazaj in naprej. Za začetnike je najboljša možnost 1 sekunda.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kako trenirati</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Kliknite kjer koli v besedilu na spletni strani ali v knjigi. Aplikacija bo prebrala prvo frazo v vašem maternem jeziku.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Poskusite na glas izgovoriti ta stavek v jeziku, ki se ga učite.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Kliknite gumb, če želite slišati ta stavek v tujem jeziku. Primerjajte svojo možnost z možnostjo AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Kliknite naslednji gumb. Aplikacija bo prebrala naslednji stavek v vašem maternem jeziku.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Podpora</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Knjiga in spletna stran sta brezplačni. Če vam je metoda pomagala, jo povejte drugim ali pišite avtorju.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Knjiga</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Kako postati materni govorec tujih jezikov v 4 mesecih\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontakti</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Jezik strani</h2>"
+    }
+  }
+}

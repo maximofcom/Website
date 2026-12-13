@@ -40,11 +40,12 @@ class LanguageRegistryTest(unittest.TestCase):
 
     def test_pending_codes_skip_known_and_unsupported(self):
         registry = load_registry()
-        lines = ["en\tEnglish", "uk\tUkrainian", "pcm\tNigerian", "xx\tTest"]
+        # Use a code absent from the registry: real codes become known once translated.
+        lines = ["en\tEnglish", "pcm\tNigerian", "xx\tTest"]
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "languages.txt"
             path.write_text("\n".join(lines), encoding="utf-8")
-            self.assertEqual(pending_codes(registry, path), ["uk", "xx"])
+            self.assertEqual(pending_codes(registry, path), ["xx"])
 
 
 if __name__ == "__main__":

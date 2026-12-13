@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ca",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Vés als capítols del llibre</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Llibre</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplicacions</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Suport</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Com convertir-se en parlant nadiu d'idiomes estrangers en 4 mesos</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">El mètode més ràpid per aprendre llengües estrangeres.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">La idea principal del mètode és aconseguir ràpidament una comprensió auditiva dels canals de televisió, comprenent el significat general, sense analitzar els detalls. Tot el llibre es troba a continuació: feu clic a un capítol per ampliar-lo.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Llegir un llibre</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Aplicacions de l'autor</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Donar suport a l'autor</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Llibre</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">El mètode més ràpid per aprendre llengües estrangeres.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>La idea principal del meu mètode és aconseguir ràpidament una comprensió auditiva dels canals de televisió, comprenent el significat general, sense comprendre els detalls. No aprens una llengua estrangera, et converteixes en un parlant nadiu d'una llengua estrangera. Els canals de televisió tenen una alta velocitat i una gran densitat de llenguatge parlat, la qual cosa et permetrà aconseguir el màxim de gramàtica i vocabulari. En aquest nivell, una llengua estrangera es manté i es desenvolupa sense esforç. I el teu objectiu és arribar a aquest nivell, en cas contrari, aprendre una llengua estrangera trigarà una eternitat.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>El següent pas és mirar tantes sèries de televisió, pel·lícules i programes de televisió com sigui possible cada dia, intentant entendre els detalls de la parla estrangera. En sis mesos entendràs fins al 80 per cent de la parla estrangera.  En uns quants anys més, entendràs fins al 95 per cent de la parla estrangera. Després d'entendre els canals de televisió estrangers d'oïda, serà fàcil aprendre a llegir, escriure i parlar una llengua estrangera.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">No llegiu llibres ni subtítols en una llengua estrangera si no l'enteneu d'oïda.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Els llibres, els subtítols són llenguatge parlat convertit del sistema auditiu al sistema visual. És com convertir l'olor i el gust en text: \"El plàtan és patates i sucre\". La llengua escrita és una de les maneres de comprimir i transmetre la llengua parlada, per la qual cosa aprendre una llengua estrangera d'aquesta manera és impossible. Per exemple, compareu les mides d'un petit diàleg d'una pel·lícula que heu desat com a fitxer de vídeo, un fitxer d'àudio i un fitxer de text. La diferència entre aquests fitxers és milers de vegades: creus que aquesta és informació innecessària?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Per exemple, la frase \"Què fas avui?\" és l'única manera de poder escriure-ho. En el llenguatge parlat, aquesta frase té milers de pronunciacions. Depèn de les característiques del parlant nadiu:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Llengua nativa</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Lloc de residència</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Estat social</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Defectes de la parla, malalties</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Una persona està limitada per l'espectre de la seva llengua materna, és a dir, parla i escolta a determinades freqüències sonores. En conseqüència, només en aquestes freqüències pot escoltar llengües estrangeres i parlar llengües estrangeres.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>La lingüística redueix el llenguatge parlat sense fi a un nombre reduït de paraules i regles gramaticals. Alhora, la lingüística complica específicament la llengua escrita, fet que ens allunya encara més de la llengua parlada original.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Què és l'escriptura jeroglífica? És quan l'ortografia d'una paraula i la seva transcripció difereixen entre si. I resulta que l'anglès i l'àrab també són escriptures en part jeroglífiques, com la llengua xinesa. Com és possible aprendre una llengua estrangera d'aquesta manera?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Podeu llegir lletres estrangeres com vulgueu, com ara la lletra \"A\" com a lletra \"B\", la lletra \"B\" com a \"274\", la lletra \"C\" com a \"ABC\", etc. Però això no impedirà entendre una llengua estrangera escrita. D'aquesta manera, creeu la vostra pròpia versió d'una llengua estrangera, però si voleu comunicar-vos amb un parlant nadiu d'una llengua estrangera, no us podreu entendre. Això passa, per exemple, si aprens una llengua estrangera amb l'ajuda de llibres de text, tutorials, on la fonètica d'una llengua estrangera es descriu aproximadament pels sons de la teva llengua materna.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>És possible entrenar els músculs només mentalment? Per què creus que d'aquesta manera pots aprendre a entendre la parla estrangera d'oïda (moviment dels timpans). O aprendre a parlar una llengua estrangera (moviment dels músculs dels llavis i la llengua)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Una autèntica “llengua estrangera” significa escoltar una “llengua estrangera” i necessàriament veure una “llengua estrangera”. Si només escoltes el discurs estranger, però no veus el context complet, no saps exactament què està passant. Se suposa que ho endevineu tot del llibre, però és impossible descriure-ho tot. Això planteja el problema de com triar la traducció correcta per a una paraula estrangera entre diverses opcions.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Si aprens una llengua estrangera mitjançant sèries de televisió amb subtítols en una llengua estrangera, de fet, aprens dues llengües estrangeres diferents alhora: una llengua escrita i una llengua parlada. I com que el sistema visual humà és deu vegades més potent que el sistema auditiu, recordeu una paraula estrangera com una imatge de diverses lletres estranyes, i aquesta imatge suprimeix la paraula d'àudio. Per tant, és molt fàcil aprendre a llegir en una llengua estrangera, i és impossible aprendre a escoltar sèries de televisió en una llengua estrangera.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Quines paraules estrangeres hauríeu de memoritzar ara, quines paraules després i quines paraules no haureu de memoritzar mai.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>El més difícil a l'hora d'aprendre una llengua estrangera és el vocabulari. Gairebé totes les paraules estrangeres que vau intentar recordar, les oblideu al cap d'un temps. La raó d'això és molt senzilla, el principal superpoder del cervell és oblidar. La teva llengua materna també s'oblida i es regenera constantment perquè constantment escoltes, parles i penses en la teva llengua materna. És a dir, com menys escolteu, parleu i penseu en la vostra llengua materna o estrangera, més petit és el vostre vocabulari.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>És impossible recordar una paraula estrangera la primera vegada! Cada intent que feu per recordar una paraula estrangera (temps dedicat aproximadament 5-30 segons per paraula) o si escolteu aquesta paraula estrangera en pel·lícules o textos (menys d'un segon per paraula) augmenta el \"temps d'emmagatzematge\" de la paraula a la vostra memòria.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>El primer intent de recordar una paraula estrangera: la \"vida d'emmagatzematge\" d'una paraula estrangera a la vostra memòria és d'uns 15 minuts (mireu a la Viquipèdia \"Ebbinghaus Curve\").</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>El segon intent de recordar una paraula estrangera o el primer reconeixement d'una paraula estrangera en una pel·lícula o text.. 1 hora.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Tercer intent de recordar una paraula estrangera o segon reconeixement d'una paraula estrangera en una pel·lícula o text. 8 hores.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>El quart intent de recordar una paraula estrangera o el tercer reconeixement d'una paraula estrangera en una pel·lícula o text. 24 hores.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Fixeu-vos en la diferència entre el temps que triga a recordar una paraula estrangera i el temps que triga a repetir aquesta paraula estrangera una vegada. La diferència és 100 vegades, però l'efecte és el mateix!!! Per tant, per no perdre el temps memoritzant paraules estrangeres, heu de revisar constantment el vostre vocabulari. Què podria haver-hi millor que els canals de notícies de televisió que repeteixen entre 100 i 300 paraules per minut?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Per què són inútils les targetes amb paraules estrangeres? Suposem que voleu recordar la paraula estrangera \"papaia\". Cada dia llegeixes i escoltes mil paraules estrangeres. La freqüència d'aquesta paraula al text és una vegada per cada 20.000 paraules, és a dir, aquesta paraula la veuràs cada tres setmanes i l'oblidaràs al cap de 15 minuts. Quantes paraules d'aquest tipus tens? Gairebé tot...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Per això, després de molts anys d'estudiar una llengua estrangera, el vostre vocabulari és de diverses desenes de paraules. Però si mireu els canals de televisió a una velocitat de 100-200 paraules per minut durant diverses hores al dia, podeu recordar paraules tan rares com \"papaia\".</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Resulta que cada paraula té la seva pròpia velocitat quan pots memoritzar aquesta paraula. Si la vostra velocitat de comprensió auditiva és menor, definitivament oblidareu aquesta paraula.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Com aprendre una paraula estrangera correctament i ràpidament.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Per exemple, voleu recordar la paraula estrangera \"ocell\". En la vostra llengua materna, aquesta paraula estrangera sona aproximadament com \"arbre\", \"vermell\", \"roda\". \"Ocell\" i \"arbre\" no són opcions prou bones per memoritzar la paraula. Un intent més. Et sembla que aquesta paraula estrangera sona aproximadament com les paraules \"treball\", \"pollastre\" en la teva llengua materna. \"Pollastre\" és una gran opció per memoritzar una paraula estrangera.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>És com si no estiguessis aprenent una llengua estrangera, sinó que estiguessis ampliant la teva llengua materna amb sinònims. I després, canviant la vostra freqüència interna, canvieu de la vostra llengua materna a una llengua estrangera, de la mateixa manera que canvieu de la vostra llengua materna a una llengua obscena.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Com respondries la pregunta \"ha ha ha?\" (freqüència d'una determinada llengua estrangera)? Crec que la teva resposta seria \"la la la\".</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">La gramàtica impedeix aprendre una llengua estrangera.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Heu d'analitzar de manera independent la parla estrangera i memoritzar cada \"regla gramatical\" com una paraula. Molt important, no hi hauria d'haver cap gramàtica: adjectius, substantius, vint-i-cinquena forma passiva del futur. Quan defineixes la paraula \"treballar\" com a verb, et sobrecarregues d'informació innecessària que t'impedeix aprendre una llengua estrangera. El teu objectiu no és memoritzar una regla gramatical, sinó entrenar fins que esdevingui completament automàtica, com en la teva llengua materna.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>La gramàtica és una pseudociència. Per exemple, si en la parla col·loquial el número \"5\" es troba sovint després del número \"26\", aquesta és una regla gramatical. Si apareix un altre nombre després del número \"26\", aleshores es tracta d'una excepció o d'un modisme. Per tant, la gramàtica només descriu el 5-10% del llenguatge parlat. És a dir, la gramàtica és matemàtica, que consta de vint a trenta dígits (a, m, s...), però aquí dos per dos no és igual a quatre.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Si passa l'impensable i recordeu tota la gramàtica, aleshores no podreu comunicar-vos amb parlants nadius. Has vist com la gent parla lentament utilitzant llibres de gramàtica? Això es deu al fet que els seus processadors cerebrals estan sobrecarregats de regles gramaticals. Per què aquestes persones parlen després sense pausa? Perquè a poc a poc van automatitzant la gramàtica d'una llengua estrangera. \"Rapping\" \"Rhyming\" \"MCing\". \"La-la-la\". Per què memoritzar totes les matemàtiques d'una llengua estrangera. Podeu començar a rimar de seguida, augmentant gradualment la complexitat de les regles gramaticals.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Aprèn només una llengua estrangera alhora.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>No siguis cobdiciós! No aprenguis dos o més idiomes estrangers al mateix temps, en cas contrari no aprendràs cap idioma. Exemple:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Si aprens dues llengües estrangeres de manera seqüencial, passaràs sis mesos en cada llengua estrangera.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Si estudies dues llengües estrangeres al mateix temps, hi dedicaràs 2 anys. Si estudieu dues llengües estrangeres al mateix temps, hi passareu 2 anys (el nombre d'idiomes estrangers estudiats simultàniament a la potència de dos).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Cada dia hi hauria d'haver 5-10 lliçons de 10-5 minuts.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>En total, la durada de les classes hauria de ser d'una hora o més cada dia! Aconseguir intervals mínims entre classes. Com més llarga sigui la pausa entre classes, més paraules estrangeres s'obliden (vegeu la Viquipèdia \"Corba d'Ebbinghaus\"). 10 lliçons de 5 minuts cadascuna són millors que 5 lliçons de 10 minuts cadascuna. Com més llargues siguin les lliçons, pitjor serà la seva productivitat... Limiteu la durada de la lliçó a no més de 10-15 minuts. Si heu superat els límits de temps, assegureu-vos d'aturar la lliçó i anar a menjar, relaxar-se i jugar. La durada mínima de la lliçó no està limitada, per exemple, aneu al lavabo i mireu allà la vostra sèrie de televisió preferida alhora. Exemple:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Tens una lliçó de dues hores d'una llengua estrangera un cop per setmana. Suposem que has memoritzat 100 paraules en una lliçó. La corba d'Ebbinghaus calcula que després d'una setmana podreu recordar unes 10-20 paraules. Però a causa del vostre intent de memoritzar massa paraules estrangeres alhora i una lliçó molt llarga, només podreu recordar de 0 a 5 paraules.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Tens cinc lliçons de cinc minuts cada dia. Memoritzes 15 paraules estrangeres noves al dia i repeteixes paraules estrangeres de les lliçons anteriors. Així, en una setmana recordaràs 100 paraules estrangeres.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Totes les llengües estrangeres tenen la mateixa dificultat.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Un altre efecte fantàstic del meu mètode és que totes les llengües estrangeres tenen la mateixa dificultat. Xinès = Anglès = Rus = Turc i així successivament. Intentem calcular:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>El nombre de paraules en totes les llengües estrangeres és gairebé el mateix.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>La complexitat de les llengües europees i asiàtiques és gairebé la mateixa.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Segons la meva experiència, les persones sense educació aprenen llengües estrangeres més ràpidament.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Què fa que les llengües orientals siguin més difícils que altres llengües? Escrivint! En les llengües europees, cada so té la seva lletra, i en xinès, cada paraula té el seu caràcter, mil vegades més complex. Fins i tot quan s'estudien llengües europees \"fàcils\", llegir en una llengua estrangera suprimeix completament la comprensió auditiva; quan aprenem xinès, tot es converteix en un malson...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Com és possible parlar una llengua estrangera, però no entendre la llengua estrangera d'oïda?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Heu escoltat com parlen de manera inusual les persones sordes que han nascut? Encara que controlen cada moviment de la seva llengua, llavis, respiració per a la pronunciació \"correcta\" de cada so, lletra, paraula. Però mai van sentir el discurs! Per tant, no intenteu parlar una llengua estrangera abans de poder entendre aquesta llengua d'oïda. Les persones estúpides creen una paradoxa mitjançant fórmules gramaticals, quan una persona pot \"parlar\" una llengua estrangera, però no entén la parla estrangera d'oïda.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Realment necessites una pronunciació correcta en una llengua estrangera? En cas afirmatiu, escolteu i parleu molt en una llengua estrangera i el vostre cervell afinarà la vostra pronunciació. Per què parles la teva llengua materna sense accent?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Llegir llibres en veu alta per millorar la pronunciació en una llengua estrangera és avorrit.  I les cançons són la millor opció! Vaig triar el rap per practicar la pronunciació. Com més fort millor. No cal memoritzar moltes cançons. Només cal memoritzar una o dues cançons en una llengua estrangera, perquè entrenem la nostra llengua i els llavis per pronunciar els fonemes d'una llengua estrangera.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Per què necessites veure algú parlant una llengua estrangera?  Quan veus els moviments de l'orador, et resulta més fàcil entendre el seu discurs. Més tard, quan intenteu parlar una llengua estrangera, repetiràs inconscientment aquests moviments del parlant.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">No pots escoltar o tens dificultats per escoltar alguns fonemes d'una llengua estrangera?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Tens dificultats per escoltar algunes lletres o paraules d'una llengua estrangera? No us preocupeu, això no us impedirà aprendre una llengua estrangera. Observeu, per exemple, com tu mateix distorsiones la teva llengua materna. No estudieu la fonètica d'una llengua estrangera.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Heu vist un experiment interessant amb text on totes les lletres de les paraules són aleatòries, excepte la primera i l'última lletra? Però el text segueix sent comprensible! Això també passa quan s'aprèn una llengua estrangera. Algunes lletres d'una llengua estrangera s'escolten immediatament, algunes cartes que comencen a escoltar només al cap d'uns mesos.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Alguns idiomes tenen múltiples o, com el vietnamita. O diverses lletres \"s\", com per exemple en rus. Com explicar la diferència entre ells? L'única sortida és mirar i escoltar una llengua estrangera durant molt de temps.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Vols aprendre a reparar el teu cotxe? Poques vegades necessiteu reparar el vostre cotxe i es necessita molt de temps per aprendre. Per tant, preferiu contactar amb un taller de reparació de cotxes. Vols aprendre a escriure? Com a mínim pots escriure com una intel·ligència artificial? No..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Quin nivell de llengua estrangera necessita un netejador i un traductor?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Quin nivell de llengua estrangera necessites? Vols treballar com a intèrpret simultani a la Xina o viatjar per França? Potser voleu sorprendre a tothom amb la vostra pronunciació perfecta, un vocabulari de 100 milions de paraules? Si necessiteu una llengua estrangera per a la comunicació diària, la formació i el suport no us prendran gaire temps.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Si voleu treballar a l'Aràbia Saudita o a la Xina durant un període de temps curt, per què necessiteu àrab o xinès? Per què passaries sis mesos aprenent una llengua estrangera si només necessites una llengua estrangera durant un any?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Si aviat aneu a l'estranger durant molt de temps, entreneu tant com sigui possible la vostra comprensió auditiva de la parla estrangera. Uns mesos abans de marxar a un altre país, activa la teva parla a l'estranger.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Si vas a marxar d'aquí a 1 o 2 anys, entrena també la teva comprensió auditiva de la parla estrangera tant com sigui possible. I quan arribeu al nivell desitjat d'una llengua estrangera, haureu de mantenir la llengua estrangera a la memòria amb l'ajuda dels canals de televisió (mode d'espera). I també, uns mesos abans de marxar a un altre país, activa el teu discurs.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Edat límit 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>L'afirmació que els nens aprenen una llengua estrangera més ràpid que els adults és una tonteria. Els adults analitzen la gramàtica més ràpidament i memoritzen paraules estrangeres més ràpidament. Crec que per això els nens menors de 14-15 anys no haurien d'aprendre llengües estrangeres. Els nens passen entre 7 i 10 anys en el seu entorn de llengua materna per assolir el nivell que assoleixen els adults en sis mesos. Si els pares o els companys no són parlants nadius, els nens no coneixeran una llengua estrangera. No turmentis els teus fills amb llengües estrangeres! Si no esteu segur que els vostres fills estudiaran o treballaran a un altre país, no els obligueu a aprendre una llengua estrangera.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algorismes per entrenar vocabulari, gramàtica, escoltar en una llengua estrangera i parlar en una llengua estrangera.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Si voleu aprendre una llengua estrangera, no utilitzeu pel·lícules, podcasts, utilitzeu només sèries de televisió, anime. Perquè cada pel·lícula, dibuixos animats té el seu propi vocabulari únic. I cal escoltar durant molt de temps les paraules més habituals d'una llengua estrangera per recordar aquestes paraules. Per exemple, heu vist una pel·lícula sobre metges i heu memoritzat la paraula \"estetoscopi\" en una llengua estrangera. Després mireu una pel·lícula sobre dinosaures i s'oblida la paraula \"estetoscopi\". Com a resultat, heu perdut 10-30 segons.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>No totes les sèries de televisió són adequades per aprendre una llengua estrangera. Si aprens anglès americà, ignora totes les sèries de televisió amb accents britànics i italians. Això és el mateix que aprendre 2-3-4 idiomes estrangers al mateix temps. Primer heu d'aprendre anglès americà, després podreu aprendre fàcilment els accents britànics i indis.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>El meu mètode només utilitza un subtítol:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Els primers subtítols són els subtítols originals, que són traduïts per qualsevol traductor en línia (per exemple, la traducció automàtica de YouTube) a la vostra llengua materna. El traductor en línia de vegades té problemes de gramàtica. Però Online Translator fa una bona traducció de paraules, tenint en compte el context general.  Això ens estalvia d'endevinar la traducció de paraules entre 10 i 20 opcions del diccionari. I sobretot els teus intents inútils de recordar totes les opcions de traducció d'una paraula estrangera. És molt important que l'ordre de les paraules traduïdes al subtítol sigui gairebé el mateix que al vídeo original. I el més important, no pots llegir en una llengua estrangera: diccionaris, subtítols originals, llibres, si no has arribat al nivell de comprensió auditiva de canals de televisió estrangers.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Els segons subtítols són els subtítols originals. Utilitzeu-los, per exemple, per a les proves d'accés internacionals.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Abans d'aprendre una llengua estrangera, tria sèries de televisió amb una gran densitat de diàlegs. Si es tracta d'una sèrie de televisió desconeguda, mireu-la una mica en la vostra llengua materna per avaluar la qualitat, la complexitat i la densitat del diàleg de la sèrie de televisió.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>La taula mostra les sèries de televisió que vaig utilitzar per aprendre anglès. Intenta reduir el nombre de transicions de sèries de televisió simples a canals de televisió complexos. Però augmenta gradualment la dificultat de les sèries de televisió perquè no hi hagi massa paraules noves i regles gramaticals.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Vocabulari.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramàtica.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Discurs.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Nivell d'entrada.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Sèrie de televisió Alf, Amics.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Sèrie de televisió Alf i els seus amics.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Nivell mitjà.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Sèrie de televisió American Dad, Family Guy, How I Met Your Mother.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sèrie Dos homes i mig.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>sèrie Dos homes i mig.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Alt nivell.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Sèrie de televisió Els Simpson, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Comprensió auditiva fluïda dels canals de televisió.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Si no has trobat cap sèrie o anime en l'idioma estranger desitjat, fes servir qualsevol vídeo amb subtítols (Youtube, Netflix, intel·ligència artificial).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>No cal veure sèries de televisió des del principi fins a l'última temporada, ni entendre completament les sèries de televisió d'oïda. De vegades mira sèries de televisió més complexes o canals de televisió estrangers; si enteneu el significat general dels diàlegs, passeu al següent nivell de complexitat de la sèrie de televisió. Per exemple, després de quatre temporades d'Amics, comenceu a entendre la major part del diàleg de The Big Bang Theory, i després passeu a veure The Big Bang Theory. I si després de cinc temporades de Els Simpson, heu començat a entendre els comentaristes polítics de la CNN, passeu al nivell més alt...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Estava avorrit d'aprendre una llengua estrangera amb l'ajuda d'una sèrie de televisió, així que vaig veure simultàniament 3-5 sèries de televisió d'igual complexitat, canviant entre elles cada 2-5 minuts. Per exemple, la sèrie de televisió \"Two and a Half Men\" té la mateixa complexitat que la sèrie de televisió \"Friends\" i \"American Dad\" és aproximadament igual a \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivell \"Caos\". En l'aprenentatge d'una llengua estrangera, només els primers 2-3 mesos són difícils.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Heu de triar la sèrie de televisió més fàcil per aprendre idiomes estrangers. En aquest nivell, no entenem on es troben l'inici i el final de les paraules en parla estrangera. Si enteneu un petit diàleg en una sèrie de televisió, assegureu-vos de continuar mirant la sèrie de televisió, no cal que cerqueu totes les paraules que no enteneu al diccionari. Si no enteneu el diàleg, rebobineu el vídeo 1-2-3 vegades. Dividiu els diàlegs llargs en segments d'1 o 2 segons, com ara quan l'actor fa una pausa o respira. El següent és el següent algorisme:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Has entès el diàleg després d'1-2-3 repeticions?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Sí. Seguim mirant la sèrie de televisió.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>No. Seguim l'algorisme.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Sovint escoltes una paraula incomprensible en una parla estrangera que forma una paraula o mitja paraula o diverses paraules en una parla estrangera? Aquesta pot ser una paraula estàndard (\"taula\", \"nosaltres\", \"brut\", \"fer\") o una paraula que està modificada per una regla gramatical (\"més verd\", \"fet\", \"la meva\"). Memoritza les paraules com una paraula utilitzada en una situació específica, i no com una paraula en la forma \"verb passat irregular\".</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>El mateix error passa aquí quan memoritzeu tots els números alhora. I quan intentes dir el número \"5\", et veus obligat a comptar des del número \"1\" fins al nombre \"5\".  Cada número s'ha de memoritzar per separat; trobareu els números \"0\" i \"1\" el primer mes d'aprenentatge d'una llengua estrangera com a nombres més habituals, i el número \"9\" us trobarà un parell de mesos més tard. Les paraules \"jo\", \"la meva\", \"cadira\", \"jo\" són quatre paraules diferents, no cal agrupar-les.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Trieu només les paraules més habituals per memoritzar en parla estrangera. Després del primer intent de recordar una paraula a la vostra memòria, si en 15 minuts no torneu a trobar aquesta paraula en una sèrie de televisió, oblidareu aquesta paraula. Després del segon intent de recordar una paraula, tindreu aproximadament 1 hora per trobar aquesta paraula en una sèrie de televisió, el tercer intent és de 8 hores, el quart intent és de 24 hores. És a dir, aquesta paraula hauria d'aparèixer a les sèries de televisió amb prou freqüència com per no oblidar aquesta paraula. Si l'avió no supera els 180 quilòmetres per hora, no enlairarà mai.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Sí. Definitivament, heu sentit alguna paraula desconeguda en parla estrangera diverses vegades. Intenta trobar aquesta paraula al subtítol de la teva llengua materna. Si no esteu segur d'haver trobat la paraula correcta en un subtítol en la vostra llengua materna, ometeu aquesta paraula la propera vegada. Si n'esteu segur, escolteu la part del diàleg 1-2-3 vegades on es troba aquesta paraula per escoltar i recordar bé aquesta paraula. Si és una paraula molt comuna en parla estrangera, veureu aquesta paraula una i altra vegada. Després de cada trobada amb aquesta paraula, augmentarà el període d'emmagatzematge d'aquesta paraula a la vostra memòria. No facis cas a les paraules rares! Combat l'impuls de memoritzar totes les paraules en una llengua estrangera que no entens! No serveix de res! Si no trobeu cap sinònim per recordar una paraula en 10-20 segons, deixeu aquesta paraula per a la propera vegada.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>No. Avanceu més al llarg de l'algorisme.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Coneixes gairebé totes les paraules en una llengua estrangera, però no entens els diàlegs?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Sí. Això vol dir que el problema està relacionat amb la gramàtica. En 20-30 segons cal analitzar el diàleg de la sèrie de televisió, quines paraules estrangeres i com aquestes paraules formen una regla gramatical (\"Si..., llavors...\", \"Haurien d'haver...\", \".. va ser construït...\"). Si creus que això és massa difícil per a tu, salta aquest diàleg la propera vegada.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Si enteneu quines paraules estrangeres formen l'estructura gramatical d'un diàleg, avalueu amb quina freqüència us trobeu amb aquesta regla gramatical (\"jo faré\", \"tu no\"). Si creieu que poques vegades veieu una construcció gramatical com aquesta, no repetiu aquest diàleg en una sèrie de televisió. Si us sembla que sovint us trobeu amb aquestes expressions gramaticals, escolteu aquest diàleg a la sèrie de televisió unes quantes vegades més. Escolteu amb especial atenció les paraules en parla estrangera que formen una regla gramatical i recordeu-les com una paraula, una rima. Per exemple, com la pronunciació del vostre número de telèfon. \"1, 2, 3, 4, 5\" sona millor que \"5, 6, 2, 2\" o \"56, 22\". Heu d'escoltar \"5, 6, 2, 2\" durant molt de temps per automatitzar aquesta regla gramatical. \"Ell ha de\", \"Necessites perquè\" són dues paraules diferents.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>No. Llegeix el subtítol i segueix mirant la sèrie de televisió.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">La part més difícil s'ha acabat! Estem intentant parlar una llengua estrangera.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Si creieu que teniu prou nivell per veure sèries de televisió senzilles, només heu de mirar sèries de televisió durant 1-2 hores al dia per mantenir una llengua estrangera a la vostra memòria. Així, en 1-2 anys, arribareu a un nivell de comprensió dels canals de televisió. Però si voleu arribar ràpidament al nivell més alt, canviem una mica l'algorisme.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Heu d'escoltar constantment les paraules de la parla estrangera que formen la gramàtica d'una llengua estrangera. Però per això, el nombre d'episodis de sèries de televisió vistes disminueix i, per tant, el creixement del teu vocabulari s'atura. Com resoldre aquest problema?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Mira sèries de televisió desafiants per augmentar el teu vocabulari; No analitzis la gramàtica d'aquestes sèries de televisió; Dedica el 70% del teu temps a aquestes sèries de televisió.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Per estudiar gramàtica, utilitzeu sèries de televisió amb un nombre reduït de paraules desconegudes d'una llengua estrangera; no memoritzeu paraules quan mireu aquestes sèries de televisió; Dedica el 30% del teu temps a aquestes sèries de televisió.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>En aquest nivell pots entrenar la teva parla. Si no enteneu la llengua estrangera al nivell que voleu parlar, haureu de continuar aprenent vocabulari i gramàtica.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Al principi haureu de parlar sense terminacions de substantius, temps verbals, modismes.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Utilitzeu només paraules i regles gramaticals que recordeu durant els primers 2-3 segons!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>No utilitzeu llibres de text ni diccionaris!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>No et preocupis per la pronunciació correcta!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Per exemple, vols dir la frase \"Has d'anar a la botiga i comprar llet\":</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Tu. Allà. Molt\" és el teu primer intent de dir. A continuació, assenyaleu en direcció a la botiga i cap a les ampolles buides de llet.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Llet. Has de\" - el teu segon intent en una setmana.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Vostè. Ven. Botiga. Llet\" - en tres setmanes.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>No cal memoritzar paraules estrangeres desconegudes i regles gramaticals aquí!  Heu d'intentar dir la frase diverses vegades, després la diràs automàticament.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Felicitats! Ara ets un parlant nadiu. Escoltar la parla estrangera i parlar una llengua estrangera és processada pel teu cervell sense la participació de la teva ment conscient.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Quan arribeu al nivell de sèries de televisió difícils, no separeu les sèries per a la gramàtica i les sèries per al vocabulari. Mira sèries de televisió a la màxima velocitat, intenta fer una pausa menys per veure tantes sèries de televisió com sigui possible. Però cal entendre la major part dels diàlegs d'una sèrie de televisió per interessar-se. Memoritza només les paraules estrangeres més freqüents en diàlegs cada 2-5 minuts i analitza la gramàtica de les frases incomprensibles en una sèrie de televisió cada 3-10 minuts. Accelera constantment, intenta fer menys parades...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>El principal problema d'aquest nivell és que t'has d'obligar constantment a aprendre. Vols relaxar-te i veure sèries de televisió, però no pots fer-ho. Heu d'escoltar constantment amb atenció el discurs estranger quan mireu sèries de televisió.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Quan comenceu a entendre sèries de televisió complexes, de vegades activeu canals de notícies estrangers. Esteu preparat per passar al nivell més difícil: el nivell dels canals de televisió? Hauríeu d'entendre la major part del diàleg als canals de notícies estrangers.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Els primers dies estaràs en un estupor a causa del fet que no entens el discurs estranger als canals de televisió estrangers. Espera una mica. La majoria de les paraules estrangeres que no entens i que escoltes a la televisió són les que ja coneixes. Al cap d'una estona sentiràs que has començat a entendre. L'algoritme dels canals de televisió és el mateix que l'algoritme de les sèries de televisió complexes. No mireu canals de televisió lents o difícils, com ara \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>S'ha acabat l'aprenentatge de llengües estrangeres.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Prova matemàtica del meu mètode d'aprenentatge de llengües estrangeres.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Aprèn només una llengua estrangera alhora.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>No estudieu una llengua estrangera durant molt de temps.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Aprèn una llengua estrangera cada dia.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Les línies grogues són paraules oblidades. Com menys estudieu una llengua estrangera, més pendent de la corba, més paraules estrangeres oblideu (la durada d'una lliçó de llengua estrangera és de 2 hores, 1 hora i 30 minuts).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>La línia sòlida vermella és el vostre objectiu per aprendre 1000 paraules en 100 dies.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Línia de punts verda: durada de la lliçó 1 hora cada dia; memoritzar 1000 paraules en 150 dies (línia sòlida vermella + línia groga 1 hora).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Línia de punts blaus: la durada de la lliçó és de 0,5 hores cada dia; memoritzar 1000 paraules en 400 dies (línia sòlida vermella + línia groga 30 minuts).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplicacions</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplicacions d'autor per a l'ensenyament de la comprensió auditiva i l'expressió oral en qualsevol llengua estrangera.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplicació d'Android per practicar parlar en una llengua estrangera.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Més informació sobre l'aplicació</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Els principals problemes en l'aprenentatge</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Massa paraules innecessàries. Quan comenceu a aprendre, només cal que escolteu i utilitzeu les 100-300 paraules més habituals. Però a la vida normal, escoltes tota la llengua estrangera alhora. Per això, aprens lentament. El 70-80% de les paraules no són necessàries al principi; interfereixen amb el record de paraules importants. La nostra aplicació elimina les paraules innecessàries de la parla estrangera.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>És difícil trobar textos interessants. És difícil trobar llibres i llocs web en l'idioma que estàs aprenent. En aquesta aplicació podeu escoltar qualsevol llibre i lloc. Fins i tot es poden escriure en una tercera llengua que no coneixes gens.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Convenient per entrenar sobre la marxa. La millor manera de practicar la parla és caminant o de camí a la feina. Per evitar mirar la pantalla, podeu controlar l'aplicació mitjançant els botons dels auriculars, el telèfon, el ratolí Bluetooth, el comandament a distància o el joystick.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Preparant-se per a la feina</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Seleccioneu la mida del diccionari. Indica quantes paraules vols entrenar. Per exemple, de 100 a 300 paraules. Assegureu-vos d'activar la traducció d'IA. Sense ell, funcionarà un traductor habitual (Google o Bing), que no sap simplificar el text.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Seleccioneu la longitud de la frase. Especifiqueu les paraules mínimes i màximes que l'aplicació llegirà alhora. Per començar, és millor triar 2-5 paraules (o jeroglífics).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Seleccioneu idiomes. Indica la teva llengua materna i la llengua estrangera que estàs estudiant.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Configura els controls. Assigneu lliscars o botons al telèfon i als auriculars per a dues accions: pronunciar la frase actual en un idioma estranger; passa a la frase següent i veu-la en la teva llengua materna (aquesta és la millor manera de practicar).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Com entrenar</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Feu clic a qualsevol part del text d'un lloc web o d'un llibre. L'aplicació llegirà la primera frase en la vostra llengua materna.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Prova de dir aquesta frase en veu alta en l'idioma que estàs aprenent.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Feu clic al botó per escoltar aquesta frase en un idioma estranger. Compareu la vostra opció amb l'opció de l'IA.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Feu clic al botó següent. L'aplicació llegirà la següent frase en la vostra llengua materna.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Característiques de l'aplicació</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Obre llocs en pestanyes i fitxers des del dispositiu (FB2, EPUB, DOCX, TXT i arxius).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Llegeix text en llengües natives i estrangeres a diferents velocitats. Podeu frenar la parla estrangera per entendre-la millor.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Tradueix text mitjançant traductors integrats o mitjançant la IA de la vostra elecció.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Admet serveis compatibles amb OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Treballs en segon pla. Podeu apagar la pantalla, la lectura i la gestió de textos continuaran.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Admet el control de qualsevol botó: al telèfon, ratolí Bluetooth, comandament a distància o teclat.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Extensió de Chrome per practicar la comprensió auditiva de la parla estrangera.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Més informació sobre l'aplicació</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Els principals problemes en l'aprenentatge de llengües</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Al començament de l'entrenament, una persona hauria d'escoltar només les 100-300 paraules més habituals. Però en la parla normal s'escolten totes les paraules d'una llengua estrangera. Per això, l'aprenentatge és molt lent. Al principi, el 70-80% de les paraules no són necessàries. Només interfereixen en recordar les paraules principals. Per tant, la nostra aplicació elimina les paraules innecessàries de la parla.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Hi ha vídeos educatius on només s'escolten paraules senzilles. Però són molt avorrits i la gent deixa d'estudiar. Encara podeu trobar vídeos educatius interessants per als cinc idiomes més populars del món. Per a altres idiomes això és gairebé impossible. Però la gent vol aprendre idiomes a partir de qualsevol tipus de vídeo, com els que veuen cada dia.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Preparació</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Seleccioneu la mida del diccionari. Indica quantes paraules vols entrenar. Per exemple, de 100 a 300 paraules.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Activa la traducció d'IA. Això és imprescindible. Sense IA, la traducció habitual i l'actuació de veu de Google o Bing funcionaran.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Seleccioneu idiomes. Si us plau, indiqueu la vostra llengua materna i la llengua que esteu estudiant.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Estableix el pas de rebobinat. Seleccioneu el temps de retrocés i avançament. Per als principiants, la millor opció és 1 segon.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Com entrenar</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Feu clic a qualsevol part del text d'un lloc web o d'un llibre. L'aplicació llegirà la primera frase en la vostra llengua materna.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Prova de dir aquesta frase en veu alta en l'idioma que estàs aprenent.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Feu clic al botó per escoltar aquesta frase en un idioma estranger. Compareu la vostra opció amb l'opció de l'IA.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Feu clic al botó següent. L'aplicació llegirà la següent frase en la vostra llengua materna.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Suport</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">El llibre i el lloc web són gratuïts. Si el mètode us ha ajudat, parleu-ne als altres o escriviu a l'autor.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Llibre</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Com convertir-se en parlant nadiu d'idiomes estrangers en 4 mesos”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Contactes</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Idioma del lloc</h2>"
+    }
+  }
+}

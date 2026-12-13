@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "lt",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Eikite į knygų skyrius</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Knyga</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Programos</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Palaikymas</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kaip per 4 mėnesius tapti gimtąja užsienio kalba</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Greičiausias būdas mokytis užsienio kalbų.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Pagrindinė metodo idėja yra greitai pasiekti garsinį televizijos kanalų supratimą, suprasti bendrą prasmę, neanalizuojant detalių. Visa knyga yra žemiau: spustelėkite skyrių, kad jį išplėstumėte.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Skaityti knygą</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Autoriaus paraiškos</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Palaikykite autorių</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Knyga</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Greičiausias būdas mokytis užsienio kalbų.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Pagrindinė mano metodo mintis – greitai pasiekti garsinį televizijos kanalų supratimą, suprasti bendrą prasmę, nesuvokiant detalių. You don't learn a foreign language, you become a native speaker of a foreign language. Television channels have high speed and high density of spoken language, which will allow you to achieve maximum grammar and vocabulary. At this level, a foreign language is maintained and developed effortlessly. And your goal is to reach this level, otherwise learning a foreign language will take forever.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Kitas žingsnis – kiekvieną dieną žiūrėti kuo daugiau serialų, filmų ir televizijos laidų, stengiantis suprasti svetimos kalbos detales. Per šešis mėnesius suprasite iki 80 procentų užsienio kalbos.  Dar po kelerių metų svetimos kalbos suprasite iki 95 proc. Iš klausos supratus užsienio televizijos kanalus, bus nesunku išmokti skaityti, rašyti ir kalbėti užsienio kalba.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Neskaitykite knygų ar subtitrų užsienio kalba, jei nesuprantate užsienio kalbos iš klausos.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Knygos, subtitrai yra šnekamoji kalba, paverčiama iš klausos sistemos į regėjimo sistemą. Tai tarsi kvapą ir skonį paverčia tekstu: „Bananas yra bulvės ir cukrus“. Rašytinė kalba yra vienas iš sakytinės kalbos suspaudimo ir perdavimo būdų, todėl išmokti užsienio kalbos tokiu būdu neįmanoma. Pavyzdžiui, palyginkite mažo dialogo dydžius filme, kurį išsaugojote kaip vaizdo failą, garso failą ir tekstinį failą. Skirtumas tarp šių failų yra tūkstančius kartų – ar manote, kad tai nereikalinga informacija?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Pavyzdžiui, frazė „Ką veiki šiandien? tai vienintelis būdas tai parašyti. Šnekamojoje kalboje ši frazė turi tūkstančius tarimų. Tai priklauso nuo gimtoji kalbančiųjų savybių:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Gimtoji kalba</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Gyvenamoji vieta</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Socialinė padėtis</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Kalbos defektai, ligos</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Žmogus yra ribojamas savo gimtosios kalbos spektro, tai yra, jis kalba ir girdi tam tikrais garso dažniais. Atitinkamai, tik tokiais dažniais jis gali girdėti užsienio kalbas ir kalbėti užsienio kalbomis.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingvistika sumažina begalinę šnekamąją kalbą iki nedidelio skaičiaus žodžių ir gramatinių taisyklių. Tuo pačiu metu kalbotyra specialiai apsunkina rašytinę kalbą, o tai dar labiau atitolina nuo pradinės šnekamosios kalbos.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Kas yra hieroglifinis raštas? Tai yra tada, kai žodžio rašyba ir jo transkripcija skiriasi vienas nuo kito. Ir pasirodo, kad anglų ir arabų kalbos taip pat iš dalies yra hieroglifiniai raštai, kaip ir kinų kalba. Kaip įmanoma tokiu būdu išmokti užsienio kalbą?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Svetimšales raides galite skaityti kaip norite, pavyzdžiui, raidę „A“ kaip raidę „B“, raidę „B“ kaip „274“, raidę „C“ kaip „ABC“ ir pan.! Bet tai netrukdys suprasti rašytinės užsienio kalbos. Tokiu būdu sukuriate savo užsienio kalbos versiją, tačiau jei norite bendrauti su gimtąja užsienio kalba, negalėsite vienas kito suprasti. Taip atsitinka, pavyzdžiui, jei mokotės užsienio kalbos pasitelkę vadovėlius, vadovėlius, kur užsienio kalbos fonetiką apytiksliai apibūdina gimtosios kalbos garsai.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Ar įmanoma treniruoti raumenis tiesiog protiškai? Kodėl manote, kad tokiu būdu galima išmokti suprasti svetimą kalbą iš klausos (ausų būgnelių judėjimas). Arba išmokti kalbėti užsienio kalba (lūpų ir liežuvio raumenų judėjimas)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Tikra „užsienio kalba“ reiškia girdėti „svetimą kalbą“ ir būtinai matyti „svetimą kalbą“. Jei klausaisi tik užsienio kalbos, bet nematai viso konteksto, vadinasi, tiksliai nežinai, kas vyksta. Iš knygos neva viską atspėti, bet visko aprašyti neįmanoma. Iškyla problema, kaip iš kelių variantų pasirinkti teisingą svetimžodžio vertimą.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jei mokotės užsienio kalbos per televizijos serialus su subtitrais užsienio kalba, tai iš tikrųjų vienu metu mokotės dviejų skirtingų užsienio kalbų – rašytinės ir šnekamosios. O kadangi žmogaus regėjimo sistema yra dešimt kartų galingesnė už klausos sistemą, svetimžodį prisimenate kaip kelių svetimų raidžių paveikslėlį, o garsinį žodį šis paveikslas slopina. Todėl labai lengva išmokti skaityti užsienio kalba, o klausytis televizijos serialų užsienio kalba neįmanoma.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kokius svetimžodžius turėtumėte įsiminti dabar, kuriuos vėliau, o kurių niekada neturėtumėte įsiminti.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Sunkiausias dalykas mokantis užsienio kalbos yra žodynas. Beveik visus svetimžodžius, kuriuos bandėte prisiminti, po kurio laiko pamirštate. To priežastis labai paprasta, pagrindinė smegenų supergalia – pamiršti. Jūsų gimtoji kalba taip pat nuolat pamirštama ir atgimsta, nes jūs nuolat klausotės, kalbate ir mąstote gimtąja kalba. Tai yra, kuo mažiau klausote, kalbate ir galvojate savo gimtąja ar užsienio kalba, tuo mažesnis jūsų žodynas.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Pirmą kartą svetimo žodžio prisiminti neįmanoma! Kiekvienas bandymas įsiminti svetimžodį (maždaug 5-30 sekundžių vienam žodžiui) arba išgirdus šį svetimžodį filmuose ar tekstuose (mažiau nei sekundę vienam žodžiui) pailgina žodžio „saugojimo laiką“ atmintyje.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Pirmasis bandymas prisiminti svetimą žodį - svetimžodžio „saugojimo laikas“ jūsų atmintyje yra apie 15 minučių (žr. Vikipediją „Ebbinghauso kreivė“).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Antras bandymas įsiminti svetimžodį arba pirmas svetimžodžio atpažinimas filme ar tekste.. 1 val.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Trečias bandymas įsiminti svetimžodį arba antras svetimžodžio atpažinimas filme ar tekste.. 8 val.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Ketvirtas bandymas įsiminti svetimžodį arba trečias svetimžodžio atpažinimas filme ar tekste.. 24 val.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Atkreipkite dėmesį į skirtumą, kiek laiko užtrunka įsiminti vieną svetimą žodį ir kiek laiko užtrunka kartoti šį svetimžodį vieną kartą. Skirtumas 100 kartų, bet efektas tas pats!!! Todėl norint negaišti laiko įsiminti svetimžodžius, reikėtų nuolatos peržiūrėti savo žodyną. Kas gali būti geriau už TV naujienų kanalus, kurie kartoja 100–300 žodžių per minutę?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Kodėl kortelės su svetimais žodžiais yra nenaudingos? Tarkime, norite prisiminti svetimą žodį „papaya“. Kasdien perskaitai ir girdi tūkstantį svetimžodžių. Šio žodžio dažnis tekste yra kartą per 20 000 žodžių, tai yra, šį žodį pamatysite kartą per tris savaites ir pamiršite šį žodį po 15 minučių. Kiek tokių žodžių turite? Beveik viskas...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Štai kodėl po daugelio užsienio kalbos studijų metų jūsų žodyną sudaro kelios dešimtys žodžių. Bet jei žiūrite televizijos kanalus 100–200 žodžių per minutę greičiu kelias valandas per dieną, galite prisiminti tokius retus žodžius kaip „papaja“.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Pasirodo, kad kiekvienas žodis turi savo greitį, kai mokate šį žodį įsiminti. Jei jūsų klausymo supratimo greitis yra mažesnis, šį žodį tikrai pamiršite.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kaip teisingai ir greitai išmokti svetimą žodį.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Pavyzdžiui, norisi prisiminti svetimą žodį „paukštis“. Jūsų gimtąja kalba šis svetimžodis maždaug skamba kaip „medis“, „raudonas“, „ratas“. „Paukštis“ ir „medis“ nėra pakankamai geri variantai norint įsiminti žodį. Dar vienas bandymas. Jums atrodo, kad šis svetimžodis jūsų gimtąja kalba skamba maždaug kaip žodžiai „darbas“, „vištiena“. „Vištiena“ – puiki galimybė įsiminti svetimą žodį.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Atrodo, kad ne užsienio kalbos mokaisi, o gimtąją kalbą plečiate sinonimais. Ir tada, pakeisdamas savo vidinį dažnį, jūs pereinate nuo gimtosios kalbos į užsienio kalbą, lygiai taip pat, kaip iš gimtosios kalbos pereinate prie nepadorios kalbos.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Kaip atsakytumėte į klausimą \"ha ha ha?\" (tam tikros užsienio kalbos dažnis)? Manau, kad jūsų atsakymas būtų „la la la“.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramatika neleidžia mokytis užsienio kalbos.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Turite savarankiškai analizuoti užsienio kalbą ir įsiminti kiekvieną „gramatinę taisyklę“ kaip vieną žodį. Labai svarbu, kad nebūtų gramatikos: būdvardžiai, daiktavardžiai, dvidešimt penkta pasyvioji būsimo laiko forma. Kai apibrėžiate žodį „darbas“ kaip veiksmažodį, perkraunate save nereikalinga informacija, kuri neleidžia mokytis užsienio kalbos. Jūsų tikslas yra ne įsiminti gramatikos taisyklę, o treniruotis tol, kol ji taps visiškai automatizuota, kaip jūsų gimtąja šnekamoji kalba.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramatika yra pseudomokslas. Pavyzdžiui, jei šnekamojoje kalboje skaičius „5“ dažnai randamas po skaičiaus „26“, tai yra gramatikos taisyklė. Jei po skaičiaus „26“ yra kitas skaičius, tai yra išimtis arba idioma. Todėl gramatika apibūdina tik 5-10% šnekamosios kalbos. Tai yra, gramatika yra matematika, susidedanti iš dvidešimties iki trisdešimties skaitmenų (a, m, s...), bet čia du kart du nelygu keturi.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Jei atsitiks neįsivaizduojamas dalykas ir atsiminsite visą gramatiką, negalėsite bendrauti su gimtakalbiais. Ar matėte, kaip lėtai žmonės kalba naudodamiesi gramatikos knygelėmis? Taip yra todėl, kad jų smegenų procesoriai yra perkrauti gramatinėmis taisyklėmis. Kodėl šie žmonės vėliau kalba be pauzės? Nes jie pamažu automatizuoja užsienio kalbos gramatiką. „Repas“, „Rimavimas“ „MCing“. „La-la-la“. Kam išmokti mintinai visą užsienio kalbos matematiką. Galite pradėti rimuoti iš karto, palaipsniui didindami gramatikos taisyklių sudėtingumą.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Vienu metu išmokite tik vieną užsienio kalbą.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Nebūk godus! Nemokykite dviejų ar daugiau užsienio kalbų vienu metu, kitaip neišmoksite nė vienos kalbos. Pavyzdys:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Jei išmoksite dvi užsienio kalbas paeiliui, kiekvienai užsienio kalbai skirsite šešis mėnesius.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Jei vienu metu studijuosite dvi užsienio kalbas, tam skirsite 2 metus. Jei tuo pačiu metu mokysitės dvi užsienio kalbas, tam skirsite 2 metus (vienu metu mokomų užsienio kalbų skaičius yra dviejų galia).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Kiekvieną dieną turėtų būti 5-10 pamokų po 10-5 minutes.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Iš viso užsiėmimų trukmė turėtų būti valanda ar daugiau kiekvieną dieną! Pasiekite minimalius intervalus tarp pamokų. Kuo ilgesnė pauzė tarp klasių, tuo daugiau svetimžodžių pamirštama (žr. Vikipediją „Ebbinghauso kreivė“). 10 pamokų po 5 minutes yra geriau nei 5 pamokos po 10 minučių. Kuo ilgesnės pamokos, tuo prastesnis jūsų produktyvumas... Pamokos trukmę ribokite iki ne daugiau 10-15 minučių. Jei viršijote laiko limitus, būtinai nutraukite pamoką ir eikite valgyti, atsipalaiduoti ir žaisti. Minimali pamokos trukmė neribojama, pavyzdžiui, eikite į tualetą ir tuo pačiu metu ten žiūrėkite mėgstamus serialus. Pavyzdys:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Kartą per savaitę turite dviejų valandų trukmės užsienio kalbos pamoką. Tarkime, kad per vieną pamoką išmokote atmintinai 100 žodžių. Ebbinghauso kreivė skaičiuoja, kad po savaitės galėsite prisiminti apie 10-20 žodžių. Tačiau dėl jūsų bandymo vienu metu įsiminti per daug svetimžodžių ir labai ilgos pamokos, galėsite atsiminti tik 0–5 žodžius.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Kiekvieną dieną turite penkias penkių minučių pamokas. Per dieną įsimenate 15 naujų svetimžodžių ir kartojate svetimžodžius iš ankstesnių pamokų. Taigi per savaitę atsiminsite 100 svetimžodžių.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Visos užsienio kalbos turi tą patį sunkumą.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Kitas nuostabus mano metodo efektas yra tas, kad visos užsienio kalbos turi vienodą sunkumą. kinų = anglų = rusų = turkų ir pan. Pabandykime paskaičiuoti:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Žodžių skaičius visomis užsienio kalbomis yra beveik vienodas.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Europos ir Azijos kalbų sudėtingumas beveik toks pat.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Mano patirtis rodo, kad neišsilavinę žmonės greičiau išmoksta užsienio kalbas.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Kuo Rytų kalbos yra sunkesnės nei kitos? Rašymas! Europos kalbose kiekvienas garsas turi savo raidę, o kinų kalboje kiekvienas žodis turi savo simbolį, kuris yra tūkstantį kartų sudėtingesnis. Net ir studijuojant „lengvąsias“ Europos kalbas, skaitymas užsienio kalba visiškai slopina klausymosi supratimą; mokantis kinų kalbos viskas virsta košmaru...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Kaip galima kalbėti užsienio kalba, bet nesuprasti užsienio kalbos iš klausos?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Ar girdėjote, kaip neįprastai kalba žmonės, gimę kurčiai? Nors jie kontroliuoja kiekvieną savo liežuvio, lūpų judesį, kvėpavimą, kad kiekvienas garsas, raidė, žodis būtų „teisingai“ ištartas. Bet jie niekada negirdėjo kalbos! Todėl nemėginkite kalbėti užsienio kalba, kol nesuprantate šios užsienio kalbos iš klausos. Kvaili žmonės, naudodami gramatines formules, sukuria paradoksą, kai žmogus moka „susikalbėti“ užsienio kalba, bet iš klausos nesupranta svetimos kalbos.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Ar tikrai reikia teisingo tarimo užsienio kalba? Jei taip, klausykitės ir daug kalbėkite užsienio kalba, o jūsų smegenys sureguliuos jūsų tarimą. Kodėl kalbate savo gimtąja kalba be akcento?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Skaityti knygas garsiai norint pagerinti tarimą užsienio kalba yra nuobodu.  Ir dainos yra geriausias pasirinkimas! Ištarimui praktikuoti pasirinkau repą. Kuo garsiau, tuo geriau. Nereikia daug dainų išmokti atmintinai. Tereikia įsiminti vieną ar dvi dainas užsienio kalba, nes laviname liežuvį ir lūpas tarti užsienio kalbos fonemas.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Kodėl reikia matyti žmogų, kalbantį užsienio kalba?  Kai matai kalbėtojo judesius, tau lengviau suprasti jo kalbą. Vėliau, kai bandysite kalbėti svetima kalba, nejučiomis kartosite šiuos kalbėtojo judesius.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Negirdi arba sunkiai girdi kai kurias užsienio kalbos fonemas?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Ar jums sunku išgirsti kai kurias užsienio kalbos raides ar žodžius? Nesijaudinkite, tai netrukdys jums mokytis užsienio kalbos. Atkreipkite dėmesį, pavyzdžiui, kaip jūs pats iškraipote savo gimtąją kalbą. Nesimokyk užsienio kalbos fonetikos.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Ar matėte įdomų eksperimentą su tekstu, kai visos žodžių raidės yra atsitiktinės, išskyrus pirmąją ir paskutinę raides? Bet tekstas vis tiek suprantamas! Taip atsitinka ir mokantis užsienio kalbos. Kai kurias užsienio kalbos raides girdi iš karto, kai kurias – tik po kelių mėnesių.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Kai kurios kalbos turi kelis o, pavyzdžiui, vietnamiečių. Arba kelios raidės „s“, kaip, pavyzdžiui, rusų kalba. Kaip paaiškinti skirtumą tarp jų? Vienintelė išeitis – ilgai žiūrėti ir klausytis užsienio kalbos.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Ar norėtumėte išmokti remontuoti savo automobilį? Remontuoti automobilį reikia retai, o išmokti reikia daug laiko. Todėl verčiau kreiptis į autoservisą. Ar nori išmokti rašyti? Ar gali bent rašyti kaip dirbtinis intelektas? Ne..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Kokio lygio užsienio kalbos reikia valytojai ir vertėjui?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Kokio lygio užsienio kalbos jums reikia? Ar norite dirbti sinchroniniu vertėju Kinijoje ar keliauti po Prancūziją? Galbūt norite nustebinti visus savo tobulu tarimu, 100 milijonų žodžių žodynu? Jei jums reikia užsienio kalbos kasdieniam bendravimui, mokymai ir palaikymas neužims daug laiko.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Jei norite trumpam padirbėti Saudo Arabijoje ar Kinijoje, kam jums reikia arabų ar kinų? Kam leisti šešis mėnesius mokytis užsienio kalbos, jei užsienio kalbos reikia tik vienerius metus?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Jei netrukus ketinate išvykti į užsienį ilgam laikui, kuo labiau lavinkite užsienio kalbos supratimą klausymu. Likus keliems mėnesiams iki išvykimo į kitą šalį, suaktyvinkite savo užsienio kalbą.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Jei ketinate išvykti po 1–2 metų, taip pat kiek įmanoma lavinkite užsienio kalbos supratimą iš klausymosi. O kai pasieksite norimą užsienio kalbos lygį, tuomet turite išlaikyti užsienio kalbą atmintyje televizijos kanalų pagalba (budėjimo režimas). Taip pat, likus keliems mėnesiams iki išvykimo į kitą šalį, suaktyvinkite savo kalbą.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Amžiaus riba 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Teiginys, kad vaikai užsienio kalbą išmoksta greičiau nei suaugusieji, yra nesąmonė. Suaugusieji greičiau analizuoja gramatiką ir greičiau įsimena svetimžodžius. Manau, dėl to vaikai iki 14-15 metų neturėtų mokytis užsienio kalbų. Vaikai savo gimtosios kalbos aplinkoje praleidžia 7–10 metų, kad pasiektų tokį lygį, kokį suaugusieji pasiekia per šešis mėnesius. Jei tėvai ar bendraamžiai nėra gimtoji kalba, vaikai nemokės užsienio kalbos. Nekankinkite savo vaikų užsienio kalbomis! Jei nesate tikri, kad jūsų vaikai ketina mokytis ar dirbti kitoje šalyje, neverskite jų mokytis užsienio kalbos.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Žodyno, gramatikos, klausymosi užsienio kalba ir kalbėjimo užsienio kalba lavinimo algoritmai.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jei norite išmokti užsienio kalbą, nenaudokite filmų, podcast'ų, naudokite tik serialus, anime. Nes kiekvienas filmas, animacinis filmas turi savo unikalų žodyną. Ir jūs turite ilgai klausytis dažniausiai pasitaikančių užsienio kalbos žodžių, kad prisimintumėte šiuos žodžius. Pavyzdžiui, žiūrėjote filmą apie gydytojus ir mintinai išmokote žodį „stetoskopas“ užsienio kalba. Tada pažiūri filmą apie dinozaurus, o žodis „stetoskopas“ pamirštamas. Dėl to jūs praradote 10-30 sekundžių.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Ne visi serialai tinka mokytis užsienio kalbos. Jei mokaisi Amerikos anglų kalbos, nekreipk dėmesio į visus TV serialus su britų ir italų akcentais. Tai tas pats, kas mokytis 2-3-4 užsienio kalbų vienu metu. Pirmiausia reikia išmokti Amerikos anglų kalbą, tada nesunkiai išmoksite britų ir indų akcentus.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Mano metodas naudoja tik vieną paantraštę:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Pirmieji subtitrai yra originalūs subtitrai, kuriuos bet kuris internetinis vertėjas išverčia (pavyzdžiui, automatinis vertimas iš YouTube) į jūsų gimtąją kalbą. Internetinis vertėjas kartais turi problemų su gramatika. Tačiau internetinis vertėjas gerai išverčia žodžius, atsižvelgdamas į bendrą kontekstą.  Tai neleidžia mums atspėti žodžių vertimo iš 10–20 žodyno variantų. Ir ypač jūsų nenaudingi bandymai prisiminti visas svetimo žodžio vertimo galimybes. Labai svarbu, kad išverstų žodžių tvarka subtitruose būtų beveik tokia pati kaip ir originaliame vaizdo įraše. O svarbiausia – negalite skaityti užsienio kalba: žodynų, originalių subtitrų, knygų, jei nepasiekėte užsienio televizijos kanalų klausymo supratimo lygio.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Antrieji subtitrai yra originalūs subtitrai. Naudokite juos, pavyzdžiui, tarptautiniams stojamiesiems egzaminams.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Prieš mokydamiesi užsienio kalbos, rinkitės televizijos serialus su dideliu dialogo tankiu. Jei tai nežinomas serialas, žiūrėkite jį šiek tiek savo gimtąja kalba, kad įvertintumėte serialo dialogo kokybę, sudėtingumą ir tankumą.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Lentelėje rodomi serialai, kuriais mokiausi anglų kalbos. Stenkitės sumažinti perėjimų nuo paprastų televizijos serialų prie sudėtingų televizijos kanalų skaičių. Tačiau palaipsniui didinkite televizijos serialų sudėtingumą, kad nebūtų per daug naujų žodžių ir gramatikos taisyklių.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Žodynas.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Kalba.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Pradinis lygis.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serialas Alfas, draugai.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serialas Alfas ir draugai.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Vidutinis lygis.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serialas „Amerikietis tėtis“, „Šeimos vaikinas“, „Kaip aš sutikau tavo motiną“.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serialas Du su puse vyro.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serialas Du su puse vyro.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Aukštas lygis.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serialas „Simpsonai“, „Didžiojo sprogimo teorija“.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Sklandus televizijos kanalų klausymo supratimas.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Jei neradote serialo ar anime norima užsienio kalba, naudokite bet kokį vaizdo įrašą su subtitrais (Youtube, Netflix, dirbtinis intelektas).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Nereikia žiūrėti televizijos serialų nuo pat pradžių iki paskutinio sezono arba visiškai suprasti televizijos serialus iš klausos. Kartais žiūrėkite sudėtingesnius televizijos serialus ar užsienio televizijos kanalus; jei suprantate bendrą dialogų prasmę, pereikite į kitą televizijos serialo sudėtingumo lygį. Pavyzdžiui, po keturių „Draugų“ sezonų pradedate suprasti didžiąją dalį „Didžiojo sprogimo teorijos“ dialogo, tada pereinate prie „Didžiojo sprogimo teorijos“ žiūrėjimo. Ir jei po penkių „Simpsonų“ sezonų pradėjote suprasti CNN politikos apžvalgininkus, pereikite prie aukščiausio lygio...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Man buvo nuobodu mokytis užsienio kalbos vieno televizijos serialo pagalba, todėl vienu metu žiūrėjau 3-5 vienodo sudėtingumo televizijos serialus, keisdamas juos kas 2-5 minutes. Pavyzdžiui, televizijos serialas „Du su puse vyro“ savo sudėtingumu prilygsta televizijos serialui „Draugai“, o „Amerikietis tėtis“ yra maždaug lygus „Šeimos vyrukui“.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Lygis „Chaosas“. Mokantis užsienio kalbos sunkūs tik pirmi 2-3 mėnesiai.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Turėtumėte pasirinkti lengviausią serialą mokytis užsienio kalbų. Šiame lygyje mes nesuprantame, kur yra svetimos kalbos žodžių pradžia ir pabaiga. Jei suprantate nedidelį dialogą televizijos seriale, būtinai toliau žiūrėkite televizijos serialą, nereikia ieškoti visų nesuprantamų žodžių žodyne. Jei nesuprantate dialogo, atsukite vaizdo įrašą 1–2–3 kartus. Padalinkite ilgus dialogus į 1–2 sekundžių segmentus, pavyzdžiui, kai aktorius daro pauzę arba atsikvėpia. Toliau pateikiamas toks algoritmas:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ar supratote dialogą po 1-2-3 pakartojimų?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Taip. Mes ir toliau žiūrime serialus.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ne. Mes laikomės algoritmo.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Ar dažnai svetimoje kalboje girdite nesuprantamą žodį, kuris svetimoje kalboje sudaro žodį ar pusę žodžio ar kelis žodžius? Tai gali būti standartinis žodis („stalas“, „mes“, „nešvarus“, „daryk“) arba žodis, pakeistas gramatikos taisyklėmis („žaliau“, „atlikta“, „mano“). Įsiminkite žodžius kaip žodį, vartojamą konkrečioje situacijoje, o ne kaip žodį „netaisyklingo būtojo laiko veiksmažodžio“ forma.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Ta pati klaida nutinka ir čia, kai vienu metu įsimenate visus skaičius. O kai bandai pasakyti skaičių „5“, esi priverstas skaičiuoti nuo skaičiaus „1“ iki skaičiaus „5“.  Kiekvienas skaičius turi būti įsimenamas atskirai; pirmą mėnesį mokantis užsienio kalbos kaip dažniausiai pasitaikančius skaičius susidursite su skaičiais „0“ ir „1“, o po poros mėnesių – skaičius „9“. Žodžiai „aš“, „mano“, „kėdė“, „aš“ yra keturi skirtingi žodžiai, jų grupuoti nereikia.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Pasirinkite tik dažniausiai įsimenamus žodžius užsienio kalboje. Po pirmojo bandymo prisiminti žodį atmintyje, jei per 15 minučių daugiau nebesutiksite šio žodžio televizijos seriale, pamiršite šį žodį. Po antrojo bandymo prisiminti žodį turėsite maždaug 1 valandą, kad susidurtumėte su šiuo žodžiu seriale, trečiasis bandymas yra 8 valandos, ketvirtas bandymas - 24 valandos. Tai yra, šis žodis televizijos serialuose turėtų pasirodyti pakankamai dažnai, kad šio žodžio nepamirštumėte. Jei lėktuvas nepakels didesnio nei 180 kilometrų per valandą greičio, jis niekada nepakils.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Taip. Neabejotinai kelis kartus girdėjote svetimoje kalboje kokį nors nežinomą žodį. Pabandykite rasti šį žodį paantraštėje savo gimtąja kalba. Jei nesate tikri, kad savo gimtosios kalbos paantraštyje radote tinkamą žodį, kitą kartą praleiskite tą žodį. Jei esate tikri, 1-2-3 kartus klausykite dialogo dalies, kurioje yra šis žodis, kad gerai išgirstumėte ir atsimintumėte šį žodį. Jei tai tikrai dažnas žodis svetimoje kalboje, tuomet šį žodį pamatysite vėl ir vėl. Po kiekvieno susidūrimo su šiuo žodžiu šio žodžio saugojimo laikas jūsų atmintyje pailgės. Nekreipk dėmesio į retus žodžius! Kovokite su noru įsiminti visus žodžius užsienio kalba, kurių nesuprantate! Tai nenaudinga! Jei per 10–20 sekundžių negalite rasti sinonimo, kad prisimintumėte žodį, palikite šį žodį kitam kartui.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ne. Eikite toliau pagal algoritmą.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Žinote beveik visus žodžius užsienio kalba, bet nesuprantate dialogų?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Taip. Tai reiškia, kad problema yra susijusi su gramatika. Per 20-30 sekundžių reikia išanalizuoti dialogą televizijos seriale, kokie svetimžodžiai ir kaip šie žodžiai sudaro gramatinę taisyklę („Jei..., tai..“, „Jie turėjo turėti..“, „.. buvo pastatyta..“). Jei manote, kad tai jums per sunku, kitą kartą praleiskite šį dialogą.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Jei suprantate, kurie svetimžodžiai sudaro dialogo gramatinę struktūrą, įvertinkite, kaip dažnai susiduriate su šia gramatikos taisykle („Aš padarysiu“, „tu nedarysi“). Jei manote, kad retai matote tokią gramatinę konstrukciją, nekartokite šio dialogo televizijos seriale. Jei jums atrodo, kad dažnai susiduriate su tokiomis gramatinėmis išraiškomis, klausykite šio dialogo televizijos seriale dar keletą kartų. Ypač atidžiai klausykite svetimos kalbos žodžių, kurie sudaro gramatikos taisyklę, ir prisiminkite juos kaip vieną žodį, rimą. Pavyzdžiui, jūsų telefono numerio tarimas. „1, 2, 3, 4, 5“ skamba geriau nei „5, 6, 2, 2“ arba „56, 22“. Norėdami automatizuoti šią gramatikos taisyklę, turite ilgai klausytis „5, 6, 2, 2“. „Jis turi“, „Tau reikia, nes“ yra du skirtingi žodžiai.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ne. Perskaitykite subtitrus ir toliau žiūrėkite serialą.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Sunkiausia dalis baigėsi! Stengiamės kalbėti užsienio kalba.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Jei manote, kad turite pakankamai lygio žiūrėti paprastus serialus, tiesiog žiūrėkite serialus 1-2 valandas per dieną, kad atmintyje išlaikytumėte užsienio kalbą. Taigi per 1-2 metus pasieksite televizijos kanalų supratimo lygį. Bet jei norite greitai pasiekti aukščiausią lygį, tada šiek tiek pakeiskime algoritmą.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Turite nuolat klausytis užsienio kalbos žodžių, kurie sudaro užsienio kalbos gramatiką. Tačiau dėl to mažėja žiūrimų televizijos serialų serijų skaičius, todėl jūsų žodynas sustoja. Kaip išspręsti šią problemą?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Žiūrėkite sudėtingus TV serialus, kad padidintumėte savo žodyną; Neanalizuokite šių TV serialų gramatikos; Praleiskite 70% savo laiko šiems TV serialams.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Norėdami mokytis gramatikos, naudokite televizijos serialus su nedideliu skaičiumi nežinomų užsienio kalbos žodžių; žiūrėdami šiuos televizijos serialus neįsiminkite žodžių; Praleiskite 30% savo laiko šiems TV serialams.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Šiame lygyje galite lavinti savo kalbą. Jei nesuprantate užsienio kalbos tokiu lygiu, kokiu norite kalbėti, turėsite toliau mokytis žodyno ir gramatikos.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Pradžioje reikėtų kalbėti be daiktavardžių galūnių, veiksmažodžių laikų, idiomų.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Naudokite tik tuos žodžius ir gramatikos taisykles, kuriuos prisiminėte per pirmąsias 2–3 sekundes!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Nenaudokite vadovėlių ir žodynų!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Nesijaudinkite dėl teisingo tarimo!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Pavyzdžiui, norite pasakyti frazę „Turėtumėte eiti į parduotuvę ir nusipirkti pieno“:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>„Tu. Ten. Labai“ – tai pirmasis jūsų bandymas pasakyti. Tada rodote parduotuvės kryptimi ir tuščių pieno butelių link.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>„Pienas. Privalai“ – antras jūsų bandymas per savaitę.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Tu. Parduodu. Parduodu. Pienas\" – po trijų savaičių.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Čia nereikia įsiminti nežinomų svetimžodžių ir gramatikos taisyklių!  Reikia pabandyti ištarti frazę kelis kartus, tada pasakysite ją automatiškai.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Sveikiname! Dabar esate gimtoji kalba. Svetimos kalbos klausymąsi ir kalbėjimą užsienio kalba apdoroja jūsų smegenys, nedalyvaujant jūsų sąmoningam protui.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kai pasieksite sudėtingų serialų lygį, neatskiriate serialų gramatikai ir serialų pagal žodyną. Žiūrėkite serialus maksimaliu greičiu, stenkitės mažiau stabtelėti, kad pažiūrėtumėte kuo daugiau serialų. Bet jūs turite suprasti didžiąją dalį TV serialo dialogo, kad sudomintumėte. Kas 2-5 minutes įsiminkite tik dažniausiai pasitaikančius svetimžodžius dialoguose ir kas 3-10 minučių analizuokite nesuprantamų sakinių gramatiką televizijos seriale. Nuolat didinkite greitį, stenkitės mažiau sustoti...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Pagrindinė šio lygio problema yra ta, kad jūs turite nuolat priversti save mokytis. Norisi atsipalaiduoti ir žiūrėti serialus, bet negali to padaryti. Žiūrėdami televizijos serialus, turite nuolat atidžiai klausytis užsienio kalbos.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kai pradedate suprasti sudėtingus televizijos serialus, kartais įjunkite užsienio naujienų kanalus. Ar esate pasirengęs pereiti į sunkiausią – televizijos kanalų – lygį? Turėtumėte suprasti didžiąją dalį dialogo užsienio naujienų kanaluose.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Pirmomis dienomis būsite stuporas dėl to, kad nesuprantate užsienio kalbos užsienio televizijos kanaluose. Palauk šiek tiek. Dauguma svetimžodžių, kurių nesuprantate ir kuriuos girdite per televiziją, yra tie, kuriuos iš tikrųjų jau žinote. Po kurio laiko pajusite, kad pradėjote suprasti. TV kanalų algoritmas yra toks pat kaip sudėtingų televizijos serialų algoritmas. Tiesiog nežiūrėkite lėtų ar sudėtingų televizijos kanalų, tokių kaip „Discovery Channel“, „Sport“, „News World India“.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Užsienio kalbų mokymasis baigtas.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Matematinis mano užsienio kalbų mokymosi metodo įrodymas.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Vienu metu išmokite tik vieną užsienio kalbą.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ilgai nesimokykite užsienio kalbos.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Mokykitės užsienio kalbos kiekvieną dieną.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Geltonos linijos yra pamiršti žodžiai. Kuo mažiau mokotės užsienio kalbos, tuo didesnis kreivės nuolydis, tuo daugiau svetimžodžių pamirštate (užsienio kalbos pamokos trukmė – 2 val., 1 val. ir 30 min.).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Raudona ištisinė linija yra jūsų tikslas išmokti 1000 žodžių per 100 dienų.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Žalia punktyrinė linija – pamokos trukmė 1 valanda kiekvieną dieną; įsiminti 1000 žodžių per 150 dienų (raudona ištisinė linija + geltona linija 1 valandą).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Mėlyna punktyrinė linija – pamokos trukmė 0,5 valandos kiekvieną dieną; įsiminti 1000 žodžių per 400 dienų (raudona ištisinė linija + geltona linija 30 minučių).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Programos</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Autorinės programos, skirtos mokyti suprasti klausą ir kalbėti bet kuria užsienio kalba.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android programa, skirta lavinti kalbėjimą užsienio kalba.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Daugiau apie programą</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Pagrindinės mokymosi problemos</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Per daug nereikalingų žodžių. Pradėjus mokytis, tereikia išgirsti ir vartoti 100–300 dažniausiai pasitaikančių žodžių. Tačiau įprastame gyvenime iš karto girdi visą užsienio kalbą. Dėl šios priežasties jūs mokotės lėtai. 70–80% žodžių pradžioje nereikia – jie trukdo įsiminti svarbius žodžius. Mūsų programa pašalina nereikalingus žodžius iš užsienio kalbos.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Sunku rasti įdomių tekstų. Sunku rasti knygų ir svetainių ta kalba, kurią mokaisi. Šioje programoje galite klausytis bet kokių knygų ir svetainių. Jie netgi gali būti parašyti trečiąja kalba, kurios visiškai nemokate.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Patogu treniruotis keliaujant. Geriausias būdas lavinti kalbą yra einant arba pakeliui į darbą. Kad nežiūrėtumėte į ekraną, programą galite valdyti naudodami ausinių, telefono, Bluetooth pelės, nuotolinio valdymo pulto ar vairasvirtės mygtukus.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Pasiruošimas darbui</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Pasirinkite žodyno dydį. Nurodykite, kiek žodžių norite išmokyti. Pavyzdžiui, 100–300 žodžių. Būtinai įjunkite AI vertimą. Be jo dirbs įprastas vertėjas (Google arba Bing), kuris nemoka supaprastinti teksto.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Pasirinkite frazės ilgį. Nurodykite mažiausią ir didžiausią žodžių skaičių, kuriuos programa skaitys vienu metu. Pirmiausia geriau pasirinkti 2–5 žodžius (arba hieroglifus).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Pasirinkite kalbas. Nurodykite savo gimtąją kalbą ir užsienio kalbą, kurią mokate.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Nustatykite valdiklius. Telefone ir ausinėse priskirkite perbraukimus arba mygtukus dviem veiksmams: įgarsinkite esamą frazę užsienio kalba; pereikite prie kitos frazės ir išsakykite ją savo gimtąja kalba (tai geriausias būdas praktikuotis).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kaip treniruotis</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Spustelėkite bet kurią teksto vietą svetainėje arba knygoje. Programa perskaitys pirmąją frazę jūsų gimtąja kalba.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Pabandykite garsiai pasakyti šią frazę ta kalba, kurią mokate.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Spustelėkite mygtuką, kad išgirstumėte šią frazę užsienio kalba. Palyginkite savo pasirinkimą su AI parinktimi.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Spustelėkite kitą mygtuką. Programa skaitys kitą frazę jūsų gimtąja kalba.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Taikymo ypatybės</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Atidaro svetaines skirtukuose ir failuose iš įrenginio (FB2, EPUB, DOCX, TXT ir archyvai).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Skaito tekstą gimtąja ir užsienio kalbomis skirtingu greičiu. Galite sulėtinti užsienio kalbą, kad ją geriau suprastumėte.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Verčia tekstą naudodami integruotus vertėjus arba jūsų pasirinktą AI.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Palaiko su OpenAI suderinamas paslaugas: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Veikia fone. Galite išjungti ekraną, skaitymas ir teksto valdymas bus tęsiamas.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Palaiko bet kokių mygtukų valdymą: telefono, Bluetooth pelės, nuotolinio valdymo pulto ar klaviatūros.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">„Chrome“ plėtinys, skirtas lavinti užsienio kalbos supratimą iš klausymo.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Daugiau apie programą</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Pagrindinės problemos mokantis kalbų</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Treniruotės pradžioje žmogus turėtų išgirsti tik 100–300 dažniausiai pasitaikančių žodžių. Tačiau įprastoje kalboje girdimi visi svetimos kalbos žodžiai. Dėl šios priežasties mokymasis vyksta labai lėtai. Pradžioje 70–80% žodžių nereikia. Jie tik trukdo prisiminti pagrindinius žodžius. Todėl mūsų programa pašalina nereikalingus žodžius iš kalbos.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Yra mokomųjų filmukų, kuriuose girdimi tik paprasti žodžiai. Bet jie labai nuobodūs, ir žmonės meta studijas. Vis dar galite rasti įdomių mokomųjų vaizdo įrašų penkioms populiariausioms pasaulio kalboms. Kitoms kalboms tai beveik neįmanoma. Tačiau žmonės nori mokytis kalbų iš bet kokių vaizdo įrašų, pavyzdžiui, tų, kuriuos žiūri kasdien.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Pasiruošimas</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Pasirinkite žodyno dydį. Nurodykite, kiek žodžių norite išmokyti. Pavyzdžiui, nuo 100 iki 300 žodžių.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Įgalinti AI vertimą. Tai būtina. Be AI veiks įprastas „Google“ ar „Bing“ vertimas ir balso funkcija.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Pasirinkite kalbas. Nurodykite savo gimtąją kalbą ir kalbą, kurios mokotės.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Nustatykite atsukimo žingsnį. Pasirinkite atsukimo atgal ir pirmyn laiką. Pradedantiesiems geriausias variantas yra 1 sekundė.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kaip treniruotis</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Spustelėkite bet kurią teksto vietą svetainėje arba knygoje. Programa perskaitys pirmąją frazę jūsų gimtąja kalba.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Pabandykite garsiai pasakyti šią frazę ta kalba, kurią mokate.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Spustelėkite mygtuką, kad išgirstumėte šią frazę užsienio kalba. Palyginkite savo pasirinkimą su AI parinktimi.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Spustelėkite kitą mygtuką. Programa skaitys kitą frazę jūsų gimtąja kalba.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Palaikymas</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Knyga ir svetainė yra nemokami. Jei metodas jums padėjo, pasakykite apie tai kitiems arba parašykite autoriui.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Knyga</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">„Kaip per 4 mėnesius tapti gimtąja užsienio kalbomis“</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontaktai</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Svetainės kalba</h2>"
+    }
+  }
+}

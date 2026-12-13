@@ -20,6 +20,17 @@ class MetadataTest(unittest.TestCase):
         self.assertIn('"lang":"zh-CN"', script)
         self.assertIn(r'\"text\"', script)
 
+    def test_cyrillic_target_language_is_accepted(self):
+        # uk/ky/mk translations legitimately contain Russian alphabet letters.
+        data = build_metadata("ky", lambda text: "График: " + text,
+                              "https://maximofcom.github.io/Website/")
+        self.assertTrue(data["replacements"])
+
+    def test_untranslated_echo_is_rejected(self):
+        with self.assertRaises(ValueError):
+            build_metadata("ky", lambda text: text,
+                           "https://maximofcom.github.io/Website/")
+
 
 if __name__ == "__main__":
     unittest.main()

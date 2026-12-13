@@ -457,6 +457,131 @@
       "code": "ug",
       "name": "Uigur",
       "dir": "ug/"
+    },
+    {
+      "code": "min",
+      "name": "Minangkabau",
+      "dir": "min/"
+    },
+    {
+      "code": "ban",
+      "name": "Basa Bali",
+      "dir": "ban/"
+    },
+    {
+      "code": "ka",
+      "name": "ქართული",
+      "dir": "ka/"
+    },
+    {
+      "code": "hy",
+      "name": "հայկ",
+      "dir": "hy/"
+    },
+    {
+      "code": "sq",
+      "name": "shqiptare",
+      "dir": "sq/"
+    },
+    {
+      "code": "lt",
+      "name": "lietuvių",
+      "dir": "lt/"
+    },
+    {
+      "code": "sl",
+      "name": "slovenski",
+      "dir": "sl/"
+    },
+    {
+      "code": "lv",
+      "name": "latviski",
+      "dir": "lv/"
+    },
+    {
+      "code": "et",
+      "name": "eesti keel",
+      "dir": "et/"
+    },
+    {
+      "code": "qu",
+      "name": "Runasimi",
+      "dir": "qu/"
+    },
+    {
+      "code": "ay",
+      "name": "Aymara",
+      "dir": "ay/"
+    },
+    {
+      "code": "gl",
+      "name": "galego",
+      "dir": "gl/"
+    },
+    {
+      "code": "ca",
+      "name": "català",
+      "dir": "ca/"
+    },
+    {
+      "code": "eu",
+      "name": "euskara",
+      "dir": "eu/"
+    },
+    {
+      "code": "cy",
+      "name": "Cymraeg",
+      "dir": "cy/"
+    },
+    {
+      "code": "uk",
+      "name": "Українська",
+      "dir": "uk/"
+    },
+    {
+      "code": "sr",
+      "name": "српски",
+      "dir": "sr/"
+    },
+    {
+      "code": "kk",
+      "name": "қазақ",
+      "dir": "kk/"
+    },
+    {
+      "code": "be",
+      "name": "Беларускі",
+      "dir": "be/"
+    },
+    {
+      "code": "bg",
+      "name": "български",
+      "dir": "bg/"
+    },
+    {
+      "code": "tt",
+      "name": "Татар",
+      "dir": "tt/"
+    },
+    {
+      "code": "ky",
+      "name": "Кыргызча",
+      "dir": "ky/"
+    },
+    {
+      "code": "tg",
+      "name": "тоҷикӣ",
+      "dir": "tg/"
+    },
+    {
+      "code": "mk",
+      "name": "македонски",
+      "dir": "mk/"
+    },
+    {
+      "code": "mn",
+      "name": "Монгол",
+      "dir": "mn/"
     }
   ]
 }

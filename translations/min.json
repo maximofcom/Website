@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "min",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Masuak ka buku bab .</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Buku</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Lamaran</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Dukuangan</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Baa caronyo manjadi penutur asli bahaso asing dalam wakatu 4 bulan .</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Metode nan paliang capek untuak baraja bahaso asing.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Ide utamo dari metode ko adolah untuak capek mancapai pamahaman aural tantang saluran televisi, mamahami makna umum, tanpa manganalisis rinciannyo. Kasado buku ado di bawah: klik pado suatu bab untuak mampalawehnyo.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Baco buku</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Lamaran Panulis</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Dukuang panulisnyo</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Buku</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Metode nan paliang capek untuak baraja bahaso asing.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Ide utamo dari metode ambo adolah untuak capek mancapai pamahaman aural saluran televisi, mamahami makna umum, tanpa mamahami detailnyo. Indak baraja bahaso asing, awak jadi penutur asli bahaso asing. Saluran televisi mampunyoi kacapatan tinggi jo kapadekan bahaso lisan nan tinggi, nan akan mamungkinkan Sanak untuak mancapai tata bahaso jo kosakata maksimal. Pado tingkek iko, suatu bahaso asing dipaliharo jo dikambangkan tanpa usaho. Dan tujuan sanak adolah untuak mancapai tingkek iko, kalau indak baraja bahaso asing akan mamakan wakatu salamonyo.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Langkah salanjuiknyo adolah manonton serial TV, film, jo ​​acara TV sabanyak mungkin satiok hari, bausaho mamahami rincian pidato asing. Dalam wakatu anam bulan awak akan mangarati sampai 80 persen pidato asing.  Dalam babarapo tahun lai, awak akan mangarati sampai 95 persen pidato asing. Sasudah mangarati saluran TV lua nagari jo talingo, akan mudah untuak baraja mambaco, manulih jo mangecek jo bahaso lua nagari.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Indak buliah mambaco buku atau subtitle dalam bahaso asing kalau indak mangarati bahaso asing tu jo talingo.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Buku, subjudul adolah bahaso lisan nan diubah dari sistem auditori manjadi sistem visual. Iko sarupo maubah baun jo raso manjadi teks: \"Pisang adolah kantang jo gulo.\" Bahaso tatulih adolah salah satu caro untuak mamadatkan jo manyampaikan bahaso lisan, sahinggo baraja bahaso asing jo caro iko indak mungkin. Misalnyo, bandiangkan ukuran dialog ketek dalam film nan Sanak simpan sabagai file video, file audio, jo file teks. Bedanyo file-file ko ribuan kali - apokah manuruik sanak iko informasi nan indak paralu?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Misalnyo, kalimat “Apo nan kalian karajoan hari ko?” adolah satu-satunyo caro untuak manulihnyo. Dalam bahaso lisan, kalimaik ko mampunyoi ribuan pelafalan. Hal iko tagantuang pado ciri-ciri panutua aslinyo:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Bahaso asli</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Tampek tingga .</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Kadudukan sosial</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Cacat bicara, panyakik</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Saurang dibatasi dek spektrum bahaso aslinyo, yaitu inyo mangecek jo mandanga pado frekuensi bunyi tatantu. Sasuai jo itu, hanyo pado frekuensi-frekuensi ikolah inyo dapek mandanga bahaso asing jo mangecek jo bahaso asing.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Linguistik mangurangi bahaso lisan nan indak ado habihnyo manjadi sajumlah ketek kato jo aturan tata bahaso. Pado wakatu nan samo, linguistik sacaro khusus mamparuik bahaso tatulih, nan manggarikkan kito labiah manjauah dari bahaso lisan asli.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Apo tu tulisan hieroglif? Ikolah katiko ejaan suatu kato jo transkripsinyo babeda satu samo lain. Dan tanyato bahaso Inggirih jo bahaso Arab juo sabagian tulisan hieroglif, sarupo bahaso Cino. Baa caronyo bisa baraja bahaso asing jo caro iko?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Sanak bisa mambaco huruf asing sasuko hati, sarupo huruf \"A\" jadi huruf \"B\", huruf \"B\" jadi \"274\", huruf \"C\" jadi \"ABC\" dan sabagainyo! Tapi iko indak akan managah Sanak untuak mangarati bahaso asing nan tatulih. Jo caro iko, Sanak mambuek versi bahaso asing surang, tapi jikok Sanak nio bakomunikasi jo panutua asli bahaso asing, Sanak indak akan dapek saliang mangarati. Hal iko tajadi, misalnyo, kalau awak baraja bahaso asing jo bantuan buku palajaran, tutorial, dimano fonetik bahaso asing kiro-kiro digambarkan dek bunyi-bunyian bahaso asli awak.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Lai mungkin malatiah otot awak sacaro mental sajo? Baa kok bapandapek jo caro iko awak bisa baraja mamahami pidato asiang jo talingo (gerakan gendang telingo). Atau baraja mangecek jo bahaso asiang (gerakan otot bibia jo lidah)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>“Bahaso asing” nan sabananyo aratinyo mandanga “bahaso asing” dan tantu mancaliak “bahaso asing”. Kalau hanyo mandangakan pidato asing, tapi indak mancaliak konteksnyo sacaro lengkap, mako indak tahu bana apo nan tajadi. Sanak harusnyo manebak sadonyo dari buku tu, tapi indak mungkin sadonyo digambarkan. Hal iko maningkekan masalah baa caro mamiliah terjemahan nan tapek untuak kato asing dari babarapo pilihan.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kalau awak baraja bahaso asing malalui serial televisi jo subtitle dalam bahaso asing, mako pado kanyataannyo, awak sadang baraja duo bahaso asing nan babeda pado wakatu nan samo - bahaso tatulih jo bahaso lisan. Dan dek sistem visual manusia sapuluah kali labiah kuaik dari sistem auditori, awak takana kato asing sabagai gambaran babarapo huruf asing, dan kato audio tu ditakan dek gambar ko. Karano itu, sangaik mudah baraja mambaco jo bahaso asing, dan indak mungkin baraja mandangakan serial tipi jo bahaso asing.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kato-kato asing mano nan harus sanak hafal kini, kato-kato mano nantik, dan kato-kato mano nan indak buliah pernah sanak hafal.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Nan paliang barek katiko baraja bahaso asing adolah kosakata. Ampia sadonyo kato-kato asing nan awak cubo ingek, awak lupo sasudah babarapo wakatu. Alasannyo sangaik sederhana, kekuatan super utamo utak adolah untuak malupokan. Bahaso asli awak juo taruih dilupokan dan diregenerasi karano awak taruih mandanga, mangecek dan bapikia jo bahaso asli awak. Aratinyo, samakin kurang awak mandanga, mangecek dan bapikia dalam bahaso asli atau bahaso asiang, samakin ketek kosakata awak.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Indak kamungkin takana jo kato asing patamo kali! Satiok usaho nan sanak lakukan untuak maingek kato asing (waktu nan dihabihkan labiah kurang 5-30 datiak per kato) atau kalau sanak mandanga kato asing ko dalam film atau teks (kurang dari sadetik per kato) manambah “waktu penyimpanan” kato tu dalam memori sanak.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Usaho partamo untuak maingek kato asing - “hiduik panyimpanan” kato asing dalam ingatan adolah sakitar 15 minik (caliak di Wikipedia “Kurva Ebbinghaus”.)</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Usaho kaduo untuak maingek kato asing atau pangakuan partamo kato asing dalam film atau teks.. 1 jam.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Usaho katigo untuak maingek kato asing atau pangakuan kaduo kato asing dalam film atau teks.. 8 jam.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Usaho kaampek untuak maingek kato asing atau katigo pangakuan kato asing dalam film atau teks.. 24 jam.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Paratianlah bedanyo bara lamo untuak maingek ciek kato asiang dan bara lamo untuak maulang kato asiang ko sakali. Bedanyo 100 kali, tapi efeknyo samo!!! Karano itu, supayo indak mambuang-buang wakatu menghafal kato-kato asing, sarancaknyo taruih maninjau kosakata. Apo nan bisa labiah rancak dari saluran berita TV nan maulang 100-300 kato per menit untuak sanak?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Baa kok kartu nan ado kato-kato asing indak baguno? Katokanlah sanak ingin mangana kato asiang \"pepaya\". Tiok hari awak mambaco dan mandanga saribu kato-kato asing. Frekuensi kato ko dalam teks adolah sakali per 20.000 kato, yaitu, Sanak akan mancaliak kato ko sakali tiok tigo minggu dan akan malupoan kato ko sasudah 15 minik. Bara banyak kato-kato sarupo itu? Ampia sadonyo...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Itulah sababnyo, sasudah batahun-tahun mampalajari bahaso asing, kosakata awak babarapo puluah kato. Tapi kalau awak manonton saluran tipi jo kecepatan 100-200 kato per menit salamo babarapo jam sahari, mako awak bisa takana kato-kato langka sarupo “pepaya”.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Tanyato satiok kato punyo kecepatan masiang-masiang katiko bisa menghafal kato ko. Kalau kecepatan pemahaman mandanga awak labiah randah, mako awak pasti akan lupo jo kato ko.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Baa caronyo baraja kato asing sacaro batua dan capek.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Misalnyo, sanak ingin maingek kato asing \"buruang\". Dalam bahaso asli awak, kato asing ko kiro-kiro bunyinyo sarupo “pohon”, “merah”, “roda”. \"Buruang\" jo \"pohon\" indak cukuik elok pilihan untuak menghafal kato tu. Ciek lai cubo. Nampak di dunsanak kato asiang ko bunyinyo kiro-kiro sarupo jo kato-kato “karajo”, “ayam” dalam bahaso asli dunsanak. \"Ayam\" adolah pilihan nan rancak untuak menghafal kato asing.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sarupo awak indak baraja bahaso asiang, tapi awak mampalaweh bahaso asli awak jo sinonim. Dan kudian jo maubah frekuensi internal, awak baraliah dari bahaso asli ka bahaso asing, samo jo awak baraliah dari bahaso asli ka bahaso cabul.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Baa caronyo sanak manjawek pertanyaan “ha ha ha?” (frekuensi bahaso asing tatantu)? Ambo raso jawaban sanak akan “la la la.”</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Tata bahaso managah awak untuak baraja bahaso asing.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Sanak harus sacaro mandiri menganalisa pidato asing dan menghafal satiok “aturan tata bahaso” sabagai ciek kato. Sangaik pantiang, indak buliah ado tata bahaso: kato sifat, kato benda, bantuak pasif kaduo puluah limo dari maso datang. Katiko awak mandefinisikan kato “karajo” sabagai kato kerja, awak malabiahi diri awak jo informasi nan indak paralu nan managah awak untuak baraja bahaso asing. Tujuan awak bukan untuak menghafal aturan tata bahaso, tapi untuak malatiah sampai manjadi otomatis sapanuahnyo, sarupo dalam bahaso lisan asli awak.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Tata bahaso adolah ilmu semu. Misalnyo, jikok dalam pidato sahari-hari angko “5” acok ditamukan sasudah angko “26,” mako iko adolah aturan tata bahaso. Kalau tajadi angko lain sasudah angko \"26\", mako iko adolah pengecualian atau idiom. Dek karano itu, tata bahaso manggambarkan hanyo 5-10% dari bahaso lisan. Aratinyo, tata bahaso adolah matematika, nan tadiri dari duo puluah sampai tigo puluah angko (a, m, s...), tapi di siko duo kali duo indak samo jo ampek.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Kalau nan indak tapikia tajadi dan sanak takana sagalo tata bahaso, mako sanak indak akan bisa bakomunikasi jo penutur asli. Lai ado sanak mancaliak baa lambeknyo urang mangecek pakai buku tata bahaso? Hal iko dek karano prosesor utak mereka talalu banyak jo aturan tata bahaso. Baa kok urang-urang ko beko mangecek tanpa jeda? Karano mereka sadang lamo-lamo mangotomatisasikan tata bahaso asing. \"Marap\" \"Basajak\" \"Mampa-MC.\" “La-la-la.” Kok hafal sagalo matematika bahaso asing. Sanak bisa langsuang mulai basajak, sacaro baansua-ansua manambah kompleksitas aturan tata bahaso.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Baraja hanyo ciek bahaso asing dalam satu wakatu.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Jan tamak! Jan baraja duo atau labiah bahaso asing dalam wakatu nan samo, kalau indak indak ka baraja bahaso apopun. Contoh:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Kalau awak baraja duo bahaso asing sacaro baurutan, awak akan maabihan wakatu anam bulan untuak satiok bahaso asing.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Kalau awak baraja duo bahaso asing dalam wakatu nan samo, awak akan menghabiskan wakatu 2 tahun untuak itu. Kalau awak mampalajari duo bahaso asing dalam wakatu nan samo, mako awak akan menghabiskan wakatu 2 tahun untuak itu (jumlah bahaso asing nan dipelajari sacaro sarantak sampai ka kakuatan duo).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Satiok hari harus ado 5-10 palajaran 10-5 minik.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Sacaro kasaluruahan, lamo kelas harus sajam atau labiah satiok hari! Mancapai selang wakatu nan minim antaro palajaran. Samakin lamo jeda antar kelas, samakin banyak kato-kato asiang nan talupoan (caliak Wikipedia “Kurva Ebbinghaus”). 10 palajaran masiang-masiang 5 minik labiah rancak daripado 5 palajaran masiang-masiang 10 minik. Samakin lamo palajaran, samakin buruak pulo produktivitas awak... Batasi lamo palajaran indak labiah dari 10-15 minik. Kalau alah malabihi bateh wakatu, pastikan untuak baranti palajaran dan pai makan, malapeh taragak, jo bamain. Durasi minimal palajaran indak dibatasi, misalnyo pai ka jamban dan manonton serial TV favorit di sinan pado wakatu nan samo. Contoh:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Awak ado palajaran bahaso asing duo jam sakali saminggu. Anggaplah awak menghafal 100 kato dalam satu pelajaran. Kurva Ebbinghaus mampakirokan sasudah saminggu awak akan bisa maimbau baliak sakitar 10-20 kato. Tapi dek usaho Sanak untuak menghafal talalu banyak kato-kato asing dalam satu wakatu dan pelajaran nan sangaik panjang, Sanak hanyo akan bisa maingek 0-5 kato.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Awak punyo limo palajaran limo minik satiok hari. Sanak hafal 15 kato asing baru per hari dan maulang kato asing dari palajaran sabalunnyo. Jadi, dalam wakatu saminggu awak akan takana 100 kato asing.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Sagalo bahaso asing punyo kasulitan nan samo.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Efek fantastis lain dari metode ambo adolah sadonyo bahaso asing punyo kesulitan nan samo. Bahaso Cino = Bahaso Inggirih = Bahaso Rusia = Bahaso Turki dan sabagainyo. Kito cubo etong:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Jumlah kato dalam sagalo bahaso asing ampia samo.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Kompleksitas bahaso Eropa jo Asia ampia samo.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Dalam pangalaman ambo, urang nan indak basikola labiah capek baraja bahaso asing.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Apo nan mambuek bahaso Timur labiah barek dari bahaso lain? Tulisan! Dalam bahaso Eropa, satiok bunyi punyo hurufnyo surang, dan dalam bahaso Cino, satiok kato punyo karakternyo surang, nan saribu kali labiah kompleks. Bahkan katiko mampalajari bahaso-bahaso Eropa nan “mudah”, mambaco dalam bahaso asing sacaro langsuang manakan pamahaman mandanga; katiko baraja bahaso Cino, sadonyo barubah manjadi mimpi buruak...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Baa pulo bisa mangecek jo bahaso asiang, tapi indak mangarati bahaso asiang tu jo talingo?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Lai ado sanak mandanga baa luar biasonyo urang nan lahia pakak tu mangecek? Walaupun inyo mangandalikan satiok garak lidah, bibia, angok untuak pelafalan nan “batua” dari satiok bunyi, huruf, kato. Tapi inyo indak pernah mandanga pidato tu! Karano itu, jan dicubo-cubo mangecek jo bahaso asiang sabalun bisa mangarati bahaso asiang ko jo talingo. Urang bodoh mambuek paradoks pakai rumus tata bahaso, katiko urang tu bisa “bahaso” bahaso asing, tapi indak mangarati pidato asing jo talingo.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Apokah sabana paralu pelafalan nan batua dalam bahaso asing? Kalau iyo, mako dangakan dan banyak mangecek jo bahaso asing dan utak awak akan menyetel pelafalan awak. Baa kok mangecek jo bahaso asli tanpa logat?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Mambaco buku jo suaro kareh untuak maningkekan pelafalan awak dalam bahaso asing tu mambuek bosan.  Dan lagu adolah pilihan nan paliang rancak! Ambo mamiliah rap untuak latihan pelafalan. Samakin kareh samakin rancak. Indak paralu banyak lagu nan dihafal. Sanak hanyo paralu menghafal ciek atau duo lagu dalam bahaso asing, karano kito malatiah lidah jo bibia untuak malafazkan fonem-fonem bahaso asing.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Baa kok paralu mancaliak urang mangecek jo bahaso asing?  Katiko mancaliak garak-garak urang nan mangecek, mako labiah mudah awak mangarati keceknyo. Nanti, katiko awak mancubo mangecek jo bahaso asing, awak akan sacaro indak sadar maulang-ulang garak-garak urang nan mangecek ko.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Indak bisa mandanga atau susah mandanga babarapo fonem bahaso asing?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Apokah sanak susah mandanga babarapo huruf atau kato-kato bahaso asing? Jan cameh, iko indak ka maambek awak untuak baraja bahaso asing. Perhatikan, misalnyo, baa awak sandiri mameloki bahaso asli awak. Jan dikaji fonetik bahaso asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Alah ado sanak mancaliak eksperimen nan menarik jo teks dimano sadonyo huruf dalam kato-kato tu acak, kacuali huruf partamo jo tarakhir? Tapi teksnyo tetap tatap bisa dimangarati! Hal iko juo tajadi katiko baraja bahaso asing. Babarapo huruf bahaso asing langsuang sanak danga, babarapo huruf mulai sanak danga hanyo sasudah babarapo bulan.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Babarapo bahaso mampunyoi babarapo o, sarupo bahaso Vietnam. Atau babarapo huruf \"s\", sarupo misalnyo dalam bahaso Rusia. Baa caronyo manjalehkan bedanyo? Jalan kaluanyo hanyolah manonton dan mandangakan bahaso asing lamo-lamo.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Lai nio sanak baraja caro mameloki oto sanak? Jarang paralu mameloki oto, dan paralu wakatu nan lamo untuak baraja. Karano itu, sanak labiah suko manghubungi tukang perbaikan oto. Lai nio baraja manulih? Lai bisa awak paliang indak manulih sarupo kecerdasan buatan? Indak..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Tingkek bahaso asing apo nan diparalukan dek tukang barasiah jo penerjemah?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Bahaso asing tingkek apo nan paralu? Lai nio karajo juru bahaso serentak di Cino atau bakuliliang di Parancih? Mungkin sanak ingin mangajuikkan sadonyo jo pelafalan sanak nan samparono, kosakata 100 juta kato? Kalau paralu bahaso asing untuak komunikasi sahari-hari, mako pelatihan dan dukungan indak akan mamakan wakatu banyak.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Kalau nio bakarajo di Arab Saudi atau Cino untuak jangka wakatu nan singkek, mako untuak apo paralu bahaso Arab atau Cino? Baa kok anam bulan baraja bahaso asing kalau hanyo paralu bahaso asing salamo satahun?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Kalau sabanta lai ka pai marantau untuak wakatu nan lamo, mako latiahlah pemahaman mandanga pidato asing sabisa mungkin. Babarapo bulan sabalun barangkek ka nagari lain, aktifkan pidato lua nagari.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Kalau ka barangkek dalam 1-2 tahun, mako latiah pulo pemahaman mandangakan pidato asing sabisa mungkin. Dan katiko awak sampai ka tingkek nan diinginkan dari suatu bahaso asing, mako awak harus mampatahankan bahaso asing tu dalam memori jo bantuan saluran TV (mode siaga). Dan juo, babarapo bulan sabalun barangkek ka nagari lain, aktifkan pidato sanak.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Bateh umua 14+.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Klaim anak-anak labiah capek baraja bahaso asing dari urang gadang adolah omong kosong. Urang gadang labiah capek menganalisa tata bahaso dan labiah capek menghafal kato-kato asing. Ambo raso ikolah sababnyo anak-anak di bawah umua 14-15 tahun indak buliah baraja bahaso asing. Anak-anak maabihan wakatu 7-10 tahun dalam lingkuangan bahaso aslinyo untuak mancapai tingkek nan dicapai urang gadang dalam wakatu anam bulan. Kalau urang tuo atau kawan-kawan bukan penutur asli, mako anak-anak indak ka tahu bahaso asing. Jan manyeso anak jo bahaso asiang! Kalau sanak indak yakin anak sanak ka pai kuliah atau bakarajo ka nagari lain, mako jan dipaso untuak baraja bahaso asing.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritma untuak malatiah kosakata, tata bahaso, mandanga dalam bahaso asing jo mangecek dalam bahaso asing.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Kalau nio baraja bahaso asing, jan pakai film, podcast, pakai sajo serial TV, anime. Karano satiok film, kartun punyo kosakata nan unik masiang-masiang. Dan awak harus mandangakan kato-kato nan paliang umum dari suatu bahaso asing untuak wakatu nan lamo untuak maingek kato-kato ko. Misalnyo, sanak manonton film tantang dokter dan menghafal kato “stetoskop” dalam bahaso asing. Sudah tu awak manonton pilem tantang dinosaurus, dan kato “stetoskop” tu lupo. Akibatnyo, awak ilang 10-30 datiak.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Indak sadonyo serial TV cocok untuak baraja bahaso asing. Kalau sanak sadang baraja bahaso Inggirih Amerika, mako abaikanlah sagalo acara TV nan logat Inggirih jo Italia. Iko samo jo baraja 2-3-4 bahaso asing dalam wakatu nan samo. Partamo paralu baraja bahaso Inggirih Amerika, sudah tu bisa jo mudah baraja logat Inggirih jo India.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Metode ambo hanyo mamakai ciek subjudul:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Subjudul partamo adolah subjudul asli, nan ditarjamahan dek Penerjemah Online apo sajo (misalnyo, tarjamahan otomatis dari YouTube) ka bahaso asli Sanak. Penerjemah Online kadang-kadang ado masalah jo tata bahaso. Tapi Penerjemah Online melakukan terjemahan kato-kato nan elok, jo mampatimbangkan konteks umum.  Hal iko manyalamaikkan awak dari manebak-nebak terjemahan kato-kato dari 10-20 pilihan dalam kamus. Dan apolai usaho sanak nan indak baguno untuak maingek sagalo pilihan terjemahan untuak kato asing. Paralu bana urutan kato-kato nan diterjemahkan dalam subjudul ampia samo jo dalam video aslinyo. Dan nan paliang pantiang, indak bisa mambaco dalam bahaso asing: kamus, subtitle asli, buku, kalau alun sampai ka tingkek pemahaman mandanga saluran televisi asing.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Subtitle nan kaduo adolah subtitle aslinyo. Gunokanlah, misalnyo untuak ujian masuak internasional.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Sabalun baraja bahaso asing, piliah serial tipi jo kapadekan dialog nan tinggi. Kalau itu serial TV nan indak dikenal, mako tontonlah saketek dalam bahaso asli untuak manelaah kualitas, kompleksitas dan kapadekan dialog dalam serial TV tu.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Tabel tu manunjuakkan serial TV nan dulu ambo baraja bahaso Inggirih. Cubolah kurangi jumlah transisi dari serial tipi sederhana ka saluran tipi nan rumik. Tapi lamo-lamo batambah susahnyo serial TV supayo indak banyak bana kato-kato baru jo aturan tata bahaso.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Kosakata.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Tata bahaso.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Pidato.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Tingkat masuak.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serial TV Alf, Sanak.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serial TV Alf jo Kawan-kawan.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Tingkek rato-rato.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serial TV Ayah Amerika, Cowok Keluarga, Baa Caronyo Ambo Basobok jo Amak.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri Duo Satangah Laki-laki.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>seri Duo Satangah Laki-laki.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Tingkek tinggi.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serial TV Simpson, Teori Ledakan Gadang.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Pamahaman mandanga nan lancar dari saluran tipi.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Jikok Sanak alun manamukan serial atau anime dalam bahaso asing nan diinginkan, mako gunoanlah video apo sajo jo subtitle (Youtube, Netflix, kecerdasan buatan).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Indak paralu manonton serial tipi dari awal sampai musim nan paliang tarakhir, atau untuak mamahami sapanuahnyo serial tipi jo talingo. Kadang-kadang manonton serial tipi nan labiah kompleks atau saluran TV lua nagari; kalau lah mangarati jo makna umum dialog-dialog tu, mako malompeklah ka tingkek kompleksitas barikuiknyo dari serial televisi tu. Misalnyo, sasudah ampek musim Friends, sanak mulai mangarati sabagian gadang dialog dalam Teori Ledakan Gadang, kamudian malompek untuak manonton Teori Ledakan Gadang. Dan kalau, sasudah limo musim The Simpsons, sanak alah mulai mangarati jo komentator politik di CNN, mako pindah ka tingkek tatinggi...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Ambo bosan baraja bahaso asing jo bantuan ciek serial tipi, makonyo ambo sacaro sarantak manonton 3-5 serial tipi nan samo kompleksitasnyo, baraliah-aliah tiok 2-5 minik. Misalnyo, serial televisi “Duo Satangah Laki-laki” samo kompleksitasnyo jo serial televisi “Kawan,” dan “Ayah Amerika” kiro-kiro samo jo “Cowok Keluarga.”</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Tingkat \"Kacau balau\". Dalam baraja bahaso asing, hanyo 2-3 bulan partamo nan sulik.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Sanak harus mamiliah serial TV nan paliang mudah untuak baraja bahaso asing. Pado tingkek iko, awak indak mangarati dima awal jo akhir kato dalam pidato asiang. Kalau sanak mangarati saketek dialog dalam serial tipi, mako pastikan untuak taruih manonton serial tipi tu, indak paralu mancari-cari sagalo kato-kato nan indak sanak mangarati di kamus. Kalau indak mangarati dialognyo, mako rewind video tu 1-2-3 kali. Bagi dialog panjang manjadi segmen 1-2 datiak, sarupo di mano palaku baranti atau manahan angok. Salanjuiknyo adolah algoritma barikuik:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Lai mangarati dialog sasudah 1-2-3 kali diulang?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Iyo. Awak taruih manonton serial TV tu.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Indak.. Kito ikuik algoritmanyo.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Apokah sanak acok mandanga kato nan indak dapek dipahami dalam pidato asiang nan mambantuak kato atau satangah kato atau babarapo kato dalam pidato asiang? Iko dapek kato standar (\"meja\", \"kami\", \"kotor\", \"buek\") atau kato nan dimodifikasi jo aturan tata bahaso (\"labiah hijau\", \"salasai\", \"tambang\"). Hafal kato-kato sabagai kato nan digunoan dalam situasi tatantu, dan bukan sabagai kato dalam bantuak “kata kerja maso lalu nan indak taratur”.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Kesalahan nan samo tajadi di siko katiko awak menghafal sadonyo angko pado wakatu nan samo. Dan katiko awak mancubo mangatokan angko \"5\", awak tapaso maetong dari angko \"1\" sampai angko \"5\".  Satiok nomor harus dihafal sacaro tapisah; sanak akan basobok jo angko “0” jo “1” pado bulan partamo baraja bahaso asing sabagai angko nan paliang umum, dan angko “9” akan basobok jo sanak babarapo bulan kamudian. Kato “ambo”, “ambo”, “kursi”, “ambo” adolah ampek kato nan babeda, indak paralu dikalompokkan.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Piliah sajo kato-kato nan paliang umum untuak dihafal dalam pidato asing. Sasudah usaho partamo sanak untuak maingek suatu kato dalam ingatan sanak, jikok dalam wakatu 15 minik sanak indak basobok jo kato ko dalam serial televisi lai, mako sanak akan malupokan kato ko. Sasudah usaho kaduo sanak untuak maingek suatu kato, sanak akan punyo wakatu sakitar 1 jam untuak manamui kato ko dalam serial TV, usaho katigo adolah 8 jam, usaho kaampek adolah 24 jam. Aratinyo, kato ko harus muncua di serial televisi cukuik acok sahinggo sanak indak akan lupo jo kato ko. Kalau kapatabang indak manjapuik kecepatan di ateh 180 kilometer per jam, inyo indak akan pernah tabang.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Iyo. Sanak pasti alah babarapo kali mandanga babarapo kato nan indak dikenal dalam bahaso asing. Cubo cari kato ko di subtitle dalam bahaso asli sanak. Jikok Sanak indak yakin baso Sanak alah manamukan kato nan tapek dalam subjudul dalam bahaso asli Sanak, mako lewakan kato itu lain kali. Kalau yakin, mako dangakanlah bagian dialog 1-2-3 kali dima latak kato ko supayo dapek mandanga dan maingek kato ko jo baiak. Kalau itu kato nan sabana umum dalam bahaso asing, mako akan sanak caliak kato ko berulang-ulang. Sasudah satiok basobok jo kato ko, maso panyimpanan kato ko dalam ingatan awak akan batambah. Jan diparatian kato-kato langka! Lawanlah raso ingin menghafal sagalo kato-kato dalam bahaso asing nan indak awak pahami! Indak ado gunonyo doh! Kalau indak dapek sinonim untuak maingek suatu kato dalam wakatu 10-20 datiak, mako tinggakan kato ko untuak lain wakatu.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Indak.. Pindah labiah jauah sapanjang algoritma.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Sanak ampia sadonyo kato-kato dalam bahaso asing tau, tapi dialog-dialognyo ndak mangarati?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Iyo. Aratinyo masalahnyo takaik jo tata bahaso. Dalam wakatu 20-30 datiak paralu dianalisa dialog dalam serial televisi tu, apo kato-kato asing dan baa kato-kato ko mambantuak aturan tata bahaso (“Kalau.., mako..”, “Mereka harus punyo..”, “.. dibangun..”). Kalau sanak maraso iko talalu barek untuak sanak, mako skip dialog ko lain kali.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Kalau sanak mangarati kato-kato asing mano nan mambantuak struktur tata bahaso dialog, evaluasilah bara acok sanak basobok jo aturan tata bahaso ko (“Ambo ka,” “awak indak ka”). Kalau sanak maraso jarang mancaliak konstruksi tata bahaso sarupo itu, mako jan diulang dialog ko dalam serial tipi. Kalau tampak di sanak acok basobok jo ungkapan-ungkapan tata bahaso sarupo itu, mako dangakanlah dialog ko di serial tipi tu babarapo kali lai. Simaklah tarutamo elok-elok kato-kato dalam pidato asing nan mambantuak aturan tata bahaso, dan ingeklah sabagai satu kato, sajak. Misalnyo, sarupo pelafalan nomor hape awak. \"1, 2, 3, 4, 5\" tadanga labiah rancak daripado \"5, 6, 2, 2\" atau \"56, 22.\" Sanak harus mandangakan \"5, 6, 2, 2\" lamo-lamo untuak mangotomatisasikan aturan tata bahaso ko. “Inyo harus”, “Awak paralu karano” adolah duo kato nan babeda.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Indak.. Baco subjudulnyo dan taruih manonton serial TV tu.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Nan paliang barek lah salasai! Awak bausaho mangecek jo bahaso asiang.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Kalau sanak bapikia bahaso sanak lah cukuik level untuak manonton serial TV sederhana, mako tonton sajo serial TV salamo 1-2 jam sahari untuak mampatahankan bahaso asing dalam memori sanak. Jadi, dalam wakatu 1-2 tahun, sanak akan mancapai tingkek pamahaman saluran televisi. Tapi kalau nio capek sampai ka tingkek nan paliang tinggi, mako mari kito ubah algoritmanyo saketek.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Sanak harus taruih mandangakan kato-kato dalam pidato asing nan mambantuak tata bahaso asing. Tapi dek karano iko, jumlah episode serial televisi nan ditonton bakurang, dan karano itu tumbuahnyo kosakata awak baranti. Baa caronyo manyalasaikan masalah ko?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Tonton serial TV nan manantang untuak manambah kosakata; Jan dianalisa tata bahaso dalam serial TV ko; Habihkan 70% wakatu untuak serial TV ko.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Untuak mampalajari tata bahaso, gunoan serial televisi jo sajumlah ketek kato-kato nan indak dikatahui dari bahaso asing; jan hafal kato-kato katiko manonton serial tipi ko; Habihkan 30% wakatu untuak serial TV ko.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Pado tingkek iko awak bisa malatiah pidato awak. Kalau sanak indak mangarati bahaso asing pado tingkek nan sanak inginkan, sanak akan paralu taruih baraja kosakata jo tata bahaso.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Pado awalnyo awak harus mangecek tanpa akhir kato benda, wakatu kerja, idiom.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Gunokan sajo kato-kato jo aturan tata bahaso nan takana dalam 2-3 datiak partamo!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Indak usah pakai buku palajaran jo kamus!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Jan cameh jo pelafalan nan batua!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Misalnyo, awak ingin mangatokan kalimat “Awak harus pai ka toko dan mambali susu”:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Awak. Ado. Sangaik” adolah usaho partamo awak mangatokan. Salanjuiknyo, awak manunjuak ka arah toko dan ka arah botol-botol susu nan kosong.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Susu. Waang harus” - usaho kaduo waang dalam saminggu.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Awak. Manjua. Balanjo. Susu\" - dalam tigo minggu.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Indak paralu menghafal kato-kato asing nan indak dikenal dan aturan tata bahaso di siko!  Sanak paralu mancubo mangatokan kalimat tu babarapo kali, mako Sanak akan mangatokannyo sacaro otomatis.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Salamaik! Sanak kini lah jadi panutua asli. Mandangakan pidato asing jo mangecek jo bahaso asing diproses dek utak awak tanpa partisipasi pikiran sadar awak.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Katiko sampai di tingkek serial TV nan sulik, indak dipisahkan serial TV untuak tata bahaso jo serial TV untuak kosakata. Tonton serial TV jo kecepatan maksimal, cubolah kurangi pause untuak manonton serial TV sabanyak mungkin. Tapi awak harus mangarati sabagian gadang dialog dalam serial TV untuak bisa tertarik. Hafal sajo kato-kato asing nan paliang acok dalam dialog satiok 2-5 minik dan analisa tata bahaso kalimaik nan indak dapek dipahami dalam serial tipi satiok 3-10 minik. Taruih kancang, cubolah labiah saketek baranti...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Masalah utamo jo tingkek ko adolah awak harus taruih mamaso diri untuak baraja. Awak ingin malapeh taragak jo manonton serial TV, tapi awak indak bisa mangarajoan itu. Sanak harus taruih mandangakan elok-elok pidato asing katiko manonton serial tipi.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Katiko mulai mangarati serial televisi nan rumik, kadang-kadang iduikkan saluran berita lua nagari. Lai siap sanak untuak malanjuikan ka tingkek nan paliang barek - tingkek saluran TV? Sanak harus mangarati jo sabagian gadang dialog di saluran berita lua nagari.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Babarapo hari partamo sanak akan dalam keadaan bingung dek karano sanak indak mangarati jo pidato asing di saluran TV asing. Tunggu sabanta. Kabanyakan kato-kato asing nan indak awak pahami nan awak danga di TV tu sabananyo alah awak katahui. Sasudah babarapo wakatu awak akan marasokan bahaso awak alah mulai mangarati. Algoritma untuak saluran TV samo jo algoritma untuak serial tipi nan rumik. Cuma jan manonton saluran TV nan lambek atau sulik, sarupo “Saluran Penemuan”, “Olahraga”, “Berita Dunia India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Baraja bahaso asiang lah salasai.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Bukti matematika dari metode ambo baraja bahaso asing.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Baraja hanyo ciek bahaso asing dalam satu wakatu.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Jan lamo-lamo mangaji bahaso asiang.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Baraja bahaso asing tiok hari.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Garih kuniang adolah kato nan lupo. Samakin kurang awak mampalajari bahaso asing, samakin gadang kemiringan kurva, samakin banyak kato-kato asing nan awak lupokan (durasi palajaran bahaso asing adolah 2 jam, 1 jam jo 30 minik).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Garih padat merah adolah tujuan sanak untuak baraja 1000 kato dalam 100 hari.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Garih titiak-titik hijau - lamo palajaran 1 jam satiok hari; menghafal 1000 kato dalam 150 hari (garih padat merah + garih kuniang 1 jam).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Garih titiak-titik biru - lamo palajaran adolah 0,5 jam satiok hari; menghafal 1000 kato dalam 400 hari (garih padat merah + garih kuniang 30 minik).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Lamaran</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Aplikasi panulis untuak maajaan pamahaman mandanga jo mangecek dalam bahaso asing apo sajo.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Aplikasi Android untuak latihan mangecek jo bahaso asing.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Labiah lanjuik tantang aplikasi</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Masalah utamo dalam baraja .</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Talampau banyak kato nan indak paralu. Katiko mulai baraja, hanyo paralu mandanga jo manggunoan 100–300 kato nan paliang umum. Tapi dalam kahidupan biaso, awak mandanga saluruah bahaso asing sakaligus. Dek karano iko, awak baraja lambek-lambek. 70–80% kato indak diparaluan pado awal - inyo mangganggu untuak maingek kato-kato pantiang. Aplikasi kami maapuih kato-kato nan indak paralu dari pidato asing.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Sulik mancari teks-teks nan menarik. Sulik mancari buku jo website dalam bahaso nan sadang dipalajari. Dalam aplikasi ko sanak bisa mandangakan buku jo situs apo sajo. Bahkan bisa ditulih jo bahaso katigo nan indak awak katahui samo sakali.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Nyaman untuak balatiah di tangah jalan. Caro nan paliang rancak untuak malatiah pidato adolah katiko bajalan atau dalam pajalanan ka tampek karajo. Untuak maindari mancaliak layar, Sanak dapek mangandalikan aplikasi manggunoan tombol di headphone, ponsel, tikus Bluetooth, remote kontrol atau joystick Sanak.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Basiap-siap untuak karajo .</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Piliah ukuran kamus. Tunjuakkan bara banyak kato nan ka dilatiah. Misalnyo, 100-300 kato. Pastikan untuak manyalakan terjemahan AI. Tanpa itu, penerjemah biaso (Google atau Bing) akan bakarajo, nan indak pandai manyaderhanakan teks.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Piliah panjang kalimat. Tantukan kato-kato minimum jo maksimum nan ka dibaco aplikasi dalam satu wakatu. Untuak mamulai, labiah rancak mamiliah 2-5 kato (atau hieroglif).</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Piliah bahaso-bahaso. Tunjuakkan bahaso asli Sanak jo bahaso asing nan Sanak palajari.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Aturlah kontrol. Tatapkan gesek atau tombol pado ponsel jo headphone untuak duo tindakan: manyuarokan frasa kini dalam bahaso asing; pindah ka frasa barikuiknyo dan suarokan dalam bahaso asli (iko caro nan paliang rancak untuak latihan).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Baa caronyo malatiah .</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik di mano sajo dalam teks di situs web atau di buku. Aplikasi tu akan mambaco frasa partamo dalam bahaso asli Sanak.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Cubolah mangatokan kalimat ko jo suaro kareh dalam bahaso nan Sanak palajari.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol untuak mandanga kalimat ko dalam bahaso asing. Bandingkan pilihan sanak jo pilihan AI.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol barikuiknyo. Aplikasi tu akan mambaco frasa barikuiknyo dalam bahaso asli Sanak.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Fitur aplikasi</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Mambuka situs dalam tab jo berkas dari perangkat (FB2, EPUB, DOCX, TXT jo arsip).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Mambaco teks dalam bahaso asli jo bahaso asing jo kacapatan nan babeda. Sanak bisa mampalambek pidato asing untuak labiah mangarati.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Manerjemahkan teks malalui penerjemah built-in atau malalui AI pilihan Sanak.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>Mandukuang layanan nan kompatibel jo OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Karya-karya di latar balakang. Sanak dapek mamatian layar, pambacoan jo pangalolaan teks akan balanjuik.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Mandukuang kontrol tombol apo sajo: di talepon, tikus Bluetooth, kontrol jarak jauah atau papan kibor.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Ekstensi Chrome untuak latihan mandangakan pamahaman pidato asing.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Labiah lanjuik tantang aplikasi</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Masalah utamo dalam baraja bahaso .</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Pado awal palatihan, saurang urang harus mandanga hanyo 100–300 kato nan paliang umum. Tapi dalam pidato biaso sadonyo kato-kato bahaso asiang tadanga. Dek karano iko, baraja sangaik lambek. Pado awalnyo, 70–80% kato indak diparaluan. Inyo hanyo mangganggu untuak maingek kato-kato utamo. Karano itu, aplikasi kami maapuih kato-kato nan indak paralu dari pidato.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Ado video pendidikan nan hanyo kato-kato sederhana nan tadanga. Tapi inyo sangaik mambuek bosan, dan urang baranti baraja. Sanak masih dapek manamukan video pendidikan nan menarik untuak limo bahaso nan paliang populer di dunia. Untuak bahaso lain hal iko ampia indak mungkin. Tapi urang nio baraja bahaso dari video apo sajo, sarupo nan inyo tonton tiok hari.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Persiapan</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Piliah ukuran kamus. Tunjuakkan bara banyak kato nan ka dilatiah. Misalnyo dari 100 sampai 300 kato.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Aktifkan tarjamahan AI. Iko adolah suatu keharusan. Tanpa AI, terjemahan biaso jo akting suaro dari Google atau Bing akan bakarajo.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Piliah bahaso-bahaso. Tolong tunjuakkan bahaso asli Sanak jo bahaso nan Sanak palajari.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Atur langkah mundur. Piliah wakatu mundur jo maju. Untuak pemula, pilihan nan paliang rancak adolah 1 datiak.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Baa caronyo malatiah .</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Klik di mano sajo dalam teks di situs web atau di buku. Aplikasi tu akan mambaco frasa partamo dalam bahaso asli Sanak.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Cubolah mangatokan kalimat ko jo suaro kareh dalam bahaso nan Sanak palajari.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Klik tombol untuak mandanga kalimat ko dalam bahaso asing. Bandingkan pilihan sanak jo pilihan AI.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Klik tombol barikuiknyo. Aplikasi tu akan mambaco frasa barikuiknyo dalam bahaso asli Sanak.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Dukuangan</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Buku jo websitenyo gratis. Kalau caro tu mambantu sanak, caritokan ka urang lain atau tulih ka panulisnyo.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Buku</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Baa caronyo manjadi penutur asli bahaso asing dalam wakatu 4 bulan”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Bahaso situs</h2>"
+    }
+  }
+}

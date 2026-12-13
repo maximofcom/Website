@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "ay",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Libron jaljanakaparuw sarasma</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Panka</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplicaciones ukanaka</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Supurtaña</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Kunjamas 4 phaxsitx yaqha arunak nativo arunak arsuñax wakisispa</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Yaqha arunak yatiqañatakix juk’amp jank’a thakhi.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Uka thakhin nayrïr amuyupax jank’akiw canales de televisión ukan mä amuyañ aural ukar puriñawa, ukax significado general ukar amuyañawa, jan detalles ukanakat uñakipt’asa. Taqi librox akhamawa: mä jaljaruw ch’iqt’añama, ukhamat juk’amp jach’aptayañataki.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Mä libro liytʼañamawa</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Qillqirin Aplicacionanakapa</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Qillqiriru yanapt’aña</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Panka</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Yaqha arunak yatiqañatakix juk’amp jank’a thakhi.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Nayan método ukan nayrïr amuyupax jank’akiw canales de televisión ukan mä comprensión aural ukar puriñawa, significado general ukar amuyañataki, jan detalles ukar amuyasa. Janiw yaqha aru yatiqktati, jan ukasti yaqha aru nativo aru parliriruw tukuwaytaxa. Canales de televisión ukanakax jach’a velocidad ukat jach’a densidad de lengua habla ukaniwa, ukax gramática ukat vocabulario máxima ukar puriñapatakiw yanapt’ätam. Aka nivelanx mä yaqha arut jan ch’am tukusaw uñjata, ch’amanchata. Ukat amtäwimax aka nivelar puriñawa, jan ukhamäkanixa yaqha aru yatiqañax wiñayatakiw munasini.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Jutïr amtäwix sapa uruw walja series de TV, películas ukat TV ukan uñacht’äwinakap uñch’ukiñawa, yaqha markan arst’äwinakap sum amuyt’añatakiw ch’amachasiñasa. Suxta phaxsitxa sapa patakatxa 80 ukhakamaw yaqha markankir arunakxa amuyapxäta.  Mä qhawqha maranakatjja, yaqha markankir arunakjja sapa patakat 95 ukhakamaw amuyasjjäta. Anqäx markan TV canalanakap jinchut amuyt’asaxa, yaqha aru liyiñ, qillqañ ukat arsuñ yatiqañax janiw ch’amäkaniti.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Janiw yaqha arun libronaksa ni subtítulos ukanakas liytʼañamäkiti, janitï yaqha arunak jinchut jan amuyasksta ukhajja.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Pankanaka, subtítulos ukax arst’at aruw sistema auditivo ukat sistema visual ukar jaqukipata. Ukax thujsa ukat sawuñanak qillqatar tukuyañjamawa: “Plátano ukax ch’uñu ukat azúcar ukhamawa”. Qillqata aruxa mä thakhiwa, arst’ata aru ch’amanchañataki ukhamaraki yatiyañataki, ukhamaxa yaqha aru ukhama yatiqañaxa janiwa ch’amäkiti. Amuyt’añataki, mä películan mä jisk’a aruskipäwin tamaparjam uñakipt’añamawa, ukax mä video archivo, mä audio archivo ukat mä texto archivo ukham imañamawa. Aka archivonakan mayjt’awipax waranq waranq kutiw - ¿jumax amuyta akax jan wakiskir yatiyawiwa?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Sañäni, “¿Kunsa jichhürunakan luraskta?” ukaxa mä sapa thakhiwa qillqañataki. Arsuñ arunxa, aka aruchjax waranq waranq arsutanakaniwa. Ukax nayra aru arsurinakan sarnaqäwiparjamawa:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Nayra aru</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Kawkhantï jakasktan uka cheqa</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Estado social ukaxa</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Arsuñan jan walt’awinaka, usunaka</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Mä jaqix espectro de la lengua de la lengua ukampiw limitata, mä arunx yaqhip frecuencias de sonido ukanw arsu ukat ist’araki. Ukarjamaxa, uka sapa kutikiw yaqha arunak ist’aspa, yaqha arunaksa arsurakispawa.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Lingüística ukax jan tukuskir arst’at aruruw jisk’acharaki, mä juk’a arunakaru, gramatica kamachinakaru. Uka pachparakiw lingüística ukax qillqat arurux chiqpachapuniw ch’amt’ayi, ukax nayrïr arsut arut juk’amp jayarst’ayistu.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>¿Kunas jeroglífico qillqañaxa? Ukajj kunapachatï mä arun ortografía ukat transcripción ukanakajj maynit maynikam mayj mayjäki ukhawa. Ukatx jikxatasiwayi, inglés ukat árabe ukax mä chiqanx jeroglífico qillqatarakiwa, chino arunakjama. ¿Kunjamatsa yaqha aru ukham yateqsna?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Anqäx markankir qillqanakax kunjamtix munkta ukhamarjamaw ullart'asma, sañäni, \"A\" letrax \"B\" letra ukhamawa, \"B\" letrax \"274\" ukhama, \"C\" letrax \"ABC\" ukhama ukat juk'ampinaka! Ukampis ukax janiw mä qillqat yaqha aru amuyañat jarkʼkätamti. Ukhamatwa, juma pachpaw mä yaqha arut versión uñstayasma, ukampis mä yaqha aru nativo aru parlir jaqimp aruskipt’añ munsta ukhax janiw maynit maynikam amuyasiñax utjkaniti. Ukax lurasiwa, sañäni, yatichañ pankanakan yanapt’apampiw yaqha aru yatiqasma, yatichäwinakamp yanapt’asa, kawkhantix mä yaqha arun fonética ukax niyas nayra aruman ist’asitapampiw qhanañchasi.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>¿Amuyunakamar yatichañax wakisispati? Kunatsa ukham amuyta ukhamat yaqha arunak jinchut amuyañ yatiqasma (tambor de oído movimiento). Jan ukax yaqha aru parlañ yatiqañamawa (lakanakan musculonakapan ukat lakapan musculonakapan sarnaqatapa)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Chiqpach “yaqha aru” ukax “yaqha aru” ist’añ sañ muni, ukatx chiqpachapuniw “yaqha aru” uñjaña. Yaqha markankir arunak istʼasma, ukampis jan taqpach contexto uñjksta ukhajja, janiw kunas pasaski uk sum yatkasmati. Uka librotjja taqe kunwa amuyañama, ukampis janiw taqe kunsa qhanañchañjamäkiti. Ukax kunjams mä yaqha arut chiqap jaqukipäwix walja amtawinakat ajlliñ jan walt’äw uñstayi.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Jumatix yaqha aru yatiqasma serie de televisión tuqi subtítulos ukampi yaqha arumpi, ukhamax chiqpachanx pä yaqha yaqha arut mä pachan yatiqaskta - mä qillqat aru ukat mä arst’at aru. Ukat kunatix jaqin uñjañ sistemapax tunka kutiw sistema auditivo ukar sipanx juk’amp ch’amani, ukatwa mä yaqha arux walja yaqha letranakan jamuqapjamaw amtasi, ukat audio arux aka jamuqamp chhaqtayatawa. Ukatwa, yaqha arut liyiñ yatiqañax wali ch’amawa, ukat yaqha arun televisión ukan serienakap ist’añ yatiqañax janiw ch’amäkiti.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Kawkïr yaqha arunaksa jichhajj pʼeqer yatjjatañama, kawkïr arunaksa qhepat yatjjatañama, ukat kawkïr arunaksa janipuniw pʼeqerus yaptʼañamäkiti.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Yaqha aru yatiqañax juk’amp ch’amawa, ukax vocabulario ukawa. Niya taqpach yaqha arunak amtañ yant’kta ukanakxa, mä juk’a pachatxa armasxtawa. Kunatsa ukham lurasi ukax wali ch’amawa, p’iqin jach’a ch’amapax armañawa. Ukhamarakiw nayra arumax sapa kuti armatäski ukat wasitat uñstayatäxi kunatix sapa kutiw nayra aruman ist’apxta, arsupxta ukat amuyt’apxtaxa. Mä arunxa, markaman jan ukax yaqha aruman juk’ak ist’asa, parlt’asa, amuyt’asa, juk’a arunakax jisk’akiwa.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>¡Nayrïr kutix janiw yaqha aru amtañas utjkaspati! Sapa yant’awix yaqha aru amtañataki (tiempox niya 5-30 segundos sapa arut apst’atawa) jan ukax aka yaqha aru películas jan ukax qillqatanakan ist’asax (mä segundot juk’ampi sapa aru) ukax “tiempo de almacenamiento” uka arux amuyuman jilxattayi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Nayrïr yant’awix yaqha aru amtañatakiw - mä yaqha aru “imañ jakawipax” amuyumanx niya 15 minutos ukjawa (Wikipedia “Curva Ebbinghaus” uñakipt’aña).</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Payïri yant’awixa yaqha aru amtañataki jan ukaxa nayrïri yaqha aru uñt’añataki mä película jan ukaxa qillqatanxa.. 1 hora.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Kimsïr yant’awix yaqha aru amtañatakiw jan ukax payïr aru uñt’añatakix mä película jan ukax qillqatanx.. 8 pacha.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Pusïri yant’awixa yaqha aru amtañataki jan ukaxa kimsïri yant’awi yaqha aru uñt’añataki mä película jan ukaxa qillqatanxa.. 24 pachanaka.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Mä yaqha aru amtañatakix qawqha pachas munasispa ukat uka yaqha aru mä kuti mayamp arsuñatakix qawqha pachas munasispa uka tuqitx mayj mayjawa. Mayjt’awix 100 kutiw utji, ukampis efectox pachpakiw!!! Ukhamasti, yaqha arunak pʼiqir jan aptʼasiñatakixa, sapa kutiw arunak uñakiptʼañama. ¿Kunas jumatakix TVn yatiyäw canalanakat sipanx juk’amp askïspa, jupanakax sapa minuto 100-300 arunak mayamp arsupxi?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>¿Kunatsa yaqha arunakani tarjetanakajj inamayakïspa? Anqäx markankir \"papaya\" uka aru amtañ munapxta sañäni. Sapa uruw mä waranqa yaqha arunak liyt’ta, ist’arakta. Aka aruxa qillqatanxa sapa kutixa mä kutikiwa sapa 20.000 arutxa, mä arunxa, sapa kimsa simanatxa maya kutiwa aka aru uñjapxäta, ukatxa 15 minutos ukjatxa aka aru armasxapxätawa. ¿Qhawqha ukham arunaksa utji? Niya taqi kunas...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Ukatwa, walja maranaka yaqha aru yatxatasaxa, arunakamax walja tunka arunakäxi. Ukampis mä minuton walja horanak televisión canalanak uñchʼukisma ukhajja, “papaya” ukham jukʼa arunak amtasma.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Ukhamatwa, sapa aruxa, kunapachatï aka aru pʼiqir yaptʼañjamäki ukhaxa, jankʼakïtapawa. Ist’añ comprensión velocidad ukax juk’amp jisk’akiwa, ukhamax chiqpachapuniw aka aru armasxäta.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Kunjamasa yaqha aru chiqapa, jank’aki yatxataña.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Amuyt'añataki, yaqha aru \"jamach'i\" amtaña munta. Nayra arumanxa, aka yaqha aruxa niya “quqa”, “wila”, “rueda” ukham ist’asi. \"jamach'i\" ukat \"quqa\" ukax janiw aru p'iqir ch'amanchañatakix askïkiti. Mä juk’ampi yant’aña. Jumatakix aka yaqha aruxa niyas “trabajo”, “wallpa” uka arunakjamaw ist’asi, nayra arumanxa. \"Wallpa\" ukax mä jach'a amtawiwa, yaqha aru p'iqir apsuñataki.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Janis yaqha aru yatiqksta ukhamawa, jan ukasti sinónimos ukanakampiw nayra arunak jilxattayasma. Ukat ukxarusti, manqhankir frecuenciam mayjtʼayasaxa, nayra arumat yaqha aruruw mayjtʼasma, kunjamtï nayra arumat qʼañu aruru mayjtʼayasktaxa ukhama.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>¿Kunjamsa “ha ha ha?” (frecuencia de una cierta extranjera)? Nayax amuyta, jumanakan jaysäwimax “la la la” sañ muni.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramática ukax yaqha aru yatiqañarux jark’iwa.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Yaqha arunak sapa mayniw uñakipt’añama ukat sapa “regla gramática” ukax mä arurjam p’iqir apsuñama. Wali wakiskiri, janiw gramática ukax utjañapäkiti: adjetivos, nombres, pä tunk phisqhan forma pasiva de la futuro tiempo. Kunapachatï “trabajo” siski uka aru mä verbo sasin qhanañchkta ukhajja, jan wakiskir yatiyäwinakampiw jukʼamp phoqasta, ukat yaqha arunak yateqañ jarkʼtamjja. Amtäwimax janiw gramática tuqit mä kamachi pʼiqir yatsuñakiti, jan ukasti taqpach automático tukuñkamaw entrenañama, kunjamtï nayra aruman parlki ukhama.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramática ukax mä pseudociencia satawa. Amuyt’añataki, coloquial arst’äwinx “5” jakhüwix “26” jakhut qhiparux jikxatasiwayi, ukhamax akax gramática tuqit kamachiwa. Yaqha jakhüwix \"26\" jakhut qhiparux uñstaspa ukhax akax mä excepción jan ukax idioma ukhamawa. Ukatwa, gramática ukax 5-10% ukjakiw arst’at arunak qhanañchi. Mä arunxa, gramática ukax matemática satawa, ukax pä tunk kimsa tunka chimpunak (a, m, s...) ukaniwa, ukampis akanx pä kuti pä chimpunakax janiw pusir kikipäkiti.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Jan amuyt’kayax lurasispa ukat taqi gramática amtassta ukhaxa, janiw nativo aru arsurinakampix aruskipt’añjamäkaniti. ¿Kunjams jaqinakax gramática libronak apnaqasa kʼachat kʼachat parlapxi uk uñjtati? Ukax kunatix p’iqin procesores ukanakax gramatical kamachinakamp sinti cargatawa. ¿Kunatsa uka jaqenakajj qhepat jan samartʼasa parlapjje? Kunatix jupanakax juk’at juk’atw yaqha arun gramática ukarux automáticamente lurapxi. \"Rapping\" \"Rhyming\" “MCing” ukax mä jach’a uñacht’äwiwa. “La-la-la” sasa. Kunatsa yaqha arun taqpach matemáticas pʼiqir yaptʼasiñama. Ukat jankʼakiw rimañ qalltasma, ukat jukʼat jukʼatwa gramática tuqit kamachinakax jukʼamp chʼamäspa.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Mä kutix mä yaqha aruk yatiqañamawa.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>¡Jan qullqi munañanïñamäkiti! Janiw pä jan ukax juk’amp yaqha arunak mä pachan yatiqañamäkiti, jan ukhamäkanixa janiw kuna arusa yatiqkätati. Uñanchawi:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Pä yaqha arunak sapa kuti yatiqapxäta ukhaxa, sapa yaqha arunakxa suxta phaxsiw yatiqapxäta.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Jumatix pä yaqha arunak mä pachan yatxatasmaxa, 2 maraw uka arunak yatxatasma. Jumatix pä yaqha arunak mä pachan yatxatasmaxa, ukhamax 2 maraw uka arunak yatxatasma (qhawqha yaqha arunaks mä pachan yatxatasma pä arun ch’amaparjama).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Sapa uruxa 5-10 yatichäwinakawa utjañapa, ukaxa 10-5 minutos ukjakamawa.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>¡Taqi kunat sipansa, sapa uruw clasenakax mä hora jan ukax jukʼamp tiempokïñapa! Yatichäwinaka taypinxa jisk’a pachanaka phuqhaña. Yatiqañ utanakan juk’amp pacha samart’añax juk’ampiw yaqha arunak armatäxi (Wikipedia “Curva Ebbinghaus” uñakipt’aña). 10 yatichäwinak sapa maynix 5 minutos ukjatx juk’amp askiwa, 5 yatichäwinakax sapa maynix 10 minutos ukjat sipansa. Yatichäwinakax juk’amp jaya pachanakawa, juk’amp jan waliw productividad ukax... Yatichäwix 10-15 minutos ukjat juk’ampiruw limitañapa. Uka tiempot sipansa jukʼampïsta ukhajja, yatichäwi jaytasajj manqʼañatakisa, samartʼañatakisa ukat anattʼañatakis sarañamawa. Yatichäwix jukʼamp tiempokïki ukax janiw mä jukʼa tiempokïkiti, sañäni, bañoruw sarasma ukat uka pachparakiw ukan wali munat serie de TV uñchʼukiñama. Uñanchawi:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Semanan mä kutiw yaqha arut pä horanak yatichañama. Mä yatichäwin 100 arunak pʼeqer yatjjatasma ukham sañäni. Curva Ebbinghaus ukax mä semana qhipatx niya 10-20 arunak amtañjamaw sasaw qhanañchi. Ukampis mä kutix walja yaqha arunak p’iqir apsuñ yant’atamata ukat wali jaya yatichäwinïtapatxa, 0-5 arunak amtañjamawa.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Sapa urux phisqa minutos ukan phisqa yatichäwinakaw utji. Urunxa 15 machaq yaqha arunak pʼiqir aptʼasiñamawa ukat nayra yatichäwinakat yaqha arunak mayamp mayamp arsüta. Ukhamatwa, mä semananjja, 100 yaqha markankir arunak amtasïta.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Taqi yaqha arunakxa pachpa ch’amäpxiwa.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Yaqha muspharkañ efectox nayan métodojanx taqi yaqha arunakax pachpa jan walt’awinakaniwa. Chino = Inglés = Ruso = Turco ukat juk’ampinaka. Aka jakhthapiñ yant’añäni:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Taqi yaqha arunakan arunakapax niya kipkakïpxiwa.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Europa ukat Asia uka arunakan ch’amäki ukax niya pachpakiw.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Nayan experienciajax jan yatxatat jaqinakax yaqha arunak jank’akiw yatiqapxi.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>¿Kunas Inti jalsu tuqinkir arunakax yaqha arunakat sipan jukʼamp chʼamäxi? Qillqa! Europa arunak taypinxa, sapa arunakax mayj mayja letranakaniwa, chino arunxa, sapa arunakax mä chimpunïpxiwa, ukax waranq kutiw juk’amp ch’amäxi. Europa markan “jan ch’amäki” arunakat yatxatkasas, yaqha arut liyiñax ist’añ amuyt’añ q’al chhaqtayi; chino aru yatiqañax taqi kunas mä jan wali samkaruw tuku...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">¿Kunjamarak yaqha aru parlañax wakisispasti, ukampis jan jinchut yaqha aru amuyañax wakisispasti?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>¿Kunjamsa oqaranakjam naskäna uka jaqenakajj jan uñtʼat parlapjje uk istʼtati? Jupanakax sapa kuynt’awip lakapan, lakapan, samañap apnaqapkchisa, sapa aru, letra, aru “chiqapa” arsuñapataki. ¡Ukampis janipuniw uka arstʼäw istʼapkänti! Ukhamasti, janïra aka yaqha aru jinchumpi amuyt’kasaxa janiwa yaqha aru arsuñ yant’añati. Jan amuyt’ir jaqinakax fórmulas gramaticales apnaqasaw mä paradoja lurapxi, kunapachatix maynix yaqha aru “parlañ” yati, ukampis janiw yaqha arunak jinchut amuykiti.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>¿Chiqapunit yaqha arun chiqap arsuñax wakisi? Jïsa ukhamächi ukhajja, istʼañamawa ukat yaqha arutwa wal parltʼañama ukat pʼeqemajj kunjamsa arsuñama uk sum askichani. ¿Kunatsa jumax nayra aruma jan acento ukamp arsuskta?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Yaqha arut jukʼamp sum arsuñatakejj libronak jachʼat liytʼañajj aburritowa.  ¡Ukat qʼochunakajj wali sumawa! Pronunciación ukar yatiqañatakix rap ukx ajlliwaytwa. Juk’amp jach’at arsuñax juk’amp askiwa. Janiw walja qʼochunak pʼeqer yatjjatañajj wakiskiti. Mä jan ukax pä q’uchu yaqha arun p’iqir apsuñakiw wakisi, kunatix jiwasax laxrasa, lakasarus yaqha arun fonemas arsuñatakiw yatichtanxa.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>¿Kunatsa yaqha aru parlir maynir uñjañax wakisi?  Kunapachatï arstʼir jaqen kuyntʼatap uñjäta ukhajja, arstʼäwip amuyañajj janiw chʼamäkiti. Qhepatjja, yaqha aru parlañ yantʼkäta ukhajja, jan amuyasisaw uka arstʼir jaqen uka kuyntʼäwinakap mayamp mayamp arsusma.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">¿Janiw ist’añjamäkiti jan ukax mä yaqha arun yaqhip fonemas ist’añax ch’amakiwa?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>¿Yaqha letranaka jan ukax yaqha aru parlir arunak istʼañax chʼamäspati? Jan llakisimti, akax janiw yaqha aru yatiqañarux jark’kätamti. Amuytʼañataki, kunjamsa juma pachpajj nayra arumar mayjtʼayaskta uk amuytʼañäni. Janiwa yaqha aru fonética ukxa yatxatañakiti.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>¿Mä suma yant’äw texto tuqit uñjtati, kawkhantix arunakan taqpach letranakapax aleatorio ukhamawa, nayrïr ukat qhipa letranaka jan ukax? Ukampis ¡uka qillqatax amuyañjamakiwa! Ukax yaqha aru yatiqañanx lurasirakiwa. Yaqhep yaqha arun letranakapajj jankʼakiw istʼasi, yaqhep letranakajj mä qhawqha phajjsinakatwa istʼañ qalltasma.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Yaqhip arunakax walja o’s ukaniwa, sañäni, vietnamita. Jan ukax walja letras \"s\", kunjamatix sañäni ruso arunxa. ¿Kunjamsa jupanak taypin mayj mayjätap qhanañchsna? Ukatakix mä yaqha aru jaya pacha uñch’ukiña ukat ist’añakiw wakisi.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>¿Kunjamsa auto askichasma uk yateqañ munasmati? Auto askichañax jukʼakiw wakisi, ukat yatiqañatakix walja tiempow munasispa. Ukatwa, auto askichañ utar jawstʼañax jukʼamp askixa. ¿Qillqañ yatiqañ munasmati? ¿Jumax mä inteligencia artificial ukham qillqt’asmati? Janiwa..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">¿Kuna nivel de lengua extranjera ukax q’umachiri ukat jaqukipiritakix munasispa?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>¿Kuna nivel de lengua extranjera ukas wakisi? ¿China markanx simultáneo jaqukipirit irnaqañ munasmati jan ukax Francia markan sarnaqañ munasmati? Inas jumax taqinirus muspharayañ munsta perfecto pronunciación ukampi, mä vocabulario 100 millones de arunakampi? Sapa uru aruskipt’añatakis yaqha aru munaschi ukhaxa, yatichawi ukat yanapt’awinakax janiw walja pachax munaskaniti.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Jumatix Arabia Saudita jan ukax China markan mä juk’a pachatak irnaqañ munsta ukhax kunats árabe jan ukax chino aru munasma? ¿Kunatsa suxta phaxsi yaqha aru yateqasma, mä marakiw yaqha aru munasispa?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Jumatï jankʼak jaya tiempo yaqha markar sarañ munsta ukhajja, yaqha arunak istʼañ sum amuytʼañamawa, ukhamatwa jukʼamp sum yatichañama. Mä qawqha phaxsi janïr yaqha markar sarkasaxa, yaqha markar arunak activañamawa.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>Jumatix 1-2 marat sarxañ munsta ukhax yaqha arunak ist’añ amuyt’añ yatiqañamawa, kunjamatix wakiski ukhamarjama. Ukat kunapachatix mä yaqha aru munat nivelar puripkäta ukhax yaqha arunak amuyupanx canales de TV ukan yanapt’apampiw mantenipxañama (modo de espera). Ukat ukhamaraki, mä qawqha phaxsi janïr yaqha markar sarkasaxa, arst’äwim activañamawa.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">Ukax 14+ maraniwa.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Wawanakax jilïr jaqinakat sipan juk’amp jank’akiw yaqha aru yatiqapxi sañax jan amuyt’kayakiwa. Jilïr jaqinakax gramática ukx jank’akiw uñakipapxi ukatx yaqha arunak jank’akiw p’iqir yatipxi. Nayax amuyta, ukatwa 14-15 marat aynacharu wawanakax yaqha arunak jan yatiqapxañapäkiti. Wawanakax 7-10 maraw nayra arupan jakasipxi, ukhamat jilïr jaqinakax suxta phaxsin puripki ukaruw puripxi. Awk taykanakas jan ukax masinakas jan nativo aru parlirinakäpkchi ukhaxa, wawanakax janiw yaqha aru yatipkaniti. ¡Jan yaqha arunakamp wawanakamar t'aqhisiyapxamti! Wawanakamatï yaqha markar yateqapjjañapataki jan ukajj trabajipjjani sasin jan sum yatksta ukhajja, janiw yaqha aru yateqapjjañapatak waytʼañamäkiti.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Algoritmos ukaxa aru yatichañataki, gramática, yaqha aru ist’añataki ukhamaraki yaqha arut arsuñataki.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Yaqha aru yatiqañ munsta ukhax janiw películas, podcasts ukanak apnaqañakiti, series de TV, anime ukanak apnaqañakiw wakisi. Kunatix sapa película, caricatura ukax mayj mayj arunakaniwa. Ukat uka arunak amtañatakix jaya tiempow yaqha arun jukʼamp uñtʼat arunak istʼañama. Amuytʼañataki, doctoranakat parlir mä película uñtasa ukat yaqha arutwa “estetoscopio” siski uka aru pʼiqir aptʼasiyäta. Ukatxa, dinosaurionakat parlir mä película uñchʼukisma, ukat “estetoscopio” siski uka arux armatäxiwa. Ukatwa 10-30 segundonak aptʼasiwayta.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Janiw taqpach TV series ukanakax yaqha aru yatiqañatakix askïkiti. Jumatix inglés americano yatiqasksta ukhax taqi series de TV acentos británicos ukat italianos ukanakamp jan yäqañamawa. Ukax pachpa pachan 2-3-4 yaqha arunak yatiqañamp sasiwa. Nayraqatax inglés americano yatiqañaw wakisi, ukatx jasakiw acentos británicos ukat indios ukanakat yatxatañax wakisi.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Nayan métodojax mä subtítulo ukakiw apnaqasi:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Nayrïr subtítulos ukax subtítulos originales ukawa, ukax kawkir Online Translator (santi, YouTube ukan automático jaqukipäwi) ukan nayrïr arumaruw jaqukipata. Traductor en Línea ukax awisax gramática tuqit jan walt’awinakaniwa. Ukampis Online Translator ukax arunak mä suma jaqukipäw luraraki, taqpach contexto ukar yäqasa.  Ukax aru pirwan 10-20 amtawinakat arunakan jaqukipäwip amuyañat qhispiyistu. Ukat juk’ampirus yaqha arutak taqi jaqukipäw amtanakat amtañatakix inamaya yant’awinakamax. Subtítulon jaqukipat arunakax niya pachpakïñapawa, kunjamtï nayrïr videon uñstki ukhama. Ukat juk’amp askixa, janiw yaqha arut ullart’añjamäkiti: diccionarios, subtítulos originales, libronaka, janitix nivel de comprensión escucha de canales de televisión extranjero ukar puriñjamäkani ukhaxa.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Payïr subtítulos ukax nayrïr subtítulos ukanakawa. Ukanakax apnaqañamawa, sañäni, examenes internacionales de ingreso ukanakataki.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Janïr yaqha aru yatiqkasaxa, televisión ukan serienakap ajlliñamawa, ukax wali densidad de diálogo ukaniwa. Mä jan uñt’at serie de TV ukhamächi ukhax mä juk’a uñakipt’añamawa nayra arumanxa, ukhamat serie de TV ukan aruskipäwinakan suma, complejidad ukat densidad ukanakap uñakipañataki.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Uka tablanjja, kuna serienakatï inglés aru yateqañatakejj apnaqkayäta ukanakaw uñachtʼayasi. Serie de televisión simple ukanakat canales de televisión complejos ukar mayjt’ayañax juk’amp jisk’achañatakiw ch’amachasiñama. Ukampis jukʼat jukʼatwa TVn serienakan chʼamap jiljjattayapjje, ukhamat jan sinti machaq arunakasa ukat gramática toqet kamachinakas utjañapataki.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Arunaka.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramática ukat juk’ampinaka.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Arsu.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Nivel de entrada ukaxa.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Serie de TV Alf, Amigos ukat juk’ampinaka.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Serie de TV Alf ukat amigonaka.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Nivel promedio ukax mä juk’a pachanakanwa.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>Serie de TV American Dad, Family Guy, Kunjams mamamar uñt’awayta.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Pä Chika Chacha.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>serie Pä Chika Chacha.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Altu pata markanxa.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>Serie de TV The Simpsons, Teoría del Big Bang ukanak uñt’ayaña.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Televisión canales ukanakan sum ist’añ amuyt’aña.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Janitï mä serie jan ukax anime uka munat yaqha arut jikxatksta ukhax kuna videos subtítulos (Youtube, Netflix, inteligencia artificial) ukanakamp apnaqañamawa.</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Janiw qalltatpach qhipa pachakamax televisión uñch’ukiñax wakiskiti, jan ukax televisión serienak jinchut sum amuyt’añax wakiskiti. Awisax juk’amp complejos series de televisión jan ukax canales de TV anqäx markan uñch’ukipxi; jumatix diálogos ukan significado general ukar amuyasta ukhax serie de televisión ukan jutir nivel de complejidad ukar saltañamawa. Amuyt’añataki, pusi temporadas de Amigos ukanx The Big Bang Theory ukan jilpach aruskipäwinakap amuyañ qalltawayta, ukatx The Big Bang Theory uñch’ukiñaruw saltawayta. Ukat jumatix phisqa temporadas de The Simpsons ukat qhiparux CNN ukan comentaristas políticos ukanakar amuyañ qalltawaysta ukhax jach’a nivelaruw sarasma...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Mä serie de televisión ukan yanapt’apampiw yaqha aru yatiqañax aburritäna, ukatwa mä pachanx 3-5 series de televisión uñch’ukiyäta, ukax mä kipka complejidad ukaniwa, sapa 2-5 minutos ukjaw jupanakkamax mayjt’ayasiyäta. Amuyt’añataki, “Pä chacha chikatani” televisión seriex “Amigos” televisión serie ukamp kikipakiw ch’amäxi, ukat “Tata americano” ukax niya “Family Guy” ukamp kikiparakiwa.</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">Nivel \"Chaos\" ukax mä jach'a uñacht'äwiwa. Yaqha aru yatiqañanxa, nayrïr 2-3 phaxsikiw ch’ama.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Yaqha arunak yatiqañatakix TV serienak ajlliñaw wakisi. Aka nivelanx janiw amuyañjamäkiti kawkhans aru qalltañas tukuyañas yaqha arunak arst’añanx utji. Mä serie de televisión ukan mä jisk’a aruskipäw amuyassta ukhax serie de televisión uñch’ukiskakiñamawa, janiw diccionario ukan jan amuyañjam taqi arunak thaqhañax wakiskiti. Uka aruskipäwi jan amuyasksta ukhaxa, video 1-2-3 kutiw qhipäxar kuttʼayañama. Jaya aruskipäwinak 1-2 segundos ukjaruw jaljañama, sañäni, kawkhantix actorax mä juk’a samart’ki jan ukax samaqki. Next is the following algorithm:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. 1-2-3 kuti kuti arsutapatxa aruskipawi amuyt’tati?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Jïsa. Uka serie de TV uñchʼukiskakiñäniwa.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Janiwa, jiwasax algoritmo ukarjam arktanwa.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>. Akax mä aru estándar (\"tabla\", \"jiwasa\", \"q'añuchata\", \"lurañ\") jan ukax mä aruw mä regla gramatical ukamp mayjt'ayat (\"juk'amp ch'uxña\", \"lurt'ata\", \"mina\") ukhamäspawa. Arunakxa mä situacionan apnaqat arunakjamaw pʼiqir apsuñama, janiw “verbo de tiempo pasado irregular” uka arunakjam pʼiqir apsuñamäkiti.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Aka chiqanx pachpa pantjasiwiw utji, kunapachatix taqi jakhüwinak mä pachan p’iqir apt’asktan ukhaxa. Ukat kunapachatix \"5\" jakhu sañ yant'ktan ukhax \"1\" jakhut \"5\" jakhur jakthapiñatakiw wayt'ata.  Sapa jakhüwix sapa mayniw p’iqir yatsuñapa; yaqha aru yatiqañ nayrïr phaxsinx “0” ukat “1” jakhunakampiw jikisipxäta, ukax juk’amp uñt’at jakhunakjamawa, ukatx “9” jakhüwix mä pä phaxsi qhipatw uñstani. “Naya”, “nayan”, “silla”, “naya” uka arunakaxa pusi mayja arunakawa, janiwa qutuchasiñaxa wakiskiti.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Yaqha arunak arstʼañan pʼeqer yatjjatañatakejj jukʼamp uñtʼat arunak ajlliñamawa. Nayrïr kuti amuyuman mä aru amtañatak yant’atatxa, 15 minutos ukjat jan mayamp aka aru mä serie de televisión ukan jikxataskäta ukhaxa, uka aru armasxätawa. Mä aru amtañataki payïri yant’awi tukuyatatxa, niya 1 pachawa aka arumpi jikisiñatakixa mä serie de TV ukanxa, kimsïri yant’awixa 8 pachawa, pusi yant’awixa 24 pachawa. Mä arunxa, aka aruxa televisión serienakanxa walja kutiw uñstañapa, ukhamatwa aka aru jan armañamataki. Avionax 180 kilómetros por horat jukʼamp jankʼak jan sartkani ukhaxa, janipuniw sartkaniti.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Jïsa. Chiqpachansa, walja kutiw yaqha markankir arunak taypin mä jan uñtʼat arunak istʼawayta. Aka aru subtítulo ukan nayrïr aruman jikxatañatakiw ch’amachasiñama. Nayra aruman mä subtítulo ukan chiqap aru jikxatatamat jan sum yatisksta ukhaxa, jutïr kutin uka aru jaytañamawa. Chiqpachansa, ukatxa 1-2-3 kutiwa aruskipawi chiqaru ist’añama kawkhantixa aka aruxa utjki uka aru suma ist’añataki ukhamaraki amtañataki. Chiqpachansa yaqha aru arsuñanx wali uñt’atawa, ukhamax aka arux walja kutiw uñjäta. Sapa kuti aka arump jikisiñ tukuyatatxa, aka aru amuyuman imañ pachapax jilxattaspawa. ¡Janiw jukʼa arunak istʼañamäkiti! ! ¡Janiw kuna askïkisa! Janitï 10-20 segundos ukjax mä aru amtañatakix sinónimo jikxatasksta ukhaxa, jutïr kutitakix aka aru jaytañamawa.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Janiwa, algoritmo tuqi juk’ampi saraña.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Yaqha arunxa niya taqpacha arunakxa yatipxtaxa, ukampisa janiwa aruskipañanakaxa amuyapktati?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Jïsa. Ukax sañ muniw jan walt’awix gramática ukamp chikt’ata. 20-30 segundos ukjax serie de televisión ukan aruskipäwinak uñakipañaw wakisi, kuna yaqha arunakas ukat kunjams uka arunakax mä regla gramatical ukar uñstayapxi (“Si.., ukhamax..”, “Jupanakax utjañapawa..”, “.. luratäpxänwa..”). Jumatix ukax jumatakix wali ch’amäkaspas ukham amuyasta ukhax jutïr kutix aka aruskipäw jaytañamawa.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Kawkïr yaqha arunakas mä aruskipäwin estructura gramatical ukar uñstayi uk amuyasma ukhax qawqha kutis aka gramatical kamachimp jikista (“nayax luraskäwa,” “janiw”) uñakipt’añama. Jumatix amuyta, juk’akiw ukham gramatical construcción uñjta, ukhamax janiw uka diálogo ukax mä serie de televisión ukanx mayamp lurañamäkiti. Ukham gramatical arunakampi sapa kuti jikxatasksta ukham amuyassta ukhaxa, mä qawqha kutimpiw aka aruskipäw serie de televisión ukan ist’añama. Yaqha aru parlirinakan arunakap jukʼamp sum istʼañamawa, uka arunakajj gramática toqet mä regla uñstayi, ukat mä aru, mä rimarjam amtañamawa. Amuytʼañataki, kunjamtï teléfono numeroman arsupki ukhama. \"1, 2, 3, 4, 5\" ukax \"5, 6, 2, 2\" jan ukax \"56, 22\" ukat sipanx juk'amp askiwa. Aka gramática kamachix automáticamente lurañatakix \"5, 6, 2, 2\" ukx jaya pachaw ist'añama. “Jupax lurañapawa”, “Jumax munastawa kunatix” ukax pä mayj mayj arunakawa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Janiwa, subtítulo liytʼasaw televisionan serie uñchʼukiskakiñama.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">¡Jukʼamp chʼamajj tukusjjewa! Jiwasax yaqha aru parlañatakiw ch’amachasisktanxa.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Jumatix amuyasta nivel suficiente ukaniwa serie simples de TV uñch’ukiñataki, ukhamax serie de TV uñch’ukiñakiw 1-2 horanak urux mä yaqha aru amuyuman utjañapataki. Ukhamatwa, 1-2 maranakanx mä nivel de comprensión canales de televisión ukar puripxäta. Ukampis jumatix jank’akiw jach’a nivelar puriñ munsta ukhax algoritmo ukx mä juk’a mayjt’ayañäni.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Yaqha aru parlki uka arunakxa sapa kutiwa ist’añama, uka arunakaxa yaqha aru gramática uñstayi. Ukampis ukham luratapatjja, televisionan serienakan episodionakapajj jukʼaptjjewa, ukatwa arunakaman jiljjattatapajj saytʼjje. ¿Kunjamsa uka jan waltʼäw askichsna?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>TV series ch’amäki ukanak uñch’ukipxam, ukhamat arunakam jilxatayañataki; Aka TV series ukanx janiw gramática ukar uñakipt’añakiti; 70% pachax aka series de TV ukanakanw apst’asi.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Gramática yatxatañatakixa, televisión series ukanakampiwa mä juk’a jan uñt’ata arunakampi yaqha arumpi apnaqaña; uka televisión uñchʼukiñkamax janiw arunak pʼiqir aptʼasiñamäkiti; 30% pachax aka series de TV ukanakanw apst’asi.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Aka nivelanx arst’awinak yatichañamawa. Jumatix yaqha arunak jan amuyasksta kuna nivelantix arsuñ munkta ukhamarjamax vocabulario ukat gramática ukanak yatiqaskakiñamawa.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Qalltanxa janiwa sutinaka, aruchja pachanaka, idiomas ukanaka jani tukuyata arsuñama.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>¡Nayrïr 2-3 segundos ukan amtaskta uka arunakampi ukat gramática kamachinakampikiw apnaqañama!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>¡Janiw yatichañ libronaka ukat diccionarionak apnaqañamäkiti!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>¡Janiw chiqap arsuñ tuqitx llakisiñamäkiti!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Sañäni, “Tienda ukar sarañamawa ukat leche alañamawa” siski uka arunak sañ munta:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Juma. Ukanxa. Wali” nayrïr yant'awimax sañ muni. Ukxarusti, tienda tuqiru ukat ch’usat leche botellanakaruw uñacht’ayarakta.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Leche. Jumax lurañamawa” - mä semanan payïr yant'awima.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Juma. Aljaña. Aljasiña. Leche\" - kimsa semananxa.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>!  Uka arunak arsuñatakix walja kutiw ch’amachasiñama, ukatx automáticamente arsuñamawa.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">¡Jallalla! Jichhax jumax nativo aru parlirïtawa. Yaqha arunak ist’añasa ukat yaqha aru arsuñasa, p’iqiman luratawa, jan amuyt’ir amuyuman chikancht’asitapampi.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Kunawsatix nivel de series de TV ch’amäki ukar puripk ukhax janiw series de TV ukanakax gramática ukat serie de TV ukanakax vocabulario ukanakatakix jaljatäkiti. Serie de TV uñch’ukiñatakix mä jach’a velocidadawa, juk’a samart’añatakiw ch’amachasiñama, walja series de TV uñch’ukiñataki. Ukampis mä serie de TV ukan jilpach aruskipäwinakap amuyañamawa, ukhamat interesañataki. Sapa 2-5 minutos ukjax aruskipäwinakanx juk’amp yaqha arunak p’iqir apsuñakiw wakisi, ukatx sapa 3-10 minutos ukjaw mä serie de televisión ukan jan amuyt’kay aruchjanakan gramática ukar uñakipaña. Sapa kutiw jank’ak sartañama, juk’a sayt’awinak lurañatakiw ch’amachasiñama...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Aka nivelan jach’a jan walt’awipax sapa kutiw yatiqañatakix ch’amanchañama. Jumax samarañ munta ukat TV series uñch’ukiñ munta, ukampis janiw uk lurañjamäkiti. Televisionan serienak uñchʼukkasajj yaqha markankir arunak sum istʼañamawa.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Kunapachatï serie de televisión complejas ukanakat amuyañ qalltäta ukhajja, awisajj yaqha markankir canalanakaruw jistʼarañama. ¿Jumax wakicht’atätati juk’amp ch’ama nivelar sarañataki - nivel de canales de TV? Anqäx markan yatiyäw canalanakan jilpach aruskipäwinakap amuyañamawa.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Nayrïr urunakax mä estupor ukankapxätawa kunatix janiw anqäx markan canales de TV ukan anqäx markan arunak amuyapktati. Mä juk’a suyt’apxam. Televisionan istʼkta uka yaqha markankir arunak jan amuyañjamäki ukanakat jila partejja, cheqapuniw nayratpach uñtʼkta. Mä qhawqha tiempotjja, amuyañ qalltkasma ukhamwa amuyasïta. Algoritmo canales de TV ukatakix algoritmo ukax serie complejas de televisión ukanakatakix pachpakiwa. Ukampirus janiw k’achat k’achat jan ukax ch’am TV canalanak uñch’ukiñakiti, kunjamakitix “Discovery Channel”, “Deporte”, “News World India”.</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Yaqha aru yatiqañaxa tukuyatawa.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Yaqha arunak yatiqañ thakhijax matemática tuqit uñacht’ayatawa.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Mä kutix mä yaqha aruk yatiqañamawa.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Janiw jaya pachax yaqha aru yatxatañamäkiti.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Sapa uru yaqha aru yatiqapxañani.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Q’illu chimpunakax armt’at arunakawa. Yaqha aru juk’ampi yatxatasaxa, kurvaxa juk’ampi jach’a pendiente ukhamawa, juk’ampi yaqha arunakxa armasxaraki (yaqha aru yatichawixa 2 hora, 1 hora ukatxa 30 minutos ukjawa).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Wila ch’ullqhi chimpuxa 100 urunaka 1000 aru yatiqaña amtawiwa.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Ch’uxña ch’iyar chimpu - yatichawixa 1 hora sapa uru; 150 urunakan 1000 aru p’iqir ch’allt’aña (wila línea sólida + q’illu chimpu 1 hora).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Ch’iyar ch’iyar ch’iyar - yatichäwix sapa urux 0,5 pachanakawa; 1000 arunak 400 urunak p’iqir ch’allt’aña (wila línea sólida + q’illu chimpu 30 minutos).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplicaciones ukanaka</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Qillqirin mayiwinakapaxa ist’aña amuyt’aña yatichañataki ukhamaraki kuna yaqha aruta arsuñataki.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Android ukax yaqha arut arsuñ yatiqañatakiw apnaqasi.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Uka solicitud tuqit juk’amp yatxatañani</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Yatiqañan jach’a jan walt’awinaka</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Sinti jan wakiskir arunaka. Yatiqañ qalltañatakix 100–300 juk’amp uñt’at arunak ist’añakiw wakisi ukat apnaqañakiw wakisi. Ukampis ordinario jakäwinxa, mä kutikiw taqpach yaqha arunak istʼasma. Ukham luratapatjja, jukʼat jukʼatwa yateqasma. 70–80% arunakax qalltanx janiw wakiskiti - wakiskir arunak amtañax jark’iwa. Jiwasan aplicacionasax yaqha arunak jan wakiskir arunak apsu.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Wali suma qellqatanaka jikjjatañajj chʼamakiwa. Yatiqañ arut pankanaka ukat sitios web ukanaka jikxatañax ch’amawa. Aka aplicación ukanx kuna pankanakas ukat sitios ukanakas ist’asispawa. Ukat kimsïr arut qillqatäspawa, uka arunakxa janiw kuns yatktati.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Ukat sarkasax entrenañatakix wali askiwa. Parlañ yatiqañatakix wali askiwa, sarnaqkasa jan ukax irnaqäwir sarkasa. Pantalla uñch’ukiñatakixa, auriculares, teléfono, mouse Bluetooth, mando a distancia jan ukaxa joystick ukanakan botones ukanakampiw aplicación ukarux controlasma.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Irnaqañataki wakichtʼasiña</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Diccionario tamapa ajlliñani. Qhawqha arunaksa yatichañ munta uk uñachtʼayañamawa. Sañäni, 100–300 arunaka. Jan armasimti AI jaqukipäwix jist’aratawa. Jan ukax mä sapa jaqukipirix (Google jan ukax Bing) irnaqani, ukax janiw qillqat jasak lurañ yatkiti.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Uka aruchja jaya pacha ajlliñani. Mä kutinx kuna jisk’a arunakas ukat jach’a arunakas aplikacionax ullart’ani uk qhanañcht’añamawa. Qalltañatakix 2-5 arunak (jan ukax jeroglíficos) ajlliñax wali askiwa.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Arunaka ajlliñani. Nayra aru uñt’ayaña, yaqha aru yatxataña.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Controles ukanaka utt’ayaña. Teléfono ukat auriculares ukanakan swipes jan ukax botones ukanakax pä lurañatakiw churañama: jichha aruchjanak yaqha arut arst’añamawa; jutir aruchjaru sarañamawa ukatxa nayra arumampiwa arst’añama (ukaxa yatiqañatakixa wali askiwa).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kunjamsa yatichañasa</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Mä sitio web ukan jan ukax mä libron qillqatan kawkhantix utjki ukar ch’iqt’añamawa. App ukax nayrïr aruchjax nayra arumat uñxatt’ani.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Uka arunak yateqkta uka arut jachʼat arsuñ yantʼam.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Uka aru yaqha aru ist’añatakixa ch’iqt’aña. Uka amtawix AI ukan amtawipampix chikancht’asiñamawa.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Jutïr botón ukar ch’iqt’añamawa. App ukax jutir frase ukax nativo arumat ullart’ani.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Aplicación ukan lurawinakapa</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Sitios ukanakax tablas ukat archivos ukanakan dispositivo ukan jist’aratawa (FB2, EPUB, DOCX, TXT ukat archivos).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Nativo ukat yaqha arunakan qillqatanakap kunayman jank’ak ullart’i. Yaqha markankir arunak jukʼamp sum amuyañatakejj jukʼamp jukʼampiw arstʼasma.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Jaqukipirinakan utt’ayat tuqi jan ukax AI ukan ajllitaparjam qillqat jaqukipaña.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>OpenAI ukamp chikancht’asir lurawinakat yanapt’i: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Ukax qhipäxan irnaqañapawa. Pantalla jist’antaña, uñakipaña ukhamaraki qillqaña apnaqaña ukaxa sarantaskakiniwa.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Kuna botones ukanakas controlar yanapt’i: teléfono, mouse Bluetooth, mando a distancia jan ukax teclado.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome extensión ukax yaqha arunak ist’añ amuyt’añ yatiqañataki.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Uka solicitud tuqit juk’amp yatxatañani</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Arunak yatiqañan jach’a jan walt’awinaka</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Yatichañ qalltawinxa, jaqix 100–300 juk’amp uñt’at arunak ist’añapawa. Ukampis sapürunjam arstʼañanxa, yaqha arun taqpach arunakapaw istʼasi. Ukhamätapatxa, yatiqañax wali ch’amawa. Qalltanxa, 70–80% arunakax janiw wakiskiti. Jilïr arunak amtañarukiw jarkʼapxi. Ukatwa, jiwasan aplicacionasax jan wakiskir arunak arsuñat apsu.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Yatichañ videonakax utjiwa, ukanx sapuru arunakakiw ist’asi. Ukampis wali aburritäpxiwa, ukatwa jaqinakax yatxañ jaytxapxi. Uraqpachan phisqa arunakat wali suma yatichañ videonak jikxatasma. Yaqha arunakatakix ukax niyas jan lurañjamawa. Ukampis jaqinakax kunayman videonakat arunak yateqañ munapxi, sañäni, sapa uru uñchʼukipxi.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Wakiyawi</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Diccionario tamapa ajlliñani. Qhawqha arunaksa yatichañ munta uk uñachtʼayañamawa. Sañäni, 100 aruta 300 arukama.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>AI jaqukipaña ch’amanchaña. Akax mä wakiskiripuniwa. Jan AI ukax utjkchi ukhax sapa kutiw jaqukipañax ukat Google jan ukax Bing ukan arut uñt’ayañax irnaqani.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Arunaka ajlliñani. Ukhamaraki, yurïwi aru uñt’ayañamawa, kawkïr arutsa yatjjataskta uk uñacht’ayañamawa.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ukaxa rebobinado sata lurawimpiwa utt’ayata. Rewind ukat forward uka pachanak ajlliñamawa. Qalltirinakatakix wali askiwa 1 segundo.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Kunjamsa yatichañasa</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Mä sitio web ukan jan ukax mä libron qillqatan kawkhantix utjki ukar ch’iqt’añamawa. App ukax nayrïr aruchjax nayra arumat uñxatt’ani.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Uka arunak yateqkta uka arut jachʼat arsuñ yantʼam.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Uka aru yaqha aru ist’añatakixa ch’iqt’aña. Uka amtawix AI ukan amtawipampix chikancht’asiñamawa.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Jutïr botón ukar ch’iqt’añamawa. App ukax jutir frase ukax nativo arumat ullart’ani.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Supurtaña</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Libro ukat sitio web ukax inakiw. Uka thakhix yanapt’tam ukhax yaqhanakaruw uka tuqit yatiyañama jan ukax qillqiriruw qillqt’añama.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Panka</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">“Kunjamatsa 4 phaxsitxa yaqha arunakxa nativo aru arsuñasa”</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Uñt’ayasiñataki</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Sitio ukan arupa</h2>"
+    }
+  }
+}

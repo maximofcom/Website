@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "source": "ru",
+  "language": "eu",
+  "segments": {
+    "skip-link": {
+      "hash": "9790fb81386ebc3b",
+      "body": "<a class=\"skip-link\" href=\"#book\">Joan liburuko kapituluetara</a>"
+    },
+    "nav-book": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<a href=\"#book\">Liburua</a>"
+    },
+    "nav-apps": {
+      "hash": "39c4b42c8d113072",
+      "body": "<a href=\"#apps\">Aplikazioak</a>"
+    },
+    "nav-support": {
+      "hash": "0a3173e3188c6979",
+      "body": "<a href=\"#support\">Laguntza</a>"
+    },
+    "hero-title": {
+      "hash": "edf16aeb6740ec1a",
+      "body": "<h1 class=\"hero-title\">Nola bihurtu atzerriko hizkuntzen jatorrizko hiztun 4 hilabetetan</h1>"
+    },
+    "hero-lead": {
+      "hash": "02344b3508766c72",
+      "body": "<p class=\"hero-lead\">Atzerriko hizkuntzak ikasteko metodorik azkarrena.</p>"
+    },
+    "hero-text": {
+      "hash": "06af2228c6fd769f",
+      "body": "<p class=\"hero-text\">Metodoaren ideia nagusia telebista kateen entzunezko ulermena azkar lortzea da, esanahi orokorra ulertuz, xehetasunak aztertu gabe. Liburu osoa behean dago: egin klik kapitulu batean zabaltzeko.</p>"
+    },
+    "hero-btn-read": {
+      "hash": "8bab1e9685048167",
+      "body": "<a class=\"btn btn--primary\" href=\"#book\">Irakurri liburu bat</a>"
+    },
+    "hero-btn-apps": {
+      "hash": "6156a9dbd02b380f",
+      "body": "<a class=\"btn\" href=\"#apps\">Egilearen Aplikazioak</a>"
+    },
+    "hero-btn-support": {
+      "hash": "9fbd5c255be02998",
+      "body": "<a class=\"btn\" href=\"#support\">Egileari lagundu</a>"
+    },
+    "book-section-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"section-title\">Liburua</h2>"
+    },
+    "ch1-title": {
+      "hash": "02344b3508766c72",
+      "body": "<span class=\"tile-title\">Atzerriko hizkuntzak ikasteko metodorik azkarrena.</span>"
+    },
+    "ch1-docx-1": {
+      "hash": "22e130d847c3b066",
+      "body": "<p><mark></mark>Nire metodoaren ideia nagusia telebista kateen ulermena azkar lortzea da, esanahi orokorra ulertuz, xehetasunak ulertu gabe. Ez duzu atzerriko hizkuntza bat ikasten, atzerriko hizkuntzaren jatorrizko hiztun bihurtzen zara. Telebistako kateek abiadura handia eta ahozko hizkuntza dentsitate handia dute, eta horrek gramatika eta hiztegi maximoa lortzeko aukera emango dizu. Maila honetan, atzerriko hizkuntza bat ahaleginik gabe mantentzen eta garatzen da. Eta zure helburua maila horretara iristea da, bestela atzerriko hizkuntza bat ikastea betikoa izango da.<mark></mark></p>"
+    },
+    "ch1-docx-2": {
+      "hash": "20a8d85d7abe0e1b",
+      "body": "<p>Hurrengo urratsa egunero ahalik eta telesail, film eta telesaio gehien ikustea da, atzerriko hizkeraren xehetasunak ulertzen saiatuz. Sei hilabetetan atzerriko hizkeraren ehuneko 80a ulertuko duzu.  Urte batzuk gehiago barru, atzerriko hizkeraren ehuneko 95eraino ulertuko duzu. Atzerriko telebista kateak belarritik ulertu ondoren, erraza izango da atzerriko hizkuntza bat irakurtzen, idazten eta hitz egiten ikastea.</p>"
+    },
+    "ch2-title": {
+      "hash": "a1739edcca430c29",
+      "body": "<span class=\"tile-title\">Ez irakurri atzerriko hizkuntza bateko libururik edo azpititulurik atzerriko hizkuntza belarritik ulertzen ez baduzu.</span>"
+    },
+    "ch2-docx-1": {
+      "hash": "5ee17f4afbdca499",
+      "body": "<p><mark></mark><mark></mark>Liburuak, azpitituluak ahozko hizkuntza dira entzumen-sistematik ikus-sistemara bihurtuta. Usaina eta zaporea testu bihurtzea bezalakoa da: \"Platano patata eta azukrea da\". Hizkuntza idatzia ahozko hizkuntza konprimitzeko eta transmititzeko moduetako bat da, beraz, atzerriko hizkuntza modu honetan ikastea ezinezkoa da. Adibidez, alderatu bideo-fitxategi, audio-fitxategi eta testu-fitxategi gisa gordetako pelikula bateko elkarrizketa txiki baten tamainak. Fitxategi hauen arteko aldea milaka aldiz da - alferrikako informazioa dela uste duzu?<mark></mark><mark></mark></p>"
+    },
+    "ch2-p2": {
+      "hash": "53483ac88d9e4f0b",
+      "body": "<p>Adibidez, \"Zer ari zara gaur?\" da idazteko modu bakarra. Ahozko hizkuntzan, esaldi honek milaka ahoskera ditu. Jatorrizko hiztunaren ezaugarrien araberakoa da:</p>"
+    },
+    "ch2-docx-2": {
+      "hash": "472bd1afc9df07a1",
+      "body": "<li>Jatorrizko hizkuntza</li>"
+    },
+    "ch2-docx-3": {
+      "hash": "d3c1486dc9d6217c",
+      "body": "<li>Bizilekua</li>"
+    },
+    "ch2-docx-4": {
+      "hash": "e622c76ada04adca",
+      "body": "<li>Egoera soziala</li>"
+    },
+    "ch2-docx-5": {
+      "hash": "f8a5cf0c030e0516",
+      "body": "<li>Hizketa-akatsak, gaixotasunak</li>"
+    },
+    "ch2-p3": {
+      "hash": "c6a4234a8407ab2e",
+      "body": "<p><mark></mark>Pertsona bat bere jatorrizko hizkuntzaren espektroak mugatzen du, hau da, soinu-maiztasun jakin batzuetan hitz egiten eta entzuten du. Horren arabera, maiztasun horietan bakarrik entzun ditzake atzerriko hizkuntzak eta hitz egin ditzakete.</p>"
+    },
+    "ch2-p4": {
+      "hash": "55b9af124582b4f5",
+      "body": "<p><mark>Hizkuntzalaritzak ahozko hizkuntza amaigabea hitz eta arau gramatikal kopuru txiki batera murrizten du. Aldi berean, hizkuntzalaritzak bereziki zaildu egiten du hizkuntza idatzia, eta horrek jatorrizko ahozko hizkuntzatik are gehiago urruntzen gaitu.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p5": {
+      "hash": "8f342c2be386ac46",
+      "body": "<p>Zer da idazkera hieroglifikoa? Hau da hitz baten ortografia eta bere transkripzioa elkarrengandik desberdinak direnean. Eta ondorioztatzen da ingelesa eta arabiera ere idazkera hieroglifikoak direla neurri batean, txinatar hizkuntza bezala. Nola da posible atzerriko hizkuntza bat horrela ikastea?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch2-p6": {
+      "hash": "546bd88af2e91650",
+      "body": "<p>Atzerriko letrak nahi duzun bezala irakur ditzakezu, hala nola \"A\" letra \"B\" letra gisa, \"B\" letra \"274\" gisa, \"C\" letra \"ABC\" gisa eta abar! Baina horrek ez dizu eragotziko atzerriko hizkuntza idatzi bat ulertzea. Horrela, atzerriko hizkuntza baten bertsio propioa sortzen duzu, baina atzerriko hizkuntzaren jatorrizko hiztun batekin komunikatu nahi baduzu, ezin izango duzu elkar ulertu. Hori gertatzen da, adibidez, testu-liburuen, tutorialen laguntzarekin atzerriko hizkuntza bat ikasten baduzu, non atzerriko hizkuntza baten fonetika zure ama-hizkuntzaren soinuek gutxi gorabehera deskribatzen duten.</p>"
+    },
+    "ch2-p7": {
+      "hash": "dcfe19526102e558",
+      "body": "<p><mark></mark>Posible al da muskuluak mentalki bakarrik entrenatzea? Zergatik uste duzu horrela atzerriko hizkera belarritik ulertzen ikas daitekeela (tinpanen mugimendua). Edo atzerriko hizkuntza bat hitz egiten ikasi (ezpainen eta mihien muskuluen mugimendua)?</p>"
+    },
+    "ch2-p8": {
+      "hash": "ad6dd3cc0403493d",
+      "body": "<p><mark></mark>Benetako “atzerriko hizkuntza” batek “atzerriko hizkuntza” bat entzutea eta nahitaez “atzerriko hizkuntza” bat ikustea esan nahi du. Atzerriko hizkera bakarrik entzuten baduzu, baina testuinguru osoa ikusten ez baduzu, ez dakizu zehazki zer gertatzen ari den. Liburutik dena asmatu behar duzu, baina ezinezkoa da dena deskribatzea. Horrek hainbat aukeretatik atzerriko hitz baten itzulpen zuzena nola aukeratu arazoa planteatzen du.</p>"
+    },
+    "ch2-p9": {
+      "hash": "ffe00693323e3011",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Atzerriko hizkuntza bat ikasten baduzu atzerriko hizkuntza batean azpitituluak dituzten telesailen bidez, aldi berean bi atzerriko hizkuntza ezberdin ikasten ari zara: idatzizko hizkuntza eta ahozko hizkuntza. Eta giza ikusmen-sistema entzumen-sistema baino hamar aldiz indartsuagoa denez, hitz arrotz bat atzerriko hainbat letraren irudi gisa gogoratzen duzu, eta audio-hitza ezabatzen du irudi honek. Horregatik, oso erraza da atzerriko hizkuntza batean irakurtzen ikastea, eta ezinezkoa da atzerriko hizkuntza batean telesailak entzuten ikastea.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-title": {
+      "hash": "4920b2051a48a56d",
+      "body": "<span class=\"tile-title\">Zein hitz arrotz memorizatu behar dituzun orain, zein hitz geroago eta zein hitz inoiz ez dituzun buruz ikasi behar.</span>"
+    },
+    "ch3-docx-1": {
+      "hash": "48c18a1ddb938d34",
+      "body": "<p>Atzerriko hizkuntza ikastean zailena hiztegia da. Gogoratzen saiatu zaren hitz arrotz ia guztiak, pixka bat igaro ondoren ahaztu egiten dituzu. Honen arrazoia oso erraza da, garunaren superpotentzia nagusia ahaztea da. Zure ama-hizkuntza ere etengabe ahaztu eta birsortzen ari da zure ama-hizkuntzan etengabe entzuten, hitz egiten eta pentsatzen duzulako. Hau da, zenbat eta gutxiago entzun, hitz egin eta pentsatzen zure ama-hizkuntzan edo atzerriko hizkuntzan, orduan eta txikiagoa izango duzu hiztegia.<mark></mark></p>"
+    },
+    "ch3-p2": {
+      "hash": "6d8c8e3e591d8416",
+      "body": "<p>Ezinezkoa da hitz arrotz bat lehen aldiz gogoratzea! Hitz arrotz bat gogoratzeko egiten duzun saiakera bakoitzak (hitzeko 5-30 segundo igarotako denbora gutxi gorabehera) edo film edo testuetan hitz arrotz hori entzuten baduzu (hitz bakoitzeko segundo bat baino gutxiago) hitzaren “gordetze denbora” handitzen du zure memorian.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-docx-2": {
+      "hash": "5f089a4ad21d243f",
+      "body": "<li>Hitz arrotz bat gogoratzeko lehen saiakera - zure memorian atzerriko hitz baten \"biltegiratzeko bizitza\" 15 minutu ingurukoa da (begiratu Wikipedia \"Ebbinghaus Kurba\").</li>"
+    },
+    "ch3-docx-3": {
+      "hash": "01d6a5ff2fec66e9",
+      "body": "<li>Hitz arrotz bat gogoratzeko bigarren saiakera edo pelikula edo testu batean hitz arrotz baten lehen aitorpena.. 1 ordu.</li>"
+    },
+    "ch3-docx-4": {
+      "hash": "f7eafdfa79bdc90d",
+      "body": "<li>Hirugarren saiakera arrotz hitz bat gogoratzeko edo atzerriko hitz baten bigarren aitorpena film edo testu batean.. 8 ordu.</li>"
+    },
+    "ch3-docx-5": {
+      "hash": "37856c063b4fc453",
+      "body": "<li>Hitz arrotz bat gogoratzeko laugarren saiakera edo film edo testu bateko hitz arrotz baten hirugarren aitorpena.. 24 ordu.</li>"
+    },
+    "ch3-p7": {
+      "hash": "0a2e722c34ea6ee4",
+      "body": "<p>Kontuan izan atzerriko hitz bat gogoratzeko eta zenbat denbora behar den atzerriko hitz hori behin errepikatzeko desberdintasunari. Aldea 100 aldiz da, baina efektua berdina da!!! Horregatik, atzerriko hitzak memorizatzen denbora ez galtzeko, zure hiztegia etengabe berrikusi beharko zenuke. Zer hoberik zuretzako minutuko 100-300 hitz errepikatzen dituzten telebistako albisteak baino?<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch3-p8": {
+      "hash": "21d01817d377ceb5",
+      "body": "<p>Zergatik ez dute ezertarako balio atzerriko hitzak dituzten txartelak? Demagun \"papaya\" hitz arrotza gogoratu nahi duzula. Egunero mila hitz arrotz irakurtzen eta entzuten dituzu. Testuan hitz honen maiztasuna 20.000 hitz bakoitzeko behin da, hau da, hiru astean behin ikusiko duzu hitz hau eta 15 minuturen buruan ahaztuko duzu hitz hori. Zenbat hitz dituzu? Ia dena...</p>"
+    },
+    "ch3-p9": {
+      "hash": "0fdc7eeed953b5ba",
+      "body": "<p>Horregatik, urte askotan atzerriko hizkuntza bat ikasi ondoren, zure hiztegia hainbat dozena hitz dira. Baina telebista kateak minutuko 100-200 hitzen abiaduran ikusten badituzu egunean hainbat orduz, \"papaya\" bezalako hitz arraroak gogoratu ditzakezu.</p>"
+    },
+    "ch3-p10": {
+      "hash": "e36b418a470a58dd",
+      "body": "<p>Gertatzen da hitz bakoitzak bere abiadura duela hitz hau memoriza dezakezunean. Zure entzuteko ulermen-abiadura txikiagoa bada, hitz hau ahaztuko duzu zalantzarik gabe.<mark></mark><mark></mark></p>"
+    },
+    "ch4-title": {
+      "hash": "1e767869d8c67809",
+      "body": "<span class=\"tile-title\">Nola ikasi atzerriko hitz bat zuzen eta azkar.</span>"
+    },
+    "ch4-docx-1": {
+      "hash": "950a04114855d927",
+      "body": "<p>Adibidez, \"txoria\" hitz arrotza gogoratu nahi duzu. Zure ama-hizkuntzan, atzerriko hitz honek gutxi gorabehera \"zuhaitza\", \"gorria\", \"gurpila\" bezalakoa da. \"Txoria\" eta \"zuhaitza\" ez dira hitza memorizatzeko aski aukera onak. Saiakera bat gehiago. Iruditzen zaizu atzerriko hitz honek zure ama-hizkuntzan \"lana\", \"oiloa\" hitzen antzeko soinua duela gutxi gorabehera. \"Oilaskoa\" aukera bikaina da atzerriko hitz bat memorizatzeko.</p>"
+    },
+    "ch4-p2": {
+      "hash": "1cb390247ef2d7b7",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Atzerriko hizkuntza bat ikasten ari ez zinen bezala da, baina zure ama-hizkuntza sinonimoekin zabaltzen ari zara. Eta gero, zure barneko maiztasuna aldatuz, zure ama-hizkuntzatik atzerriko hizkuntza batera aldatzen zara, zure ama-hizkuntzatik hizkuntza lizun batera aldatzen zaren bezala.</p>"
+    },
+    "ch4-p3": {
+      "hash": "b14bbbc6b1438c8d",
+      "body": "<p>Nola erantzungo zenioke “ja, ja, ja?” galderari. (atzerriko hizkuntza jakin baten maiztasuna)? Zure erantzuna \"la la la\" izango litzatekeela uste dut.</p>"
+    },
+    "ch5-title": {
+      "hash": "a50d4cc308605747",
+      "body": "<span class=\"tile-title\">Gramatikak atzerriko hizkuntza bat ikastea galarazten dizu.</span>"
+    },
+    "ch5-docx-1": {
+      "hash": "2344188e428e231e",
+      "body": "<p><mark>Atzerriko hizkera modu independentean aztertu behar duzu eta \"arau gramatikal\" bakoitza hitz bakar gisa memorizatu. Oso garrantzitsua, ez da gramatikarik egon behar: adjektiboak, izenak, etorkizuneko hogeita bosgarren forma pasiboa. \"Lana\" hitza aditz gisa definitzen duzunean, atzerriko hizkuntza ikastea galarazten dizun alferrikako informazioz gainkargatzen zara. Zure helburua ez da arau gramatikal bat memorizatzea, baizik eta entrenatzea guztiz automatikoa bihurtu arte, zure jatorrizko hizkuntzan bezala.</mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch5-p2": {
+      "hash": "4b2ce8d8f5ae437f",
+      "body": "<p><mark></mark>Gramatika pseudozientzia bat da. Esate baterako, hizkera hizkeran \"5\" zenbakia \"26\" zenbakiaren ondoren sarritan aurkitzen bada, orduan hau arau gramatikala da. \"26\" zenbakiaren ondoren beste zenbaki bat agertzen bada, salbuespena edo esamolde bat da. Beraz, gramatikak ahozko hizkuntzaren % 5-10 baino ez du deskribatzen. Hau da, gramatika matematika da, hogei eta hogeita hamar zifraz osatuta (a, m, s...), baina hemen bi bider bi ez dira lau balio.</p>"
+    },
+    "ch5-p3": {
+      "hash": "8989a69d7aace702",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark>Pentsaezina gertatzen bada eta gramatika guztia gogoratzen baduzu, orduan ezin izango zara jatorrizko hiztunekin komunikatu. Ikusi al duzu jendeak zein geldo hitz egiten duen gramatika liburuak erabiliz? Hau da haien garun-prozesadoreak arau gramatikalez gainkargatuta daudelako. Zergatik hitz egiten dute gero jende hauek pausarik gabe? Atzerriko hizkuntza baten gramatika pixkanaka automatizatzen ari direlako. \"Rapping\" \"Errima\" \"MCing\". \"La-la-la\". Zergatik memorizatu atzerriko hizkuntza bateko matematika guztiak. Berehala has zaitezke errimatzen, gramatika-arauen konplexutasuna pixkanaka handituz.</p>"
+    },
+    "ch6-title": {
+      "hash": "204db86a5b9fc11c",
+      "body": "<span class=\"tile-title\">Ikasi atzerriko hizkuntza bakarra aldi berean.</span>"
+    },
+    "ch6-p1": {
+      "hash": "511e912552800518",
+      "body": "<p>Ez izan gutizia! Ez ikasi bi hizkuntza edo gehiago aldi berean, bestela ez duzu hizkuntzarik ikasiko. Adibidea:<mark></mark></p>"
+    },
+    "ch6-docx-1": {
+      "hash": "804c7cd715ffc116",
+      "body": "<li>Atzerriko bi hizkuntza sekuentzialki ikasten badituzu, sei hilabete emango dituzu atzerriko hizkuntza bakoitzean.</li>"
+    },
+    "ch6-docx-2": {
+      "hash": "589edca8bfa2bf93",
+      "body": "<li>Atzerriko bi hizkuntza aldi berean ikasten badituzu, 2 urte emango dituzu horretan. Bi atzerriko hizkuntza aldi berean ikasten badituzu, 2 urte emango dituzu horretan (aldi berean biren boterearekin ikasten den atzerriko hizkuntza kopurua).</li>"
+    },
+    "ch7-title": {
+      "hash": "b22aeaa524431264",
+      "body": "<span class=\"tile-title\">Egunero 10-5 minutuko 5-10 ikasgai egon behar dira.</span>"
+    },
+    "ch7-docx-1": {
+      "hash": "37fb8fb895417219",
+      "body": "<p><mark></mark>Guztira, klaseen iraupena ordubete edo gehiago izan behar du egunero! Ikasgaien arteko gutxieneko tarteak lortzea. Klaseen arteko etenaldia zenbat eta luzeagoa izan, orduan eta hitz arrotz gehiago ahazten dira (ikus Wikipedia \"Ebbinghaus Kurba\"). 5 minutuko 10 ikasgai bakoitzak 10 minutuko 5 ikasgai baino hobeak dira. Ikasgaiak zenbat eta luzeagoak izan, orduan eta okerragoa izango da zure produktibitatea... Mugatu ikasgaiaren iraupena 10-15 minutu baino gehiagora. Denbora-mugak gainditu badituzu, ziurtatu ikasgaia eten duzula eta joan jatera, erlaxatu eta jolastera. Ikasgaiaren gutxieneko iraupena ez da mugatua, adibidez, joan komunera eta ikusi zure telesail gogokoenak bertan aldi berean. Adibidea:</p>"
+    },
+    "ch7-docx-2": {
+      "hash": "62a93103544b9e27",
+      "body": "<li>Astean behin atzerriko hizkuntza bateko bi orduko ikasgaia duzu. Demagun ikasgai batean 100 hitz buruz ikasi dituzula. Ebbinghaus Kurbak astebete igaro ondoren 10-20 hitz inguru gogoratu ahal izango dituzula kalkulatzen du. Baina aldi berean atzerriko hitz gehiegi memorizatzeko saiakera eta ikasgai oso luzea dela eta, 0-5 hitz bakarrik gogoratu ahal izango dituzu.</li>"
+    },
+    "ch7-docx-3": {
+      "hash": "ac3a2a7a49e1ebe3",
+      "body": "<li>Bost minutuko bost ikasgai dituzu egunero. Egunean 15 atzerriko hitz berri memorizatzen dituzu eta aurreko ikasgaietako atzerriko hitzak errepikatzen dituzu. Horrela, astebete barru 100 hitz arrotz gogoratuko dituzu.</li>"
+    },
+    "ch8-title": {
+      "hash": "741836982db2cf2b",
+      "body": "<span class=\"tile-title\">Atzerriko hizkuntza guztiek zailtasun bera dute.</span>"
+    },
+    "ch8-docx-1": {
+      "hash": "295a16a29cae78f1",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Nire metodoaren beste efektu zoragarri bat atzerriko hizkuntza guztiek zailtasun bera dutela da. txinera = ingelesa = errusiera = turkiera eta abar. Saia gaitezen kalkulatzen:</p>"
+    },
+    "ch8-docx-2": {
+      "hash": "1d5b4bef1666e4b8",
+      "body": "<li>Atzerriko hizkuntza guztietan hitz kopurua ia berdina da.</li>"
+    },
+    "ch8-docx-3": {
+      "hash": "30432047618d283c",
+      "body": "<li>Europako eta Asiako hizkuntzen konplexutasuna ia berdina da.</li>"
+    },
+    "ch8-docx-4": {
+      "hash": "caa4d3d8e4f58da9",
+      "body": "<li>Nire esperientziaren arabera, ikasi gabeko pertsonek atzerriko hizkuntzak azkarrago ikasten dituzte.</li>"
+    },
+    "ch8-p5": {
+      "hash": "3c7fbbe1192116be",
+      "body": "<p>Zerk egiten ditu ekialdeko hizkuntzak beste hizkuntzak baino zailagoak? Idazten! Europako hizkuntzetan soinu bakoitzak bere letra du, eta txineraz hitz bakoitzak bere izaera du, mila aldiz konplexuagoa dena. Europako hizkuntza “errazak” aztertzen direnean ere, atzerriko hizkuntzan irakurtzeak entzumenaren ulermena erabat kentzen du; txinera ikastean, dena amesgaizto bihurtzen da...</p>"
+    },
+    "ch9-title": {
+      "hash": "f4403f562103f08b",
+      "body": "<span class=\"tile-title\">Nola da posible atzerriko hizkuntza bat hitz egitea, baina atzerriko hizkuntza belarritik ez ulertzea?</span>"
+    },
+    "ch9-docx-1": {
+      "hash": "86fc0ab4164f8752",
+      "body": "<p>Entzun al duzu nola ezohiko hitz egiten duten gor jaiotakoek? Mihiaren, ezpainen, arnasketaren mugimendu guztiak kontrolatzen dituzten arren, soinu, letra, hitz bakoitzaren ahoskera \"zuzena\" lortzeko. Baina ez zuten inoiz hitzaldia entzun! Hori dela eta, ez saiatu atzerriko hizkuntza bat hitz egiten atzerriko hizkuntza hau belarritik ulertu aurretik. Jende ergelek paradoxa bat sortzen dute formula gramatikalak erabiliz, pertsona batek atzerriko hizkuntza bat \"hitz\" dezakeenean, baina atzerriko hizkera belarritik ulertzen ez duenean.<mark></mark><mark></mark></p>"
+    },
+    "ch9-p2": {
+      "hash": "f6ddf5927c1bc38c",
+      "body": "<p><mark></mark>Benetan behar al duzu atzerriko hizkuntza batean ahoskera zuzena? Baiezkoa bada, entzun eta hitz egin asko atzerriko hizkuntza batean eta zure garunak zure ahoskera sintonizatuko du. Zergatik hitz egiten duzu zure ama hizkuntza azentu gabe?<mark></mark></p>"
+    },
+    "ch9-p3": {
+      "hash": "b865ae13e454f49f",
+      "body": "<p><mark></mark>Atzerriko hizkuntza batean ahoskatzea hobetzeko liburuak ozen irakurtzea aspergarria da.  Eta abestiak dira aukerarik onena! Rapa aukeratu nuen ahoskera lantzeko. Zenbat eta ozenago hobe. Ez duzu abesti asko buruz ikasi behar. Atzerriko hizkuntza batean abesti bat edo bi ikasi besterik ez duzu egin behar, hizkuntza eta ezpainak atzerriko hizkuntza baten fonemak ahoskatzeko entrenatzen baititugu.<mark></mark></p>"
+    },
+    "ch9-p4": {
+      "hash": "1254b7009e761de3",
+      "body": "<p>Zergatik ikusi behar duzu norbait atzerriko hizkuntza bat hitz egiten?  Hizlariaren mugimenduak ikusten dituzunean, errazagoa da haren hizkera ulertzea. Geroago, atzerriko hizkuntza batean hitz egiten saiatzen zarenean, inkontzienteki errepikatuko dituzu hiztunaren mugimendu horiek.</p>"
+    },
+    "ch10-title": {
+      "hash": "a6d2b1a3daef3cee",
+      "body": "<span class=\"tile-title\">Ezin dituzu entzun edo zailtasunak dituzu atzerriko hizkuntza bateko fonema batzuk?</span>"
+    },
+    "ch10-docx-1": {
+      "hash": "df5ed4728dccb624",
+      "body": "<p><mark></mark><mark></mark>Zailtasun al duzu atzerriko hizkuntza bateko letra edo hitz batzuk entzuteko? Ez kezkatu, honek ez zaitu eragotziko atzerriko hizkuntza bat ikastea. Kontuan izan, adibidez, nola desitxuratzen duzun zure ama hizkuntza. Ez ikasi atzerriko hizkuntza baten fonetika.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch10-p2": {
+      "hash": "a567bc9af7674802",
+      "body": "<p>Ikusi al duzu esperimentu interesgarri bat testuarekin non hitzetako letra guztiak ausazkoak diren, lehenengo eta azken letrak izan ezik? Baina testua ulergarria izaten jarraitzen du! Atzerriko hizkuntza ikastean ere gertatzen da hori. Atzerriko hizkuntza bateko letra batzuk berehala entzuten dituzu, eta beste batzuk hilabete batzuk igaro ondoren entzuten hasten zara.</p>"
+    },
+    "ch10-p3": {
+      "hash": "147ae14dbaa446fc",
+      "body": "<p>Zenbait hizkuntzak o anitz dituzte, vietnamera adibidez. Edo \"s\" hainbat letra, adibidez errusieraz. Nola azaldu haien arteko aldea? Irteera bakarra atzerriko hizkuntza bat denbora luzez ikustea eta entzutea da.</p>"
+    },
+    "ch10-docx-2": {
+      "hash": "a5d2da4d1bf8b4eb",
+      "body": "<p>Zure autoa nola konpontzen ikasi nahi duzu? Oso gutxitan konpondu behar duzu autoa, eta denbora luzea behar da ikasteko. Hori dela eta, nahiago duzu autoak konpontzeko denda batekin harremanetan jarri. Idazten ikasi nahi duzu? Adimen artifizial batek bezala idazten al dezakezu behintzat? Ez..</p>"
+    },
+    "ch11-title": {
+      "hash": "1ef6091fc1460e90",
+      "body": "<span class=\"tile-title\">Zein maila behar du atzerriko hizkuntza garbitzaileak eta itzultzaileak?</span>"
+    },
+    "ch11-p1": {
+      "hash": "f0e117b9eb3f55ca",
+      "body": "<p>Zein maila behar duzu atzerriko hizkuntza? Txinan aldibereko interprete gisa lan egin nahi duzu edo Frantzian zehar bidaiatu nahi duzu? Agian denak harritu nahi dituzu zure ahoskera perfektuarekin, 100 milioi hitzeko hiztegiarekin? Eguneroko komunikaziorako atzerriko hizkuntza behar baduzu, prestakuntzak eta laguntzak ez dizute denbora askorik hartuko.<mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p2": {
+      "hash": "08fb6ff34d4ed7e7",
+      "body": "<p><mark>Saudi Arabian edo Txinan denbora laburrean lan egin nahi baduzu, zergatik behar duzu arabiera edo txinera? Zergatik emango zenituzke sei hilabete atzerriko hizkuntza bat ikasten urtebetez bakarrik behar baduzu atzerriko hizkuntza?</mark><mark></mark><mark></mark></p>"
+    },
+    "ch11-p3": {
+      "hash": "d7afd3e2ea3ab5d2",
+      "body": "<p>Laster atzerrira denbora luzez joango bazara, trebatu atzerriko hizkeraren entzumenaren ulermena ahalik eta gehien. Beste herrialde batera joan baino hilabete batzuk lehenago, aktibatu zure atzerriko hizkera.</p>"
+    },
+    "ch11-docx-1": {
+      "hash": "e2fbaa322fbc96c9",
+      "body": "<p>1-2 urte barru utziko bazara, trebatu atzerriko hizkeraren entzumenaren ulermena ere ahalik eta gehien. Eta atzerriko hizkuntza baten nahi den mailara iristen zarenean, atzerriko hizkuntza memorian mantendu behar duzu telebista kateen laguntzarekin (etenean modua). Eta gainera, beste herrialde batera joan baino hilabete batzuk lehenago, aktibatu zure hizketa.</p>"
+    },
+    "ch12-title": {
+      "hash": "eb166b194e8be96d",
+      "body": "<span class=\"tile-title\">14 urtetik gorako adin muga.</span>"
+    },
+    "ch12-docx-1": {
+      "hash": "472415177ccfcee0",
+      "body": "<p><mark></mark>Haurrek helduek baino azkarrago ikasten dutela atzerriko hizkuntza bat zentzugabekeria da. Helduek gramatika azkarrago aztertzen dute eta atzerriko hitzak azkarrago memorizatzen dituzte. Uste dut horregatik 14-15 urtetik beherako haurrek ez lukete atzerriko hizkuntzak ikasi behar. Haurrek 7-10 urte igarotzen dituzte beren jatorrizko hizkuntza ingurunean helduek sei hilabetetan lortzen duten mailara iristeko. Gurasoak edo ikaskideak jatorrizko hiztunak ez badira, haurrek ez dute atzerriko hizkuntzarik jakingo. Ez oinazetu zure seme-alabak atzerriko hizkuntzekin! Ez bazaude ziur zure seme-alabak beste herrialde batean ikastera edo lanera joango direnik, ez behartu atzerriko hizkuntza bat ikastera.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch13-title": {
+      "hash": "95871963f48a7cec",
+      "body": "<span class=\"tile-title\">Hiztegia, gramatika, atzerriko hizkuntzan entzuteko eta atzerriko hizkuntzan hitz egiteko algoritmoak.</span>"
+    },
+    "ch14-p1": {
+      "hash": "892bdbdd7ab4adb1",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Atzerriko hizkuntza bat ikasi nahi baduzu, ez erabili filmak, podcastak, telesailak, animeak bakarrik erabili. Film bakoitzak bere hiztegi berezia baitu. Eta atzerriko hizkuntza bateko hitz ohikoenak entzun behar dituzu denbora luzez hitz hauek gogoratzeko. Esaterako, medikuei buruzko film bat ikusi zenuen eta atzerriko hizkuntza batean \"estetoskopioa\" hitza buruz ikasi zenuen. Gero dinosauroei buruzko pelikula bat ikusten duzu, eta \"estetoskopio\" hitza ahaztu egiten da. Ondorioz, 10-30 segundo galdu dituzu.</p>"
+    },
+    "ch14-p2": {
+      "hash": "854b8f246fc6b82f",
+      "body": "<p><mark></mark><mark></mark><mark></mark>Telesail guztiak ez dira egokiak atzerriko hizkuntza bat ikasteko. Ingeles amerikarra ikasten ari bazara, ez ikusi britainiar eta italiar azentudun telesail guztiak. Hau 2-3-4 atzerriko hizkuntza aldi berean ikastearen berdina da. Lehenik amerikar ingelesa ikasi behar duzu, gero erraz ikasiko dituzu britainiar eta indiar azentuak.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch14-p3": {
+      "hash": "951a727f0bfd9de6",
+      "body": "<p>Nire metodoak azpititulu bakarra erabiltzen du:</p>"
+    },
+    "ch13-docx-1": {
+      "hash": "40d9bdcbdd9dfd19",
+      "body": "<li>Lehen azpitituluak jatorrizko azpitituluak dira, lineako edozein itzultzailek (adibidez, YouTube-ko itzulpen automatikoa) zure jatorrizko hizkuntzara itzultzen dituztenak. Lineako itzultzaileak batzuetan arazoak izaten ditu gramatikarekin. Baina Online Translator-ek hitzen itzulpen ona egiten du, testuinguru orokorra kontuan hartuta.  Horrek salbatzen gaitu hiztegiko 10-20 aukeretako hitzen itzulpena asmatzetik. Eta batez ere hitz arrotz baten itzulpen-aukera guztiak gogoratzeko alferrikako ahaleginak. Oso garrantzitsua da azpitituluan itzulitako hitzen ordena jatorrizko bideoan dagoen ia berdina izatea. Eta garrantzitsuena, ezin duzu atzerriko hizkuntza batean irakurri: hiztegiak, jatorrizko azpitituluak, liburuak, atzerriko telebista kateen entzumenaren ulermen mailara iritsi ez bazara.</li>"
+    },
+    "ch13-docx-2": {
+      "hash": "00b4e80a0266868a",
+      "body": "<li>Bigarren azpitituluak jatorrizko azpitituluak dira. Erabili itzazu, adibidez, nazioarteko sarbide-probetarako.</li>"
+    },
+    "ch14-p6": {
+      "hash": "e0bcadd006fe9392",
+      "body": "<p><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark>Atzerriko hizkuntza bat ikasi aurretik, aukeratu elkarrizketa dentsitate handiko telesailak. Telesail ezezaguna bada, ikusi pixka bat zure jatorrizko hizkuntzan telesailaren elkarrizketaren kalitatea, konplexutasuna eta dentsitatea ebaluatzeko.</p>"
+    },
+    "ch14-p7": {
+      "hash": "96115702176ea0ee",
+      "body": "<p>Taulan ingelesa ikasteko erabili nuen telesaila agertzen da. Saiatu telesail sinpleetatik telebista kate konplexuetara igarotzen diren trantsizio kopurua murrizten. Baina pixkanaka handitu telesailen zailtasuna, hitz eta gramatika-arau berri gehiegi ez egon daitezen.</p>"
+    },
+    "ch14-table-th1": {
+      "hash": "9015dcc8935ad463",
+      "body": "<th>Hiztegia.</th>"
+    },
+    "ch14-table-th2": {
+      "hash": "de0e90c31e45fa69",
+      "body": "<th>Gramatika.</th>"
+    },
+    "ch14-table-th3": {
+      "hash": "e294215d0df70bec",
+      "body": "<th>Hitzaldia.</th>"
+    },
+    "ch14-table-td1": {
+      "hash": "7553ba18de570809",
+      "body": "<td>Sarrera maila.</td>"
+    },
+    "ch14-table-td2": {
+      "hash": "d6528ad32257055c",
+      "body": "<td>Alf, Lagunak telesaila.</td>"
+    },
+    "ch14-table-td3": {
+      "hash": "923b51bbe3dc2e34",
+      "body": "<td>Alf eta Lagunak telesaila.</td>"
+    },
+    "ch14-table-td4": {
+      "hash": "ecbd6392c5cc1f40",
+      "body": "<td>Batez besteko maila.</td>"
+    },
+    "ch13-docx-3": {
+      "hash": "25d942494a9f71a0",
+      "body": "<td>American Dad, Family Guy, How I Met Your Mother telesaila.</td>"
+    },
+    "ch14-table-td6": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Bi gizon eta erdi seriea.</td>"
+    },
+    "ch14-table-td7": {
+      "hash": "51f15fe4f8b5fc88",
+      "body": "<td>Bi gizon eta erdi seriea.</td>"
+    },
+    "ch14-table-td8": {
+      "hash": "b22531a8064ad3b8",
+      "body": "<td>Maila handikoa.</td>"
+    },
+    "ch13-docx-4": {
+      "hash": "bc846ce78f82c5c5",
+      "body": "<td>The Simpsons telesaila, The Big Bang Theory.</td>"
+    },
+    "ch14-table-td10": {
+      "hash": "f3035d7bc1aa3f7c",
+      "body": "<td>Telebista kateen entzumenaren ulermena arina.</td>"
+    },
+    "ch13-docx-5": {
+      "hash": "21cd904bdf8afc91",
+      "body": "<p>Ez baduzu aurkitu nahi duzun atzerriko hizkuntzan serie edo animerik, erabili azpitituludun edozein bideo (Youtube, Netflix, adimen artifiziala).</p>"
+    },
+    "ch14-p9": {
+      "hash": "57782b284136329a",
+      "body": "<p>Ez dago telesailak hasieratik azken denboraldira arte ikusi beharrik, ezta telesailak ongi ulertu beharrik ere. Batzuetan telesail konplexuagoak edo atzerriko telebista kateak ikusi; Elkarrizketen esanahi orokorra ulertzen baduzu, egin ezazu salto telesailaren hurrengo konplexutasun mailara. Adibidez, Friends-en lau denboraldiren ondoren, Big Bang Theory-ko elkarrizketa gehienak ulertzen hasten zara, eta gero Big Bang Theory ikustera salto egiten duzu. Eta, The Simpsons-en bost denboraldiren ondoren, CNNko iruzkintzaile politikoak ulertzen hasi bazara, joan maila gorenera...</p>"
+    },
+    "ch14-p10": {
+      "hash": "a6b70d4d57112a96",
+      "body": "<p>Telesail baten laguntzaz atzerriko hizkuntza ikasteaz aspertuta nengoen, beraz, aldi berean, konplexutasun bereko 3-5 telesail ikusi nituen, 2-5 minuturo aldatuz. Esate baterako, \"Two and a Half Men\" telesaila \"Friends\" telesailaren konplexutasuna da, eta \"American Dad\" gutxi gorabehera \"Family Guy\".</p>"
+    },
+    "ch15-title": {
+      "hash": "32d2eecf92fb9966",
+      "body": "<span class=\"tile-title\">\"Kaos\" maila. Atzerriko hizkuntza bat ikastean, lehen 2-3 hilabeteak baino ez dira zailak.</span>"
+    },
+    "ch15-docx-1": {
+      "hash": "7e51c87ceabddc85",
+      "body": "<p>Atzerriko hizkuntzak ikasteko telesail errazena aukeratu beharko zenuke. Maila honetan, ez dugu ulertzen non dauden hitzen hasiera eta amaiera atzerriko hizkeran. Telesail batean elkarrizketa txiki bat ulertzen baduzu, ziurtatu telesaila ikusten jarraitzen duzula, ez duzu hiztegian ulertzen ez dituzun hitz guztiak bilatu beharrik. Elkarrizketa ulertzen ez baduzu, itzuli bideoa 1-2-3 aldiz. Banatu elkarrizketa luzeak 1-2 segundoko zatitan, esate baterako, aktoreak pausa edo arnasa hartzen duen lekuetan. Hurrengo algoritmoa da:</p>"
+    },
+    "ch15-p2": {
+      "hash": "23065fdc1ecaef07",
+      "body": "<p>1. Ulertu al duzu elkarrizketa 1-2-3 errepikapenen ondoren?</p>"
+    },
+    "ch15-docx-2": {
+      "hash": "4a8370778d767a71",
+      "body": "<li>Bai. Telesaila ikusten jarraitzen dugu.</li>"
+    },
+    "ch15-docx-3": {
+      "hash": "7f88b573bfdd23fd",
+      "body": "<li>Ez. Algoritmoa jarraitzen dugu.</li>"
+    },
+    "ch15-docx-4": {
+      "hash": "3da58af29ba78a4d",
+      "body": "<p>2. Askotan entzuten al duzu atzerriko hizkera batean hitz bat edo hitz erdi bat edo hainbat hitz osatzen dituen hitz ulertezin bat atzerriko hizkeran? Hau hitz estandar bat izan daiteke (\"taula\", \"gu\", \"zikina\", \"egin\") edo arau gramatikal batek aldatzen duen hitza (\"berdeagoa\", \"egin\", \"nirea\"). Memorizatu hitzak egoera zehatz batean erabiltzen den hitz gisa, eta ez \"iraganaldi irregularreko aditz\" formako hitz gisa.</p>"
+    },
+    "ch15-p7": {
+      "hash": "026072f3c4045a4a",
+      "body": "<p>Akats bera gertatzen da hemen zenbaki guztiak aldi berean memorizatzen dituzunean. Eta \"5\" zenbakia esaten saiatzen zarenean, \"1\" zenbakitik \"5\" zenbakira zenbatzera behartuta zaude.  Zenbaki bakoitza banan-banan memorizatu behar da; \"0\" eta \"1\" zenbakiak topatuko dituzu atzerriko hizkuntza bat ikasteko lehen hilabetean zenbaki arrunten gisa, eta \"9\" zenbakiak hilabete pare bat geroago egingo du topo. “Ni”, “nire”, “aulkia”, “ni” hitzak lau hitz ezberdin dira, ez dago taldekatu beharrik.</p>"
+    },
+    "ch15-docx-5": {
+      "hash": "2327dfd8579a9a03",
+      "body": "<p>Aukeratu hitz arruntenak soilik atzerriko hizkeran memorizatzeko. Zure oroimenean hitz bat gogoratzeko lehen saiakeraren ondoren, 15 minuturen buruan ez baduzu berriro hitz hori topatzen telebistako telesail batean, orduan ahaztuko duzu hitz hau. Hitz bat gogoratzeko bigarren saiakera egin ondoren, ordubete inguru izango duzu telesail batean hitz hau topatzeko, hirugarren saiakera 8 ordukoa da, laugarren saiakera 24 ordukoa. Hau da, hitz hau nahikoa maiz agertu behar da telesailetan, hitz hau ez ahazteko. Hegazkinak orduko 180 kilometrotik gorako abiadura hartzen ez badu, ez da inoiz aireratuko.</p>"
+    },
+    "ch15-docx-6": {
+      "hash": "4b037edc0e72480c",
+      "body": "<li>Bai. Zalantzarik gabe, hainbat aldiz entzun duzu hitz ezezagun bat atzerriko hizkeran. Saiatu hitz hau zure jatorrizko hizkuntzako azpitituluan aurkitzen. Ez bazaude ziur zure jatorrizko hizkuntzako azpititulu batean hitz zuzena aurkitu duzula, saltatu hitz hori hurrengoan. Ziur bazaude, entzun hitz hau kokatzen den elkarrizketaren zatia 1-2-3 aldiz hitz hau ondo entzuteko eta gogoratzeko. Atzerriko hizkeran oso ohikoa den hitza bada, behin eta berriz ikusiko duzu hitz hau. Hitz honekin topatu ondoren, hitz hau zure memorian gordetzeko epea handitu egingo da. Ez egin kasu hitz arraroei! Borrokatu ulertzen ez duzun atzerriko hizkuntza batean hitz guztiak memorizatzeko gogoari! Ez du ezertarako balio! 10-20 segundotan hitz bat gogoratzeko sinonimorik aurkitzen ez baduzu, utzi hitz hau hurrengorako.</li>"
+    },
+    "ch15-docx-7": {
+      "hash": "54a8b0948a8bce83",
+      "body": "<li>Ez. Mugitu gehiago algoritmoan.</li>"
+    },
+    "ch15-p10": {
+      "hash": "af92b4f13cbdc958",
+      "body": "<p>3. Ia hitz guztiak ezagutzen dituzu atzerriko hizkuntza batean, baina ez dituzu ulertzen elkarrizketak?</p>"
+    },
+    "ch15-docx-8": {
+      "hash": "de82153d3836d21c",
+      "body": "<li>Bai. Horrek esan nahi du arazoa gramatikarekin lotuta dagoela. 20-30 segundotan aztertu behar duzu telesaileko elkarrizketa, zein atzerriko hitzak eta hitz horiek nola osatzen duten arau gramatikala (“If.. then..”, “They should have..”, “.. was built..”). Hau zailegia iruditzen bazaizu, saltatu elkarrizketa hau hurrengoan.</li>"
+    },
+    "ch15-docx-9": {
+      "hash": "ac93297755484a16",
+      "body": "<p>Elkarrizketa baten egitura gramatikala zein atzerriko hitzek osatzen duten ulertzen baduzu, ebaluatu zenbat aldiz topo egiten duzun arau gramatikal hau (\"Nik egingo dut\", \"zuk ez duzu\"). Horrelako eraikuntza gramatikal bat gutxitan ikusten duzula uste baduzu, ez errepikatu elkarrizketa hau telesail batean. Halako esamolde gramatikalak askotan topatzen dituzula iruditzen bazaizu, entzun telebistako elkarrizketa hau beste zenbait aldiz. Entzun arretaz bereziki arau gramatikal bat osatzen duten atzerriko hizkeran dauden hitzak, eta gogoratu hitz bakar gisa, errima gisa. Adibidez, zure telefono-zenbakiaren ahoskatzea bezalakoa. \"1, 2, 3, 4, 5\" \"5, 6, 2, 2\" edo \"56, 22\" baino hobeto entzuten da. \"5, 6, 2, 2\" denbora luzez entzun behar duzu gramatika-arau hau automatizatzeko. “Behar du”, “Behar duzulako” bi hitz ezberdin dira.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch15-docx-10": {
+      "hash": "95456aa85fa2d0d6",
+      "body": "<li>Ez. Irakurri azpititulua eta jarraitu telesaila ikusten.</li>"
+    },
+    "ch16-title": {
+      "hash": "43e8c29aef028b12",
+      "body": "<span class=\"tile-title\">Zailena amaitu da! Atzerriko hizkuntza batean hitz egiten saiatzen ari gara.</span>"
+    },
+    "ch16-docx-1": {
+      "hash": "22df9423371e5d68",
+      "body": "<p>Telesail sinpleak ikusteko maila nahikoa duzula uste baduzu, ikusi telesailak egunean 1-2 orduz atzerriko hizkuntza bat zure memorian mantentzeko. Horrela, 1-2 urte barru, telebista kateen ulermen mailara iritsiko zara. Baina maila gorenera azkar iritsi nahi baduzu, alda dezagun pixka bat algoritmoa.</p>"
+    },
+    "ch16-p2": {
+      "hash": "5c75d5fdbb657b7d",
+      "body": "<p>Atzerriko hizkuntza baten gramatika osatzen duten atzerriko hizkeran dauden hitzak etengabe entzun behar dituzu. Baina horregatik, ikusitako telesailen atal kopurua gutxitzen da, eta, beraz, zure hiztegiaren hazkundea gelditzen da. Nola konpondu arazo hau?</p>"
+    },
+    "ch16-docx-2": {
+      "hash": "c679df86b36deba2",
+      "body": "<li>Ikusi erronka handiko telesailak zure hiztegia areagotzeko; Ez aztertu telesail hauetan gramatika; Pasa ezazu zure denboraren %70 telesail hauetan.</li>"
+    },
+    "ch16-docx-3": {
+      "hash": "6259e85f1f1f1924",
+      "body": "<li>Gramatika ikasteko, erabili atzerriko hizkuntza bateko hitz ezezagun kopuru txiki bat duten telesailak; ez ezazu hitzik memorizatu telesail hauek ikustean; Eman zure denboraren %30 telesail hauetan.</li>"
+    },
+    "ch16-docx-4": {
+      "hash": "1812b04c61c544a8",
+      "body": "<p>Maila honetan zure hizkera entrenatu dezakezu. Hitz egin nahi duzun mailan atzerriko hizkuntza ulertzen ez baduzu, hiztegia eta gramatika ikasten jarraitu beharko duzu.<mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark><mark></mark></p>"
+    },
+    "ch16-docx-5": {
+      "hash": "72b0edf47cfb5494",
+      "body": "<li><mark>Hasieran izenen amaierarik gabe hitz egin behar duzu, aditz-denbora, idiomak.</mark></li>"
+    },
+    "ch16-docx-6": {
+      "hash": "86b43722c557a4c7",
+      "body": "<li>Erabili lehen 2-3 segundoetan gogoratu dituzun hitzak eta gramatika-arauak soilik!</li>"
+    },
+    "ch16-docx-7": {
+      "hash": "63a0e6bbbbffbe97",
+      "body": "<li>Ez erabili testuliburuak eta hiztegiak!</li>"
+    },
+    "ch16-docx-8": {
+      "hash": "e94ca14f282af132",
+      "body": "<li>Ez kezkatu ahoskera zuzenaz!</li>"
+    },
+    "ch16-p10": {
+      "hash": "973a78c455227931",
+      "body": "<p>Adibidez, \"Dendara joan eta esnea erosi\" esaldia esan nahi duzu:</p>"
+    },
+    "ch16-docx-9": {
+      "hash": "3f21e35ca00a2f46",
+      "body": "<li>\"Zu. Hor. Oso\" da zure lehen saiakera esateko. Jarraian, dendaren norabidean eta esne botila hutsetara seinalatzen duzu.</li>"
+    },
+    "ch16-docx-10": {
+      "hash": "c6a40d55d7024359",
+      "body": "<li>\"Esnea. Behar duzu\" - aste batean zure bigarren saiakera.</li>"
+    },
+    "ch16-docx-11": {
+      "hash": "82a85b48983a572a",
+      "body": "<li>\"Zuk. Saldu. Denda. Esnea\" - hiru aste barru.</li>"
+    },
+    "ch16-p14": {
+      "hash": "60788c94a797b63e",
+      "body": "<p>Ez dago atzerriko hitz eta gramatika-arau ezezagunak buruz ikasi behar hemen!  Esaldia hainbat aldiz esaten saiatu behar duzu, gero automatikoki esango duzu.</p>"
+    },
+    "ch17-title": {
+      "hash": "9d77c8e4e907abb9",
+      "body": "<span class=\"tile-title\">Zorionak! Orain ama-hiztuna zara. Atzerriko hizkera entzutea eta atzerriko hizkuntza bat hitz egitea zure garunak prozesatzen du zure adimen kontzientearen parte-hartzerik gabe.</span>"
+    },
+    "ch17-docx-1": {
+      "hash": "f68085a7fccaceb7",
+      "body": "<p>Telesail zailen mailara iristen zarenean, ez dituzu bereizten gramatikarako telesailak eta hiztegirako telesailak. Ikusi telesailak abiadura maximoan, saiatu gutxiago pausatzen ahalik eta telesail gehien ikusteko. Baina telesail bateko elkarrizketa gehienak ulertu behar dira interesa izateko. Elkarrizketetan ohikoenak diren hitz arrotzak bakarrik memorizatu 2-5 minuturo eta aztertu telesail bateko esaldi ulertezinen gramatika 3-10 minuturo. Etengabe bizkortu, saiatu geldialdi gutxiago egiten...</p>"
+    },
+    "ch17-p2": {
+      "hash": "708a8b65976aa3d5",
+      "body": "<p>Maila honen arazo nagusia etengabe ikastera behartu behar duzula da. Erlaxatu eta telesailak ikusi nahi dituzu, baina ezin duzu hori egin. Telesailak ikusten dituzunean arretaz entzun behar duzu etengabe atzerriko hizkera.</p>"
+    },
+    "ch17-docx-2": {
+      "hash": "b3fe0cb614c9bebb",
+      "body": "<p>Telesail konplexuak ulertzen hasten zarenean, batzuetan atzerriko albiste-kateak piztu. Prest al zaude maila zailenera pasatzeko - telebista kateen mailara? Atzerriko albistegietako elkarrizketa gehiena ulertu beharko zenuke.</p>"
+    },
+    "ch17-docx-3": {
+      "hash": "68d585b6b9d6bf13",
+      "body": "<p>Lehenengo egunetan txundituta egongo zara atzerriko telebista kateetan atzerriko hizkera ulertzen ez duzulako. Itxaron pixka bat. Telebistan entzuten ez dituzun hitz arrotz gehienak benetan ezagutzen dituzunak dira. Pixka bat igaro ondoren ulertzen hasi zarela sentituko duzu. Telebistako kateen algoritmoa telesail konplexuen algoritmoaren berdina da. Ez ikusi telebista kate geldoak edo zailak, hala nola \"Discovery Channel\", \"Sport\", \"News World India\".</p>"
+    },
+    "ch17-p5": {
+      "hash": "2b6a9ebbf29930ca",
+      "body": "<p>Atzerriko hizkuntzen ikaskuntza amaitu da.</p>"
+    },
+    "ch18-title": {
+      "hash": "765623038d2b48f6",
+      "body": "<span class=\"tile-title\">Atzerriko hizkuntzak ikasteko nire metodoaren froga matematikoa.</span>"
+    },
+    "ch18-docx-1": {
+      "hash": "f85732902c4cadf1",
+      "body": "<li>Ikasi atzerriko hizkuntza bakarra aldi berean.</li>"
+    },
+    "ch18-docx-2": {
+      "hash": "cced10eb9c5048a3",
+      "body": "<li>Ez ikasi atzerriko hizkuntza bat denbora luzez.</li>"
+    },
+    "ch18-docx-3": {
+      "hash": "d628de62f63909c3",
+      "body": "<li>Ikasi egunero atzerriko hizkuntza bat.</li>"
+    },
+    "ch18-docx-4": {
+      "hash": "f9b329ab52d48c27",
+      "body": "<li>Lerro horiak ahaztutako hitzak dira. Zenbat eta gutxiago ikasi atzerriko hizkuntza bat, orduan eta malda handiagoa izango du kurbak, orduan eta atzerriko hitz gehiago ahaztuko dituzu (atzerriko hizkuntzako ikasgaiaren iraupena 2 ordu, ordu 1 eta 30 minutu da).</li>"
+    },
+    "ch18-docx-5": {
+      "hash": "3f80732f84954ab0",
+      "body": "<li>Lerro sendo gorria 100 egunetan 1000 hitz ikastea da zure helburua.</li>"
+    },
+    "ch18-docx-6": {
+      "hash": "79b8885bfaea2355",
+      "body": "<li>Marra puntu berdea - egunero ordubeteko iraupena; 150 egunetan 1000 hitz memorizatzea (marra gorria + marra horia ordu 1).</li>"
+    },
+    "ch18-docx-7": {
+      "hash": "19fedd62d5e6aa7e",
+      "body": "<li>Marra puntu urdina - Ikasgaiaren iraupena 0,5 ordukoa da egunero; 400 egunetan 1000 hitz memorizatzea (marra gorria + marra horia 30 minutu).</li>"
+    },
+    "apps-title": {
+      "hash": "39c4b42c8d113072",
+      "body": "<h2 class=\"section-title\">Aplikazioak</h2>"
+    },
+    "apps-lead": {
+      "hash": "569c32a5c66ec6b7",
+      "body": "<p class=\"section-lead\">Entzumenaren ulermena eta mintzamena atzerriko edozein hizkuntzatan irakasteko egilearen aplikazioak.</p>"
+    },
+    "apps-card1-title": {
+      "hash": "4ad8bda46ff1464a",
+      "body": "<h3 class=\"card-title\">Atzerriko hizkuntza batean hitz egiten praktikatzeko Android aplikazioa.</h3>"
+    },
+    "apps-card1-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Aplikazioari buruzko informazio gehiago</summary>"
+    },
+    "apps-card1-problems-title": {
+      "hash": "76db86b876bd3fde",
+      "body": "<h4>Ikasteko arazo nagusiak</h4>"
+    },
+    "apps-card1-problem-words": {
+      "hash": "58aea94c8acc7721",
+      "body": "<p>Alferrikako hitz gehiegi. Ikasten hasten zarenean, 100-300 hitz ohikoenak entzun eta erabili besterik ez dituzu behar. Baina bizitza arruntean, atzerriko hizkuntza osoa entzuten duzu aldi berean. Horregatik, poliki-poliki ikasten duzu. Hitzen % 70-80 ez da behar hasieran - hitz garrantzitsuak gogoratzea oztopatzen dute. Gure aplikazioak atzerriko hizkeratik alferrikako hitzak kentzen ditu.</p>"
+    },
+    "apps-card1-problem-texts": {
+      "hash": "5bc6240f5660a8f8",
+      "body": "<p>Zaila da testu interesgarriak aurkitzea. Zaila da ikasten ari zaren hizkuntzan liburuak eta webguneak aurkitzea. Aplikazio honetan edozein liburu eta gune entzun ditzakezu. Inola ere ezagutzen ez duzun hirugarren hizkuntza batean ere idatz daitezke.</p>"
+    },
+    "apps-card1-problem-travel": {
+      "hash": "7e63a7ce47c3cd28",
+      "body": "<p>Erosoa edonon entrenatzeko. Hizketa lantzeko modurik onena oinez edo lanera bidean da. Pantaila ez begiratzeko, aplikazioa kontrola dezakezu aurikularretako, telefonoko, Bluetooth-eko saguaren, urruneko agintearen edo joystickaren botoien bidez.</p>"
+    },
+    "apps-card1-setup-title": {
+      "hash": "b88a0698477a5b2c",
+      "body": "<h4>Lanerako prestatzen</h4>"
+    },
+    "apps-card1-setup-vocabulary": {
+      "hash": "73e36cf67be50826",
+      "body": "<li>Hautatu hiztegiaren tamaina. Adierazi zenbat hitz landu nahi dituzun. Adibidez, 100-300 hitz. Ziurtatu AI itzulpena aktibatzen duzula. Hori gabe, ohiko itzultzaile batek (Google edo Bing) funtzionatuko du, testua sinplifikatzen ez dakiena.</li>"
+    },
+    "apps-card1-setup-length": {
+      "hash": "722756b5d61de685",
+      "body": "<li>Hautatu esaldiaren luzera. Zehaztu aplikazioak aldi berean irakurriko dituen gutxieneko eta gehienezko hitzak. Hasteko, hobe da 2-5 hitz (edo hieroglifoak) aukeratzea.</li>"
+    },
+    "apps-card1-setup-languages": {
+      "hash": "05243942970410b2",
+      "body": "<li>Aukeratu hizkuntzak. Adierazi zure ama-hizkuntza eta ikasten ari zaren atzerriko hizkuntza.</li>"
+    },
+    "apps-card1-setup-controls": {
+      "hash": "5a0eb4ac79aa246c",
+      "body": "<li>Konfiguratu kontrolak. Esleitu hatza edo botoiak telefonoan eta entzungailuetan bi ekintza egiteko: uneko esaldia atzerriko hizkuntza batean ahoskatu; pasa hurrengo esaldira eta ahoskatu zure ama hizkuntzan (hau da praktikatzeko modurik onena).</li>"
+    },
+    "apps-card1-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Nola entrenatu</h4>"
+    },
+    "apps-card1-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Egin klik testuko edozein lekutan webgune batean edo liburu batean. Aplikazioak lehen esaldia irakurriko du zure jatorrizko hizkuntzan.</li>"
+    },
+    "apps-card1-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Saiatu esaldi hau ozen esaten ikasten ari zaren hizkuntzan.</li>"
+    },
+    "apps-card1-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Egin klik botoian esaldi hau atzerriko hizkuntza batean entzuteko. Konparatu zure aukera AIren aukerarekin.</li>"
+    },
+    "apps-card1-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Egin klik hurrengo botoian. Aplikazioak hurrengo esaldia irakurriko du zure jatorrizko hizkuntzan.</li>"
+    },
+    "apps-card1-features-title": {
+      "hash": "a983df21a504d6a8",
+      "body": "<h4>Aplikazioaren ezaugarriak</h4>"
+    },
+    "apps-card1-feature-files": {
+      "hash": "cba0934fe59dab06",
+      "body": "<li>Guneak gailuko fitxetan eta fitxategietan irekitzen ditu (FB2, EPUB, DOCX, TXT eta artxiboak).</li>"
+    },
+    "apps-card1-feature-speed": {
+      "hash": "71cfbf7cd770988f",
+      "body": "<li>Bertako eta atzerriko hizkuntzetako testuak abiadura ezberdinetan irakurtzen ditu. Atzerriko hizkera moteldu dezakezu hobeto ulertzeko.</li>"
+    },
+    "apps-card1-feature-translation": {
+      "hash": "1527403d5195cc23",
+      "body": "<li>Testua itzultzen du integratutako itzultzaileen bidez edo nahi duzun AI bidez.</li>"
+    },
+    "apps-card1-feature-services": {
+      "hash": "2d39dcd6d55c2e17",
+      "body": "<li>OpenAIrekin bateragarriak diren zerbitzuak onartzen ditu: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
+    },
+    "apps-card1-feature-background": {
+      "hash": "1ac3fb8db8c14762",
+      "body": "<li>Atzeko planoan funtzionatzen du. Pantaila itzal dezakezu, irakurketak eta testuen kudeaketak jarraituko du.</li>"
+    },
+    "apps-card1-feature-controls": {
+      "hash": "3ecaa7f392b6ce53",
+      "body": "<li>Edozein botoiren kontrola onartzen du: telefonoan, Bluetooth sagua, urruneko agintea edo teklatua.</li>"
+    },
+    "apps-card2-title": {
+      "hash": "c04c562e92c94315",
+      "body": "<h3 class=\"card-title\">Chrome luzapena atzerriko hizkeraren entzumenaren ulermena lantzeko.</h3>"
+    },
+    "apps-card2-details": {
+      "hash": "866a958c12e87f27",
+      "body": "<summary>Aplikazioari buruzko informazio gehiago</summary>"
+    },
+    "apps-card2-problems-title": {
+      "hash": "de1f0f8e0e5e4af2",
+      "body": "<h4>Hizkuntzak ikasteko arazo nagusiak</h4>"
+    },
+    "apps-card2-problem-words": {
+      "hash": "eae3b72397a533a0",
+      "body": "<p>Prestakuntzaren hasieran, pertsona batek 100-300 hitz ohikoenak bakarrik entzun behar ditu. Baina hizkera arruntean atzerriko hizkuntza bateko hitz guztiak entzuten dira. Horregatik, ikaskuntza oso motela da. Hasieran, hitzen % 70-80 ez da behar. Hitz nagusiak gogoratzea baino ez dute oztopatzen. Hori dela eta, gure aplikazioak behar ez diren hitzak kentzen ditu hizketatik.</p>"
+    },
+    "apps-card2-problem-videos": {
+      "hash": "4dd9f5952a21d565",
+      "body": "<p>Badira bideo didaktikoak non hitz sinpleak bakarrik entzuten diren. Baina oso aspergarriak dira, eta jendeak ikasteari uzten dio. Oraindik munduko bost hizkuntza ezagunenentzako hezkuntza-bideo interesgarriak aurki ditzakezu. Beste hizkuntzentzat hori ia ezinezkoa da. Baina jendeak edozein bideo motatako hizkuntzak ikasi nahi ditu, egunero ikusten dituenetatik adibidez.</p>"
+    },
+    "apps-card2-setup-title": {
+      "hash": "5ea5c68f20d4860a",
+      "body": "<h4>Prestaketa</h4>"
+    },
+    "apps-card2-setup-vocabulary": {
+      "hash": "97a3fb0a4e06f7ef",
+      "body": "<li>Hautatu hiztegiaren tamaina. Adierazi zenbat hitz landu nahi dituzun. Adibidez, 100 eta 300 hitz artekoa.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "c406d8d5763383a3",
+      "body": "<li>Gaitu AI itzulpena. Hau ezinbestekoa da. AI gabe, Google edo Bing-en ohiko itzulpenak eta ahots-antzezpenak funtzionatuko dute.</li>"
+    },
+    "apps-card2-setup-languages": {
+      "hash": "2b958b31762cd617",
+      "body": "<li>Aukeratu hizkuntzak. Please indicate your native language and the language you are studying.</li>"
+    },
+    "apps-card2-setup-seek": {
+      "hash": "2fbd8199422dd63c",
+      "body": "<li>Ezarri atzerako urratsa. Hautatu atzera eta aurrera egiteko denbora. Hasiberrientzat, aukera onena segundo 1 da.</li>"
+    },
+    "apps-card2-training-title": {
+      "hash": "b5c59c8cdea4e3e2",
+      "body": "<h4>Nola entrenatu</h4>"
+    },
+    "apps-card2-training-start": {
+      "hash": "008369589690bc8a",
+      "body": "<li>Egin klik testuko edozein lekutan webgune batean edo liburu batean. Aplikazioak lehen esaldia irakurriko du zure jatorrizko hizkuntzan.</li>"
+    },
+    "apps-card2-training-speak": {
+      "hash": "f569a12b9fc9dcd9",
+      "body": "<li>Saiatu esaldi hau ozen esaten ikasten ari zaren hizkuntzan.</li>"
+    },
+    "apps-card2-training-compare": {
+      "hash": "2807bf4721e702ed",
+      "body": "<li>Egin klik botoian esaldi hau atzerriko hizkuntza batean entzuteko. Konparatu zure aukera AIren aukerarekin.</li>"
+    },
+    "apps-card2-training-next": {
+      "hash": "487cb76fc38a56f2",
+      "body": "<li>Egin klik hurrengo botoian. Aplikazioak hurrengo esaldia irakurriko du zure jatorrizko hizkuntzan.</li>"
+    },
+    "support-title": {
+      "hash": "0a3173e3188c6979",
+      "body": "<h2 class=\"section-title\">Laguntza</h2>"
+    },
+    "support-lead": {
+      "hash": "24ae6d37cbecf479",
+      "body": "<p class=\"section-lead\">Liburua eta webgunea doakoak dira. Metodoak lagundu bazaizu, esan besteei horri buruz edo idatzi egileari.</p>"
+    },
+    "footer-book-title": {
+      "hash": "dbf132de1b6d8efc",
+      "body": "<h2 class=\"footer-title\">Liburua</h2>"
+    },
+    "footer-book-name": {
+      "hash": "e4a0510d773df2a5",
+      "body": "<p class=\"footer-book\">\"Nola bihurtu atzerriko hizkuntzen ama-hiztun 4 hilabetetan\"</p>"
+    },
+    "footer-contact-title": {
+      "hash": "fca8d5aa3c1aef32",
+      "body": "<h2 class=\"footer-title\">Kontaktuak</h2>"
+    },
+    "footer-lang-title": {
+      "hash": "5aeeb9a0a5448f43",
+      "body": "<h2 class=\"footer-title\">Gunearen hizkuntza</h2>"
+    }
+  }
+}
