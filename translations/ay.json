@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Uka solicitud tuqit juk’amp yatxatañani</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Yatiqañan jach’a jan walt’awinaka</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplicación ukax yaqha arunak yatiqañan jach’a jan walt’awinak askichi:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Sinti jan wakiskir arunaka. Yatiqañ qalltañatakix 100–300 juk’amp uñt’at arunak ist’añakiw wakisi ukat apnaqañakiw wakisi. Ukampis ordinario jakäwinxa, mä kutikiw taqpach yaqha arunak istʼasma. Ukham luratapatjja, jukʼat jukʼatwa yateqasma. 70–80% arunakax qalltanx janiw wakiskiti - wakiskir arunak amtañax jark’iwa. Jiwasan aplicacionasax yaqha arunak jan wakiskir arunak apsu.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Sinti jan wakiskir yaqha markankir arunaka. Yatiqañ qalltawinxa, 100–300 yaqha arunakxa juk’ampi uñt’ata arunakakiwa ist’añasa, arsuñasa wakisi. Qalltanx 70-80% arunakax janiw munaskiti - jupanakax yaqha aru nativo aru arsuñ jark’apxi. Aka aplicación ukax yaqha arunak jan wakiskir arunak apsu.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Wali suma qellqatanaka jikjjatañajj chʼamakiwa. Yatiqañ arut pankanaka ukat sitios web ukanaka jikxatañax ch’amawa. Aka aplicación ukanx kuna pankanakas ukat sitios ukanakas ist’asispawa. Ukat kimsïr arut qillqatäspawa, uka arunakxa janiw kuns yatktati.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Yatiqañ arut wali suma pankanaka ukat sitios web ukanaka jikxatañax ch’amawa. Aka aplicacionanxa ist’asma, ullart’asma pankanaka, sitios web ukanaka nayra aruma ukhamaraki yaqha aru yatiqata, yaqha yaqha aruta qillqt’ata ukhama.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Ukat sarkasax entrenañatakix wali askiwa. Parlañ yatiqañatakix wali askiwa, sarnaqkasa jan ukax irnaqäwir sarkasa. Pantalla uñch’ukiñatakixa, auriculares, teléfono, mouse Bluetooth, mando a distancia jan ukaxa joystick ukanakan botones ukanakampiw aplicación ukarux controlasma.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Sarkasa, anattʼasa, jan ukax irnaqäwir sarkasas yaqha arunak parlañ yatiqañax wali askiwa. Pantalla uñch’ukiñatakixa, auriculares, teléfono, mouse Bluetooth, mando a distancia jan ukaxa joystick ukanakan botones ukanakampiw aplicación ukarux controlasma.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Mä pachpa tiemponwa musicanak istʼasma ukat yatiyäwinaksa istʼasma.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Irnaqañataki wakichtʼasiña</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Kunjamasa uka aplicación apnaqaña</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Diccionario tamapa ajlliñani. Qhawqha arunaksa yatichañ munta uk uñachtʼayañamawa. Sañäni, 100–300 arunaka. Jan armasimti AI jaqukipäwix jist’aratawa. Jan ukax mä sapa jaqukipirix (Google jan ukax Bing) irnaqani, ukax janiw qillqat jasak lurañ yatkiti.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Diccionario tamapa ajlliñani. Qalltañatakix qawqha yaqha arunakas wakisi uk uñacht’ayaña, sañäni, 10-300 yaqha arunak. Jisk’akiwa, AI ukax juk’ampiw qillqatan ch’amäñapatak ch’amanchani. Ukhamaraki, AI jaqukipäwix aplikacionanx ch’amanchatawa. Jan ukax mä sapa jaqukipirix (Google jan ukax Bing) irnaqani, ukax janiw yatkiti kunjams mä anqäx qillqatan ch’amt’awip jisk’achañ yatkiti. Jaqukipäwin suma sartawipa ukhamarak qillqat complejidad ukan jisk’achawipax modelo AI ukatw wal dependi.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Uka aruchja jaya pacha ajlliñani. Mä kutinx kuna jisk’a arunakas ukat jach’a arunakas aplikacionax ullart’ani uk qhanañcht’añamawa. Qalltañatakix 2-5 arunak (jan ukax jeroglíficos) ajlliñax wali askiwa.</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Frase largo ajlliñani. Mä kutinx kuna jisk’a arunakas ukat jach’a arunakas aplikacionax ullart’ani uk qhanañcht’añamawa. Qalltañatakix 2-5 arunak (jan ukax jeroglíficos) ajlliñax wali askiwa.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Arunaka ajlliñani. Nayra aru uñt’ayaña, yaqha aru yatxataña.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Yaqha aru yatiqañatakixa mä aski thakhi ajlliñani:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Controles ukanaka utt’ayaña. Teléfono ukat auriculares ukanakan swipes jan ukax botones ukanakax pä lurañatakiw churañama: jichha aruchjanak yaqha arut arst’añamawa; jutir aruchjaru sarañamawa ukatxa nayra arumampiwa arst’añama (ukaxa yatiqañatakixa wali askiwa).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Metro ukan qunt’atäsksta ukhax “Intérprete Simultáneo” ukax jumatakix wali askiwa. Nayra aruman ullart’kasax, mä yaqha arut qillqt’at t’aqanak amuyt’ayasma ukat kunjams Google AI ukax yaqha arut jaqukipata ukat arup uñt’ayatayna uk ist’arakta.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kunjamsa yatichañasa</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Irnaqäwir sarasma ukhaxa, “Pantalla jistʼantataw sarnaqañama” siski uka modux jumatakix walikïskiwa. Uka qillqatarux kawkhans qalltañama ukxa ch’iqt’añamawa ukat pantalla jist’antañamawa pila qhispiyañataki. Mä aruchjax nayra arumat ist’asmawa, uka aruchjax mä jisk’a arumpiw jan ukax jach’at yaqha arut arsuñ yant’ta, ukatx Google AI ukan arut jaqukipäwip ist’arakta. Google-AI ukan arut jaqukipañ amtax jan amuyasksta ukhax tecla repetición ukaruw ch’iqt’añama. Mä ofrecimiento jan munasksta ukhajja, tecla chʼetjjtañamawa, ukhamatwa jutïr ofrecimientor sarasma.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Mä sitio web ukan jan ukax mä libron qillqatan kawkhantix utjki ukar ch’iqt’añamawa. App ukax nayrïr aruchjax nayra arumat uñxatt’ani.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Uka arunak yateqkta uka arut jachʼat arsuñ yantʼam.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Uka aru yaqha aru ist’añatakixa ch’iqt’aña. Uka amtawix AI ukan amtawipampix chikancht’asiñamawa.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Jutïr botón ukar ch’iqt’añamawa. App ukax jutir frase ukax nativo arumat ullart’ani.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Aplicación ukan lurawinakapa</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Sitios ukanakax tablas ukat archivos ukanakan dispositivo ukan jist’aratawa (FB2, EPUB, DOCX, TXT ukat archivos).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Nativo ukat yaqha arunakan qillqatanakap kunayman jank’ak ullart’i. Yaqha markankir arunak jukʼamp sum amuyañatakejj jukʼamp jukʼampiw arstʼasma.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Jaqukipirinakan utt’ayat tuqi jan ukax AI ukan ajllitaparjam qillqat jaqukipaña.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>OpenAI ukamp chikancht’asir lurawinakat yanapt’i: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Ukax qhipäxan irnaqañapawa. Pantalla jist’antaña, uñakipaña ukhamaraki qillqaña apnaqaña ukaxa sarantaskakiniwa.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Kuna botones ukanakas controlar yanapt’i: teléfono, mouse Bluetooth, mando a distancia jan ukax teclado.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Sitio web ukan arst’añ yatichäw tuqit juk’amp uñakipt’añäni.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Uka solicitud tuqit juk’amp yatxatañani</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aka apnaqawix arunak yatiqañan jach’a jan walt’awinak askichi.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Arunak yatiqañan jach’a jan walt’awinaka</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Yatichañ qalltawinxa, jaqix 100–300 juk’amp uñt’at arunak ist’añapawa. Ukampis sapürunjam arstʼañanxa, yaqha arun taqpach arunakapaw istʼasi. Ukhamätapatxa, yatiqañax wali ch’amawa. Qalltanxa, 70–80% arunakax janiw wakiskiti. Jilïr arunak amtañarukiw jarkʼapxi. Ukatwa, jiwasan aplicacionasax jan wakiskir arunak arsuñat apsu.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Yatiqaña qalltawinxa, jaqixa 100–300 yaqha aruta juk’ampi uñt’ata arunakakiwa ist’añapa. Ukampis peliculanak tuqi ukhamarak serie de TV tuqi yatiqasax taqpach yaqha aru ist’asi, ukatwa juk’at juk’at yatiqawayta. Qalltanxa, 70–80% yaqha arunakax janiw munaskiti; jupanakax yaqha aru nativo aru arsuñ jark’apxi. Aka aplicación ukax yaqha arunak jan wakiskir arunak apsu.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Yatichañ videonakax utjiwa, ukanx sapuru arunakakiw ist’asi. Ukampis wali aburritäpxiwa, ukatwa jaqinakax yatxañ jaytxapxi. Uraqpachan phisqa arunakat wali suma yatichañ videonak jikxatasma. Yaqha arunakatakix ukax niyas jan lurañjamawa. Ukampis jaqinakax kunayman videonakat arunak yateqañ munapxi, sañäni, sapa uru uñchʼukipxi.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Videonakax utjiwa kawkhantix sapuru yaqha arunakakiw ist’asi, sañäni, caricaturas wawanakatakiwa, ukampis ukax wali aburrido ukhamawa. Uraqpachan phisqa arunakatakix wali suma videonak jikxatasma, ukampis yaqha arunakatakix niyas jan lurañjamäkiti. Aka aplicación ukax sapa uru uñch’ukiñ yaqha arut videonakar arut uñt’ayañakiw wakisi.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Wakiyawi</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Kunjamasa uka aplicación apnaqaña.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Diccionario tamapa ajlliñani. Qhawqha arunaksa yatichañ munta uk uñachtʼayañamawa. Sañäni, 100 aruta 300 arukama.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>AI jaqukipaña ch’amanchaña. Akax mä wakiskiripuniwa. Jan AI ukax utjkchi ukhax sapa kutiw jaqukipañax ukat Google jan ukax Bing ukan arut uñt’ayañax irnaqani.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Anqäx markan aru pirwan qallta tamap ajlliñamawa. Qalltañatakix qawqha yaqha arunakas wakisi uk uñacht’ayaña, sañäni, 10-300 yaqha arunak. Jisk’akiwa, AI ukax juk’ampiw subtítulos ukan complejidad ukar simplificar yant’ani.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Arunaka ajlliñani. Ukhamaraki, yurïwi aru uñt’ayañamawa, kawkïr arutsa yatjjataskta uk uñacht’ayañamawa.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Nayra aruma, yaqha aru yatxatañsa ajlliñamawa.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>AI jaqukipäw ch’amanchaña, jan ukhamäkanixa, sapa kuti Google-Bing jaqukipäwix ukat arunak arsuñax irnaqaniwa. Jaqukipäwin calidad ukat complejidad subtítulo ukar jisk’achañax modelo AI ukat wali dependeriwa.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Ukaxa rebobinado sata lurawimpiwa utt’ayata. Rewind ukat forward uka pachanak ajlliñamawa. Qalltirinakatakix wali askiwa 1 segundo.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Ukaxa rebobinado sata lurawimpiwa utt’ayata. Kuna pachas qhipäxar kutt’añama ukat jank’ak nayrar sartañama uk ajlliñamawa. Qalltirinakatakix wali askiwa 1 segundo.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kunjamsa yatichañasa</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Kawkïr videotï jumar gustki uka arumaruw uñtañama.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Mä sitio web ukan jan ukax mä libron qillqatan kawkhantix utjki ukar ch’iqt’añamawa. App ukax nayrïr aruchjax nayra arumat uñxatt’ani.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>YouTube reproductor ukan nayrïr ukat payïr subtítulos ukanakax qhant’ayañamawa, mä qawqha segundos suyt’añamawa, yaqha arut arunak lurañ qalltañkama.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Uka arunak yateqkta uka arut jachʼat arsuñ yantʼam.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Uka aru yaqha aru ist’añatakixa ch’iqt’aña. Uka amtawix AI ukan amtawipampix chikancht’asiñamawa.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Jutïr botón ukar ch’iqt’añamawa. App ukax jutir frase ukax nativo arumat ullart’ani.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Ukxarusti, librojan yaqha aru yatiqañatakix algoritmo uñakipt’añäni.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Tətbiq haqqında ətraflı</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Öyrənmədə əsas problemlər</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Tətbiq xarici dillərin öyrənilməsində əsas problemləri həll edir:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Həddindən artıq lazımsız sözlər. Öyrənməyə başlayanda yalnız 100-300 ən ümumi sözü eşitmək və istifadə etmək lazımdır. Ancaq adi həyatda bütün xarici dili bir anda eşidirsən. Buna görə yavaş-yavaş öyrənirsiniz. Sözlərin 70-80% -i başlanğıcda lazım deyil - onlar vacib sözləri xatırlamağa mane olur. Tətbiqimiz xarici nitqdən lazımsız sözləri silir.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Həddindən artıq lazımsız xarici sözlər. Öyrənmənin əvvəlində yalnız 100-300 ən çox yayılmış xarici sözü eşitmək və danışmaq lazımdır. Başlanğıcda sözlərin 70-80% -nə ehtiyac yoxdur - onlar xarici dildə doğma danışan olmağınıza mane olur. Bu proqram xarici nitqdən lazımsız sözləri silir.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Maraqlı mətnlər tapmaq çətindir. Öyrəndiyiniz dildə kitab və internet saytları tapmaq çətindir. Bu proqramda siz istənilən kitabları və saytları dinləyə bilərsiniz. Onlar hətta sizin heç bilmədiyiniz üçüncü dildə də yazıla bilər.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Öyrəndiyiniz dildə maraqlı kitablar və saytlar tapmaq çətindir. Bu proqramda siz öz ana dilinizdə və öyrəndiyiniz xarici dildə kitabları, internet saytlarını dinləyə, oxuya bilərsiniz, hətta hər hansı digər xarici dildə yazılmış olsa belə.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Yolda məşq etmək üçün əlverişlidir. Nitqlə məşğul olmağın ən yaxşı yolu gəzinti zamanı və ya işə gedən zamandır. Ekrana baxmamaq üçün siz qulaqlıq, telefon, Bluetooth siçan, pult və ya joystikdəki düymələrdən istifadə edərək proqramı idarə edə bilərsiniz.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Gəzərkən, idman edərkən və ya işə gedərkən xarici nitqlə məşq etmək daha yaxşıdır. Ekrana baxmamaq üçün siz qulaqlıq, telefon, Bluetooth siçan, pult və ya joystikdəki düymələrdən istifadə edərək proqramı idarə edə bilərsiniz.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Siz eyni vaxtda musiqi və xəbərləri dinləyə bilərsiniz.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>İşə hazırlıq</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Tətbiqdən necə istifadə etmək olar</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Lüğət ölçüsünü seçin. Neçə söz öyrətmək istədiyinizi göstərin. Məsələn, 100-300 söz. AI tərcüməsini yandırdığınızdan əmin olun. Onsuz, mətni necə sadələşdirməyi bilməyən adi bir tərcüməçi (Google və ya Bing) işləyəcək.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Lüğət ölçüsünü seçin. Başlamaq üçün neçə xarici sözə ehtiyacınız olduğunu göstərin, məsələn, 10-300 xarici söz. Nə qədər az olsa, süni intellekt mətnin mürəkkəbliyini bir o qədər sadələşdirməyə çalışacaq. Tətbiqdə AI tərcüməsini aktivləşdirdiyinizə əmin olun. Onsuz, xarici mətnin mürəkkəbliyini necə azaltmağı bilməyən adi bir tərcüməçi (Google və ya Bing) işləyəcək. Tərcümə keyfiyyəti və mətn mürəkkəbliyinin azaldılması AI modelindən çox asılıdır.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>İfadə uzunluğunu seçin. Tətbiqin bir anda oxuyacağı minimum və maksimum sözləri göstərin. Başlamaq üçün 2-5 söz (və ya heroqlif) seçmək daha yaxşıdır.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Dilləri seçin. Ana dilinizi və öyrəndiyiniz xarici dili göstərin.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Xarici dil öyrənmək üçün əlverişli üsul seçin:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Nəzarətləri quraşdırın. Telefonunuzda və qulaqlıqda iki hərəkət üçün sürüşdürmə və ya düymələri təyin edin: cari ifadəni xarici dildə səsləndirin; növbəti ifadəyə keçin və onu ana dilinizdə səsləndirin (məşq etməyin ən yaxşı yolu budur).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Əgər siz metroda oturursunuzsa, o zaman \"Sinxron tərcüməçi\" rejimi sizin üçün uyğundur. Ana dilinizdə oxuyarkən siz maraqlı mətn fraqmentlərini xarici dilə pıçıldayır və Google AI-nin onu xarici dilə necə tərcümə edib səsləndirdiyini dinləyirsiniz.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Necə məşq etmək</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Əgər işə gedirsinizsə, o zaman “Ekranı sönük halda gəzin” rejimi sizin üçün uyğundur. Başlamaq üçün mətnə ​​klikləyin və batareyaya qənaət etmək üçün ekranı söndürün. Siz ana dilinizdə bir cümlə dinləyirsiniz, cümləni pıçıltı ilə və ya xarici dildə yüksək səslə söyləməyə çalışırsınız və Google AI-dən səsli tərcüməyə qulaq asırsınız. Google-AI-dən səsli tərcümə variantını başa düşmürsinizsə, təkrar düyməsini basın. Əgər siz artıq təkliflə maraqlanmırsınızsa, növbəti təklifə keçmək üçün düyməni basın.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Veb saytında və ya kitabda mətnin istənilən yerinə klikləyin. Proqram ilk ifadəni ana dilinizdə oxuyacaq.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Bu ifadəni öyrəndiyiniz dildə yüksək səslə deməyə çalışın.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bu ifadəni xarici dildə eşitmək üçün düyməni basın. Seçiminizi AI seçimi ilə müqayisə edin.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Növbəti düyməni basın. Proqram növbəti ifadəni ana dilinizdə oxuyacaq.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Tətbiq xüsusiyyətləri</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Cihazdan tab və fayllarda saytları açır (FB2, EPUB, DOCX, TXT və arxivlər).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Ana və xarici dillərdə mətni müxtəlif sürətlə oxuyur. Xarici nitqi daha yaxşı başa düşmək üçün yavaşlaya bilərsiniz.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Mətni daxili tərcüməçilər və ya seçdiyiniz süni intellekt vasitəsilə tərcümə edir.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>OpenAI ilə uyğun olan xidmətləri dəstəkləyir: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Arxa fonda işləyir. Ekranı söndürə bilərsiniz, oxuma və mətn idarəsi davam edəcək.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>İstənilən düymələrə nəzarəti dəstəkləyir: telefonda, Bluetooth siçanında, pultda və ya klaviaturada.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Danışıq təlimi haqqında ətraflı oxuyun.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Tətbiq haqqında ətraflı</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Bu proqram dil öyrənməkdə əsas problemləri həll edir.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Dil öyrənməkdə əsas problemlər</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Təlimin əvvəlində bir insan yalnız 100-300 ən ümumi sözü eşitməlidir. Amma adi nitqdə xarici dildə olan bütün sözlər eşidilir. Bu səbəbdən öyrənmə çox ləng gedir. Başlanğıcda sözlərin 70-80%-i lazım deyil. Onlar yalnız əsas sözləri xatırlamağa mane olurlar. Buna görə də tətbiqimiz nitqdən lazımsız sözləri silir.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Öyrənmənin əvvəlində bir insan xarici dildə yalnız 100-300 ən çox yayılmış sözləri eşitməlidir. Amma filmlər və seriallar vasitəsilə öyrənərkən bütün xarici dili eşidirsən, buna görə də yavaş-yavaş öyrənirsən. Başlanğıcda xarici sözlərin 70-80%-nə ehtiyac yoxdur; onlar sizə xarici dildə danışan şəxs olmağa mane olurlar. Bu proqram xarici nitqdən lazımsız sözləri silir.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Sadəcə sadə sözlərin eşidildiyi maarifləndirici videolar var. Amma onlar çox darıxdırıcıdırlar və insanlar oxumağı dayandırırlar. Siz hələ də dünyanın ən populyar beş dili üçün maraqlı maarifləndirici videolar tapa bilərsiniz. Digər dillər üçün bu, demək olar ki, mümkün deyil. Ancaq insanlar hər cür videodan, məsələn, hər gün baxdıqları videolardan dil öyrənmək istəyirlər.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Sadəcə sadə əcnəbi sözlərin eşidildiyi videolar var, məsələn, uşaqlar üçün cizgi filmləri, amma bu çox darıxdırıcıdır. Dünyanın ən populyar beş dili üçün maraqlı videolar tapa bilərsiniz, lakin digər dillər üçün bu, demək olar ki, mümkün deyil. Bu proqram sadəcə olaraq öyrəndiyiniz xarici dildə hər gün baxdığınız videoları səsli şəkildə təqdim edir.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Hazırlıq</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Tətbiqdən necə istifadə etmək olar.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Lüğət ölçüsünü seçin. Neçə söz öyrətmək istədiyinizi göstərin. Məsələn, 100-dən 300-ə qədər söz.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>AI tərcüməsini aktivləşdirin. Bu mütləqdir. Süni intellekt olmadan, Google və ya Bing-dən müntəzəm tərcümə və səsli fəaliyyət işləyəcək.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Xarici lüğətin ilkin ölçüsünü seçin. Başlamaq üçün neçə xarici sözə ehtiyacınız olduğunu göstərin, məsələn, 10-300 xarici söz. Nə qədər az olsa, süni intellekt altyazıların mürəkkəbliyini bir o qədər sadələşdirməyə çalışacaq.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Dilləri seçin. Zəhmət olmasa ana dilinizi və oxuduğunuz dili göstərin.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Ana dilinizi və öyrəndiyiniz xarici dili seçin.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Süni intellekt tərcüməsini aktivləşdirin, əks halda adi Google-Bing tərcüməsi və səsvermə işləyəcək. Tərcümə keyfiyyəti və altyazı mürəkkəbliyinin azalması AI modelindən çox asılıdır.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Geri sarma addımını təyin edin. Geri və irəli çəkmə vaxtını seçin. Yeni başlayanlar üçün ən yaxşı seçim 1 saniyədir.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Geri sarma addımını təyin edin. Geri və sürətlə irəli çəkmək üçün vaxtı seçin. Yeni başlayanlar üçün ən yaxşı seçim 1 saniyədir.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Necə məşq etmək</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>İstədiyiniz videonu ana dilinizdə oynayın.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Veb saytında və ya kitabda mətnin istənilən yerinə klikləyin. Proqram ilk ifadəni ana dilinizdə oxuyacaq.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>YouTube pleyerinizdə birinci və ikinci subtitrləri yandırın, xarici dildə səslənənə qədər bir neçə saniyə gözləyin.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Bu ifadəni öyrəndiyiniz dildə yüksək səslə deməyə çalışın.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bu ifadəni xarici dildə eşitmək üçün düyməni basın. Seçiminizi AI seçimi ilə müqayisə edin.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Növbəti düyməni basın. Proqram növbəti ifadəni ana dilinizdə oxuyacaq.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Sonra kitabımda xarici dil öyrənmək üçün alqoritmə baxın.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Langkung seueur ngeunaan aplikasi</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Masalah utama dina diajar</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikasina ngarengsekeun masalah utama dina diajar basa asing:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Loba teuing kecap nu teu perlu. Nalika anjeun mimiti diajar, anjeun ngan ukur kedah ngadangu sareng nganggo 100-300 kecap anu paling umum. Tapi dina kahirupan biasa, anjeun ngadangu sakabéh basa asing sakaligus. Kusabab ieu, anjeun diajar lalaunan. 70–80% kecap henteu diperyogikeun di mimiti - aranjeunna ngaganggu nginget kecap penting. Aplikasi kami ngaleungitkeun kecap-kecap anu teu dipikabutuh tina ucapan asing.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Loba teuing kecap asing nu teu perlu. Dina awal diajar, anjeun ngan ukur kedah ngadangu sareng nyarios 100-300 kecap asing anu paling umum. Dina awalna, 70-80% kecap henteu diperyogikeun - aranjeunna nyegah anjeun janten panyatur asli tina basa asing. Aplikasi ieu ngaleungitkeun kecap anu teu perlu tina ucapan asing.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Hésé milarian téks anu pikaresepeun. Hésé milarian buku sareng situs wéb dina basa anu anjeun pelajari. Dina aplikasi ieu anjeun tiasa ngadangukeun buku sareng situs naon waé. Éta malah tiasa ditulis dina basa katilu anu anjeun henteu terang pisan.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Hésé milarian buku sareng situs wéb anu pikaresepeun dina basa anu anjeun pelajari. Dina aplikasi ieu anjeun tiasa ngadangukeun, maca buku, situs wéb dina basa asli anjeun sareng basa asing anu anjeun pelajari, sanaos ditulis dina basa asing anu sanés.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Merenah pikeun ngalatih dina lebet. Cara anu pangsaéna pikeun latihan pidato nyaéta nalika leumpang atanapi nuju damel. Pikeun ngahindarkeun ningali layar, anjeun tiasa ngontrol aplikasi nganggo tombol dina headphone, telepon, mouse Bluetooth, kadali jauh atanapi joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Hadé pisan mun éta latihan ucapan asing bari leumpang, maén olahraga, atawa dina jalan ka tempat gawe. Pikeun ngahindarkeun ningali layar, anjeun tiasa ngontrol aplikasi nganggo tombol dina headphone, telepon, mouse Bluetooth, kadali jauh atanapi joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Anjeun tiasa ngadangukeun musik sareng warta sakaligus.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Nyiapkeun pikeun digawé</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Kumaha ngagunakeun aplikasi</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Pilih ukuran kamus. Tunjukkeun sabaraha kecap anu anjeun hoyong ngalatih. Contona, 100–300 kecap. Pastikeun pikeun ngaktipkeun tarjamahan AI. Tanpa éta, penerjemah biasa (Google atanapi Bing) bakal tiasa dianggo, anu henteu terang kumaha nyederhanakeun téks.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Pilih ukuran kamus. Nunjukkeun sabaraha kecap asing Anjeun kudu ngamimitian, contona, 10-300 kecap asing. Kurang, beuki AI bakal nyobian nyederhanakeun pajeulitna téks. Pastikeun pikeun ngaktipkeun terjemahan AI dina aplikasi. Tanpa éta, penerjemah biasa (Google atanapi Bing) bakal tiasa dianggo, anu henteu terang kumaha ngirangan pajeulitna téks asing. Kualitas tarjamahan sareng pangurangan pajeulitna téks gumantung pisan kana modél AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Pilih panjangna frasa. Sebutkeun kecap minimum sareng maksimum anu bakal dibaca ku aplikasi dina hiji waktos. Pikeun mimitian ku, eta leuwih hade milih 2-5 kecap (atawa hiéroglif).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Pilih basa. Tunjukkeun basa asli anjeun sareng basa asing anu anjeun pelajari.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Pilih cara anu merenah pikeun diajar basa asing:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Nyetél kadali. Netepkeun gesek atanapi tombol dina telepon sareng headphone anjeun pikeun dua tindakan: sorakeun frasa ayeuna dina basa asing; ngaléngkah ka frase salajengna jeung sora dina basa indung anjeun (ieu cara pangalusna pikeun latihan).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Upami anjeun linggih dina subway, maka mode \"Simultaneous Interpreter\" cocog pikeun anjeun. Bari maca dina basa indung anjeun, anjeun harewos fragmen metot téks kana basa asing tur ngadangukeun kumaha Google AI narjamahkeun sarta bersuara kana basa asing.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kumaha ngalatih</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Upami anjeun nuju damel, maka modeu \"Leumpang kalayan layar pareum\" cocog pikeun anjeun. Anjeun klik dina téks dimana ngamimitian tur mareuman layar pikeun ngahemat batré. Anjeun ngadangukeun kalimah dina basa asli anjeun, coba sebutkeun kalimah dina harewos atawa kaluar nyaring dina basa deungeun, sarta ngadangukeun tarjamahan voice-over ti Google AI. Upami anjeun henteu ngartos pilihan tarjamahan sora tina Google-AI, teras pencét kenop ulang. Upami anjeun henteu deui kabetot dina tawaran, pencét tombol pikeun ngalih ka tawaran salajengna.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Pencét dimana waé dina téks dina halaman wéb atanapi dina buku. Aplikasi bakal maca frasa munggaran dina basa asli anjeun.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Coba sebutkeun frasa ieu sacara tarik dina basa anu anjeun pelajari.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Pencét tombol pikeun ngadangukeun frasa ieu dina basa asing. Bandingkeun pilihan anjeun sareng pilihan AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol salajengna. Aplikasi bakal maca frasa salajengna dina basa asli anjeun.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Fitur aplikasi</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Muka situs dina tab sareng file tina alat (FB2, EPUB, DOCX, TXT sareng arsip).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Maca téks dina basa asli sareng asing dina laju anu béda. Anjeun tiasa ngalambatkeun turun ucapan asing pikeun ngarti eta hadé.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Narjamahkeun téks ngaliwatan penerjemah anu diwangun atanapi ngalangkungan AI anu anjeun pikahoyong.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Ngarojong jasa anu cocog sareng OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Gawéna di tukang. Anjeun tiasa mareuman layar, maca sareng manajemén téks bakal diteruskeun.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Ngarojong kadali sagala tombol: dina telepon, mouse Bluetooth, kadali jauh atawa keyboard.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Baca leuwih seueur tentang latihan nyarita dina website.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Langkung seueur ngeunaan aplikasi</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aplikasi ieu ngarengsekeun masalah utama dina diajar basa.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Masalah utama dina diajar basa</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Dina awal latihan, hiji jalma kudu ngadéngé ukur 100-300 kecap paling umum. Tapi dina ucapan biasa kadéngé sagala kecap tina basa asing. Kusabab ieu, diajar lambat pisan. Dina awalna, 70-80% kecap henteu diperyogikeun. Aranjeunna ukur ngaganggu nginget kecap utama. Ku alatan éta, aplikasi urang miceun kecap-kecap anu teu perlu tina ucapan.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Dina awal diajar, hiji jalma kudu ngadéngé ngan 100-300 kecap paling umum tina basa asing. Tapi nalika diajar tina pilem sareng séri TV, anjeun nguping sadayana basa asing, kusabab ieu anjeun diajar lalaunan. Dina awalna, 70–80% kecap asing henteu diperyogikeun; aranjeunna nyegah anjeun janten panyatur asli tina basa asing. Aplikasi ieu ngaleungitkeun kecap anu teu perlu tina ucapan asing.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Aya pidéo atikan anu ngan ukur kadéngé kecap-kecap basajan. Tapi maranéhna pisan boring, sarta jalma kaluar diajar. Anjeun masih tiasa mendakan pidéo atikan anu pikaresepeun pikeun lima basa anu pang populerna di dunya. Pikeun basa séjén ieu ampir teu mungkin. Tapi jalma-jalma hoyong diajar basa tina sagala jinis pidéo, sapertos anu aranjeunna tonton unggal dinten.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Aya video nu ngan kadéngé kecap asing basajan, contona, kartun pikeun barudak, tapi ieu pisan boring. Anjeun tiasa mendakan pidéo anu pikaresepeun pikeun lima basa anu pang populerna di dunya, tapi pikeun basa sanés ampir teu mungkin. Aplikasi ieu ngan saukur nyayogikeun sora pikeun pidéo dina basa asing anu anjeun pelajari anu anjeun tonton unggal dinten.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Persiapan</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Kumaha ngagunakeun aplikasi.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Pilih ukuran kamus. Tunjukkeun sabaraha kecap anu anjeun hoyong ngalatih. Contona, tina 100 nepi ka 300 kecap.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Aktipkeun tarjamahan AI. Ieu téh kudu. Tanpa AI, tarjamahan biasa sareng akting sora ti Google atanapi Bing bakal jalan.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Pilih ukuran awal kamus asing. Nunjukkeun sabaraha kecap asing Anjeun kudu ngamimitian, contona, 10-300 kecap asing. Kurangna, langkung seueur AI bakal nyobian nyederhanakeun pajeulitna subtitle.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Pilih basa. Punten nunjukkeun basa asli anjeun sareng basa anu anjeun pelajari.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Pilih basa asli anjeun sareng basa asing anu anjeun pelajari.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Aktipkeun tarjamahan AI, upami henteu tarjamahan Google-Bing biasa sareng sulih sora bakal jalan. Kualitas tarjamahan sareng pangurangan pajeulitna subjudul gumantung pisan kana modél AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Atur léngkah mundur. Pilih waktos mundur sareng teraskeun. Pikeun pamula, pilihan pangsaéna nyaéta 1 detik.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Atur léngkah mundur. Pilih waktos pikeun mundur sareng maju gancang. Pikeun pamula, pilihan pangsaéna nyaéta 1 detik.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kumaha ngalatih</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Puter video naon waé dina basa asli anjeun anu anjeun resep.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Pencét dimana waé dina téks dina halaman wéb atanapi dina buku. Aplikasi bakal maca frasa munggaran dina basa asli anjeun.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Hurungkeun subtitle kahiji sareng kadua dina pamuter YouTube anjeun, antosan sababaraha detik dugi ka sora anu akting dina basa asing dimimitian.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Coba sebutkeun frasa ieu sacara tarik dina basa anu anjeun pelajari.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Pencét tombol pikeun ngadangukeun frasa ieu dina basa asing. Bandingkeun pilihan anjeun sareng pilihan AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol salajengna. Aplikasi bakal maca frasa salajengna dina basa asli anjeun.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Salajengna, tingali algoritma pikeun diajar basa asing dina buku abdi.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

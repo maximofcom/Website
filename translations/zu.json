@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Okuningi mayelana nohlelo lokusebenza</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Izinkinga eziyinhloko ekufundeni</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Uhlelo lokusebenza luxazulula izinkinga eziyinhloko ekufundeni izilimi zakwamanye amazwe:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Amagama amaningi kakhulu angenasidingo. Uma uqala ukufunda, udinga kuphela ukuzwa nokusebenzisa amagama ayi-100–300 ajwayelekile. Kodwa empilweni evamile, uzwa lonke ulimi lwangaphandle ngesikhathi esisodwa. Ngenxa yalokhu, ufunda kancane kancane. Amagama angama-70–80% awadingeki ekuqaleni - aphazamisa ukukhumbula amagama abalulekile. Uhlelo lwethu lokusebenza lususa amagama angadingekile enkulumweni yangaphandle.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Amagama angaphandle amaningi kakhulu angadingekile. Ekuqaleni kokufunda, udinga ukuzwa futhi ukhulume kuphela amagama angaphandle ayi-100-300 ajwayelekile kakhulu. Ekuqaleni, amagama angama-70-80% awadingeki - akuvimbela ukuba ube yisikhulumi somdabu solunye ulimi. Lolu hlelo lokusebenza lususa amagama angadingekile enkulumweni yangaphandle.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Kunzima ukuthola imibhalo ethokozisayo. Kunzima ukuthola izincwadi namawebhusayithi ngolimi olufundayo. Kulolu hlelo lokusebenza ungalalela noma yiziphi izincwadi namasayithi. Angabhalwa nangolimi lwesithathu ongalwazi nhlobo.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Kunzima ukuthola izincwadi namawebhusayithi athakazelisayo ngolimi olufundayo. Kulolu hlelo lokusebenza ungalalela, ufunde izincwadi, amawebhusayithi ngolimi lwakho lwendabuko kanye nolimi lwangaphandle olufundayo, noma ngabe zibhalwe nganoma yiluphi olunye ulimi.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Elula ukuqeqesha ohambeni. Indlela engcono kakhulu yokuzijwayeza ukukhuluma ngenkathi uhamba noma usendleleni eya emsebenzini. Ukuze ugweme ukubuka isikrini, ungalawula uhlelo lokusebenza usebenzisa izinkinobho ezikumahedfoni akho, ifoni, igundane le-Bluetooth, isilawuli kude noma induku yokudlala.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Kungcono ukuzijwayeza inkulumo yangaphandle lapho uhamba, udlala imidlalo, noma usendleleni eya emsebenzini. Ukuze ugweme ukubuka isikrini, ungalawula uhlelo lokusebenza usebenzisa izinkinobho ezikumahedfoni akho, ifoni, igundane le-Bluetooth, isilawuli kude noma induku yokudlala.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Ungalalela kanyekanye umculo nezindaba.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Ukulungiselela umsebenzi</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Indlela yokusebenzisa isicelo</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Khetha usayizi wesichazamazwi. Khomba ukuthi mangaki amagama ofuna ukuwaqeqesha. Ngokwesibonelo, 100–300 amagama. Qiniseka ukuthi uvule ukuhumusha kwe-AI. Ngaphandle kwayo, umhumushi ovamile (i-Google noma i-Bing) uzosebenza, ongakwazi ukwenza umbhalo ube lula.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Khetha usayizi wesichazamazwi. Khomba ukuthi mangaki amagama angaphandle okudingeka uwaqale, isibonelo, amagama angaphandle ayi-10-300. Okuncane, i-AI izozama ukwenza lula ubunkimbinkimbi bombhalo. Qinisekisa ukunika amandla ukuhumusha kwe-AI kuhlelo lokusebenza. Ngaphandle kwayo, umhumushi ovamile (i-Google noma i-Bing) uzosebenza, ongazi ukuthi anganciphisa kanjani inkimbinkimbi yombhalo wangaphandle. Izinga lokuhumusha kanye nokwehliswa kobunzima bombhalo kuncike kakhulu kumodeli ye-AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Khetha ubude bomusho. Cacisa ubuncane namagama aphezulu azofundwa uhlelo lokusebenza ngesikhathi esisodwa. Okokuqala, kungcono ukhethe amagama angu-2-5 (noma ama-hieroglyphs).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Khetha ubude bebinzana. Cacisa ubuncane namagama aphezulu azofundwa uhlelo lokusebenza ngesikhathi esisodwa. Okokuqala, kungcono ukhethe amagama angu-2-5 (noma ama-hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Khetha izilimi. Khomba ulimi lwakho lwendabuko kanye nolimi lwangaphandle olufundayo.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Khetha indlela elula yokufunda ulimi lwakwelinye izwe:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Setha izilawuli. Yabela ukuswayipha noma izinkinobho kufoni yakho nama-headphone ngezenzo ezimbili: khuluma umusho wamanje ngolimi lwangaphandle; dlulela emushweni olandelayo bese uwuphimisa ngolimi lwakho lwendabuko (lena indlela engcono kakhulu yokuzijwayeza).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Uma uhlezi esitimeleni, khona-ke imodi ethi “Simultaneous Interpreter” ikulungele. Ngenkathi ufunda ngolimi lwakho lwendabuko, uhleba izingcezwana zombhalo ezithakazelisayo olimini lwangaphandle futhi ulalele ukuthi i-Google AI ihumushe futhi yakuphimisa kanjani ngolimi lwangaphandle.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Indlela yokuqeqesha</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Uma uya emsebenzini, imodi \"Hamba uvale isikrini\" ikufanele. Uchofoza embhalweni lapho ungaqala khona bese uvala isikrini ukuze wonge ibhethri. Ulalela umusho ngolimi lwakho lwendabuko, zama ukusho umusho ngokuhleba noma ngokuzwakalayo ngolimi lwangaphandle, futhi ulalele ukuhunyushwa kwezwi okuvela ku-Google AI. Uma ungayiqondi inketho yokuhumusha ngezwi phezu kwezwi kusuka ku-Google-AI, cindezela ukhiye wokuphinda. Uma ungasenayo intshisekelo okunikezwayo, cindezela ukhiye ukuze uye kokunikezwayo okulandelayo.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Chofoza noma yikuphi embhalweni kuwebhusayithi noma encwadini. Uhlelo lokusebenza luzofunda umushwana wokuqala ngolimi lwakho lwendabuko.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Zama ukusho lo musho uphimisele ngolimi olufundayo.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Chofoza inkinobho ukuze uzwe lo musho ngolimi lwangaphandle. Qhathanisa inketho yakho nenketho ye-AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Chofoza inkinobho elandelayo. Uhlelo lokusebenza luzofunda umushwana olandelayo ngolimi lwakho lwendabuko.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Izici zohlelo lokusebenza</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Ivula amasayithi kumathebhu nakumafayela asuka kudivayisi (FB2, EPUB, DOCX, TXT nezingobo zomlando).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Ufunda umbhalo ngezilimi zomdabu nezakwamanye amazwe ngesivinini esihlukile. Unganciphisa inkulumo yangaphandle ukuze uyiqonde kangcono.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Kuhunyushwa umbhalo ngabahumushi abakhelwe ngaphakathi noma nge-AI ozikhethele yona.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Isekela izinsizakalo ezihambisana ne-OpenAI: i-OpenAI, i-Claude, i-Gemini, i-Grok, i-Groq, i-OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Isebenza ngemuva. Ungavala isikrini, ukufunda nokuphatha umbhalo kuzoqhubeka.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Isekela ukulawula kwanoma yiziphi izinkinobho: ocingweni, igundane le-Bluetooth, isilawuli kude noma ikhibhodi.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Funda kabanzi mayelana nokuqeqeshwa kokukhuluma kuwebhusayithi.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Okuningi mayelana nohlelo lokusebenza</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Lolu hlelo lokusebenza luxazulula izinkinga eziyinhloko ekufundeni izilimi.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Izinkinga ezinkulu ekufundeni izilimi</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Ekuqaleni kokuqeqeshwa, umuntu kufanele ezwe kuphela amagama ayi-100-300 ajwayelekile. Kodwa enkulumweni evamile kuzwakala wonke amagama olimi lwangaphandle. Ngenxa yalokhu, ukufunda kuhamba kancane. Ekuqaleni, amagama angama-70–80% awadingeki. Ziphazamisa kuphela ukukhumbula amagama asemqoka. Ngakho-ke, uhlelo lwethu lokusebenza lususa amagama angadingekile enkulumweni.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Ekuqaleni kokufunda, umuntu kufanele ezwe kuphela amagama ayi-100-300 avamile olimi lwangaphandle. Kodwa lapho ufunda ngamamuvi nochungechunge lwe-TV, uzwa lonke ulimi lwangaphandle, ngenxa yalokhu ufunda kancane. Ekuqaleni, 70–80% wamagama angaphandle awadingeki; zikuvimbela ekubeni ube isikhulumi somdabu solunye ulimi. Lolu hlelo lokusebenza lususa amagama angadingekile enkulumweni yangaphandle.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Kunamavidiyo afundisayo lapho kuzwakala khona amagama alula kuphela. Kodwa banesicefe kakhulu, futhi abantu bayayeka ukufunda. Usengathola amavidiyo ajabulisayo ezilimi ezinhlanu ezidume kakhulu emhlabeni. Kwezinye izilimi lokhu cishe akunakwenzeka. Kodwa abantu bafuna ukufunda izilimi kunoma yiluphi uhlobo lwevidiyo, njengalezo abazibuka nsuku zonke.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Kunamavidiyo lapho kuzwakala khona amagama alula angaphandle kuphela, isibonelo, amakhathuni ezingane, kodwa lokhu kuyabhora kakhulu. Ungathola amavidiyo athakazelisayo ngezilimi ezinhlanu ezidume kakhulu emhlabeni, kodwa kwezinye izilimi cishe akunakwenzeka. Lolu hlelo lokusebenza lunikeza ama-voiceovers kumavidiyo ngolimi lwangaphandle olufundayo owabuka nsuku zonke.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Ukulungiselela</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Indlela yokusebenzisa isicelo.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Khetha usayizi wesichazamazwi. Khomba ukuthi mangaki amagama ofuna ukuwaqeqesha. Ngokwesibonelo, kusukela 100 ukuze 300 amazwi.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Nika amandla ukuhumusha kwe-AI. Lokhu kuyadingeka. Ngaphandle kwe-AI, ukuhumusha okuvamile nokusebenza kwezwi okuvela ku-Google noma kwe-Bing kuzosebenza.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Khetha usayizi wokuqala wesichazamazwi sangaphandle. Khomba ukuthi mangaki amagama angaphandle okudingeka uwaqale, isibonelo, amagama angaphandle ayi-10-300. Okuncane, i-AI izozama ukwenza lula ubulukhuni bemibhalo engezansi.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Khetha izilimi. Sicela ubonise ulimi lwakho lwendabuko kanye nolimi olufundayo.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Khetha ulimi lwakho lwendabuko kanye nolimi lwangaphandle olufundayo.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Nika amandla ukuhumusha kwe-AI, ngaphandle kwalokho ukuhumusha okuvamile kwe-Google-Bing kanye nezwi lokukhuluma kuzosebenza. Ikhwalithi yokuhumusha kanye nokwehliswa kobunzima bemibhalo engezansi incike kakhulu kumodeli ye-AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Setha isinyathelo sokuhlehlisa. Khetha isikhathi sokuhlehlisa nokudlulisela phambili. Kwabaqalayo, inketho engcono kakhulu isekhondi elingu-1.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Setha isinyathelo sokuhlehlisa. Khetha isikhathi sokuhlehlisa futhi uye phambili ngokushesha. Kwabaqalayo, inketho engcono kakhulu isekhondi elingu-1.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Indlela yokuqeqesha</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Dlala noma iyiphi ividiyo ngolimi lwakho lwendabuko oluthandayo.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Chofoza noma yikuphi embhalweni kuwebhusayithi noma encwadini. Uhlelo lokusebenza luzofunda umushwana wokuqala ngolimi lwakho lwendabuko.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Vula imibhalo engezansi yokuqala neyesibili kusidlali sakho se-YouTube, linda imizuzwana embalwa kuze kuqale izwi elisebenza ngolunye ulimi.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Zama ukusho lo musho uphimisele ngolimi olufundayo.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Chofoza inkinobho ukuze uzwe lo musho ngolimi lwangaphandle. Qhathanisa inketho yakho nenketho ye-AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Chofoza inkinobho elandelayo. Uhlelo lokusebenza luzofunda umushwana olandelayo ngolimi lwakho lwendabuko.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Okulandelayo, bona i-algorithm yokufunda olunye ulimi encwadini yami.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

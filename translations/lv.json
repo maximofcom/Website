@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Vairāk par pieteikumu</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Galvenās problēmas mācībās</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Lietojumprogramma atrisina galvenās problēmas svešvalodu apguvē:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Pārāk daudz nevajadzīgu vārdu. Kad sākat mācīties, jums ir jādzird un jāizmanto tikai 100–300 visizplatītākie vārdi. Bet parastajā dzīvē jūs dzirdat visu svešvalodu uzreiz. Pateicoties tam, jūs mācāties lēnām. 70–80% vārdu sākumā nav vajadzīgi – tie traucē atcerēties svarīgus vārdus. Mūsu lietojumprogramma no svešvalodas noņem nevajadzīgus vārdus.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Pārāk daudz nevajadzīgu svešvārdu. Mācību sākumā jādzird un jārunā tikai 100–300 biežāk sastopamie svešvārdi. Sākumā 70-80% vārdu nav vajadzīgi - tie neļauj jums kļūt par svešvalodas runātāju. Šī lietojumprogramma noņem nevajadzīgus vārdus no svešrunas.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Ir grūti atrast interesantus tekstus. Ir grūti atrast grāmatas un tīmekļa vietnes valodā, kuru mācāties. Šajā lietojumprogrammā varat klausīties jebkuras grāmatas un vietnes. Tos var pat rakstīt trešajā valodā, kuru tu nemaz nezini.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Ir grūti atrast interesantas grāmatas un tīmekļa vietnes valodā, kuru mācāties. Šajā lietojumprogrammā varat klausīties, lasīt grāmatas, vietnes savā dzimtajā valodā un svešvalodā, kuru mācāties, pat ja tās ir rakstītas jebkurā citā svešvalodā.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Ērti trenēties ceļā. Labākais veids, kā praktizēt runu, ir ejot vai ceļā uz darbu. Lai neskatītos ekrānā, varat vadīt lietojumprogrammu, izmantojot austiņu, tālruņa, Bluetooth peles, tālvadības pults vai kursorsviras pogas.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Vislabāk ir praktizēt svešvalodu, ejot, sportojot vai ceļā uz darbu. Lai neskatītos ekrānā, varat vadīt lietojumprogrammu, izmantojot austiņu, tālruņa, Bluetooth peles, tālvadības pults vai kursorsviras pogas.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Jūs varat vienlaikus klausīties mūziku un ziņas.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Gatavošanās darbam</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Kā lietot lietojumprogrammu</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Izvēlieties vārdnīcas izmēru. Norādiet, cik vārdus vēlaties apmācīt. Piemēram, 100–300 vārdu. Noteikti ieslēdziet AI tulkošanu. Bez tā darbosies parasts tulkotājs (Google vai Bing), kurš neprot tekstu vienkāršot.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Izvēlieties vārdnīcas izmēru. Norādiet, cik daudz svešvārdu nepieciešams, lai sāktu, piemēram, 10-300 svešvārdu. Jo mazāk, jo vairāk AI mēģinās vienkāršot teksta sarežģītību. Noteikti iespējojiet AI tulkošanu lietojumprogrammā. Bez tā darbosies parasts tulkotājs (Google vai Bing), kurš nezina, kā samazināt svešā teksta sarežģītību. Tulkošanas kvalitāte un teksta sarežģītības samazināšana lielā mērā ir atkarīga no AI modeļa.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Izvēlieties frāzes garumu. Norādiet minimālo un maksimālo vārdu skaitu, ko lietojumprogramma lasīs vienlaikus. Sākumā labāk izvēlēties 2-5 vārdus (vai hieroglifus).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Izvēlieties valodas. Norādiet savu dzimto valodu un svešvalodu, kuru mācāties.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Izvēlieties ērtu veidu, kā apgūt svešvalodu:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Iestatiet vadīklas. Piešķiriet tālruņa un austiņu vilkšanu vai pogas divām darbībām: izrunājiet pašreizējo frāzi svešvalodā; pārejiet pie nākamās frāzes un izrunājiet to savā dzimtajā valodā (tas ir labākais veids, kā praktizēt).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ja sēžat metro, tad jums ir piemērots režīms “Sinhronais tulks”. Lasot savā dzimtajā valodā, jūs čukstiet interesantus teksta fragmentus svešvalodā un klausāties, kā Google AI to tulkoja un ieskaņoja svešvalodā.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kā trenēties</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ja dodaties uz darbu, jums ir piemērots režīms “Pastaiga ar izslēgtu ekrānu”. Jūs noklikšķiniet uz teksta, kur sākt, un izslēdziet ekrānu, lai taupītu akumulatoru. Jūs klausāties teikumu savā dzimtajā valodā, mēģiniet pateikt teikumu čukstus vai skaļi svešvalodā un klausāties balss tulkojumu no Google AI. Ja nesaprotat balss pārraides tulkošanas iespēju no Google-AI, nospiediet atkārtošanas taustiņu. Ja piedāvājums jūs vairs neinteresē, nospiediet taustiņu, lai pārietu uz nākamo piedāvājumu.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Noklikšķiniet jebkurā teksta vietā vietnē vai grāmatā. Programma nolasīs pirmo frāzi jūsu dzimtajā valodā.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Mēģiniet pateikt šo frāzi skaļi valodā, kuru mācāties.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Noklikšķiniet uz pogas, lai dzirdētu šo frāzi svešvalodā. Salīdziniet savu iespēju ar AI opciju.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Noklikšķiniet uz nākamās pogas. Nākamo frāzi lietotne nolasīs jūsu dzimtajā valodā.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Lietojumprogrammas funkcijas</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Atver vietnes cilnēs un failos no ierīces (FB2, EPUB, DOCX, TXT un arhīvi).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Lasa tekstu dzimtajā un svešvalodās dažādos ātrumos. Jūs varat palēnināt svešvalodu, lai to labāk saprastu.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Tulko tekstu, izmantojot iebūvētos tulkotājus vai AI pēc jūsu izvēles.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Atbalsta pakalpojumus, kas ir saderīgi ar OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Darbojas fonā. Varat izslēgt ekrānu, lasīšana un teksta pārvaldība turpināsies.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Atbalsta jebkuru pogu vadību: uz tālruņa, Bluetooth peles, tālvadības pults vai tastatūras.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Vairāk par runas apmācību lasiet vietnē.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Vairāk par pieteikumu</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Šī lietojumprogramma atrisina galvenās valodu apguves problēmas.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Galvenās problēmas valodu apguvē</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>At the beginning of training, a person should hear only the 100–300 most common words. But in ordinary speech all the words of a foreign language are heard. Šī iemesla dēļ mācīšanās notiek ļoti lēni. Sākumā 70–80% vārdu nav vajadzīgi. They only interfere with remembering the main words. Therefore, our application removes unnecessary words from speech.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Mācību sākumā cilvēkam vajadzētu dzirdēt tikai 100–300 visbiežāk sastopamos svešvalodas vārdus. Bet, mācoties, izmantojot filmas un seriālus, jūs dzirdat visu svešvalodu, tāpēc jūs mācāties lēnām. Sākumā 70–80% svešvārdu nav vajadzīgi; tie neļauj jums kļūt par svešvalodas runātāju. Šī lietojumprogramma noņem nevajadzīgus vārdus no svešrunas.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Ir izglītojoši video, kuros skan tikai vienkārši vārdi. Bet viņi ir ļoti garlaicīgi, un cilvēki pārtrauc mācības. Jūs joprojām varat atrast interesantus izglītojošus videoklipus piecām populārākajām valodām pasaulē. Citām valodām tas ir gandrīz neiespējami. Taču cilvēki vēlas mācīties valodas no jebkura veida videoklipiem, piemēram, tiem, kurus viņi skatās katru dienu.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Ir video, kur skan tikai vienkārši svešvārdi, piemēram, multfilmas bērniem, bet tas ir ļoti garlaicīgi. Jūs varat atrast interesantus videoklipus piecām populārākajām valodām pasaulē, bet citām valodām tas ir gandrīz neiespējami. Šī lietojumprogramma vienkārši nodrošina balss pārraides videoklipiem svešvalodā, kuru jūs mācāties un kurus skatāties katru dienu.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Sagatavošana</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Kā lietot lietojumprogrammu.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Izvēlieties vārdnīcas izmēru. Norādiet, cik vārdus vēlaties apmācīt. Piemēram, no 100 līdz 300 vārdiem.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Iespējot AI tulkošanu. Tas ir obligāti. Bez AI darbosies regulāra tulkošana un balss darbība no Google vai Bing.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Izvēlieties ārzemju vārdnīcas sākotnējo izmēru. Norādiet, cik daudz svešvārdu nepieciešams, lai sāktu, piemēram, 10-300 svešvārdu. Jo mazāk, jo vairāk AI mēģinās vienkāršot subtitru sarežģītību.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Izvēlieties valodas. Lūdzu, norādiet savu dzimto valodu un valodu, kuru mācāties.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Izvēlieties savu dzimto valodu un svešvalodu, kuru mācāties.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Iespējojiet AI tulkošanu, pretējā gadījumā darbosies parastā Google-Bing tulkošana un balss pārraide. Tulkošanas kvalitāte un subtitru sarežģītības samazināšana ir ļoti atkarīga no AI modeļa.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Iestatiet attīšanas soli. Izvēlieties attīšanas un pārtīšanas laiku. Iesācējiem labākais risinājums ir 1 sekunde.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Iestatiet attīšanas soli. Izvēlieties laiku, lai attītu atpakaļ un ātri uz priekšu. Iesācējiem labākais risinājums ir 1 sekunde.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kā trenēties</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Atskaņojiet jebkuru videoklipu savā dzimtajā valodā, kas jums patīk.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Noklikšķiniet jebkurā teksta vietā vietnē vai grāmatā. Programma nolasīs pirmo frāzi jūsu dzimtajā valodā.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Ieslēdziet pirmo un otro subtitru savā YouTube atskaņotājā, pagaidiet dažas sekundes, līdz atskan balss darbība svešvalodā.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Mēģiniet pateikt šo frāzi skaļi valodā, kuru mācāties.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Noklikšķiniet uz pogas, lai dzirdētu šo frāzi svešvalodā. Salīdziniet savu iespēju ar AI opciju.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Noklikšķiniet uz nākamās pogas. Nākamo frāzi lietotne nolasīs jūsu dzimtajā valodā.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Tālāk skatiet svešvalodas apguves algoritmu manā grāmatā.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>More about the application</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>The main problems in learning</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>The application solves the main problems in learning foreign languages:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Too many unnecessary words. When you start learning, you only need to hear and use the 100–300 most common words. But in ordinary life, you hear the entire foreign language at once. Because of this, you learn slowly. 70–80% of words are not needed at the start - they interfere with remembering important words. Our application removes unnecessary words from foreign speech.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Too many unnecessary foreign words. At the beginning of learning, you need to hear and speak only the 100–300 most common foreign words. At the start, 70-80% of words are not needed - they prevent you from becoming a native speaker of a foreign language. This application removes unnecessary words from foreign speech.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>It is difficult to find interesting texts. It is difficult to find books and websites in the language you are learning. In this application you can listen to any books and sites. They can even be written in a third language that you don't know at all.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>It is difficult to find interesting books and websites in the language you are learning. In this application you can listen to, read books, websites in your native language and the foreign language you are learning, even if they are written in any other foreign language.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Convenient to train on the go. The best way to practice speech is while walking or on the way to work. To avoid looking at the screen, you can control the application using buttons on your headphones, phone, Bluetooth mouse, remote control or joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>It is best to practice foreign speech while walking, playing sports, or on the way to work. To avoid looking at the screen, you can control the application using buttons on your headphones, phone, Bluetooth mouse, remote control or joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>You can simultaneously listen to music and news.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Preparing for work</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>How to use the application</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Select the dictionary size. Indicate how many words you want to train. For example, 100–300 words. Be sure to turn on AI translation. Without it, a regular translator (Google or Bing) will work, which does not know how to simplify the text.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Select the dictionary size. Indicate how many foreign words you need to start, for example, 10-300 foreign words. The less, the more the AI ​​will try to simplify the complexity of the text. Be sure to enable AI translation in the application. Without it, a regular translator (Google or Bing) will work, which does not know how to reduce the complexity of a foreign text. The quality of translation and reduction of text complexity greatly depends on the AI ​​model.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Select the phrase length. Specify the minimum and maximum words that the application will read at one time. To begin with, it is better to choose 2-5 words (or hieroglyphs).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Select phrase length. Specify the minimum and maximum words that the application will read at one time. To begin with, it is better to choose 2-5 words (or hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Select languages. Indicate your native language and the foreign language you are studying.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Choose a convenient way to learn a foreign language:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Set up controls. Assign swipes or buttons on your phone and headphones for two actions: voice the current phrase in a foreign language; move on to the next phrase and voice it in your native language (this is the best way to practice).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>If you are sitting on the subway, then the “Simultaneous Interpreter” mode is suitable for you. While reading in your native language, you whisper interesting fragments of text into a foreign language and listen to how Google AI translated and voiced it into a foreign language.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>How to train</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>If you go to work, then the “Walk with the screen off” mode is suitable for you. You click on the text where to start and turn off the screen to save battery. You listen to a sentence in your native language, try to say the sentence in a whisper or out loud in a foreign language, and listen to the voice-over translation from Google AI. If you do not understand the voice-over translation option from Google-AI, then press the repeat key. If you are no longer interested in an offer, press the key to move to the next offer.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Click anywhere in the text on a website or in a book. The app will read the first phrase in your native language.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Try saying this phrase out loud in the language you are learning.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Click the button to hear this phrase in a foreign language. Compare your option with the AI's option.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Click the next button. The app will read the next phrase in your native language.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Application features</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Opens sites in tabs and files from the device (FB2, EPUB, DOCX, TXT and archives).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Reads text in native and foreign languages ​​at different speeds. You can slow down foreign speech to understand it better.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Translates text through built-in translators or through AI of your choice.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Supports services compatible with OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Works in the background. You can turn off the screen, reading and text management will continue.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Supports control of any buttons: on the phone, Bluetooth mouse, remote control or keyboard.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Read more about speaking training on the website.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>More about the application</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>This application solves the main problems in learning languages.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>The main problems in learning languages</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>At the beginning of training, a person should hear only the 100–300 most common words. But in ordinary speech all the words of a foreign language are heard. Because of this, learning is very slow. At the start, 70–80% of words are not needed. They only interfere with remembering the main words. Therefore, our application removes unnecessary words from speech.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>At the beginning of learning, a person should hear only the 100–300 most common words of a foreign language. But when learning through movies and TV series, you hear the entire foreign language, because of this you learn slowly. At the start, 70–80% of foreign words are not needed; they prevent you from becoming a native speaker of a foreign language. This application removes unnecessary words from foreign speech.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>There are educational videos where only simple words are heard. But they are very boring, and people quit studying. You can still find interesting educational videos for the five most popular languages ​​in the world. For other languages ​​this is almost impossible. But people want to learn languages ​​from any kind of video, such as the ones they watch every day.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>There are videos where only simple foreign words are heard, for example, cartoons for children, but this is very boring. You can find interesting videos for the five most popular languages ​​in the world, but for other languages ​​it is almost impossible. This application simply provides voiceovers to videos in the foreign language you are learning that you watch every day.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Preparation</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>How to use the application.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Select the dictionary size. Indicate how many words you want to train. For example, from 100 to 300 words.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Enable AI translation. This is a must. Without AI, regular translation and voice acting from Google or Bing will work.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Select the initial size of the foreign dictionary. Indicate how many foreign words you need to start, for example, 10-300 foreign words. The less, the more the AI ​​will try to simplify the complexity of subtitles.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Select languages. Please indicate your native language and the language you are studying.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Select your native language and the foreign language you are studying.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Enable AI translation, otherwise regular Google-Bing translation and voiceover will work. The quality of translation and reduction of subtitle complexity is highly dependent on the AI ​​model.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Set the rewind step. Select the rewind and forward time. For beginners, the best option is 1 second.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Set the rewind step. Select the time to rewind and fast forward. For beginners, the best option is 1 second.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>How to train</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Play any video in your native language that you like.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Click anywhere in the text on a website or in a book. The app will read the first phrase in your native language.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Turn on the first and second subtitles on your YouTube player, wait a few seconds until the voice acting in a foreign language starts.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Try saying this phrase out loud in the language you are learning.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Click the button to hear this phrase in a foreign language. Compare your option with the AI's option.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Click the next button. The app will read the next phrase in your native language.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Next, see the algorithm for learning a foreign language in my book.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

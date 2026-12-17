@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Meer oor die aansoek</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Die hoofprobleme in leer</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Die toepassing los die hoofprobleme in die aanleer van vreemde tale op:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Te veel onnodige woorde. Wanneer jy begin leer, hoef jy net die 100–300 mees algemene woorde te hoor en te gebruik. Maar in die gewone lewe hoor jy die hele vreemde taal op een slag. As gevolg hiervan leer jy stadig. 70–80% van woorde word nie aan die begin nodig nie – dit meng in met die onthou van belangrike woorde. Ons toepassing verwyder onnodige woorde uit vreemde spraak.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Te veel onnodige vreemde woorde. Aan die begin van leer, moet jy net die 100–300 mees algemene vreemde woorde hoor en praat. Aan die begin is 70-80% van woorde nie nodig nie - dit verhoed dat jy 'n moedertaalspreker van 'n vreemde taal word. Hierdie toepassing verwyder onnodige woorde uit vreemde spraak.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Dit is moeilik om interessante tekste te vind. Dit is moeilik om boeke en webwerwe te vind in die taal wat jy leer. In hierdie toepassing kan u na enige boeke en webwerwe luister. Hulle kan selfs in 'n derde taal geskryf word wat jy glad nie ken nie.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Dit is moeilik om interessante boeke en webwerwe te vind in die taal wat jy leer. In hierdie toepassing kan jy luister na, boeke lees, webwerwe in jou moedertaal en die vreemde taal wat jy leer, selfs al is dit in enige ander vreemde taal geskryf.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Gerieflik om op pad te oefen. Die beste manier om spraak te oefen, is terwyl jy loop of op pad werk toe. Om nie na die skerm te kyk nie, kan jy die toepassing beheer deur knoppies op jou oorfone, foon, Bluetooth-muis, afstandbeheer of joystick te gebruik.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Dit is die beste om vreemde spraak te oefen terwyl jy stap, sport beoefen of op pad werk toe is. Om nie na die skerm te kyk nie, kan jy die toepassing beheer deur knoppies op jou oorfone, foon, Bluetooth-muis, afstandbeheer of joystick te gebruik.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Jy kan gelyktydig na musiek en nuus luister.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Voorbereiding vir werk</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Hoe om die toepassing te gebruik</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Kies die grootte van die woordeboek. Dui aan hoeveel woorde jy wil oplei. Byvoorbeeld, 100–300 woorde. Maak seker dat jy KI-vertaling aanskakel. Daarsonder sal 'n gewone vertaler (Google of Bing) werk, wat nie weet hoe om die teks te vereenvoudig nie.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Kies die grootte van die woordeboek. Dui aan hoeveel vreemde woorde jy nodig het om te begin, byvoorbeeld 10-300 vreemde woorde. Hoe minder, hoe meer sal die KI probeer om die kompleksiteit van die teks te vereenvoudig. Maak seker dat u KI-vertaling in die toepassing aktiveer. Daarsonder sal 'n gewone vertaler (Google of Bing) werk, wat nie weet hoe om die kompleksiteit van 'n vreemde teks te verminder nie. Die kwaliteit van vertaling en vermindering van tekskompleksiteit hang grootliks af van die KI-model.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Kies die frase lengte. Spesifiseer die minimum en maksimum woorde wat die toepassing op een slag sal lees. Om mee te begin, is dit beter om 2-5 woorde (of hiërogliewe) te kies.</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Kies frase lengte. Spesifiseer die minimum en maksimum woorde wat die toepassing op een slag sal lees. Om mee te begin, is dit beter om 2-5 woorde (of hiërogliewe) te kies.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Kies tale. Dui jou moedertaal en die vreemde taal wat jy studeer aan.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Kies 'n gerieflike manier om 'n vreemde taal te leer:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Stel kontroles op. Wys swipe of knoppies op jou foon en oorfone toe vir twee aksies: stem die huidige frase in 'n vreemde taal; gaan aan na die volgende frase en stem dit in jou moedertaal (dit is die beste manier om te oefen).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>As jy op die moltrein sit, is die \"Gelyktydige Tolk\"-modus geskik vir jou. Terwyl jy in jou moedertaal lees, fluister jy interessante stukkies teks in 'n vreemde taal en luister na hoe Google KI dit in 'n vreemde taal vertaal en uitgespreek het.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hoe om op te lei</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>As jy werk toe gaan, dan is die \"Loop met die skerm af\"-modus geskik vir jou. Jy klik op die teks waar om te begin en skakel die skerm af om battery te bespaar. Jy luister na 'n sin in jou moedertaal, probeer om die sin in 'n fluistering of hardop in 'n vreemde taal te sê, en luister na die voice-over vertaling van Google AI. As jy nie die stem-oorvertaling-opsie van Google-AI verstaan ​​nie, druk dan die herhaal-sleutel. As jy nie meer in 'n aanbod belangstel nie, druk die sleutel om na die volgende aanbod te beweeg.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik enige plek in die teks op 'n webwerf of in 'n boek. Die toepassing sal die eerste frase in u moedertaal lees.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Probeer om hierdie frase hardop te sê in die taal wat jy leer.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik op die knoppie om hierdie frase in 'n vreemde taal te hoor. Vergelyk jou opsie met die KI se opsie.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik op die volgende knoppie. Die toepassing sal die volgende frase in u moedertaal lees.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Toepassing kenmerke</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Maak werwe in oortjies en lêers vanaf die toestel oop (FB2, EPUB, DOCX, TXT en argiewe).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Lees teks in inheemse en vreemde tale teen verskillende snelhede. Jy kan buitelandse spraak vertraag om dit beter te verstaan.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Vertaal teks deur ingeboude vertalers of deur KI van jou keuse.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Ondersteun dienste wat versoenbaar is met OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Werk in die agtergrond. Jy kan die skerm afskakel, lees en teksbestuur sal voortgaan.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Ondersteun beheer van enige knoppies: op die telefoon, Bluetooth-muis, afstandbeheer of sleutelbord.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Lees meer oor praatopleiding op die webwerf.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Meer oor die aansoek</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Hierdie toepassing los die hoofprobleme in die aanleer van tale op.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Die belangrikste probleme in die aanleer van tale</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Aan die begin van opleiding moet 'n persoon slegs die 100–300 mees algemene woorde hoor. Maar in gewone spraak word al die woorde van 'n vreemde taal gehoor. As gevolg hiervan is leer baie stadig. Aan die begin is 70–80% van woorde nie nodig nie. Hulle meng net in met die onthou van die hoofwoorde. Daarom verwyder ons toepassing onnodige woorde uit spraak.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Aan die begin van leer moet 'n persoon slegs die 100–300 mees algemene woorde van 'n vreemde taal hoor. Maar wanneer jy deur films en TV-reekse leer, hoor jy die hele vreemde taal, daarom leer jy stadig. Aan die begin is 70–80% van vreemde woorde nie nodig nie; hulle verhoed dat jy 'n moedertaalspreker van 'n vreemde taal word. Hierdie toepassing verwyder onnodige woorde uit vreemde spraak.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Daar is opvoedkundige video's waar slegs eenvoudige woorde gehoor word. Maar hulle is baie vervelig, en mense hou op studeer. Jy kan steeds interessante opvoedkundige video's vind vir die vyf gewildste tale ter wêreld. Vir ander tale is dit amper onmoontlik. Maar mense wil tale leer uit enige soort video, soos dié wat hulle elke dag kyk.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Daar is video's waar slegs eenvoudige vreemde woorde gehoor word, byvoorbeeld spotprente vir kinders, maar dit is baie vervelig. Jy kan interessante video's vind vir die vyf gewildste tale ter wêreld, maar vir ander tale is dit amper onmoontlik. Hierdie toepassing verskaf eenvoudig stemboodskappe aan video's in die vreemde taal wat jy leer wat jy elke dag kyk.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Voorbereiding</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Hoe om die toepassing te gebruik.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Kies die grootte van die woordeboek. Dui aan hoeveel woorde jy wil oplei. Byvoorbeeld, van 100 tot 300 woorde.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Aktiveer KI-vertaling. Dit is 'n moet. Sonder KI sal gereelde vertaling en stemvertolking van Google of Bing werk.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Kies die aanvanklike grootte van die vreemde woordeboek. Dui aan hoeveel vreemde woorde jy nodig het om te begin, byvoorbeeld 10-300 vreemde woorde. Hoe minder, hoe meer sal die KI probeer om die kompleksiteit van onderskrifte te vereenvoudig.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Kies tale. Dui asseblief jou moedertaal en die taal wat jy studeer aan.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Kies jou moedertaal en die vreemde taal wat jy studeer.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Aktiveer KI-vertaling, anders sal gereelde Google-Bing-vertaling en oorspraak werk. Die kwaliteit van vertaling en vermindering van ondertitelkompleksiteit is baie afhanklik van die KI-model.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Stel die terugspoelstap. Kies die terugspoel- en vorentoetyd. Vir beginners is die beste opsie 1 sekonde.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Stel die terugspoelstap. Kies die tyd om terug te spoel en vorentoe te spoel. Vir beginners is die beste opsie 1 sekonde.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hoe om op te lei</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Speel enige video in jou moedertaal waarvan jy hou.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik enige plek in die teks op 'n webwerf of in 'n boek. Die toepassing sal die eerste frase in u moedertaal lees.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Skakel die eerste en tweede onderskrifte op jou YouTube-speler aan, wag 'n paar sekondes totdat die stem wat in 'n vreemde taal optree, begin.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Probeer om hierdie frase hardop te sê in die taal wat jy leer.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik op die knoppie om hierdie frase in 'n vreemde taal te hoor. Vergelyk jou opsie met die KI se opsie.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik op die volgende knoppie. Die toepassing sal die volgende frase in u moedertaal lees.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Kyk dan na die algoritme vir die aanleer van 'n vreemde taal in my boek.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

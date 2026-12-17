@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Okunye malunga nesicelo</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Iingxaki eziphambili ekufundeni</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Isicelo sisombulula iingxaki eziphambili ekufundeni iilwimi zasemzini:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Maninzi kakhulu amagama angeyomfuneko. Xa uqala ukufunda, kufuneka uve kuphela kwaye usebenzise awona magama aqhelekileyo ali-100–300. Kodwa kubomi obuqhelekileyo, uva lonke ulwimi lwasemzini ngaxeshanye. Ngenxa yoko, ufunda ngokukhawuleza. Ama-70–80% amagama awafuneki ekuqaleni - ayaphazamisana nokukhumbula amagama abalulekileyo. Isicelo sethu sisusa amagama angeyomfuneko kwintetho yangaphandle.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Maninzi kakhulu amagama asemzini angeyomfuneko. Ekuqaleni kokufunda, kufuneka uve kwaye uthethe kuphela i-100-300 yamagama aqhelekileyo angaphandle. Ekuqaleni, i-70-80% yamagama ayidingeki - ayakuthintela ukuba ube sisithethi somthonyama solwimi lwasemzini. Esi sicelo sisusa amagama angeyomfuneko kwintetho yangaphandle.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Kunzima ukufumana izicatshulwa ezinomdla. Kunzima ukufumana iincwadi neewebhsayithi ngolwimi olufundayo. Kwesi sicelo ungamamela naziphi na iincwadi kunye neesayithi. Zisenokubhalwa nangolwimi lwesithathu ongalwaziyo kwaphela.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Kunzima ukufumana iincwadi neewebhsayithi ezinomdla ngolwimi olufundayo. Kwesi sicelo ungamamela, ufunde iincwadi, iiwebhusayithi ngolwimi lwakho lwenkobe kunye nolwimi lwasemzini olufundayo, nokuba zibhalwe ngalo naluphi na olunye ulwimi.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Ilungele ukuqeqesha ekuhambeni. Eyona ndlela ilungileyo yokuziqhelanisa nentetho kuxa uhamba okanye usendleleni eya emsebenzini. Ukunqanda ukujonga isikrini, unokulawula usetyenziso usebenzisa amaqhosha kwii-headphones zakho, ifowuni, imouse yeBluetooth, ulawulo olukude okanye intonga yovuyo.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Kungcono ukuziqhelanisa nentetho yasemzini xa uhamba, udlala imidlalo, okanye usendleleni eya emsebenzini. Ukunqanda ukujonga isikrini, unokulawula usetyenziso usebenzisa amaqhosha kwii-headphones zakho, ifowuni, imouse yeBluetooth, ulawulo olukude okanye intonga yovuyo.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Ungamamela umculo kunye neendaba ngaxeshanye.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Ukulungiselela umsebenzi</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Indlela yokusebenzisa isicelo</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Khetha ubungakanani besichazi-magama. Bonisa ukuba mangaphi amagama ofuna ukuwaqeqesha. Umzekelo, 100–300 amagama. Qinisekisa ukuba uvule inguqulelo ye-AI. Ngaphandle kwayo, umguquleli oqhelekileyo (iGoogle okanye i-Bing) uya kusebenza, engayazi indlela yokwenza lula isicatshulwa.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Khetha ubungakanani besichazi-magama. Bonisa ukuba mangaphi amagama angaphandle ofuna ukuwaqala, umzekelo, amagama angama-10-300 angaphandle. Okukhona kancinci, kokukhona i-AI iya kuzama ukwenza lula ukuntsonkotha kombhalo. Qinisekisa ukwenza uguqulelo lwe-AI kwisicelo. Ngaphandle kwayo, umguquleli oqhelekileyo (iGoogle okanye i-Bing) uya kusebenza, engayazi indlela yokunciphisa ubunzima bombhalo wangaphandle. Umgangatho wokuguqulela kunye nokunciphisa ubunzima bombhalo kuxhomekeke kakhulu kwimodeli ye-AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Khetha ubude bebinzana. Cacisa awona magama asezantsi kunye nawona maninzi ekuza kufundwa sisicelo ngexesha elinye. Ukuqala, kungcono ukhethe amagama angama-2-5 (okanye i-hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Khetha iilwimi. Bonisa ulwimi lwakho lwenkobe kunye nolwimi lwasemzini ofundayo.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Khetha indlela efanelekileyo yokufunda ulwimi lwasemzini:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Misela ulawulo. Yabela i-swipes okanye amaqhosha kwifowuni yakho kunye nee-headphones ngezenzo ezimbini: ilizwi langoku ibinzana ngolwimi lwangaphandle; dlulela kwibinzana elilandelayo kwaye ulivakalise ngolwimi lwakho lwenkobe (le yeyona ndlela ilungileyo yokuziqhelanisa).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ukuba uhleli kwi-subway, ke imowudi ethi \"Simultaneous Interpreter\" ikulungele wena. Ngelixa ufunda ngolwimi lwakho lwenkobe, usebeza iziqwenga ezinomdla zombhalo kulwimi lwasemzini kwaye umamele indlela iGoogle AI eguqule ngayo kwaye yaluvakalisa kulwimi lwasemzini.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Indlela yokuqeqesha</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ukuba uya emsebenzini, ke imowudi ethi \"Hamba isikrini sivaliwe\" ikulungele. Ucofa isicatshulwa apho uqala khona kwaye ucime isikrini ukugcina ibhetri. Umamela isivakalisi ngolwimi lwakho lwenkobe, zama ukuthetha isivakalisi ngokusebeza okanye ngokuvakalayo ngolwimi lwasemzini, kwaye umamele inguqulelo yelizwi evela kuGoogle AI. Ukuba awuyiqondi inketho yokuguqulela yelizwi ukusuka kuGoogle-AI, cinezela iqhosha lokuphinda. Ukuba awusenamdla kunikezelo, cofa iqhosha ukuya kunikezelo olulandelayo.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Cofa naphi na kumbhalo okwiwebhusayithi okanye encwadini. Usetyenziso luya kufunda ibinzana lokuqala ngolwimi lwakho lwenkobe.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Zama ukuthetha eli binzana ngokuvakalayo ngolwimi olufundayo.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Cofa iqhosha ukuze uve eli binzana ngolwimi lwasemzini. Thelekisa ukhetho lwakho kunye nokhetho lwe-AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Cofa iqhosha elilandelayo. Usetyenziso luyakufunda ibinzana elilandelayo ngolwimi lwakho lwenkobe.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Iimpawu zesicelo</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Ivula iisayithi kwiithebhu kunye neefayile ezisuka kwisixhobo (FB2, EPUB, DOCX, TXT kunye noovimba).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Ufunda umbhalo ngeelwimi zomthonyama nezasemzini ngesantya esahlukileyo. Unako ukuthothisa intetho yangaphandle ukuze uyiqonde ngcono.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Uguqulela umbhalo ngokusebenzisa abaguquleli abazakhelwe ngaphakathi okanye nge-AI yokhetho lwakho.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Ixhasa iinkonzo ezihambelana ne-OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Isebenza ngasemva. Ungasicima isikrini, ukufunda kunye nolawulo lombhalo luya kuqhubeka.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Ixhasa ulawulo lwawo nawaphi na amaqhosha: kwifowuni, imouse yeBluetooth, isilawuli kude okanye ikhibhodi.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Funda ngakumbi malunga noqeqesho lokuthetha kwiwebhusayithi.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Okunye malunga nesicelo</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Esi sicelo sisombulula iingxaki eziphambili kwiilwimi zokufunda.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Ezona ngxaki ziphambili ekufundeni iilwimi</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Ekuqaleni koqeqesho, umntu kufuneka eve kuphela amagama angama-100-300 aqhelekileyo. Kodwa kwintetho eqhelekileyo onke amazwi olwimi lwasemzini aviwa. Ngenxa yoko, ukufunda kucotha kakhulu. Ekuqaleni, ama-70–80% amagama awafuneki. Ziphazamisa kuphela ukukhumbula amagama aphambili. Ke ngoko, isicelo sethu sisusa amagama angeyomfuneko kwintetho.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Ekuqaleni kokufunda, umntu kufuneka eve kuphela amagama angama-100-300 aqhelekileyo olwimi lwasemzini. Kodwa xa ufunda ngeemuvi kunye nothotho lweTV, uva lonke ulwimi lwasemzini, ngenxa yoku ufunda kancinci. Ekuqaleni, i-70-80% yamagama angaphandle ayidingeki; ziyakuthintela ekubeni ube sisithethi somthonyama solwimi lwasemzini. Esi sicelo sisusa amagama angeyomfuneko kwintetho yangaphandle.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Kukho iividiyo ezifundisayo apho kuviwa amagama alula kuphela. Kodwa bayadika, yaye abantu bayayeka ukufunda. Usenokufumana iividiyo ezifundisayo ezinomdla kwezona lwimi zintlanu zidumileyo emhlabeni. Kwezinye iilwimi oku phantse akunakwenzeka. Kodwa abantu bafuna ukufunda iilwimi kulo naluphi na uhlobo lwevidiyo, njengaleyo bayibukela yonke imihla.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Kukho iividiyo apho kuvakala amagama alula angaphandle kuphela, umzekelo, iikhathuni zabantwana, kodwa oku kuyadika kakhulu. Unokufumana iividiyo ezinomdla kwiilwimi ezintlanu ezidumileyo emhlabeni, kodwa kwezinye iilwimi phantse akunakwenzeka. Esi sicelo sibonelela ngokulula ngeevidiyo kwiividiyo ngolwimi lwasemzini olufunda yonke imihla.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Ukulungiselela</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Indlela yokusebenzisa isicelo.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Khetha ubungakanani besichazi-magama. Bonisa ukuba mangaphi amagama ofuna ukuwaqeqesha. Umzekelo, ukusuka kwi-100 ukuya kwi-300 amagama.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Yenza inguqulelo ye-AI. Oku kuyimfuneko. Ngaphandle kwe-AI, ukuguqulelwa rhoqo kunye nezwi elisebenza kuGoogle okanye kwi-Bing liya kusebenza.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Khetha ubungakanani bokuqala besichazi-magama sangaphandle. Bonisa ukuba mangaphi amagama angaphandle ofuna ukuwaqala, umzekelo, amagama angama-10-300 angaphandle. Okukhona kuncinci, kokukhona i-AI iya kuzama ukwenza lula ukuntsonkotha kwemibhalo engezantsi.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Khetha iilwimi. Nceda ubonise ulwimi lwakho lwenkobe kunye nolwimi olufundayo.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Khetha ulwimi lwakho lwenkobe kunye nolwimi lwasemzini ofundayo.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Yenza inguqulelo ye-AI, kungenjalo ukuguqulelwa rhoqo kweGoogle-Bing kunye nevoiceover iya kusebenza. Umgangatho wokuguqulela kunye nokunciphisa ubunzima bemibhalo engezantsi ixhomekeke kakhulu kwimodeli ye-AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Seta inyathelo lokubuyela umva. Khetha umva kunye nexesha lokuya phambili. Kwabaqalayo, ukhetho olungcono luyi-1 yesibini.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Seta inyathelo lokubuyela umva. Khetha ixesha lokubuyela umva kwaye ukhawuleze ukuya phambili. Kwabaqalayo, ukhetho olungcono luyi-1 yesibini.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Indlela yokuqeqesha</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Dlala nayiphi na ividiyo ngolwimi lwakho lwenkobe oluthandayo.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Cofa naphi na kumbhalo okwiwebhusayithi okanye encwadini. Usetyenziso luya kufunda ibinzana lokuqala ngolwimi lwakho lwenkobe.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Vula izihlokwana zokuqala nezesibini kumdlali wakho weYouTube, linda imizuzwana embalwa de kuqale ilizwi elisebenza ngolwimi lwasemzini.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Zama ukuthetha eli binzana ngokuvakalayo ngolwimi olufundayo.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Cofa iqhosha ukuze uve eli binzana ngolwimi lwasemzini. Thelekisa ukhetho lwakho kunye nokhetho lwe-AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Cofa iqhosha elilandelayo. Usetyenziso luyakufunda ibinzana elilandelayo ngolwimi lwakho lwenkobe.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Okulandelayo, bona i-algorithm yokufunda ulwimi lwasemzini kwincwadi yam.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

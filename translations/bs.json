@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Više o aplikaciji</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Glavni problemi u učenju</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikacija rješava glavne probleme u učenju stranih jezika:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Previše nepotrebnih riječi. Kada počnete učiti, trebate samo čuti i koristiti 100-300 najčešćih riječi. Ali u običnom životu čujete cijeli strani jezik odjednom. Zbog toga polako učite. 70–80% riječi nije potrebno na početku - one ometaju pamćenje važnih riječi. Naša aplikacija uklanja nepotrebne riječi iz stranog govora.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Previše nepotrebnih stranih riječi. Na početku učenja morate čuti i izgovoriti samo 100-300 najčešćih stranih riječi. U startu 70-80% riječi nije potrebno - one vas sprečavaju da postanete maternji govornik stranog jezika. Ova aplikacija uklanja nepotrebne riječi iz stranog govora.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Teško je pronaći zanimljive tekstove. Teško je pronaći knjige i web stranice na jeziku koji učite. U ovoj aplikaciji možete slušati sve knjige i web stranice. Mogu se čak napisati na trećem jeziku koji uopće ne znate.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Teško je pronaći zanimljive knjige i web stranice na jeziku koji učite. U ovoj aplikaciji možete slušati, čitati knjige, web stranice na svom maternjem jeziku i stranom jeziku koji učite, čak i ako su napisane na bilo kojem drugom stranom jeziku.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Pogodno za treniranje u pokretu. Najbolji način vježbanja govora je dok hodate ili na putu do posla. Kako biste izbjegli gledanje u ekran, možete upravljati aplikacijom pomoću dugmadi na slušalicama, telefonu, Bluetooth mišu, daljinskom upravljaču ili džojstiku.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Strani govor je najbolje vježbati dok hodate, bavite se sportom ili na putu do posla. Kako biste izbjegli gledanje u ekran, možete kontrolirati aplikaciju pomoću dugmadi na slušalicama, telefonu, Bluetooth mišu, daljinskom upravljaču ili džojstiku.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Istovremeno možete slušati muziku i vijesti.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Priprema za rad</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Kako koristiti aplikaciju</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Odaberite veličinu rječnika. Navedite koliko riječi želite trenirati. Na primjer, 100–300 riječi. Obavezno uključite AI prijevod. Bez toga će raditi običan prevodilac (Google ili Bing), koji ne zna kako da pojednostavi tekst.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Odaberite veličinu rječnika. Navedite koliko stranih riječi trebate da započnete, na primjer, 10-300 stranih riječi. Što manje, to će AI više pokušati da pojednostavi složenost teksta. Obavezno omogućite AI prijevod u aplikaciji. Bez toga će raditi običan prevodilac (Google ili Bing), koji ne zna kako da smanji složenost stranog teksta. Kvalitet prijevoda i smanjenje složenosti teksta uvelike ovisi o AI modelu.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Odaberite dužinu fraze. Navedite minimum i maksimum riječi koje će aplikacija čitati u jednom trenutku. Za početak, bolje je odabrati 2-5 riječi (ili hijeroglifa).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Odaberite jezike. Navedite svoj maternji jezik i strani jezik koji učite.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Odaberite pogodan način za učenje stranog jezika:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Postavite kontrole. Dodijelite poteze ili dugmad na telefonu i slušalicama za dvije radnje: izgovorite trenutnu frazu na stranom jeziku; prijeđite na sljedeću frazu i izgovorite je na svom maternjem jeziku (ovo je najbolji način za vježbanje).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ako sjedite u podzemnoj željeznici, tada je za vas prikladan način rada \"Simultani tumač\". Dok čitate na svom maternjem jeziku, šaputate zanimljive fragmente teksta na strani jezik i slušate kako ga je Google AI preveo i izrazio na strani jezik.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kako trenirati</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ako idete na posao, tada je za vas prikladan način rada „Hod sa isključenim ekranom“. Kliknete na tekst odakle da počnete i isključite ekran da uštedite bateriju. Slušate rečenicu na svom maternjem jeziku, pokušavate izgovoriti rečenicu šapatom ili naglas na stranom jeziku i slušate glasovni prijevod od Google AI. Ako ne razumijete opciju prevođenja glasa preko Google-AI, pritisnite tipku za ponavljanje. Ako više niste zainteresovani za ponudu, pritisnite taster za prelazak na sledeću ponudu.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kliknite bilo gdje u tekstu na web stranici ili u knjizi. Aplikacija će pročitati prvu frazu na vašem maternjem jeziku.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Pokušajte izgovoriti ovu frazu naglas na jeziku koji učite.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kliknite na dugme da čujete ovu frazu na stranom jeziku. Uporedite svoju opciju sa opcijom AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kliknite na sljedeće dugme. Aplikacija će pročitati sljedeću frazu na vašem maternjem jeziku.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Karakteristike aplikacije</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Otvara stranice u karticama i fajlovima sa uređaja (FB2, EPUB, DOCX, TXT i arhive).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Čita tekst na maternjem i stranim jezicima različitim brzinama. Možete usporiti strani govor kako biste ga bolje razumjeli.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Prevodi tekst preko ugrađenih prevodilaca ili putem AI po vašem izboru.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Podržava usluge kompatibilne sa OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Radi u pozadini. Možete isključiti ekran, čitanje i upravljanje tekstom će se nastaviti.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Podržava kontrolu bilo kojeg dugmeta: na telefonu, Bluetooth mišu, daljinskom upravljaču ili tastaturi.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Više o obuci govora pročitajte na web stranici.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Više o aplikaciji</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ova aplikacija rješava glavne probleme u učenju jezika.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Glavni problemi u učenju jezika</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Na početku treninga osoba treba da čuje samo 100-300 najčešćih riječi. Ali u običnom govoru se čuju sve riječi stranog jezika. Zbog toga je učenje veoma sporo. Na početku, 70–80% riječi nije potrebno. One samo ometaju pamćenje glavnih riječi. Stoga naša aplikacija uklanja nepotrebne riječi iz govora.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Na početku učenja osoba treba da čuje samo 100-300 najčešćih riječi stranog jezika. Ali kada učite kroz filmove i TV serije, čujete cijeli strani jezik, zbog toga polako učite. Na početku, 70–80% stranih riječi nije potrebno; sprečavaju vas da postanete maternji govornik stranog jezika. Ova aplikacija uklanja nepotrebne riječi iz stranog govora.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Postoje edukativni video zapisi u kojima se čuju samo jednostavne riječi. Ali oni su veoma dosadni i ljudi odustaju od učenja. Još uvijek možete pronaći zanimljive edukativne video zapise za pet najpopularnijih jezika na svijetu. Za druge jezike to je gotovo nemoguće. Ali ljudi žele da uče jezike iz bilo koje vrste videa, poput onih koje gledaju svaki dan.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Postoje videozapisi u kojima se čuju samo jednostavne strane riječi, na primjer, crtani filmovi za djecu, ali ovo je vrlo dosadno. Možete pronaći zanimljive video zapise za pet najpopularnijih jezika na svijetu, ali za druge jezike to je gotovo nemoguće. Ova aplikacija jednostavno pruža glasovne snimke za videozapise na stranom jeziku koji učite i koje gledate svaki dan.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Priprema</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Kako koristiti aplikaciju.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Odaberite veličinu rječnika. Navedite koliko riječi želite trenirati. Na primjer, od 100 do 300 riječi.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Omogućite AI prijevod. Ovo je obavezno. Bez veštačke inteligencije, redovno prevođenje i glasovna gluma sa Google-a ili Binga će raditi.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Odaberite početnu veličinu stranog rječnika. Navedite koliko stranih riječi trebate da započnete, na primjer, 10-300 stranih riječi. Što manje, to će AI više pokušati da pojednostavi složenost titlova.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Odaberite jezike. Molimo navedite svoj maternji jezik i jezik koji učite.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Odaberite svoj maternji jezik i strani jezik koji učite.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Omogućite AI prijevod, inače će raditi uobičajeni Google-Bing prijevod i glasovno prevođenje. Kvalitet prijevoda i smanjenje složenosti titlova u velikoj mjeri ovisi o AI modelu.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Postavite korak unazad. Odaberite vrijeme premotavanja naprijed i nazad. Za početnike, najbolja opcija je 1 sekunda.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Postavite korak unazad. Odaberite vrijeme za premotavanje unazad i unaprijed. Za početnike, najbolja opcija je 1 sekunda.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kako trenirati</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Pustite bilo koji video na svom maternjem jeziku koji vam se sviđa.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kliknite bilo gdje u tekstu na web stranici ili u knjizi. Aplikacija će pročitati prvu frazu na vašem maternjem jeziku.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Uključite prvi i drugi titl na YouTube playeru, pričekajte nekoliko sekundi dok ne počne glasovna gluma na stranom jeziku.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Pokušajte izgovoriti ovu frazu naglas na jeziku koji učite.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kliknite na dugme da čujete ovu frazu na stranom jeziku. Uporedite svoju opciju sa opcijom AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kliknite na sljedeće dugme. Aplikacija će pročitati sljedeću frazu na vašem maternjem jeziku.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Zatim pogledajte algoritam za učenje stranog jezika u mojoj knjizi.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

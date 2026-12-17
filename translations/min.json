@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Labiah lanjuik tantang aplikasi</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Masalah utamo dalam baraja .</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikasi ko manyalasaian masalah utamo dalam baraja bahaso asing:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Talampau banyak kato nan indak paralu. Katiko mulai baraja, hanyo paralu mandanga jo manggunoan 100–300 kato nan paliang umum. Tapi dalam kahidupan biaso, awak mandanga saluruah bahaso asing sakaligus. Dek karano iko, awak baraja lambek-lambek. 70–80% kato indak diparaluan pado awal - inyo mangganggu untuak maingek kato-kato pantiang. Aplikasi kami maapuih kato-kato nan indak paralu dari pidato asing.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Talampau banyak kato-kato asing nan indak paralu. Pado awal baraja, paralu mandanga jo mangecek hanyo 100–300 kato asing nan paliang umum. Pado awalnyo, 70-80% kato indak diparalukan - inyo managah Sanak untuak manjadi panutua asli bahaso asing. Aplikasi ko maapuih kato-kato nan indak paralu dari pidato asiang.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Sulik mancari teks-teks nan menarik. Sulik mancari buku jo website dalam bahaso nan sadang dipalajari. Dalam aplikasi ko sanak bisa mandangakan buku jo situs apo sajo. Bahkan bisa ditulih jo bahaso katigo nan indak awak katahui samo sakali.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Sulik mancari buku jo website nan menarik dalam bahaso nan sadang dipalajari. Dalam aplikasi ko Sanak dapek mandanga, mambaco buku, situs web dalam bahaso asli Sanak jo bahaso asing nan Sanak palajari, walaupun ditulih dalam bahaso asing lainnyo.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Nyaman untuak balatiah di tangah jalan. Caro nan paliang rancak untuak malatiah pidato adolah katiko bajalan atau dalam pajalanan ka tampek karajo. Untuak maindari mancaliak layar, Sanak dapek mangandalikan aplikasi manggunoan tombol di headphone, ponsel, tikus Bluetooth, remote kontrol atau joystick Sanak.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Labiah rancak latihan pidato asing katiko bajalan, olahraga, atau dalam pajalanan pai karajo. Untuak maindari mancaliak layar, Sanak dapek mangandalikan aplikasi manggunoan tombol di headphone, ponsel, tikus Bluetooth, remote kontrol atau joystick Sanak.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Sanak bisa sacaro sarantak mandangakan musik jo berita.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Basiap-siap untuak karajo .</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Baa caronyo mamakai aplikasi .</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Piliah ukuran kamus. Tunjuakkan bara banyak kato nan ka dilatiah. Misalnyo, 100-300 kato. Pastikan untuak manyalakan terjemahan AI. Tanpa itu, penerjemah biaso (Google atau Bing) akan bakarajo, nan indak pandai manyaderhanakan teks.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Piliah ukuran kamus. Tunjuakkan bara banyak kato asing nan paralu dimulai, misalnyo 10-300 kato asing. Samakin kurang, samakin AI akan mancubo manyaderhanakan kompleksitas teks. Pastikan untuak maaktifkan terjemahan AI di aplikasi. Tanpa itu, penerjemah biaso (Google atau Bing) akan bakarajo, nan indak pandai mangurangi kompleksitas teks asing. Kualitas panarjamahan jo pangurangan kompleksitas teks sangaik tagantuang pado model AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Piliah panjang kalimat. Tantukan kato-kato minimum jo maksimum nan ka dibaco aplikasi dalam satu wakatu. Untuak mamulai, labiah rancak mamiliah 2-5 kato (atau hieroglif).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Piliah bahaso-bahaso. Tunjuakkan bahaso asli Sanak jo bahaso asing nan Sanak palajari.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Piliah caro nan nyaman untuak baraja bahaso asing:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Aturlah kontrol. Tatapkan gesek atau tombol pado ponsel jo headphone untuak duo tindakan: manyuarokan frasa kini dalam bahaso asing; pindah ka frasa barikuiknyo dan suarokan dalam bahaso asli (iko caro nan paliang rancak untuak latihan).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Kalau sanak duduak di kereta bawah tanah, mako mode “Penerjemah Serentak” ko cocok untuak sanak. Sambia mambaco dalam bahaso asli, awak babisiak-bisiak pacahan-pacahan teks nan menarik ka dalam bahaso asing dan mandangakan baa Google AI menterjemahkan dan manyuarokannyo ka dalam bahaso asing.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Baa caronyo malatiah .</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Kalau pai karajo, mako mode “Bajalan jo layar mati” cocok untuak sanak. Sanak klik teks tampek mamulai jo matian layar untuak manyimpan baterai. Sanak mandangakan kalimaik dalam bahaso asli Sanak, cubo mangatokan kalimaik tu jo bisiak atau jo suaro kareh dalam bahaso asing, dan mandangakan terjemahan voice-over dari Google AI. Kalau indak mangarati jo pilihan terjemahan suaro dari Google-AI, mako tekan tombol ulang. Jikok Sanak indak baminaik lai jo suatu tawaran, tekan tombol untuak pindah ka tawaran barikuiknyo.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik di mano sajo dalam teks di situs web atau di buku. Aplikasi tu akan mambaco frasa partamo dalam bahaso asli Sanak.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Cubolah mangatokan kalimat ko jo suaro kareh dalam bahaso nan Sanak palajari.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik tombol untuak mandanga kalimat ko dalam bahaso asing. Bandingkan pilihan sanak jo pilihan AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol barikuiknyo. Aplikasi tu akan mambaco frasa barikuiknyo dalam bahaso asli Sanak.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Fitur aplikasi</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Mambuka situs dalam tab jo berkas dari perangkat (FB2, EPUB, DOCX, TXT jo arsip).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Mambaco teks dalam bahaso asli jo bahaso asing jo kacapatan nan babeda. Sanak bisa mampalambek pidato asing untuak labiah mangarati.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Manerjemahkan teks malalui penerjemah built-in atau malalui AI pilihan Sanak.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Mandukuang layanan nan kompatibel jo OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Karya-karya di latar balakang. Sanak dapek mamatian layar, pambacoan jo pangalolaan teks akan balanjuik.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Mandukuang kontrol tombol apo sajo: di talepon, tikus Bluetooth, kontrol jarak jauah atau papan kibor.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Baco labiah lanjuik tantang palatihan mangecek di website.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Labiah lanjuik tantang aplikasi</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aplikasi ko manyalasaian masalah utamo dalam baraja bahaso.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Masalah utamo dalam baraja bahaso .</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Pado awal palatihan, saurang urang harus mandanga hanyo 100–300 kato nan paliang umum. Tapi dalam pidato biaso sadonyo kato-kato bahaso asiang tadanga. Dek karano iko, baraja sangaik lambek. Pado awalnyo, 70–80% kato indak diparaluan. Inyo hanyo mangganggu untuak maingek kato-kato utamo. Karano itu, aplikasi kami maapuih kato-kato nan indak paralu dari pidato.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Pado awal baraja, saurang urang harus mandanga hanyo 100–300 kato nan paliang umum dari bahaso asing. Tapi katiko baraja malalui pilem jo serial TV, awak mandanga saluruah bahaso asing, dek karano iko awak baraja lambek-lambek. Pado awalnyo, 70–80% kato-kato asing indak diparaluan; inyo managah awak untuak manjadi panutua asli bahaso asing. Aplikasi ko maapuih kato-kato nan indak paralu dari pidato asiang.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Ado video pendidikan nan hanyo kato-kato sederhana nan tadanga. Tapi inyo sangaik mambuek bosan, dan urang baranti baraja. Sanak masih dapek manamukan video pendidikan nan menarik untuak limo bahaso nan paliang populer di dunia. Untuak bahaso lain hal iko ampia indak mungkin. Tapi urang nio baraja bahaso dari video apo sajo, sarupo nan inyo tonton tiok hari.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Ado video nan hanyo kato-kato asing sederhana nan tadanga, misalnyo kartun untuak anak-anak, tapi iko sangaik mambuek bosan. Sanak dapek mancari video nan manarik untuak limo bahaso nan paliang populer di dunia, tapi untuak bahaso lain ampia indak mungkin. Aplikasi ko hanyo manyadiokan voiceover untuak video dalam bahaso asing nan sanak palajari nan sanak tonton tiok hari.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Persiapan</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Baa caronyo mamakai aplikasi tu.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Piliah ukuran kamus. Tunjuakkan bara banyak kato nan ka dilatiah. Misalnyo dari 100 sampai 300 kato.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Aktifkan tarjamahan AI. Iko adolah suatu keharusan. Tanpa AI, terjemahan biaso jo akting suaro dari Google atau Bing akan bakarajo.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Piliah ukuran awal kamus asing. Tunjuakkan bara banyak kato asing nan paralu dimulai, misalnyo 10-300 kato asing. Samakin kurang, samakin AI akan mancubo manyaderhanakan kompleksitas subtitle.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Piliah bahaso-bahaso. Tolong tunjuakkan bahaso asli Sanak jo bahaso nan Sanak palajari.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Piliah bahaso asli jo bahaso asing nan Sanak palajari.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Aktifkan tarjamahan AI, jikok indak tarjamahan jo suaro Google-Bing biaso akan bakarajo. Kualitas panarjamahan jo pangurangan kompleksitas subjudul sangaik tagantuang pado model AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Atur langkah mundur. Piliah wakatu mundur jo maju. Untuak pemula, pilihan nan paliang rancak adolah 1 datiak.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Atur langkah mundur. Piliah wakatu untuak mundur jo maju kancang. Untuak pemula, pilihan nan paliang rancak adolah 1 datiak.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Baa caronyo malatiah .</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Putar video apo sajo dalam bahaso asli Sanak nan Sanak suko.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik di mano sajo dalam teks di situs web atau di buku. Aplikasi tu akan mambaco frasa partamo dalam bahaso asli Sanak.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Hiduikkan subtitle partamo jo kaduo di pamutar YouTube Sanak, tunggu babarapo datiak sampai suaro batindak dalam bahaso asing dimulai.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Cubolah mangatokan kalimat ko jo suaro kareh dalam bahaso nan Sanak palajari.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik tombol untuak mandanga kalimat ko dalam bahaso asing. Bandingkan pilihan sanak jo pilihan AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol barikuiknyo. Aplikasi tu akan mambaco frasa barikuiknyo dalam bahaso asli Sanak.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Salanjuiknyo, caliak algoritma untuak baraja bahaso asing di buku ambo.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

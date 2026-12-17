@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Nsɛm pii fa application no ho</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Ɔhaw atitiriw a ɛwɔ adesua mu</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Application no di ɔhaw atitiriw a ɛwɔ amannɔne kasa a wosua mu no ho dwuma:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Nsɛmfua a ɛho nhia pii dodo. Sɛ wofi ase sua a, nea ehia ara ne sɛ wobɛte na wode nsɛmfua 100–300 a wɔtaa de di dwuma no di dwuma. Nanso wɔ asetra a ɛyɛ mpapahwekwa mu no, wote ɔman foforo so kasa no nyinaa prɛko pɛ. Esiane eyi nti, wusua ade nkakrankakra. Nsmfua 70–80% ho nhia w mfiase - esiw nsmfua a ehia a wkae no kwan. Yɛn application no yi nsɛmfua a ɛho nhia fi amannɔne kasa mu.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Amannɔne nsɛmfua a ɛho nhia pii dodo. Wɔ adesua mfiase no, ɛsɛ sɛ wote na woka amannɔne nsɛmfua 100–300 a wɔtaa ka no nkutoo. Mfiase no, nsɛmfua 70-80% ho nhia - esiw wo kwan sɛ wobɛyɛ ɔman foforo so kasa. Saa application yi yi nsɛmfua a ɛho nhia fi amannɔne kasa mu.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Ɛyɛ den sɛ wubenya kyerɛw nsɛm a ɛyɛ anigye. Ɛyɛ den sɛ wubenya nhoma ne wɛbsaet ahorow wɔ kasa a woresua no mu. Wɔ saa application yi mu no wobɛtumi atie nwoma ne site biara. Wobetumi mpo akyerɛw no wɔ kasa a ɛto so abiɛsa a wunnim koraa mu.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Ɛyɛ den sɛ wubenya nhoma ne wɛbsaet ahorow a ɛyɛ anigye wɔ kasa a woresua no mu. Wɔ saa application yi mu no wobɛtumi atie, akenkan nwoma, wɛbsaet a ɛwɔ wo kurom kasa mu ne amannɔne kasa a woresua no, sɛ mpo wɔatwerɛ no wɔ amannɔne kasa foforɔ biara mu a.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Ɛyɛ mmerɛw sɛ wobɛtete wo ho bere a worekɔ. Ɔkwan a eye sen biara a wobɛfa so asua kasa ne bere a wonam anaa worekɔ adwuma. Sɛnea ɛbɛyɛ a worenhwɛ screen no, wubetumi de buttons a ɛwɔ wo headphones, fon, Bluetooth mouse, remote control anaa joystick so adi application no so.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Ɛyɛ papa sɛ wobɛtete ananafo kasa bere a worekɔ, woredi agoru, anaa worekɔ adwuma. Sɛnea ɛbɛyɛ a worenhwɛ screen no, wubetumi de buttons a ɛwɔ wo headphones, fon, Bluetooth mouse, remote control anaa joystick so adi application no so.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Wubetumi atie nnwom ne nsɛm ho amanneɛbɔ bere koro mu.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Adwuma a wosiesie wɔn ho</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Sɛnea wɔde application no bedi dwuma</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Paw nsɛm asekyerɛ nhoma no kɛse. Kyerɛ nsɛmfua dodow a wopɛ sɛ wotete. Sɛ nhwɛso no, nsɛmfua 100–300. Hwɛ hu sɛ wobɛdan AI nkyerɛase. Sɛ enni hɔ a, nsɛm asekyerɛfo a ɔyɛ daa (Google anaa Bing) bɛyɛ adwuma, a onnim sɛnea ɔbɛma nkyerɛwee no ayɛ mmerɛw.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Paw nsɛm asekyerɛ nhoma no kɛse. Kyerɛ amannɔne nsɛmfua dodow a ɛsɛ sɛ wufi ase, sɛ nhwɛso no, amannɔne nsɛmfua 10-300. Dodow a esua no, dodow no ara na AI no bɛbɔ mmɔden sɛ ɛbɛma nkyerɛwee no mu nsɛm a ɛyɛ den no ayɛ mmerɛw. Hwɛ hu sɛ wobɛma AI nkyerɛase ayɛ adwuma wɔ application no mu. Sɛ enni hɔ a, nsɛm asekyerɛfo a ɔyɛ daa (Google anaa Bing) bɛyɛ adwuma, a onnim sɛnea ɔbɛtew amannɔne nkyerɛwee bi a ɛyɛ den so. Nkyerɛaseɛ pa ne nkyerɛwee a ɛyɛ den a ɛso tew no gyina AI nhwɛsoɔ no so kɛseɛ.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Paw kasasin no tenten. Kyerɛ nsɛmfua a ɛba fam ne nea ɛsen biara a application no bɛkenkan bere koro mu. Sɛ yɛbɛhyɛ aseɛ a, ɛyɛ papa sɛ wobɛpaw nsɛmfua 2-5 (anaasɛ hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Paw kasa ahorow. Kyerɛ wo kurom kasa ne ɔman foforo so kasa a woresua.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Paw ɔkwan a ɛfata a wobɛfa so asua ɔman foforo so kasa:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Fa nneɛma a wɔde di dwuma no si hɔ. Fa swipes anaa buttons ma wo fon ne headphones ma nneyɛe abien: fa kasasin a ɛwɔ hɔ mprempren no nne wɔ ɔman foforo so kasa mu; kɔ kasasin a edi hɔ no so na fa wo nne ka ho wɔ wo kurom kasa mu (eyi ne ɔkwan a eye sen biara a wobɛfa so de ayɛ adesua).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Sɛ wote keteke a ɛnam fam mu a, ɛnde “Simultaneous Interpreter” mode no fata wo. Bere a worekenkan wɔ wo kurom kasa mu no, wobɔ nsɛm asinasin a ɛyɛ anigye asereserew kɔ ɔman foforo so kasa mu na wutie sɛnea Google AI kyerɛɛ ase na wɔde nne mae kɔɔ amannɔne kasa mu.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Sɛnea wɔtete wɔn ho</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Sɛ wokɔ adwuma a, ɛnde “Nantew a woadum screen no” mode no fata wo. Wo klik nkyerɛwee a ɛwɔ baabi a wubefi ase no so na wudum screen no na ama woakora battery so. Wotie kasamu bi wɔ wo kurom kasa mu, bɔ mmɔden sɛ wobɛka kasamu no wɔ asɛm a ɛyɛ sereserew mu anaasɛ wobɛka no den wɔ ɔman foforo so kasa mu, na wutie nkyerɛase a wɔde nne a efi Google AI mu no. Sɛ woante nne-over nkyerɛase nhyehyɛe a efi Google-AI ase a, ɛnde mia repeat key no so. Sɛ w’ani nnye biribi a wode bɛma wo ho bio a, mia safoa no so na kɔ nea edi hɔ a wode bɛma no so.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik nkyerɛwee no mu baabiara wɔ wɛbsaet anaa nhoma bi mu. App no ​​bɛkenkan kasasin a edi kan wɔ wo kurom kasa mu.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Bɔ mmɔden sɛ wobɛka saa kasasin yi den wɔ kasa a woresua no mu.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik bɔtn no so na te saa kasasin yi wɔ ɔman foforo so kasa mu. Fa wo option toto AI no option no ho.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik bɔtn a edi hɔ no so. App no ​​bɛkenkan kasasin a edi hɔ no wɔ wo kurom kasa mu.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Application no mu nneɛma</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Bue sait ahorow wɔ tabs ne fael ahorow mu fi afiri no so (FB2, EPUB, DOCX, TXT ne archives).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Ɔkenkan nsɛm a ɛwɔ kurom ne amannɔne kasa mu wɔ ahoɔhare ahorow mu. Wubetumi abrɛ amannɔne kasa ase na ama woate ase yiye.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Ɛkyerɛ nsɛm ase denam nsɛm asekyerɛfo a wɔde ahyɛ mu anaasɛ AI a wopɛ so.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Boa nnwuma a ɛne OpenAI hyia: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Adwuma wɔ akyi. Wubetumi adum screen no, akenkan ne nsɛm a wobɛhwɛ so no bɛkɔ so.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Boa buttons biara sohwɛ: wɔ fon so, Bluetooth mouse, remote control anaa keyboard so.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Kenkan kasa ntetee ho nsɛm pii wɔ wɛbsaet no so.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Nsɛm pii fa application no ho</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Saa application yi di ɔhaw atitiriw a ɛwɔ kasa horow a wosua mu no ho dwuma.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Ɔhaw atitiriw a ɛwɔ kasa horow a wosua mu</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Wɔ ntetee mfiase no, ɛsɛ sɛ obi te nsɛmfua 100–300 a wɔtaa de di dwuma no nkutoo. Nanso wɔ kasa a wɔtaa ka mu no, wɔte ɔman foforo so kasa mu nsɛm nyinaa. Esiane eyi nti, adesua yɛ brɛoo paa. Mfiase no, nsɛmfua 70–80% ho nhia. Wɔde wɔn ho hyɛ nsɛmfua atitiriw no a wɔbɛkae mu nkutoo. Enti, yɛn application no yi nsɛmfua a ɛho nhia fi kasa mu.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Wɔ adesua mfiase no, ɛsɛ sɛ obi te nsɛmfua 100–300 a wɔtaa ka wɔ ɔman foforo so kasa mu nkutoo. Nanso sɛ woresua ade denam sini ne TV so dwumadi ahorow so a, wote amannɔne kasa no nyinaa, esiane eyi nti wusua nkakrankakra. Mfiase no, amannɔne nsɛmfua 70–80% ho nhia; wosiw wo kwan sɛ wobɛyɛ obi a ɔka ɔman foforo so kasa. Saa application yi yi nsɛmfua a ɛho nhia fi amannɔne kasa mu.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Video ahorow a ɛkyerɛkyerɛ wɔ hɔ a nsɛm a ɛnyɛ den nkutoo na wɔte. Nanso wɔyɛ mfonoe paa, na nkurɔfo gyae adesua. Wubetumi akɔ so anya video ahorow a ɛkyerɛkyerɛ a ɛyɛ anigye a ɛfa kasa anum a agye din sen biara wɔ wiase no ho. Wɔ kasa afoforo fam no, ɛkame ayɛ sɛ eyi ntumi nyɛ yiye. Nanso nkurɔfo pɛ sɛ wosua kasa horow fi video biara mu, te sɛ nea wɔhwɛ da biara da no.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Video ahorow bi wɔ hɔ a wɔte amannɔne nsɛmfua a ɛnyɛ den nkutoo, sɛ nhwɛso no, mfoninitwa mfiri a wɔde yɛ mmofra, nanso eyi yɛ mfonoe kɛse. Wubetumi anya video ahorow a ɛyɛ anigye a ɛfa kasa anum a agye din sen biara wɔ wiase no ho, nanso wɔ kasa afoforo fam no, ɛkame ayɛ sɛ ɛrentumi nyɛ yiye. Saa application yi ma video ahorow a ɛwɔ amannɔne kasa a woresua a wohwɛ da biara da no mu nne kɛkɛ.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Ahoboa</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Sɛnea wɔde application no bedi dwuma.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Paw nsɛm asekyerɛ nhoma no kɛse. Kyerɛ nsɛmfua dodow a wopɛ sɛ wotete. Sɛ nhwɛso no, efi nsɛmfua 100 kosi 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Ma AI nkyerɛase nyɛ adwuma. Eyi yɛ ade a ɛsɛ sɛ wɔyɛ. Sɛ AI nni hɔ a, nkyerɛase ne nne a wɔde di dwuma daa fi Google anaa Bing bɛyɛ adwuma.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Paw amannɔne nsɛm asekyerɛ nhoma no kɛse a edi kan. Kyerɛ amannɔne nsɛmfua dodow a ɛsɛ sɛ wufi ase, sɛ nhwɛso no, amannɔne nsɛmfua 10-300. Dodow a esua no, dodow no ara na AI no bɛbɔ mmɔden sɛ ɛbɛma nsɛm a wɔakyerɛw no ase a ɛyɛ den no ayɛ mmerɛw.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Paw kasa ahorow. Yɛsrɛ sɛ kyerɛ wo kurom kasa ne kasa a woresua.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Paw wo kurom kasa ne amannɔne kasa a woresua no.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Ma AI nkyerɛase nyɛ adwuma, anyɛ saa a Google-Bing nkyerɛase a wɔyɛ no daa ne nne a wɔde di dwuma no bɛyɛ adwuma. Nkyerɛaseɛ yiedie ne subtitle complexity a ɛso tew no gyina AI model no so kɛseɛ.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Set anammɔn a wobɛfa so akɔ akyi no. Paw bere a wode bɛsan akɔ akyi ne bere a wode bɛkɔ anim no. Wɔ wɔn a wɔrefi ase fam no, ɔkwan a eye sen biara ne sekan 1.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Set anammɔn a wobɛfa so akɔ akyi no. Paw bere a wobɛsan akɔ akyi na woakɔ w’anim ntɛmntɛm. Wɔ wɔn a wɔrefi ase fam no, ɔkwan a eye sen biara ne sekan 1.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Sɛnea wɔtete wɔn ho</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Bɔ video biara a ɛwɔ wo kurom kasa mu a w’ani gye ho.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik nkyerɛwee no mu baabiara wɔ wɛbsaet anaa nhoma bi mu. App no ​​bɛkenkan kasasin a edi kan wɔ wo kurom kasa mu.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Dane subtitles a edi kan ne nea ɛto so abien wɔ wo YouTube player no so, twɛn sikɔne kakraa bi kosi sɛ ɛnne a ɛreyɛ adwuma wɔ ɔman foforo so kasa mu no befi ase.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Bɔ mmɔden sɛ wobɛka saa kasasin yi den wɔ kasa a woresua no mu.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik bɔtn no so na te saa kasasin yi wɔ ɔman foforo so kasa mu. Fa wo option toto AI no option no ho.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik bɔtn a edi hɔ no so. App no ​​bɛkenkan kasasin a edi hɔ no wɔ wo kurom kasa mu.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Afei, hwɛ algorithm a wɔde sua ɔman foforo so kasa wɔ me nhoma no mu.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

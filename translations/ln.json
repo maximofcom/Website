@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Makambo mingi na ntina na application</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Mikakatano minene na boyekoli</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Application yango esilisaka mikakatano minene na koyekola minoko ya bapaya:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Maloba mingi oyo ezali na ntina te. Ntango obandi koyekola, osengeli kaka koyoka mpe kosalela maloba 100–300 oyo bato mingi basalelaka. Kasi na bomoi ya bato mpamba, oyokaka monɔkɔ ya bapaya mobimba na mbala moko. Mpo na yango, oyekolaka malɛmbɛmalɛmbɛ. 70–80% ya maloba ezali na ntina te na ebandeli - epekisaka komikundola maloba ya ntina. Application na biso elongolaka maloba oyo ezali na ntina te na maloba ya bapaya.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Maloba ya bapaya oyo ezangi ntina mingi mingi. Na ebandeli ya boyekoli, osengeli koyoka mpe koloba kaka maloba 100–300 ya bapaya oyo eyebani mingi. Na ebandeli, 70-80% ya maloba ezali na ntina te - epekisaka yo okoma molobi ya mboka ya monoko ya bapaya. Application oyo elongolaka maloba oyo ezali na ntina te na maloba ya bapaya.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Ezali mpasi mpo na kozwa makomi ya kosepelisa. Ezali mpasi mpo na kozwa mikanda mpe basite Internet na monɔkɔ oyo ozali koyekola. Na application oyo okoki koyoka ba livres na ba sites nionso. Bakoki kutu kokoma yango na monɔkɔ ya misato oyo oyebi ata moke te.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Ezali mpasi mpo na kozwa mikanda mpe basite Internet ya kosepelisa na monɔkɔ oyo ozali koyekola. Na application oyo okoki koyoka, kotanga ba livres, ba sites internet na monoko na yo ya mboka mpe monoko ya bapaya oyo ozali koyekola, ata soki ekomami na monoko mosusu ya bapaya.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Convenient mpo na kosala ngalasisi na mobembo. Lolenge malamu ya komeka koloba ezali ntango ozali kotambola to na nzela ya mosala. Mpo na koboya kotala écran, okoki ko contrôler application na nzela ya ba boutons na écouteurs, téléphone, souris Bluetooth, télécommande to joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Ezali malamu komeka maloba ya bapaya ntango ozali kotambola, kosala masano, to ntango ozali kokende mosala. Mpo na koboya kotala écran, okoki ko contrôler application na nzela ya ba boutons na écouteurs, téléphone, souris Bluetooth, télécommande to joystick na yo.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Okoki koyoka miziki mpe bansango na mbala moko.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Komibongisa mpo na mosala</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Ndenge ya kosalela programɛ yango</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Poná bonene ya diksionɛrɛ. Monisá maloba boni olingi kopesa formasyo. Ndakisa, maloba 100–300. Kobosana te kofungola libongoli ya AI. Soki yango ezali te, mobongoli ya mbala na mbala (Google to Bing) akosala, oyo ayebi te ndenge ya kosala ete makomi ezala pɛtɛɛ.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Poná bonene ya diksionɛrɛ. Lakisa maloba boni ya bapaya osengeli kobanda, ndakisa, maloba 10-300 ya bapaya. Soki moke, AI ekoluka kosala ete makomi ezala mindɔndɔ te. Sala makasi o activer traduction ya AI na application. Soki yango ezali te, mobongoli ya mbala na mbala (Google to Bing) akosala, oyo ayebi te ndenge ya kokitisa complexité ya makomi ya bapaya. Bolamu ya bobongoli mpe kokitisa complexité ya makomi etali mingi modèle ya AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Poná bolai ya fraze yango. Lakisa maloba ya moke mpe ya monene oyo application ekotanga na mbala moko. Mpo na kobanda, ezali malamu kopona maloba 2-5 (to ba hiéroglyphes).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Pona bolai ya fraze. Lakisa maloba ya moke mpe ya monene oyo application ekotanga na mbala moko. Mpo na kobanda, ezali malamu kopona maloba 2-5 (to ba hiéroglyphes).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Poná minɔkɔ. Monisá monɔkɔ ya mboka na yo mpe monɔkɔ ya bapaya oyo ozali koyekola.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Poná lolenge ya malamu mpo na koyekola monɔkɔ ya bapaya:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Bobongisa ba contrôles. Pesa ba swipes to ba boutons na téléphone na yo mpe na écouteurs mpo na misala mibale: pesa mongongo ya fraze ya lelo na monoko ya bapaya; kende na fraze oyo elandi mpe pesa yango na mongongo na monoko na yo ya mboka (yango ezali lolenge malamu ya komeka).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Soki ofandi na métro, boye mode “Mobongoli ya mbala moko” ebongi mpo na yo. Ntango ozali kotánga na monɔkɔ ya mboka na yo, ozali koloba na mongongo ya nse biteni ya makomi ya kosepelisa na monɔkɔ ya bapaya mpe oyokaka ndenge Google AI ebongolaki mpe ebimisaki mongongo na yango na monɔkɔ ya bapaya.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ndenge ya kosala ngalasisi</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Soki okei mosala, boye mode “Tambola na écran ekangami” ebongi mpo na yo. O cliquer na texte esika okobanda pe o bomi écran pona ko sauver pile. Oyokaka fraze moko na monoko na yo ya mboka, omekaka koloba fraze yango na mongongo ya nse to na mongongo makasi na monoko ya bapaya, mpe oyokaka libongoli ya mongongo uta na Google AI. Soki ozali kososola te nzela ya kobongola na mongongo uta na Google-AI, na nsima finá fungola ya kozongela. Soki ozali lisusu na mposa ya offrande te, finá fungola mpo na kokende na offrande oyo elandi.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Finá esika nyonso na makomi na site Internet to na buku moko. Application ekotanga fraze ya liboso na monoko na yo ya mboka.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Meká koloba fraze oyo na mongongo makasi na monɔkɔ oyo ozali koyekola.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Finá na butɔ mpo na koyoka fraze yango na monɔkɔ ya bapaya. Kokanisa option na yo na option ya AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Finá na butɔ oyo elandi. Application ekotanga fraze oyo elandi na monoko na yo ya mboka.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Makambo ya kosalela</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Efungolaka ba sites na ba onglets na ba fichiers oyo ewutaka na appareil (FB2, EPUB, DOCX, TXT na ba archives).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Atangaka makomi na minoko ya mboka mpe ya bapaya na mbangu ekeseni. Okoki kolɛmbisa maloba ya bapaya mpo na kososola yango malamu.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Ebongoli makomi na nzela ya babongoli oyo batongami na kati to na nzela ya AI oyo oponi.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Ezali kosunga ba services oyo ekokani na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Esalaka na sima. Okoki kokanga écran, kotanga pe gestion ya texte ekolanda.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Esungaka contrôle ya ba boutons nionso: na téléphone, souris Bluetooth, télécommande to clavier.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Tanga makambo mingi na ntina ya formation ya koloba na site internet.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Makambo mingi na ntina na application</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Application oyo esilisaka mikakatano minene na koyekola minoko.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Mikakatano minene na koyekola minoko</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Na ebandeli ya formation, moto asengeli koyoka kaka maloba 100–300 oyo eyebani mingi. Kasi na elobeli ya momeseno maloba nyonso ya monɔkɔ ya bapaya eyokamaka. Mpo na yango, koyekola esalemaka malɛmbɛ mpenza. Na ebandeli, 70–80% ya maloba ezali na ntina te. Bakɔtaka kaka na komikundola maloba ya ntina. Yango wana, application na biso elongolaka maloba oyo ezali na ntina te na elobeli.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Na ebandeli ya boyekoli, moto asengeli koyoka kaka maloba 100–300 oyo eyebani mingi ya monoko ya bapaya. Kasi tango ozali koyekola na nzela ya ba films mpe ba séries ya télévision, oyokaka monoko ya bapaya mobimba, mpo na yango oyekolaka malembe malembe. Na ebandeli, 70–80% ya maloba ya bapaya ezali na ntina te; bapekisaka yo okóma molobi ya mboka ya monɔkɔ ya bapaya. Application oyo elongolaka maloba oyo ezali na ntina te na maloba ya bapaya.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Ezali na ba vidéos ya éducation esika kaka maloba ya pete nde eyokamaka. Kasi bazali mpenza kolɛmbisa, mpe bato batikaka koyekola. Okoki naino kozwa bavideo ya kosepelisa oyo ezali koteya mpo na minɔkɔ mitano oyo bato mingi balingaka mingi na mokili mobimba. Mpo na minoko mosusu yango ezali pene na kosalema te. Kasi bato balingaka koyekola minɔkɔ na video ya ndenge nyonso, na ndakisa oyo batalaka mokolo na mokolo.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Ezali na ba vidéos esika kaka maloba ya bapaya ya pete nde eyokamaka, par exemple, ba dessins animés pona bana, mais oyo eza très ennuyeux. Okoki kozwa bavideo ya kosepelisa mpo na minoko mitano oyo eyebani mingi na mokili, kasi mpo na minoko mosusu ezali pene na likoki te. Application oyo epesaka kaka voiceovers na ba vidéos na monoko ya bapaya oyo ozali koyekola oyo ozali kotala mikolo nionso.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Kobongisa</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Ndenge ya kosalela programɛ yango.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Poná bonene ya diksionɛrɛ. Monisá maloba boni olingi kopesa formasyo. Na ndakisa, kobanda na maloba 100 tii 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Activer traduction ya AI. Oyo ezali likambo oyo esengeli. Soki AI ezali te, bobongoli mbala na mbala mpe kosala mongongo uta na Google to Bing ekosala.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Pona bonene ya ebandeli ya diksionɛrɛ ya bapaya. Lakisa maloba boni ya bapaya osengeli kobanda, ndakisa, maloba 10-300 ya bapaya. Soki moke, AI ekoluka ko simplifier complexité ya ba sous-titres.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Poná minɔkɔ. Tosɛngi yo omonisa monɔkɔ ya mboka na yo mpe monɔkɔ oyo ozali koyekola.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Poná monɔkɔ ya mboka na yo mpe monɔkɔ ya bapaya oyo ozali koyekola.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Activer traduction AI, soki te traduction ya Google-Bing mbala na mbala mpe voiceover ekosala. Qualité ya traduction mpe réduction ya complexité ya sous-titre ezali très dépendant na modèle ya AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Botia etape ya kozongisa sima. Pona ngonga ya kozongisa nsima mpe ya kokende liboso. Mpo na ba débutants, option ya malamu ezali 1 seconde.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Botia etape ya kozongisa sima. Pona ngonga ya kozonga sima mpe kokende liboso mbangu. Mpo na ba débutants, option ya malamu ezali 1 seconde.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ndenge ya kosala ngalasisi</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Beta video nyonso na monɔkɔ na yo ya mboka oyo olingaka.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Finá esika nyonso na makomi na site Internet to na buku moko. Application ekotanga fraze ya liboso na monoko na yo ya mboka.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Bofungola sous-titres ya liboso mpe ya mibale na lecteur YouTube na bino, zela mua ba secondes tiii mongongo oyo ezali kosala na monoko ya bapaya ekobanda.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Meká koloba fraze oyo na mongongo makasi na monɔkɔ oyo ozali koyekola.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Finá na butɔ mpo na koyoka fraze yango na monɔkɔ ya bapaya. Kokanisa option na yo na option ya AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Finá na butɔ oyo elandi. Application ekotanga fraze oyo elandi na monoko na yo ya mboka.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Na nsima, talá algorithme mpo na koyekola monɔkɔ ya bapaya na buku na ngai.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Uygulama hakkında daha fazla bilgi</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Öğrenmedeki temel sorunlar</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Uygulama yabancı dil öğrenmedeki temel sorunları çözmektedir:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Çok fazla gereksiz kelime var. Öğrenmeye başladığınızda yalnızca en yaygın 100-300 kelimeyi duymanız ve kullanmanız gerekir. Ancak sıradan hayatta yabancı dilin tamamını aynı anda duyarsınız. Bu nedenle yavaş öğrenirsiniz. Başlangıçta kelimelerin %70-80'ine ihtiyaç duyulmaz; bunlar önemli kelimelerin hatırlanmasını engeller. Uygulamamız yabancı konuşmalardaki gereksiz kelimeleri kaldırmaktadır.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Çok fazla gereksiz yabancı kelime var. Öğrenmenin başlangıcında yalnızca en yaygın 100-300 yabancı kelimeyi duymanız ve konuşmanız gerekir. Başlangıçta kelimelerin %70-80'ine ihtiyaç duyulmaz; bunlar sizin bir yabancı dili anadili olarak konuşmanızı engeller. Bu uygulama yabancı konuşmalardaki gereksiz kelimeleri ortadan kaldırır.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>İlginç metinler bulmak zordur. Öğrendiğiniz dilde kitap ve web sitesi bulmak zordur. Bu uygulamada istediğiniz kitabı ve siteyi dinleyebilirsiniz. Hatta hiç bilmediğiniz üçüncü bir dilde bile yazılabilirler.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Öğrendiğiniz dilde ilginç kitaplar ve web siteleri bulmak zordur. Bu uygulamada ana dilinizde ve öğrenmekte olduğunuz yabancı dilde, başka bir yabancı dilde yazılmış olsa bile kitapları, web sitelerini dinleyebilir, okuyabilirsiniz.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Hareket halindeyken antrenman yapmak uygun. Konuşma pratiği yapmanın en iyi yolu yürürken veya işe giderken yapılır. Ekrana bakmamak için kulaklığınızdaki, telefonunuzdaki, Bluetooth farenizdeki, uzaktan kumandanızdaki veya joystickinizdeki tuşları kullanarak uygulamayı kontrol edebilirsiniz.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Yürürken, spor yaparken veya işe giderken yabancı konuşma pratiği yapmak en iyisidir. Ekrana bakmamak için kulaklığınızdaki, telefonunuzdaki, Bluetooth farenizdeki, uzaktan kumandanızdaki veya joystickinizdeki tuşları kullanarak uygulamayı kontrol edebilirsiniz.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Eş zamanlı olarak müzik ve haberleri dinleyebilirsiniz.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>İşe hazırlanma</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Uygulama nasıl kullanılır?</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Sözlük boyutunu seçin. Kaç kelimeyi eğitmek istediğinizi belirtin. Örneğin 100-300 kelime. AI çevirisini açtığınızdan emin olun. Bu olmadan, metni nasıl basitleştireceğini bilmeyen normal bir çevirmen (Google veya Bing) çalışacaktır.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Sözlük boyutunu seçin. Kaç yabancı kelimeye başlamanız gerektiğini belirtin, örneğin 10-300 yabancı kelime. Ne kadar az olursa, AI metnin karmaşıklığını o kadar basitleştirmeye çalışacaktır. Uygulamada AI çevirisini etkinleştirdiğinizden emin olun. Bu olmadan, yabancı bir metnin karmaşıklığını nasıl azaltacağını bilmeyen normal bir çevirmen (Google veya Bing) çalışacaktır. Çevirinin kalitesi ve metin karmaşıklığının azaltılması büyük ölçüde yapay zeka modeline bağlıdır.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Cümle uzunluğunu seçin. Uygulamanın aynı anda okuyacağı minimum ve maksimum kelimeleri belirtin. Başlamak için 2-5 kelime (veya hiyeroglif) seçmek daha iyidir.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Dilleri seçin. Ana dilinizi ve öğrenim gördüğünüz yabancı dili belirtiniz.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Yabancı dil öğrenmenin uygun bir yolunu seçin:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Kontrolleri ayarlayın. Telefonunuzda ve kulaklığınızda iki eylem için kaydırma veya düğmeler atayın: geçerli ifadeyi yabancı dilde seslendirmek; bir sonraki ifadeye geçin ve onu ana dilinizde söyleyin (bu, pratik yapmanın en iyi yoludur).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Metroda oturuyorsanız “Simultane Tercüman” modu tam size göre. Ana dilinizde okurken ilginç metin parçalarını yabancı bir dile fısıldarsınız ve Google AI'nin bunu yabancı bir dile nasıl çevirip seslendirdiğini dinlersiniz.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Nasıl eğitilir</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>İşe giderseniz “Ekran kapalıyken yürü” modu sizin için uygundur. Pil tasarrufu için nereden başlayacağınız yazısına tıklayıp ekranı kapatıyorsunuz. Ana dilinizde bir cümleyi dinliyorsunuz, cümleyi yabancı bir dilde fısıltıyla veya yüksek sesle söylemeye çalışıyorsunuz ve Google AI'dan gelen sesli çeviriyi dinliyorsunuz. Google-AI'nin sesli çeviri seçeneğini anlamadıysanız tekrarla tuşuna basın. Artık bir teklifle ilgilenmiyorsanız bir sonraki teklife geçmek için tuşuna basın.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Bir web sitesindeki veya kitaptaki metnin herhangi bir yerini tıklayın. Uygulama ana dilinizdeki ilk cümleyi okuyacaktır.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Bu cümleyi öğrendiğiniz dilde yüksek sesle söylemeyi deneyin.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bu cümleyi yabancı dilde duymak için butona tıklayın. Seçeneğinizi yapay zekanın seçeneğiyle karşılaştırın.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Sonraki düğmeye tıklayın. Uygulama bir sonraki ifadeyi ana dilinizde okuyacaktır.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Uygulama özellikleri</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Siteleri cihazdaki sekmelerde ve dosyalarda açar (FB2, EPUB, DOCX, TXT ve arşivler).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Yerli ve yabancı dillerdeki metinleri farklı hızlarda okur. Daha iyi anlamak için yabancı konuşmayı yavaşlatabilirsiniz.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Metni yerleşik çevirmenler veya seçtiğiniz yapay zeka aracılığıyla çevirir.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>OpenAI ile uyumlu hizmetleri destekler: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Arka planda çalışır. Ekranı kapatabilirsiniz, okuma ve metin yönetimi devam edecektir.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Herhangi bir düğmenin kontrolünü destekler: telefonda, Bluetooth farede, uzaktan kumandada veya klavyede.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Web sitesinde konuşma eğitimi hakkında daha fazla bilgi edinin.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Uygulama hakkında daha fazla bilgi</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Bu uygulama dil öğrenmedeki temel sorunları çözer.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Dil öğrenmedeki temel sorunlar</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Eğitimin başlangıcında kişi yalnızca en yaygın 100-300 kelimeyi duymalıdır. Ancak sıradan konuşmada yabancı dilin tüm kelimeleri duyulur. Bu nedenle öğrenme çok yavaştır. Başlangıçta kelimelerin %70-80'ine ihtiyaç duyulmaz. Sadece ana kelimeleri hatırlamaya müdahale ediyorlar. Bu nedenle uygulamamız gereksiz kelimeleri konuşmadan kaldırır.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Öğrenmenin başlangıcında kişi yabancı dilin yalnızca en yaygın 100-300 kelimesini duymalıdır. Ama film ve dizilerle öğrenirken yabancı dilin tamamını duyuyorsunuz, bu nedenle yavaş öğreniyorsunuz. Başlangıçta %70-80 oranında yabancı kelimelere ihtiyaç duyulmaz; yabancı bir dilin anadili olmanızı engellerler. Bu uygulama yabancı konuşmalardaki gereksiz kelimeleri ortadan kaldırır.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Sadece basit kelimelerin duyulduğu eğitici videolar var. Ama çok sıkıcılar ve insanlar çalışmayı bırakıyorlar. Dünyanın en popüler beş dili için hala ilgi çekici eğitim videoları bulabilirsiniz. Diğer diller için bu neredeyse imkansızdır. Ancak insanlar her gün izledikleri videolardan dil öğrenmek istiyor.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Çocuklar için çizgi film gibi sadece basit yabancı kelimelerin duyulduğu videolar var ama bu çok sıkıcı. Dünyanın en popüler beş dili için ilginç videolar bulabilirsiniz ancak diğer diller için bu neredeyse imkansızdır. Bu uygulama, her gün izlediğiniz, öğrendiğiniz yabancı dildeki videoların seslendirmesini sağlar.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Hazırlık</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Uygulama nasıl kullanılır?</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Sözlük boyutunu seçin. Kaç kelimeyi eğitmek istediğinizi belirtin. Örneğin 100 ile 300 kelime arasında.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>AI çevirisini etkinleştirin. Bu bir zorunluluktur. Yapay zeka olmadan Google veya Bing'den düzenli çeviri ve seslendirme çalışacaktır.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Yabancı sözlüğün başlangıç ​​boyutunu seçin. Kaç yabancı kelimeye başlamanız gerektiğini belirtin, örneğin 10-300 yabancı kelime. Ne kadar az olursa yapay zeka, altyazıların karmaşıklığını o kadar basitleştirmeye çalışacaktır.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Dilleri seçin. Lütfen ana dilinizi ve öğrenim gördüğünüz dili belirtiniz.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Ana dilinizi ve okuduğunuz yabancı dili seçin.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>AI çevirisini etkinleştirin, aksi takdirde normal Google-Bing çevirisi ve seslendirme çalışacaktır. Çevirinin kalitesi ve altyazı karmaşıklığının azaltılması büyük ölçüde yapay zeka modeline bağlıdır.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Geri sarma adımını ayarlayın. Geri sarma ve ileri alma süresini seçin. Yeni başlayanlar için en iyi seçenek 1 saniyedir.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Geri sarma adımını ayarlayın. Geri sarmak ve ileri sarmak için zamanı seçin. Yeni başlayanlar için en iyi seçenek 1 saniyedir.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Nasıl eğitilir</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>İstediğiniz videoyu ana dilinizde oynatın.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Bir web sitesindeki veya kitaptaki metnin herhangi bir yerini tıklayın. Uygulama ana dilinizdeki ilk cümleyi okuyacaktır.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>YouTube oynatıcınızda birinci ve ikinci altyazıyı açın, yabancı dilde seslendirme başlayana kadar birkaç saniye bekleyin.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Bu cümleyi öğrendiğiniz dilde yüksek sesle söylemeyi deneyin.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bu cümleyi yabancı dilde duymak için butona tıklayın. Seçeneğinizi yapay zekanın seçeneğiyle karşılaştırın.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Sonraki düğmeye tıklayın. Uygulama bir sonraki ifadeyi ana dilinizde okuyacaktır.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Sonra kitabımdaki yabancı dil öğrenmeye yönelik algoritmaya bakın.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

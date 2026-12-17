@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Lebih lanjut mengenai aplikasi</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Masalah utama dalam pembelajaran</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikasi ini menyelesaikan masalah utama dalam pembelajaran bahasa asing:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Terlalu banyak perkataan yang tidak perlu. Apabila anda mula belajar, anda hanya perlu mendengar dan menggunakan 100–300 perkataan yang paling biasa. Tetapi dalam kehidupan biasa, anda mendengar keseluruhan bahasa asing sekaligus. Kerana ini, anda belajar perlahan-lahan. 70–80% perkataan tidak diperlukan pada permulaan - ia mengganggu mengingati perkataan penting. Permohonan kami mengalih keluar perkataan yang tidak perlu daripada ucapan asing.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Terlalu banyak perkataan asing yang tidak perlu. Pada permulaan pembelajaran, anda perlu mendengar dan bercakap hanya 100–300 perkataan asing yang paling biasa. Pada permulaannya, 70-80% perkataan tidak diperlukan - ia menghalang anda daripada menjadi penutur asli bahasa asing. Aplikasi ini mengalih keluar perkataan yang tidak perlu daripada ucapan asing.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Sukar untuk mencari teks yang menarik. Sukar untuk mencari buku dan tapak web dalam bahasa yang anda pelajari. Dalam aplikasi ini anda boleh mendengar mana-mana buku dan tapak. Mereka juga boleh ditulis dalam bahasa ketiga yang anda tidak tahu sama sekali.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Sukar untuk mencari buku dan laman web yang menarik dalam bahasa yang anda pelajari. Dalam aplikasi ini, anda boleh mendengar, membaca buku, laman web dalam bahasa ibunda anda dan bahasa asing yang anda pelajari, walaupun ia ditulis dalam bahasa asing yang lain.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Mudah untuk dilatih semasa dalam perjalanan. Cara terbaik untuk berlatih pertuturan adalah semasa berjalan atau dalam perjalanan ke tempat kerja. Untuk mengelak daripada melihat skrin, anda boleh mengawal aplikasi menggunakan butang pada fon kepala, telefon, tetikus Bluetooth, alat kawalan jauh atau kayu bedik anda.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Adalah lebih baik untuk mengamalkan pertuturan asing semasa berjalan, bermain sukan, atau dalam perjalanan ke tempat kerja. Untuk mengelak daripada melihat skrin, anda boleh mengawal aplikasi menggunakan butang pada fon kepala, telefon, tetikus Bluetooth, alat kawalan jauh atau kayu bedik anda.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Anda boleh mendengar muzik dan berita secara serentak.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Bersedia untuk bekerja</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Cara menggunakan aplikasi</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Pilih saiz kamus. Tunjukkan berapa banyak perkataan yang anda ingin latih. Contohnya, 100–300 patah perkataan. Pastikan anda menghidupkan terjemahan AI. Tanpa itu, penterjemah biasa (Google atau Bing) akan berfungsi, yang tidak tahu bagaimana untuk memudahkan teks.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Pilih saiz kamus. Nyatakan berapa banyak perkataan asing yang anda perlukan untuk memulakan, contohnya, 10-300 perkataan asing. Semakin kurang, semakin banyak AI akan cuba memudahkan kerumitan teks. Pastikan untuk mendayakan terjemahan AI dalam aplikasi. Tanpa itu, penterjemah biasa (Google atau Bing) akan berfungsi, yang tidak tahu bagaimana untuk mengurangkan kerumitan teks asing. Kualiti terjemahan dan pengurangan kerumitan teks sangat bergantung pada model AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Pilih panjang frasa. Nyatakan perkataan minimum dan maksimum yang akan dibaca oleh aplikasi pada satu masa. Sebagai permulaan, lebih baik memilih 2-5 perkataan (atau hieroglif).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Pilih panjang frasa. Tentukan perkataan minimum dan maksimum yang akan dibaca oleh aplikasi pada satu masa. Sebagai permulaan, lebih baik memilih 2-5 perkataan (atau hieroglif).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Pilih bahasa. Nyatakan bahasa ibunda anda dan bahasa asing yang anda pelajari.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Pilih cara yang mudah untuk mempelajari bahasa asing:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Sediakan kawalan. Tetapkan leretan atau butang pada telefon dan fon kepala anda untuk dua tindakan: suarakan frasa semasa dalam bahasa asing; teruskan ke frasa seterusnya dan suarakannya dalam bahasa ibunda anda (ini adalah cara terbaik untuk berlatih).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Jika anda duduk di kereta bawah tanah, maka mod \"Jurubahasa Serentak\" sesuai untuk anda. Semasa membaca dalam bahasa ibunda anda, anda membisikkan serpihan teks yang menarik ke dalam bahasa asing dan mendengar cara Google AI menterjemah dan menyuarakannya ke dalam bahasa asing.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Bagaimana untuk melatih</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Jika anda pergi ke tempat kerja, maka mod \"Berjalan dengan skrin dimatikan\" sesuai untuk anda. Anda mengklik pada teks di mana untuk memulakan dan mematikan skrin untuk menjimatkan bateri. Anda mendengar ayat dalam bahasa ibunda anda, cuba sebut ayat itu dalam bisikan atau lantang dalam bahasa asing dan dengar terjemahan alih suara daripada Google AI. Jika anda tidak memahami pilihan terjemahan suara daripada Google-AI, kemudian tekan kekunci ulang. Jika anda tidak lagi berminat dengan tawaran, tekan kekunci untuk beralih ke tawaran seterusnya.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik di mana-mana dalam teks pada tapak web atau dalam buku. Apl akan membaca frasa pertama dalam bahasa ibunda anda.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Cuba sebut frasa ini dengan kuat dalam bahasa yang anda pelajari.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik butang untuk mendengar frasa ini dalam bahasa asing. Bandingkan pilihan anda dengan pilihan AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik butang seterusnya. Apl akan membaca frasa seterusnya dalam bahasa ibunda anda.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Ciri-ciri aplikasi</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Membuka tapak dalam tab dan fail daripada peranti (FB2, EPUB, DOCX, TXT dan arkib).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Membaca teks dalam bahasa ibunda dan bahasa asing pada kelajuan yang berbeza. Anda boleh memperlahankan pertuturan asing untuk memahaminya dengan lebih baik.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Menterjemah teks melalui penterjemah terbina dalam atau melalui AI pilihan anda.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Menyokong perkhidmatan yang serasi dengan OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Berfungsi di latar belakang. Anda boleh mematikan skrin, membaca dan pengurusan teks akan diteruskan.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Menyokong kawalan mana-mana butang: pada telefon, tetikus Bluetooth, alat kawalan jauh atau papan kekunci.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Baca lebih lanjut mengenai latihan bercakap di tapak web.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Lebih lanjut mengenai aplikasi</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aplikasi ini menyelesaikan masalah utama dalam pembelajaran bahasa.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Masalah utama dalam pembelajaran bahasa</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Pada permulaan latihan, seseorang harus mendengar hanya 100-300 perkataan yang paling biasa. Tetapi dalam pertuturan biasa semua perkataan bahasa asing didengari. Disebabkan ini, pembelajaran sangat perlahan. Pada permulaan, 70–80% perkataan tidak diperlukan. Mereka hanya mengganggu mengingati perkataan utama. Oleh itu, aplikasi kami mengalih keluar perkataan yang tidak perlu daripada ucapan.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Pada permulaan pembelajaran, seseorang harus mendengar hanya 100–300 perkataan yang paling biasa dalam bahasa asing. Tetapi apabila belajar melalui filem dan siri TV, anda mendengar keseluruhan bahasa asing, kerana ini anda belajar perlahan-lahan. Pada permulaan, 70–80% perkataan asing tidak diperlukan; mereka menghalang anda daripada menjadi penutur asli bahasa asing. Aplikasi ini mengalih keluar perkataan yang tidak perlu daripada ucapan asing.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Terdapat video pendidikan yang hanya mendengar perkataan mudah. Tetapi mereka sangat membosankan, dan orang berhenti belajar. Anda masih boleh menemui video pendidikan yang menarik untuk lima bahasa paling popular di dunia. Untuk bahasa lain ini hampir mustahil. Tetapi orang ramai ingin belajar bahasa daripada apa-apa jenis video, seperti yang mereka tonton setiap hari.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Terdapat video yang hanya mendengar perkataan asing yang mudah, contohnya, kartun untuk kanak-kanak, tetapi ini sangat membosankan. Anda boleh menemui video menarik untuk lima bahasa paling popular di dunia, tetapi untuk bahasa lain hampir mustahil. Aplikasi ini hanya menyediakan alih suara kepada video dalam bahasa asing yang anda pelajari yang anda tonton setiap hari.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Persediaan</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Cara menggunakan aplikasi.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Pilih saiz kamus. Tunjukkan berapa banyak perkataan yang anda ingin latih. Contohnya, dari 100 hingga 300 patah perkataan.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Dayakan terjemahan AI. Ini adalah satu kemestian. Tanpa AI, terjemahan biasa dan lakonan suara daripada Google atau Bing akan berfungsi.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Pilih saiz awal kamus asing. Nyatakan berapa banyak perkataan asing yang anda perlukan untuk memulakan, contohnya, 10-300 perkataan asing. Semakin kurang, semakin banyak AI akan cuba memudahkan kerumitan sari kata.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Pilih bahasa. Sila nyatakan bahasa ibunda anda dan bahasa yang anda pelajari.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Pilih bahasa ibunda anda dan bahasa asing yang anda pelajari.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Dayakan terjemahan AI, jika tidak terjemahan Google-Bing biasa dan alih suara akan berfungsi. Kualiti terjemahan dan pengurangan kerumitan sari kata sangat bergantung pada model AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Tetapkan langkah undur. Pilih masa gulung semula dan masa hadapan. Untuk pemula, pilihan terbaik ialah 1 saat.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Tetapkan langkah undur. Pilih masa untuk undur dan ke hadapan pantas. Untuk pemula, pilihan terbaik ialah 1 saat.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Bagaimana untuk melatih</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Mainkan mana-mana video dalam bahasa ibunda anda yang anda suka.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik di mana-mana dalam teks pada tapak web atau dalam buku. Apl akan membaca frasa pertama dalam bahasa ibunda anda.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Hidupkan sari kata pertama dan kedua pada pemain YouTube anda, tunggu beberapa saat sehingga suara bertindak dalam bahasa asing bermula.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Cuba sebut frasa ini dengan kuat dalam bahasa yang anda pelajari.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik butang untuk mendengar frasa ini dalam bahasa asing. Bandingkan pilihan anda dengan pilihan AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik butang seterusnya. Apl akan membaca frasa seterusnya dalam bahasa ibunda anda.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Seterusnya, lihat algoritma untuk mempelajari bahasa asing dalam buku saya.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

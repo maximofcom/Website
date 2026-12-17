@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Mere om ansøgningen</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>De vigtigste problemer i læring</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Applikationen løser de vigtigste problemer med at lære fremmedsprog:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>For mange unødvendige ord. Når du begynder at lære, behøver du kun at høre og bruge de 100–300 mest almindelige ord. Men i det almindelige liv hører man hele fremmedsproget på én gang. På grund af dette lærer du langsomt. 70–80 % af ordene er ikke nødvendige i starten - de forstyrrer at huske vigtige ord. Vores applikation fjerner unødvendige ord fra fremmed tale.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>For mange unødvendige fremmedord. I begyndelsen af ​​læringen skal du kun høre og tale de 100-300 mest almindelige fremmedord. I starten er 70-80% af ordene ikke nødvendige - de forhindrer dig i at blive et fremmedsprog som modersmål. Denne applikation fjerner unødvendige ord fra fremmed tale.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Det er svært at finde interessante tekster. Det er svært at finde bøger og hjemmesider på det sprog, du lærer. I denne applikation kan du lytte til alle bøger og websteder. De kan endda være skrevet på et tredje sprog, som du slet ikke kender.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Det er svært at finde interessante bøger og hjemmesider på det sprog, du lærer. I denne applikation kan du lytte til, læse bøger, websteder på dit modersmål og det fremmedsprog, du lærer, selvom de er skrevet på et andet fremmedsprog.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Praktisk at træne på farten. Den bedste måde at øve tale på er, mens du går eller på vej til arbejde. For at undgå at se på skærmen kan du styre applikationen ved hjælp af knapper på dine hovedtelefoner, telefon, Bluetooth-mus, fjernbetjening eller joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Det er bedst at øve fremmed tale, mens du går, dyrker sport eller på vej til arbejde. For at undgå at se på skærmen kan du styre applikationen ved hjælp af knapper på dine hovedtelefoner, telefon, Bluetooth-mus, fjernbetjening eller joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Du kan lytte til musik og nyheder samtidigt.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Forberedelse til arbejde</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Sådan bruger du applikationen</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Vælg ordbogens størrelse. Angiv, hvor mange ord du vil træne. For eksempel 100–300 ord. Sørg for at slå AI-oversættelse til. Uden det fungerer en almindelig oversætter (Google eller Bing), som ikke ved, hvordan man forenkler teksten.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Vælg ordbogens størrelse. Angiv hvor mange fremmedord du skal bruge for at starte, for eksempel 10-300 fremmedord. Jo mindre, jo mere vil AI forsøge at forenkle tekstens kompleksitet. Sørg for at aktivere AI-oversættelse i applikationen. Uden det vil en almindelig oversætter (Google eller Bing) fungere, som ikke ved, hvordan man reducerer kompleksiteten af ​​en fremmed tekst. Kvaliteten af ​​oversættelse og reduktion af tekstkompleksitet afhænger i høj grad af AI-modellen.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Vælg sætningens længde. Angiv minimums- og maksimumsord, som programmet vil læse på én gang. Til at begynde med er det bedre at vælge 2-5 ord (eller hieroglyffer).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Vælg sætningslængde. Angiv minimums- og maksimumsord, som programmet vil læse på én gang. Til at begynde med er det bedre at vælge 2-5 ord (eller hieroglyffer).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Vælg sprog. Angiv dit modersmål og det fremmedsprog, du studerer.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Vælg en bekvem måde at lære et fremmedsprog på:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Indstil kontroller. Tildel swipes eller knapper på din telefon og hovedtelefoner til to handlinger: indtal den aktuelle sætning på et fremmedsprog; gå videre til den næste sætning og indtal den på dit modersmål (dette er den bedste måde at øve sig på).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Hvis du sidder i metroen, så er \"Simultantolk\"-tilstanden egnet til dig. Mens du læser på dit modersmål, hvisker du interessante fragmenter af tekst til et fremmedsprog og lytter til, hvordan Google AI oversatte og udtrykte det til et fremmedsprog.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hvordan man træner</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Hvis du går på arbejde, så er tilstanden \"Gå med skærmen slukket\" egnet til dig. Du klikker på teksten, hvor du skal starte og slukker skærmen for at spare på batteriet. Du lytter til en sætning på dit modersmål, prøver at sige sætningen hvisken eller højt på et fremmedsprog og lytter til voice-over-oversættelsen fra Google AI. Hvis du ikke forstår muligheden for voice-over-oversættelse fra Google-AI, skal du trykke på gentag-tasten. Hvis du ikke længere er interesseret i et tilbud, skal du trykke på tasten for at gå til næste tilbud.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik hvor som helst i teksten på en hjemmeside eller i en bog. Appen læser den første sætning på dit modersmål.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Prøv at sige denne sætning højt på det sprog, du lærer.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik på knappen for at høre denne sætning på et fremmedsprog. Sammenlign din mulighed med AI's mulighed.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik på næste knap. Appen læser den næste sætning på dit modersmål.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Applikationsfunktioner</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Åbner websteder i faner og filer fra enheden (FB2, EPUB, DOCX, TXT og arkiver).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Læser tekst på modersmål og fremmedsprog ved forskellige hastigheder. Du kan bremse fremmed tale for at forstå det bedre.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Oversætter tekst gennem indbyggede oversættere eller gennem AI efter eget valg.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Understøtter tjenester, der er kompatible med OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Fungerer i baggrunden. Du kan slukke for skærmen, læsning og teksthåndtering fortsætter.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Understøtter kontrol af alle knapper: på telefonen, Bluetooth-mus, fjernbetjening eller tastatur.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Læs mere om taletræning på hjemmesiden.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Mere om ansøgningen</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Denne applikation løser de vigtigste problemer med at lære sprog.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>De største problemer med at lære sprog</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>I begyndelsen af ​​træningen bør en person kun høre de 100-300 mest almindelige ord. Men i almindelig tale høres alle et fremmedsprogs ord. På grund af dette er indlæringen meget langsom. I starten er 70–80 % af ordene ikke nødvendige. De forstyrrer kun at huske hovedordene. Derfor fjerner vores applikation unødvendige ord fra tale.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>I begyndelsen af ​​læring bør en person kun høre de 100-300 mest almindelige ord på et fremmedsprog. Men når man lærer gennem film og tv-serier, hører man hele fremmedsproget, på grund af dette lærer man langsomt. I starten er 70–80 % af fremmedord ikke nødvendige; de forhindrer dig i at blive et fremmedsprog som modersmål. Denne applikation fjerner unødvendige ord fra fremmed tale.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Der er undervisningsvideoer, hvor der kun høres simple ord. Men de er meget kedelige, og folk holder op med at studere. Du kan stadig finde interessante undervisningsvideoer til de fem mest populære sprog i verden. For andre sprog er dette næsten umuligt. Men folk vil gerne lære sprog fra enhver form for video, såsom dem, de ser hver dag.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Der er videoer, hvor der kun høres simple fremmedord, for eksempel tegnefilm for børn, men det er meget kedeligt. Du kan finde interessante videoer for de fem mest populære sprog i verden, men for andre sprog er det næsten umuligt. Denne applikation giver simpelthen voiceovers til videoer på det fremmedsprog, du lærer, som du ser hver dag.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Forberedelse</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Sådan bruger du applikationen.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Vælg ordbogens størrelse. Angiv, hvor mange ord du vil træne. For eksempel fra 100 til 300 ord.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Aktiver AI-oversættelse. Dette er et must. Uden AI vil almindelig oversættelse og stemmehandling fra Google eller Bing fungere.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Vælg den oprindelige størrelse af den fremmede ordbog. Angiv hvor mange fremmedord du skal bruge for at starte, for eksempel 10-300 fremmedord. Jo mindre, jo mere vil AI forsøge at forenkle kompleksiteten af ​​undertekster.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Vælg sprog. Angiv venligst dit modersmål og det sprog, du studerer.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Vælg dit modersmål og det fremmedsprog, du studerer.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Aktiver AI-oversættelse, ellers fungerer almindelig Google-Bing-oversættelse og voiceover. Kvaliteten af ​​oversættelse og reduktion af undertekstkompleksitet er meget afhængig af AI-modellen.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Indstil tilbagespolingstrinnet. Vælg tilbage- og frem-tid. For begyndere er den bedste mulighed 1 sekund.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Indstil tilbagespolingstrinnet. Vælg tidspunktet for at spole tilbage og frem. For begyndere er den bedste mulighed 1 sekund.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hvordan man træner</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Afspil enhver video på dit modersmål, som du kan lide.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik hvor som helst i teksten på en hjemmeside eller i en bog. Appen læser den første sætning på dit modersmål.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Slå den første og anden undertekst til på din YouTube-afspiller, vent et par sekunder, indtil stemmen på et fremmedsprog starter.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Prøv at sige denne sætning højt på det sprog, du lærer.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik på knappen for at høre denne sætning på et fremmedsprog. Sammenlign din mulighed med AI's mulighed.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik på næste knap. Appen læser den næste sætning på dit modersmål.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Se derefter algoritmen til at lære et fremmedsprog i min bog.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

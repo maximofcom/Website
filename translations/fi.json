@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Lisää sovelluksesta</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Oppimisen pääongelmat</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Sovellus ratkaisee vieraiden kielten oppimisen tärkeimmät ongelmat:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Liikaa tarpeettomia sanoja. Kun aloitat oppimisen, sinun tarvitsee kuulla ja käyttää vain 100–300 yleisintä sanaa. Mutta tavallisessa elämässä kuulet koko vieraan kielen kerralla. Tämän ansiosta opit hitaasti. 70–80 % sanoista ei tarvita alussa – ne häiritsevät tärkeiden sanojen muistamista. Sovelluksemme poistaa tarpeettomat sanat vieraasta puheesta.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Liian paljon tarpeettomia vieraita sanoja. Oppimisen alussa sinun tulee kuulla ja puhua vain 100–300 yleisintä vierasta sanaa. Alussa 70-80% sanoista ei tarvita - ne estävät sinua tulemasta vieraan kielen äidinkielenään puhujaksi. Tämä sovellus poistaa tarpeettomat sanat vieraasta puheesta.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Mielenkiintoisia tekstejä on vaikea löytää. On vaikea löytää kirjoja ja verkkosivustoja opiskelukielellä. Tässä sovelluksessa voit kuunnella mitä tahansa kirjoja ja sivustoja. Ne voidaan jopa kirjoittaa kolmannella kielellä, jota et osaa ollenkaan.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>On vaikea löytää mielenkiintoisia kirjoja ja verkkosivustoja opiskelukielellä. Tässä sovelluksessa voit kuunnella, lukea kirjoja, verkkosivustoja äidinkielelläsi ja opiskelullasi vieraalla kielellä, vaikka ne olisi kirjoitettu millä tahansa muulla vieraalla kielellä.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Kätevä harjoitella tien päällä. Paras tapa harjoitella puhetta on kävellessä tai työmatkalla. Välttääksesi katselemasta näyttöä voit ohjata sovellusta kuulokkeiden, puhelimen, Bluetooth-hiiren, kaukosäätimen tai joystickin painikkeilla.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Vieraspuhetta on parasta harjoitella kävellessä, urheillessa tai työmatkalla. Välttääksesi katselemasta näyttöä voit ohjata sovellusta kuulokkeiden, puhelimen, Bluetooth-hiiren, kaukosäätimen tai joystickin painikkeilla.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Voit kuunnella musiikkia ja uutisia samanaikaisesti.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Valmistautuminen työhön</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Kuinka käyttää sovellusta</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Valitse sanakirjan koko. Ilmoita kuinka monta sanaa haluat harjoitella. Esimerkiksi 100-300 sanaa. Muista ottaa AI-käännös käyttöön. Ilman sitä toimii tavallinen kääntäjä (Google tai Bing), joka ei osaa yksinkertaistaa tekstiä.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Valitse sanakirjan koko. Ilmoita kuinka monta vierasta sanaa tarvitset aloittaaksesi, esimerkiksi 10-300 vierassanaa. Mitä vähemmän, sitä enemmän tekoäly yrittää yksinkertaistaa tekstin monimutkaisuutta. Muista ottaa tekoälykäännös käyttöön sovelluksessa. Ilman sitä toimii tavallinen kääntäjä (Google tai Bing), joka ei osaa vähentää vieraan tekstin monimutkaisuutta. Käännöksen laatu ja tekstin monimutkaisuuden vähentäminen riippuu suuresti AI-mallista.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Valitse lauseen pituus. Määritä vähimmäis- ja enimmäissanat, jotka sovellus lukee kerralla. Aluksi on parempi valita 2-5 sanaa (tai hieroglyfiä).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Valitse kielet. Ilmoita äidinkielesi ja vieras kieli, jota opiskelet.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Valitse kätevä tapa oppia vierasta kieltä:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Aseta säätimet. Määritä puhelimesi ja kuulokkeiden pyyhkäisy tai painikkeet kahdelle toiminnolle: lausu nykyinen lause vieraalla kielellä; siirry seuraavaan lauseeseen ja lausu se äidinkielelläsi (tämä on paras tapa harjoitella).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Jos istut metrossa, \"Simultaneous Interpreter\" -tila sopii sinulle. Kun luet äidinkielelläsi, kuiskaat mielenkiintoisia tekstinpätkiä vieraalle kielelle ja kuuntelet, kuinka Google AI käänsi ja äänesti sen vieraalle kielelle.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kuinka treenata</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Jos menet töihin, \"Kävele näyttö pois päältä\" -tila sopii sinulle. Napsautat tekstiä, josta aloitat, ja sammutat näytön säästääksesi akkua. Kuuntelet lausetta äidinkielelläsi, yrität sanoa lauseen kuiskauksella tai ääneen vieraalla kielellä ja kuuntelet selostuskäännöksen Google AI:sta. Jos et ymmärrä Google-AI:n selostuskäännösvaihtoehtoa, paina toistonäppäintä. Jos et ole enää kiinnostunut tarjouksesta, paina näppäintä siirtyäksesi seuraavaan tarjoukseen.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Napsauta mitä tahansa tekstin kohtaa verkkosivustolla tai kirjassa. Sovellus lukee ensimmäisen lauseen äidinkielelläsi.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Yritä sanoa tämä lause ääneen kielellä, jota opit.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Napsauta painiketta kuullaksesi tämän lauseen vieraalla kielellä. Vertaa vaihtoehtoasi tekoälyn vaihtoehtoon.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Napsauta seuraavaa painiketta. Sovellus lukee seuraavan lauseen äidinkielelläsi.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Sovelluksen ominaisuudet</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Avaa sivustot välilehdissä ja tiedostoissa laitteesta (FB2, EPUB, DOCX, TXT ja arkistot).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Lukee tekstiä äidinkielellä ja vieraalla kielellä eri nopeuksilla. Voit hidastaa vierasta puhetta ymmärtääksesi sen paremmin.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Kääntää tekstiä sisäänrakennettujen kääntäjien tai valitsemasi tekoälyn avulla.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Tukee OpenAI:n kanssa yhteensopivia palveluita: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Toimii taustalla. Voit sammuttaa näytön, lukeminen ja tekstinhallinta jatkuvat.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Tukee kaikkien painikkeiden ohjausta: puhelimen, Bluetooth-hiiren, kaukosäätimen tai näppäimistön.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Lue lisää puhekoulutuksesta nettisivuilta.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Lisää sovelluksesta</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Tämä sovellus ratkaisee kielten oppimisen tärkeimmät ongelmat.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Tärkeimmät ongelmat kielten oppimisessa</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Harjoittelun alussa ihmisen tulisi kuulla vain 100–300 yleisintä sanaa. Mutta tavallisessa puheessa kuullaan kaikki vieraan kielen sanat. Tästä johtuen oppiminen on erittäin hidasta. Alussa 70–80 % sanoista ei tarvita. Ne vain häiritsevät tärkeimpien sanojen muistamista. Siksi sovelluksemme poistaa tarpeettomat sanat puheesta.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Oppimisen alussa ihmisen tulisi kuulla vain 100–300 yleisintä vieraan kielen sanaa. Mutta kun opit elokuvien ja tv-sarjojen kautta, kuulet koko vieraan kielen, minkä ansiosta opit hitaasti. Alussa vieraista sanoista ei tarvita 70–80 %; ne estävät sinua tulemasta vieraan kielen äidinkielenään puhujaksi. Tämä sovellus poistaa tarpeettomat sanat vieraasta puheesta.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>On opetusvideoita, joissa kuullaan vain yksinkertaisia ​​sanoja. Mutta ne ovat erittäin tylsiä, ja ihmiset lopettavat opiskelun. Löydät edelleen mielenkiintoisia opetusvideoita viidelle maailman suosituimmalle kielelle. Muilla kielillä tämä on lähes mahdotonta. Mutta ihmiset haluavat oppia kieliä mistä tahansa videosta, kuten niistä, joita he katsovat päivittäin.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>On videoita, joissa kuullaan vain yksinkertaisia ​​vieraita sanoja, esimerkiksi sarjakuvia lapsille, mutta tämä on erittäin tylsää. Löydät mielenkiintoisia videoita viidelle suosituimmalle kielelle maailmassa, mutta muille kielille se on lähes mahdotonta. Tämä sovellus tarjoaa yksinkertaisesti selostuksia opiskelulla vieraalla kielellä videoille, joita katsot joka päivä.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Valmistelu</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Kuinka käyttää sovellusta.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Valitse sanakirjan koko. Ilmoita kuinka monta sanaa haluat harjoitella. Esimerkiksi 100 - 300 sanaa.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Ota AI-käännös käyttöön. Tämä on välttämätöntä. Ilman tekoälyä Googlen tai Bingin tavallinen käännös ja äänitoiminta toimivat.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Valitse vieraskielisen sanakirjan alkuperäinen koko. Ilmoita kuinka monta vierasta sanaa tarvitset aloittaaksesi, esimerkiksi 10-300 vierassanaa. Mitä vähemmän, sitä enemmän tekoäly yrittää yksinkertaistaa tekstityksen monimutkaisuutta.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Valitse kielet. Ilmoita äidinkielesi ja kieli, jota opiskelet.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Valitse äidinkielesi ja vieras kieli, jota opiskelet.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Ota tekoälykäännös käyttöön, muuten tavallinen Google-Bing-käännös ja selostus toimivat. Käännöksen laatu ja tekstityksen monimutkaisuuden vähentäminen riippuu suuresti AI-mallista.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Aseta taaksepäinkelausvaihe. Valitse kelausaika taaksepäin ja eteenpäin. Aloittelijoille paras vaihtoehto on 1 sekunti.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Aseta taaksepäinkelausvaihe. Valitse aika kelataksesi taaksepäin ja eteenpäin. Aloittelijoille paras vaihtoehto on 1 sekunti.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kuinka treenata</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Toista mitä tahansa videota äidinkielelläsi, josta pidät.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Napsauta mitä tahansa tekstin kohtaa verkkosivustolla tai kirjassa. Sovellus lukee ensimmäisen lauseen äidinkielelläsi.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Ota ensimmäinen ja toinen tekstitys käyttöön YouTube-soittimessa, odota muutama sekunti, kunnes vieraalla kielellä toimiva ääni alkaa.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Yritä sanoa tämä lause ääneen kielellä, jota opit.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Napsauta painiketta kuullaksesi tämän lauseen vieraalla kielellä. Vertaa vaihtoehtoasi tekoälyn vaihtoehtoon.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Napsauta seuraavaa painiketta. Sovellus lukee seuraavan lauseen äidinkielelläsi.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Katso seuraavaksi kirjassani vieraan kielen oppimisen algoritmi.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

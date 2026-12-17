@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zambiri za pulogalamuyi</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Mavuto aakulu mu maphunziro</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Pulogalamuyi imathetsa mavuto akulu pophunzira zilankhulo zakunja:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Mawu ambiri osafunikira. Mukayamba kuphunzira, muyenera kungomva ndikugwiritsa ntchito mawu odziwika kwambiri 100–300. Koma m’moyo wamba, mumamva chinenero chonse chachilendo nthawi imodzi. Chifukwa cha ichi, mumaphunzira pang'onopang'ono. 70-80% ya mawu safunikira poyambira - amasokoneza kukumbukira mawu ofunikira. Ntchito yathu imachotsa mawu osafunikira pazolankhula zakunja.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Mawu achilendo ochuluka osafunikira. Kumayambiriro kwa kuphunzira, muyenera kumva ndikulankhula mawu 100-300 omwe amapezeka kwambiri akunja. Pachiyambi, mawu 70-80% safunikira - amakulepheretsani kukhala wolankhula chinenero chachilendo. Pulogalamuyi imachotsa mawu osafunikira pakulankhula kwachilendo.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>N’zovuta kupeza malemba osangalatsa. N’zovuta kupeza mabuku ndi mawebusaiti a m’chinenero chimene mukuphunzira. Mu pulogalamuyi mutha kumvera mabuku ndi masamba aliwonse. Akhozanso kulembedwa m’chinenero chachitatu chimene simuchidziwa n’komwe.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>N’zovuta kupeza mabuku ndi mawebusaiti osangalatsa a m’chinenero chimene mukuphunzira. Mu pulogalamuyi mutha kumvera, kuwerenga mabuku, mawebusayiti achilankhulo chanu komanso chilankhulo chakunja chomwe mukuphunzira, ngakhale zitalembedwa m'chilankhulo china chilichonse.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Zabwino kuphunzitsa popita. Njira yabwino yophunzitsira kulankhula ndikuyenda kapena popita kuntchito. Kuti mupewe kuyang'ana pazenera, mutha kuwongolera pulogalamuyo pogwiritsa ntchito mabatani pamakutu anu, foni, mbewa ya Bluetooth, chowongolera chakutali kapena chosangalatsa.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Ndi bwino kuyesetsa kulankhula zachilendo poyenda, kusewera masewera, kapena popita kuntchito. Kuti mupewe kuyang'ana pazenera, mutha kuwongolera pulogalamuyo pogwiritsa ntchito mabatani pamakutu anu, foni, mbewa ya Bluetooth, chowongolera chakutali kapena chosangalatsa.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Mutha kumvera nyimbo ndi nkhani nthawi imodzi.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Kukonzekera ntchito</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Momwe mungagwiritsire ntchito pulogalamuyo</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Sankhani kukula kwa mtanthauzira mawu. Onetsani kuchuluka kwa mawu omwe mukufuna kuwaphunzitsa. Mwachitsanzo, mawu 100-300. Onetsetsani kuti mwayatsa kumasulira kwa AI. Popanda izo, womasulira wokhazikika (Google kapena Bing) adzagwira ntchito, yemwe sadziwa momwe angachepetsere malembawo.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Sankhani kukula kwa mtanthauzira mawu. Onetsani kuchuluka kwa mawu akunja omwe muyenera kuyambitsa, mwachitsanzo, mawu akunja 10-300. Pang'onopang'ono, m'pamenenso AI amayesa kufewetsa zovuta za mawuwo. Onetsetsani kuti mwayatsa kumasulira kwa AI mu pulogalamuyi. Popanda izo, womasulira wokhazikika (Google kapena Bing) adzagwira ntchito, yemwe sadziwa momwe angachepetsere zovuta za mawu achilendo. Ubwino wa kumasulira ndi kuchepetsa zovuta zamalemba zimatengera mtundu wa AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Sankhani kutalika kwa mawu. Tchulani mawu ochepa komanso ochulukirapo omwe pulogalamuyo idzawerenge nthawi imodzi. Poyamba, ndi bwino kusankha mawu 2-5 (kapena hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Sankhani zinenero. Onetsani chinenero chanu ndi chinenero chachilendo chomwe mukuphunzira.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Sankhani njira yabwino yophunzirira chilankhulo china:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Konzani zowongolera. Perekani ma swipe kapena mabatani pa foni yanu ndi mahedifoni kuti muzichita zinthu ziwiri: tchulani mawu omwe alipo muchilankhulo china; pitirirani ku mawu otsatirawa ndikuwutchula m'chinenero chanu (iyi ndi njira yabwino yophunzirira).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ngati mukukhala pa metro, ndiye kuti \"Simultaneous Interpreter\" ndi yoyenera kwa inu. Mukamawerenga m'chinenero chanu, mumanong'oneza zidutswa zochititsa chidwi m'chinenero chachilendo ndikumvetsera momwe Google AI inamasulirira ndi kumasulira m'chinenero china.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Momwe mungaphunzitsire</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ngati mupita kuntchito, ndiye kuti \"Yendani ndi chophimba\" ndi yoyenera kwa inu. Mumadina palemba pomwe mungayambire ndikuzimitsa chophimba kuti musunge batri. Mumamvetsera chiganizo m'chinenero chanu, yesetsani kunena chiganizocho monong'onezana kapena mokweza m'chinenero china, ndikumvetsera kumasulira kwa mawu kuchokera ku Google AI. Ngati simukumvetsetsa njira yomasulira mawu kuchokera ku Google-AI, ndiye dinani batani lobwereza. Ngati mulibenso chidwi ndi zomwe mukufuna, dinani batani kuti mupite ku zotsatsa zina.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Dinani paliponse palemba pawebusaiti kapena m'buku. Pulogalamuyi iwerenga mawu oyamba m'chinenero chanu.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Yesani kunena mawuwa mokweza m’chinenero chimene mukuphunzira.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Dinani batani kuti mumve mawuwa m'chinenero china. Fananizani njira yanu ndi njira ya AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Dinani batani lotsatira. Pulogalamuyi iwerenga mawu otsatirawa m'chinenero chanu.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Zogwiritsa ntchito</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Imatsegula masamba pama tabu ndi mafayilo kuchokera pachida (FB2, EPUB, DOCX, TXT ndi zosungidwa).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Amawerenga zolemba m'zilankhulo zakubadwa komanso zakunja mwachangu. Mukhoza kuchepetsa kulankhula kwachilendo kuti mumvetse bwino.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Amamasulira mawu kudzera mwa omasulira omangika mkati kapena kudzera mu AI yomwe mwasankha.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Imathandizira ntchito zomwe zimagwirizana ndi OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Zimagwira ntchito kumbuyo. Mutha kuzimitsa chophimba, kuwerenga ndi kasamalidwe ka mawu kupitilira.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Imathandizira kuwongolera mabatani aliwonse: pafoni, mbewa ya Bluetooth, chiwongolero chakutali kapena kiyibodi.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Werengani zambiri za maphunziro oyankhula pa webusaitiyi.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zambiri za pulogalamuyi</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Pulogalamuyi imathetsa zovuta zazikulu zophunzirira zilankhulo.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>The mavuto aakulu kuphunzira zilankhulo</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Kumayambiriro kwa maphunziro, munthu ayenera kumva mawu 100-300 omwe amapezeka kwambiri. Koma m’mawu wamba mawu onse a chinenero chachilendo amamveka. Pachifukwa ichi, kuphunzira kumachedwa kwambiri. Poyamba, mawu 70-80% safunikira. Amangosokoneza kukumbukira mawu akulu. Chifukwa chake, kugwiritsa ntchito kwathu kumachotsa mawu osafunikira pakulankhula.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Kumayambiriro kwa maphunziro, munthu ayenera kumva mawu 100-300 okha a chinenero china. Koma pophunzira kudzera m’mafilimu ndi ma TV, mumamva chinenero chonse chachilendo, chifukwa cha zimenezi mumaphunzira pang’onopang’ono. Pachiyambi, 70-80% ya mawu akunja safunikira; amakulepheretsani kukhala wolankhula chinenero chachilendo. Pulogalamuyi imachotsa mawu osafunikira pakulankhula kwachilendo.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Pali mavidiyo ophunzitsa omwe amangomveka mawu osavuta. Koma ndi otopetsa kwambiri, ndipo anthu anasiya kuphunzira. Mutha kupezabe makanema osangalatsa amaphunziro azilankhulo zisanu zodziwika kwambiri padziko lapansi. Kwa zilankhulo zina izi ndizosatheka. Koma anthu amafuna kuphunzira zilankhulo kuchokera kumavidiyo amtundu uliwonse, monga omwe amawonera tsiku lililonse.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Pali mavidiyo omwe amamveka mawu osavuta akunja, mwachitsanzo, zojambula za ana, koma izi ndizotopetsa. Mutha kupeza makanema osangalatsa azilankhulo zisanu zodziwika kwambiri padziko lapansi, koma m'zilankhulo zina ndizosatheka. Pulogalamuyi imangopereka mawu kumavidiyo achilankhulo chakunja chomwe mukuphunzira chomwe mumawonera tsiku lililonse.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Kukonzekera</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Momwe mungagwiritsire ntchito pulogalamuyo.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Sankhani kukula kwa mtanthauzira mawu. Onetsani kuchuluka kwa mawu omwe mukufuna kuwaphunzitsa. Mwachitsanzo, mawu 100 mpaka 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Yambitsani kumasulira kwa AI. Izi ndizofunikira. Popanda AI, kumasulira kwanthawi zonse ndikuchita mawu kuchokera ku Google kapena Bing kudzagwira ntchito.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Sankhani kukula koyambirira kwa dikishonale yakunja. Onetsani kuchuluka kwa mawu akunja omwe muyenera kuyambitsa, mwachitsanzo, mawu akunja 10-300. Pang'onopang'ono, m'pamenenso AI amayesa kufewetsa zovuta za ma subtitles.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Sankhani zinenero. Chonde onetsani chinenero chanu ndi chinenero chimene mukuphunzira.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Sankhani chinenero chanu ndi chinenero chimene mukuphunzira.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Yambitsani kumasulira kwa AI, apo ayi kumasulira kwanthawi zonse kwa Google-Bing ndi kutulutsa mawu kumagwira ntchito. Ubwino womasulira ndi kuchepetsa zovuta za subtitle zimatengera mtundu wa AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Khazikitsani sitepe yobwereranso. Sankhani nthawi yobwezera ndi kubweza. Kwa oyamba kumene, njira yabwino kwambiri ndi sekondi imodzi.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Khazikitsani sitepe yobwereranso. Sankhani nthawi yobwerera m'mbuyo ndikupita patsogolo. Kwa oyamba kumene, njira yabwino kwambiri ndi sekondi imodzi.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Momwe mungaphunzitsire</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Sewerani kanema aliyense m'chinenero chanu chomwe mumakonda.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Dinani paliponse palemba pawebusaiti kapena m'buku. Pulogalamuyi iwerenga mawu oyamba m'chinenero chanu.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Yatsani mawu ang'onoang'ono oyamba ndi achiwiri pasewerera lanu la YouTube, dikirani masekondi angapo mpaka mawu olankhula chilankhulo china ayambike.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Yesani kunena mawuwa mokweza m’chinenero chimene mukuphunzira.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Dinani batani kuti mumve mawuwa m'chinenero china. Fananizani njira yanu ndi njira ya AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Dinani batani lotsatira. Pulogalamuyi iwerenga mawu otsatirawa m'chinenero chanu.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Kenako, onani algorithm yophunzirira chilankhulo china m'buku langa.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

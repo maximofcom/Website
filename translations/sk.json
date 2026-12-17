@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Viac o aplikácii</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Hlavné problémy pri učení</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikácia rieši hlavné problémy pri učení sa cudzích jazykov:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Príliš veľa zbytočných slov. Keď sa začnete učiť, musíte počuť a ​​používať iba 100 – 300 najbežnejších slov. Ale v bežnom živote počujete celý cudzí jazyk naraz. Z tohto dôvodu sa učíte pomaly. 70–80 % slov nie je na začiatku potrebných – narúšajú zapamätanie si dôležitých slov. Naša aplikácia odstraňuje zbytočné slová z cudzej reči.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Príliš veľa zbytočných cudzích slov. Na začiatku učenia musíte počuť a ​​hovoriť iba 100 – 300 najbežnejších cudzích slov. Na začiatku nie je potrebných 70 – 80 % slov – bránia vám stať sa rodeným hovorcom cudzieho jazyka. Táto aplikácia odstraňuje nepotrebné slová z cudzej reči.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Je ťažké nájsť zaujímavé texty. Je ťažké nájsť knihy a webové stránky v jazyku, ktorý sa učíte. V tejto aplikácii môžete počúvať akékoľvek knihy a stránky. Môžu byť dokonca napísané v treťom jazyku, ktorý vôbec nepoznáte.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Je ťažké nájsť zaujímavé knihy a webové stránky v jazyku, ktorý sa učíte. V tejto aplikácii môžete počúvať, čítať knihy, webové stránky vo svojom rodnom jazyku a cudzom jazyku, ktorý sa učíte, aj keď sú napísané v akomkoľvek inom cudzom jazyku.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Pohodlné trénovať na cestách. Reč si najlepšie precvičíte počas chôdze alebo cestou do práce. Aby ste sa vyhli pozeraniu na obrazovku, môžete aplikáciu ovládať pomocou tlačidiel na slúchadlách, telefóne, Bluetooth myši, diaľkovom ovládači alebo joysticku.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Cudziu reč je najlepšie precvičovať pri chôdzi, športovaní, či cestou do práce. Aby ste sa vyhli pozeraniu na obrazovku, môžete aplikáciu ovládať pomocou tlačidiel na slúchadlách, telefóne, Bluetooth myši, diaľkovom ovládači alebo joysticku.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Môžete súčasne počúvať hudbu a správy.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Príprava na prácu</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Ako používať aplikáciu</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Vyberte veľkosť slovníka. Uveďte, koľko slov chcete trénovať. Napríklad 100 – 300 slov. Nezabudnite si zapnúť preklad AI. Bez neho sa zaobíde bežný prekladač (Google alebo Bing), ktorý si nevie zjednodušiť text.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Vyberte veľkosť slovníka. Uveďte, koľko cudzích slov potrebujete na začiatok, napríklad 10-300 cudzích slov. Čím menej, tým viac sa AI bude snažiť zjednodušiť zložitosť textu. Nezabudnite v aplikácii povoliť preklad AI. Bez neho sa zaobíde bežný prekladač (Google alebo Bing), ktorý nevie znížiť zložitosť cudzieho textu. Kvalita prekladu a zníženie zložitosti textu vo veľkej miere závisí od modelu AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Vyberte dĺžku frázy. Zadajte minimum a maximum slov, ktoré aplikácia prečíta naraz. Na začiatok je lepšie vybrať 2-5 slov (alebo hieroglyfov).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Vyberte jazyky. Uveďte svoj rodný jazyk a cudzí jazyk, ktorý študujete.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Vyberte si pohodlný spôsob, ako sa naučiť cudzí jazyk:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Nastavte ovládacie prvky. Priraďte potiahnutia alebo tlačidlá na telefóne a slúchadlách pre dve akcie: vyslovte aktuálnu frázu v cudzom jazyku; prejdite na ďalšiu frázu a vyslovte ju vo svojom rodnom jazyku (toto je najlepší spôsob, ako si to precvičiť).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ak sedíte v metre, potom je pre vás vhodný režim „Simultánny tlmočník“. Pri čítaní vo svojom rodnom jazyku si šepkáte zaujímavé úryvky textu do cudzieho jazyka a počúvate, ako ho umelá inteligencia Google preložila a vyjadrila do cudzieho jazyka.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ako trénovať</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ak chodíte do práce, potom je pre vás vhodný režim „Chôdza s vypnutou obrazovkou“. Kliknete na text, kde začať a vypnete obrazovku, aby ste šetrili batériu. Vypočujete si vetu vo svojom rodnom jazyku, pokúsite sa vetu povedať šeptom alebo nahlas v cudzom jazyku a vypočujete si hlasový preklad z Google AI. Ak nerozumiete možnosti prekladu hlasu z Google-AI, stlačte tlačidlo opakovania. Ak vás už ponuka nezaujíma, stlačením klávesu sa presuniete na ďalšiu ponuku.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kliknite kdekoľvek v texte na webovej stránke alebo v knihe. Aplikácia prečíta prvú frázu vo vašom rodnom jazyku.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Skúste túto frázu vysloviť nahlas v jazyku, ktorý sa učíte.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kliknutím na tlačidlo si túto frázu vypočujete v cudzom jazyku. Porovnajte svoju možnosť s možnosťou AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kliknite na ďalšie tlačidlo. Aplikácia prečíta ďalšiu frázu vo vašom rodnom jazyku.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Funkcie aplikácie</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Otvára stránky na kartách a súboroch zo zariadenia (FB2, EPUB, DOCX, TXT a archívy).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Číta text v rodnom a cudzom jazyku rôznou rýchlosťou. Cudziu reč môžete spomaliť, aby ste jej lepšie porozumeli.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Prekladá text pomocou vstavaných prekladačov alebo pomocou AI podľa vášho výberu.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Podporuje služby kompatibilné s OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Funguje na pozadí. Môžete vypnúť obrazovku, čítanie a správa textu bude pokračovať.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Podporuje ovládanie akýchkoľvek tlačidiel: na telefóne, Bluetooth myši, diaľkovom ovládači alebo klávesnici.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Prečítajte si viac o tréningu hovorenia na webovej stránke.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Viac o aplikácii</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Táto aplikácia rieši hlavné problémy pri učení sa jazykov.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Hlavné problémy pri učení sa jazykov</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Na začiatku tréningu by mal človek počuť len 100–300 najbežnejších slov. Ale v bežnej reči sú počuť všetky slová cudzieho jazyka. Z tohto dôvodu je učenie veľmi pomalé. Na začiatku nie je potrebných 70 – 80 % slov. Zasahujú len do zapamätania si hlavných slov. Preto naša aplikácia odstraňuje zbytočné slová z reči.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Na začiatku učenia by mal človek počuť len 100 – 300 najbežnejších slov cudzieho jazyka. Ale keď sa učíte prostredníctvom filmov a televíznych seriálov, počujete celý cudzí jazyk, preto sa učíte pomaly. Na začiatku nie je potrebných 70 – 80 % cudzích slov; bránia vám stať sa rodeným hovorcom cudzieho jazyka. Táto aplikácia odstraňuje nepotrebné slová z cudzej reči.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Existujú vzdelávacie videá, kde zaznejú iba jednoduché slová. Ale sú veľmi nudné a ľudia prestávajú študovať. Stále môžete nájsť zaujímavé vzdelávacie videá pre päť najpopulárnejších jazykov na svete. Pre iné jazyky je to takmer nemožné. Ľudia sa však chcú učiť jazyky z akéhokoľvek druhu videa, napríklad z tých, ktoré sledujú každý deň.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Existujú videá, kde počujú iba jednoduché cudzie slová, napríklad kreslené rozprávky pre deti, ale to je veľmi nudné. Môžete nájsť zaujímavé videá pre päť najpopulárnejších jazykov na svete, ale pre ostatné jazyky je to takmer nemožné. Táto aplikácia jednoducho poskytuje komentáre k videám v cudzom jazyku, ktorý sa učíte a ktorý sledujete každý deň.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Príprava</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Ako používať aplikáciu.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Vyberte veľkosť slovníka. Uveďte, koľko slov chcete trénovať. Napríklad od 100 do 300 slov.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Povoliť preklad AI. Toto je nevyhnutné. Bez AI bude fungovať bežný preklad a hlasové ovládanie od Google alebo Bingu.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Vyberte počiatočnú veľkosť cudzieho slovníka. Uveďte, koľko cudzích slov potrebujete na začiatok, napríklad 10-300 cudzích slov. Čím menej, tým viac sa AI bude snažiť zjednodušiť zložitosť titulkov.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Vyberte jazyky. Uveďte svoj rodný jazyk a jazyk, ktorý študujete.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Vyberte si svoj rodný jazyk a cudzí jazyk, ktorý študujete.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Povoľte preklad AI, inak bude fungovať bežný preklad Google-Bing a komentár. Kvalita prekladu a zníženie zložitosti titulkov vo veľkej miere závisí od modelu AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Nastavte krok pretáčania. Vyberte čas pretáčania dozadu a dopredu. Pre začiatočníkov je najlepšou možnosťou 1 sekunda.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Nastavte krok vzad. Vyberte čas na pretáčanie dozadu a dopredu. Pre začiatočníkov je najlepšou možnosťou 1 sekunda.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ako trénovať</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Prehrajte si akékoľvek video vo svojom rodnom jazyku, ktoré sa vám páči.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kliknite kdekoľvek v texte na webovej stránke alebo v knihe. Aplikácia prečíta prvú frázu vo vašom rodnom jazyku.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Zapnite prvé a druhé titulky na svojom prehrávači YouTube a počkajte niekoľko sekúnd, kým sa spustí hlasový prejav v cudzom jazyku.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Skúste túto frázu vysloviť nahlas v jazyku, ktorý sa učíte.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kliknutím na tlačidlo si túto frázu vypočujete v cudzom jazyku. Porovnajte svoju možnosť s možnosťou AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kliknite na ďalšie tlačidlo. Aplikácia prečíta ďalšiu frázu vo vašom rodnom jazyku.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Ďalej si pozrite algoritmus na učenie sa cudzieho jazyka v mojej knihe.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

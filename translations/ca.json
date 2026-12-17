@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Més informació sobre l'aplicació</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Els principals problemes en l'aprenentatge</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>L'aplicació resol els principals problemes en l'aprenentatge de llengües estrangeres:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Massa paraules innecessàries. Quan comenceu a aprendre, només cal que escolteu i utilitzeu les 100-300 paraules més habituals. Però a la vida normal, escoltes tota la llengua estrangera alhora. Per això, aprens lentament. El 70-80% de les paraules no són necessàries al principi; interfereixen amb el record de paraules importants. La nostra aplicació elimina les paraules innecessàries de la parla estrangera.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Massa paraules estrangeres innecessàries. Al principi de l'aprenentatge, només cal escoltar i parlar les 100-300 paraules estrangeres més habituals. Al principi, el 70-80% de les paraules no són necessàries: impedeixen convertir-se en parlant nadiu d'una llengua estrangera. Aquesta aplicació elimina les paraules innecessàries de la parla estrangera.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>És difícil trobar textos interessants. És difícil trobar llibres i llocs web en l'idioma que estàs aprenent. En aquesta aplicació podeu escoltar qualsevol llibre i lloc. Fins i tot es poden escriure en una tercera llengua que no coneixes gens.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>És difícil trobar llibres i llocs web interessants en l'idioma que aprens. En aquesta aplicació pots escoltar, llegir llibres, llocs web en la teva llengua materna i la llengua estrangera que estàs aprenent, encara que estiguin escrits en qualsevol altra llengua estrangera.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Convenient per entrenar sobre la marxa. La millor manera de practicar la parla és caminant o de camí a la feina. Per evitar mirar la pantalla, podeu controlar l'aplicació mitjançant els botons dels auriculars, el telèfon, el ratolí Bluetooth, el comandament a distància o el joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>El millor és practicar la parla estrangera mentre camineu, practiqueu esport o de camí a la feina. Per evitar mirar la pantalla, podeu controlar l'aplicació mitjançant els botons dels auriculars, el telèfon, el ratolí Bluetooth, el comandament a distància o el joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Podeu escoltar música i notícies simultàniament.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Preparant-se per a la feina</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Com utilitzar l'aplicació</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Seleccioneu la mida del diccionari. Indica quantes paraules vols entrenar. Per exemple, de 100 a 300 paraules. Assegureu-vos d'activar la traducció d'IA. Sense ell, funcionarà un traductor habitual (Google o Bing), que no sap simplificar el text.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Seleccioneu la mida del diccionari. Indiqueu quantes paraules estrangeres necessiteu per començar, per exemple, 10-300 paraules estrangeres. Com menys, més la IA intentarà simplificar la complexitat del text. Assegureu-vos d'activar la traducció d'IA a l'aplicació. Sense ell, funcionarà un traductor habitual (Google o Bing), que no sap com reduir la complexitat d'un text estranger. La qualitat de la traducció i la reducció de la complexitat del text depèn en gran mesura del model d'IA.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Seleccioneu la longitud de la frase. Especifiqueu les paraules mínimes i màximes que l'aplicació llegirà alhora. Per començar, és millor triar 2-5 paraules (o jeroglífics).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Seleccioneu idiomes. Indica la teva llengua materna i la llengua estrangera que estàs estudiant.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Trieu una manera convenient d'aprendre una llengua estrangera:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Configura els controls. Assigneu lliscars o botons al telèfon i als auriculars per a dues accions: pronunciar la frase actual en un idioma estranger; passa a la frase següent i veu-la en la teva llengua materna (aquesta és la millor manera de practicar).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Si esteu asseguts al metro, el mode \"Intèrpret simultani\" és adequat per a vosaltres. Mentre llegeixes en la teva llengua materna, xiuxiuegeu fragments de text interessants en una llengua estrangera i escolteu com l'IA de Google el tradueix i l'expressa a una llengua estrangera.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Com entrenar</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Si aneu a la feina, el mode \"Camina amb la pantalla apagada\" és adequat per a tu. Feu clic al text on començar i apagueu la pantalla per estalviar bateria. Escolteu una frase en la vostra llengua materna, intenteu dir la frase en un xiuxiueig o en veu alta en un idioma estranger i escolteu la traducció en off de Google AI. Si no enteneu l'opció de traducció de veu en off de Google-AI, premeu la tecla de repetició. Si ja no esteu interessats en una oferta, premeu la tecla per passar a l'oferta següent.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Feu clic a qualsevol part del text d'un lloc web o d'un llibre. L'aplicació llegirà la primera frase en la vostra llengua materna.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Prova de dir aquesta frase en veu alta en l'idioma que estàs aprenent.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Feu clic al botó per escoltar aquesta frase en un idioma estranger. Compareu la vostra opció amb l'opció de l'IA.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Feu clic al botó següent. L'aplicació llegirà la següent frase en la vostra llengua materna.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Característiques de l'aplicació</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Obre llocs en pestanyes i fitxers des del dispositiu (FB2, EPUB, DOCX, TXT i arxius).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Llegeix text en llengües natives i estrangeres a diferents velocitats. Podeu frenar la parla estrangera per entendre-la millor.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Tradueix text mitjançant traductors integrats o mitjançant la IA de la vostra elecció.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Admet serveis compatibles amb OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Treballs en segon pla. Podeu apagar la pantalla, la lectura i la gestió de textos continuaran.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Admet el control de qualsevol botó: al telèfon, ratolí Bluetooth, comandament a distància o teclat.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Llegiu més sobre la formació de parla al lloc web.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Més informació sobre l'aplicació</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aquesta aplicació resol els principals problemes en l'aprenentatge d'idiomes.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Els principals problemes en l'aprenentatge de llengües</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Al començament de l'entrenament, una persona hauria d'escoltar només les 100-300 paraules més habituals. Però en la parla normal s'escolten totes les paraules d'una llengua estrangera. Per això, l'aprenentatge és molt lent. Al principi, el 70-80% de les paraules no són necessàries. Només interfereixen en recordar les paraules principals. Per tant, la nostra aplicació elimina les paraules innecessàries de la parla.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Al principi de l'aprenentatge, una persona hauria d'escoltar només les 100-300 paraules més comunes d'una llengua estrangera. Però quan s'aprèn a través de pel·lícules i sèries de televisió, escoltes tota la llengua estrangera, per això s'aprèn lentament. Al principi, el 70-80% de les paraules estrangeres no són necessàries; impedeixen convertir-te en parlant nadiu d'una llengua estrangera. Aquesta aplicació elimina les paraules innecessàries de la parla estrangera.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Hi ha vídeos educatius on només s'escolten paraules senzilles. Però són molt avorrits i la gent deixa d'estudiar. Encara podeu trobar vídeos educatius interessants per als cinc idiomes més populars del món. Per a altres idiomes això és gairebé impossible. Però la gent vol aprendre idiomes a partir de qualsevol tipus de vídeo, com els que veuen cada dia.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Hi ha vídeos on només s'escolten paraules estrangeres simples, per exemple, dibuixos animats per a nens, però això és molt avorrit. Podeu trobar vídeos interessants per als cinc idiomes més populars del món, però per a altres idiomes és gairebé impossible. Aquesta aplicació només proporciona veus en off a vídeos en l'idioma estranger que esteu aprenent i que mireu cada dia.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Preparació</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Com utilitzar l'aplicació.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Seleccioneu la mida del diccionari. Indica quantes paraules vols entrenar. Per exemple, de 100 a 300 paraules.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Activa la traducció d'IA. Això és imprescindible. Sense IA, la traducció habitual i l'actuació de veu de Google o Bing funcionaran.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Seleccioneu la mida inicial del diccionari estranger. Indiqueu quantes paraules estrangeres necessiteu per començar, per exemple, 10-300 paraules estrangeres. Com menys, més la IA intentarà simplificar la complexitat dels subtítols.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Seleccioneu idiomes. Si us plau, indiqueu la vostra llengua materna i la llengua que esteu estudiant.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Seleccioneu la vostra llengua materna i la llengua estrangera que esteu estudiant.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Activeu la traducció d'IA; en cas contrari, la traducció i la veu en off de Google-Bing regulars funcionaran. La qualitat de la traducció i la reducció de la complexitat dels subtítols depèn molt del model d'IA.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Estableix el pas de rebobinat. Seleccioneu el temps de retrocés i avançament. Per als principiants, la millor opció és 1 segon.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Estableix el pas de rebobinat. Seleccioneu el temps per rebobinar i avançar ràpidament. Per als principiants, la millor opció és 1 segon.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Com entrenar</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Reprodueix qualsevol vídeo en la teva llengua materna que t'agradi.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Feu clic a qualsevol part del text d'un lloc web o d'un llibre. L'aplicació llegirà la primera frase en la vostra llengua materna.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Activeu el primer i el segon subtítols al vostre reproductor de YouTube, espereu uns segons fins que comenci la veu que actua en un idioma estranger.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Prova de dir aquesta frase en veu alta en l'idioma que estàs aprenent.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Feu clic al botó per escoltar aquesta frase en un idioma estranger. Compareu la vostra opció amb l'opció de l'IA.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Feu clic al botó següent. L'aplicació llegirà la següent frase en la vostra llengua materna.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>A continuació, vegeu l'algorisme per aprendre una llengua estrangera al meu llibre.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

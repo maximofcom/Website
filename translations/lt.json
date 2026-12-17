@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Daugiau apie programą</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Pagrindinės mokymosi problemos</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Programa išsprendžia pagrindines užsienio kalbų mokymosi problemas:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Per daug nereikalingų žodžių. Pradėjus mokytis, tereikia išgirsti ir vartoti 100–300 dažniausiai pasitaikančių žodžių. Tačiau įprastame gyvenime iš karto girdi visą užsienio kalbą. Dėl šios priežasties jūs mokotės lėtai. 70–80% žodžių pradžioje nereikia – jie trukdo įsiminti svarbius žodžius. Mūsų programa pašalina nereikalingus žodžius iš užsienio kalbos.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Per daug nereikalingų svetimžodžių. Mokymosi pradžioje reikia išgirsti ir kalbėti tik 100–300 dažniausiai pasitaikančių svetimžodžių. Pradžioje 70-80% žodžių nereikia – jie trukdo tapti gimtąja užsienio kalba. Ši programa pašalina nereikalingus žodžius iš užsienio kalbos.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Sunku rasti įdomių tekstų. Sunku rasti knygų ir svetainių ta kalba, kurią mokaisi. Šioje programoje galite klausytis bet kokių knygų ir svetainių. Jie netgi gali būti parašyti trečiąja kalba, kurios visiškai nemokate.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Sunku rasti įdomių knygų ir svetainių ta kalba, kurią mokaisi. Šioje programoje galite klausytis, skaityti knygas, svetaines savo gimtąja kalba ir užsienio kalba, kurią mokate, net jei jie parašyti bet kuria kita užsienio kalba.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Patogu treniruotis keliaujant. Geriausias būdas lavinti kalbą yra einant arba pakeliui į darbą. Kad nežiūrėtumėte į ekraną, programą galite valdyti naudodami ausinių, telefono, Bluetooth pelės, nuotolinio valdymo pulto ar vairasvirtės mygtukus.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Geriausia užsienietišką kalbą praktikuoti vaikštant, sportuojant ar pakeliui į darbą. Kad nežiūrėtumėte į ekraną, programą galite valdyti naudodami ausinių, telefono, Bluetooth pelės, nuotolinio valdymo pulto ar vairasvirtės mygtukus.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Vienu metu galite klausytis muzikos ir naujienų.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Pasiruošimas darbui</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Kaip naudotis programa</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Pasirinkite žodyno dydį. Nurodykite, kiek žodžių norite išmokyti. Pavyzdžiui, 100–300 žodžių. Būtinai įjunkite AI vertimą. Be jo dirbs įprastas vertėjas (Google arba Bing), kuris nemoka supaprastinti teksto.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Pasirinkite žodyno dydį. Nurodykite, kiek svetimžodžių reikia pradėti, pavyzdžiui, 10-300 svetimžodžių. Kuo mažiau, tuo labiau AI stengsis supaprastinti teksto sudėtingumą. Programoje būtinai įgalinkite AI vertimą. Be jo dirbs įprastas vertėjas (Google arba Bing), kuris nežino, kaip sumažinti svetimo teksto sudėtingumą. Vertimo kokybė ir teksto sudėtingumo mažinimas labai priklauso nuo AI modelio.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Pasirinkite frazės ilgį. Nurodykite mažiausią ir didžiausią žodžių skaičių, kuriuos programa skaitys vienu metu. Pirmiausia geriau pasirinkti 2–5 žodžius (arba hieroglifus).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Pasirinkite kalbas. Nurodykite savo gimtąją kalbą ir užsienio kalbą, kurią mokate.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Pasirinkite patogų būdą mokytis užsienio kalbos:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Nustatykite valdiklius. Telefone ir ausinėse priskirkite perbraukimus arba mygtukus dviem veiksmams: įgarsinkite esamą frazę užsienio kalba; pereikite prie kitos frazės ir išsakykite ją savo gimtąja kalba (tai geriausias būdas praktikuotis).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Jei sėdite metro, jums tinka „Sinchroninio vertėjo“ režimas. Skaitydami savo gimtąja kalba šnabždėsite įdomius teksto fragmentus į užsienio kalbą ir klausotės, kaip Google AI išvertė ir įgarsino jį į užsienio kalbą.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kaip treniruotis</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Jei einate į darbą, jums tinka režimas „Vaikšto išjungus ekraną“. Spustelėsite tekstą, kur pradėti, ir išjunkite ekraną, kad taupytumėte akumuliatorių. Klausote sakinio savo gimtąja kalba, bandote pasakyti sakinį pašnibždomis arba garsiai užsienio kalba ir klausote „Google AI“ vertimo balsu. Jei nesuprantate „Google-AI“ vertimo balsu parinkties, paspauskite kartojimo klavišą. Jei pasiūlymas jūsų nebedomina, paspauskite mygtuką, kad pereitumėte prie kito pasiūlymo.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Spustelėkite bet kurią teksto vietą svetainėje arba knygoje. Programa perskaitys pirmąją frazę jūsų gimtąja kalba.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Pabandykite garsiai pasakyti šią frazę ta kalba, kurią mokate.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Spustelėkite mygtuką, kad išgirstumėte šią frazę užsienio kalba. Palyginkite savo pasirinkimą su AI parinktimi.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Spustelėkite kitą mygtuką. Programa skaitys kitą frazę jūsų gimtąja kalba.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Taikymo ypatybės</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Atidaro svetaines skirtukuose ir failuose iš įrenginio (FB2, EPUB, DOCX, TXT ir archyvai).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Skaito tekstą gimtąja ir užsienio kalbomis skirtingu greičiu. Galite sulėtinti užsienio kalbą, kad ją geriau suprastumėte.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Verčia tekstą naudodami integruotus vertėjus arba jūsų pasirinktą AI.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Palaiko su OpenAI suderinamas paslaugas: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Veikia fone. Galite išjungti ekraną, skaitymas ir teksto valdymas bus tęsiamas.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Palaiko bet kokių mygtukų valdymą: telefono, Bluetooth pelės, nuotolinio valdymo pulto ar klaviatūros.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Daugiau apie kalbėjimo mokymus skaitykite svetainėje.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Daugiau apie programą</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ši programa išsprendžia pagrindines kalbų mokymosi problemas.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Pagrindinės problemos mokantis kalbų</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Treniruotės pradžioje žmogus turėtų išgirsti tik 100–300 dažniausiai pasitaikančių žodžių. Tačiau įprastoje kalboje girdimi visi svetimos kalbos žodžiai. Dėl šios priežasties mokymasis vyksta labai lėtai. Pradžioje 70–80% žodžių nereikia. Jie tik trukdo prisiminti pagrindinius žodžius. Todėl mūsų programa pašalina nereikalingus žodžius iš kalbos.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Mokymosi pradžioje žmogus turėtų išgirsti tik 100–300 dažniausiai pasitaikančių užsienio kalbos žodžių. Bet mokydamasis per filmus ir serialus, girdi visą užsienio kalbą, todėl mokaisi lėtai. Pradžioje 70–80% svetimžodžių nereikia; jie neleidžia jums tapti gimtąja užsienio kalba. Ši programa pašalina nereikalingus žodžius iš užsienio kalbos.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Yra mokomųjų filmukų, kuriuose girdimi tik paprasti žodžiai. Bet jie labai nuobodūs, ir žmonės meta studijas. Vis dar galite rasti įdomių mokomųjų vaizdo įrašų penkioms populiariausioms pasaulio kalboms. Kitoms kalboms tai beveik neįmanoma. Tačiau žmonės nori mokytis kalbų iš bet kokių vaizdo įrašų, pavyzdžiui, tų, kuriuos žiūri kasdien.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Yra vaizdo įrašų, kuriuose girdimi tik paprasti svetimžodžiai, pavyzdžiui, animaciniai filmai vaikams, bet tai labai nuobodu. Galite rasti įdomių vaizdo įrašų penkioms populiariausioms pasaulio kalboms, tačiau kitomis kalbomis tai beveik neįmanoma. Ši programa tiesiog pateikia vaizdo įrašų, kuriuos mokate užsienio kalba, ir kuriuos žiūrite kiekvieną dieną, balso perrašymus.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Pasiruošimas</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Kaip naudotis programa.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Pasirinkite žodyno dydį. Nurodykite, kiek žodžių norite išmokyti. Pavyzdžiui, nuo 100 iki 300 žodžių.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Įgalinti AI vertimą. Tai būtina. Be AI veiks įprastas „Google“ ar „Bing“ vertimas ir balso funkcija.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Pasirinkite pradinį užsienio žodyno dydį. Nurodykite, kiek svetimžodžių reikia pradėti, pavyzdžiui, 10-300 svetimžodžių. Kuo mažiau, tuo labiau AI stengsis supaprastinti subtitrų sudėtingumą.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Pasirinkite kalbas. Nurodykite savo gimtąją kalbą ir kalbą, kurios mokotės.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Pasirinkite savo gimtąją kalbą ir užsienio kalbą, kurios mokotės.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Įgalinkite AI vertimą, kitaip veiks įprastas „Google-Bing“ vertimas ir balso perdavimas. Vertimo kokybė ir subtitrų sudėtingumo mažinimas labai priklauso nuo AI modelio.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Nustatykite atsukimo žingsnį. Pasirinkite atsukimo atgal ir pirmyn laiką. Pradedantiesiems geriausias variantas yra 1 sekundė.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Nustatykite atsukimo žingsnį. Pasirinkite laiką, kurį norite atsukti atgal ir pirmyn. Pradedantiesiems geriausias variantas yra 1 sekundė.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kaip treniruotis</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Leiskite bet kokį vaizdo įrašą savo gimtąja kalba, kuri jums patinka.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Spustelėkite bet kurią teksto vietą svetainėje arba knygoje. Programa perskaitys pirmąją frazę jūsų gimtąja kalba.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>„YouTube“ grotuve įjunkite pirmąjį ir antrąjį subtitrus, palaukite kelias sekundes, kol prasidės balsas, veikiantis užsienio kalba.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Pabandykite garsiai pasakyti šią frazę ta kalba, kurią mokate.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Spustelėkite mygtuką, kad išgirstumėte šią frazę užsienio kalba. Palyginkite savo pasirinkimą su AI parinktimi.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Spustelėkite kitą mygtuką. Programa skaitys kitą frazę jūsų gimtąja kalba.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Tada žiūrėkite užsienio kalbos mokymosi algoritmą mano knygoje.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

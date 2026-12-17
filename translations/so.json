@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Wax badan oo ku saabsan codsiga</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Dhibaatooyinka ugu waaweyn ee waxbarashada</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Codsigu wuxuu xalliyaa dhibaatooyinka ugu waaweyn ee barashada luqadaha ajnabiga ah:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Erayo badan oo aan loo baahnayn Markaad bilowdo barashada, waxaad u baahan tahay oo kaliya inaad maqasho oo aad isticmaasho 100-300 kelmadood ee ugu caansan. Laakiin nolosha caadiga ah, waxaad maqashaa afka qalaad oo dhan hal mar. Taas awgeed, si tartiib ah ayaad wax u baranaysaa. 70-80% ereyada looma baahna bilowga - waxay farageliyaan xusuusta erayada muhiimka ah. Codsigayagu wuxuu ka saarayaa ereyada aan loo baahnayn hadalka qalaad.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Ereyo shisheeye oo aad u badan oo aan loo baahnayn. Bilowga waxbarashada, waxaad u baahan tahay inaad maqasho oo aad ku hadasho 100-300 oo kelmadood oo ajnabi ah oo caadi ah. Bilawga, 70-80% ereyada looma baahna - waxay kaa horjoogsanayaan inaad noqoto qof ku hadla af qalaad. Codsigan wuxuu ka saarayaa ereyada aan loo baahnayn hadalka qalaad.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Way adag tahay in la helo qoraallo xiiso leh. Way adag tahay in la helo buugaag iyo mareegaha internetka ee luqadda aad baraneyso. Codsigan waxaad ku dhageysan kartaa buug kasta iyo goob kasta. Xataa waxaa lagu qori karaa luqad saddexaad oo aadan aqoonba.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Way adag tahay inaad ka hesho buugaag iyo mareegaha xiisaha leh ee luqadda aad baraneyso. Codsigan waxa aad ku dhegaysan kartaa, ku akhrin kartaa buugaag, mareegaha afkaaga hooyo iyo afka qalaad ee aad baranayso, xataa haddii ay ku qoran yihiin af kale oo qalaad.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Ku habboon in lagu tababaro socodka. Sida ugu fiican ee hadalka loogu celceliyo waa markaad socoto ama jidka shaqada. Si aad isaga ilaaliso in aad eegto shaashadda, waxa aad koontarooli kartaa arjiga adiga oo isticmaalaya badhamada dhegaha-dhegahaaga, taleefankaaga, mouse-ka Bluetooth-ka, kontoroolka fog-fog ama joystick-ga.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Way fiicantahay in lagu celceliyo hadalka qalaad marka aad socoto, ciyaareyso ciyaaraha, ama jidka shaqada. Si aad isaga ilaaliso in aad eegto shaashadda, waxa aad koontarooli kartaa arjiga adiga oo isticmaalaya badhamada dhegaha-dhegahaaga, taleefankaaga, mouse-ka Bluetooth-ka, kontoroolka fog-fog ama joystick-ga.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Waxaad isku mar dhageysan kartaa muusig iyo warar.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>U diyaargarowga shaqada</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Sida loo isticmaalo codsiga</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Dooro cabbirka qaamuuska. Tilmaan inta kelmadood ee aad rabto inaad ku tababarto. Tusaale ahaan, 100-300 eray. Hubi inaad shido tarjumaada AI. La'aanteed, turjumaan joogto ah (Google ama Bing) ayaa shaqayn doona, kaas oo aan garanayn sida loo fududeeyo qoraalka.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Dooro cabbirka qaamuuska. Tilmaan inta eray ee qalaad ee aad u baahan tahay si aad u bilowdo, tusaale ahaan, 10-300 oo erey qalaad. Inta yar, inta badan AI waxay isku dayi doontaa inay fududayso kakanaanta qoraalka. Hubi inaad karti u geliso tarjumaada AI codsiga. La'aanteed, turjumaan joogto ah (Google ama Bing) ayaa shaqayn doona, kaas oo aan garanayn sida loo yareeyo kakanaanta qoraalka shisheeye. Tayada tarjumaada iyo dhimista kakanaanta qoraalka waxay si weyn ugu xiran tahay qaabka AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Dooro dhererka weedha Sheeg erayada ugu yar iyo kuwa ugu badan ee codsigu hal mar akhrin doono. Si aad u bilawdo, waxa fiican inaad doorato 2-5 kelmadood (ama hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Dooro luqado Tilmaan afkaaga hooyo iyo afka qalaad ee aad baranayso.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Dooro hab ku habboon oo aad ku baran karto luqad shisheeye:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Samee kontaroolada U qoondee xabagta ama badhamada teleefankaaga iyo taleefoonnada gacanta laba fal: ku dhawaaq kelmada hadda jirta luqad qalaad; U gudub odhaahda xigta oo ku hadal afkaaga hooyo (tani waa habka ugu fiican ee lagu dhaqmo).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Haddii aad ku fadhido tareenka dhulka hoostiisa mara, markaa qaabka \"Turjubaan isku mid ah\" ayaa adiga kugu habboon. Markaad wax ku akhrinayso luqadaada hooyo, waxaad si hoose ugu faqaysaa qaybo xiiso leh oo qoraal ah oo u dhigaya luqad qalaad oo aad dhegaysato sida Google AI u turjumay oo ugu codeeyo luqad qalaad.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Sida loo tababaro</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Haddii aad shaqo tagto, markaa habka \"Socodka shaashadda oo maqan\" ayaa kugu habboon adiga. Waxaad gujisaa qoraalka meesha laga bilaabayo oo dami shaashadda si aad u badbaadiso batteriga. Waxaad ku dhegaysataa jumlada afkaaga hooyo, isku day inaad jumlada si hoose ugu sheegto ama aad kor ugu sheegto af qalaad, oo aad dhegaysato turjumaadda cod-dhaafka ah ee Google AI. Haddii aadan fahmin doorashada turjumaada cod-dhaafka ah ee Google-AI, dabadeed taabo furaha ku celiska. Haddii aadan xiisaynaynin wax soo jeedin, taabo furaha si aad ugu guurto soo jeedinta xigta.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Guji meel kasta oo qoraalka ka mid ah bogga internetka ama buug. Appku waxa uu ku akhriyi doonaa kelmada koowaad ee afkaaga hooyo.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Isku day inaad odhaahdan kor ugu sheegto luqadda aad baranayso.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Guji badhanka si aad u maqasho weedhan oo af qalaad ku jirta. Is barbar dhig doorashadaada iyo doorashada AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Guji badhanka xiga Appku wuxuu ku akhrin doonaa kelmada xigta ee afkaaga hooyo.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Astaamaha codsiga</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Wuxuu furayaa goobaha tabs iyo faylalka qalabka (FB2, EPUB, DOCX, TXT iyo kaydka).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Wuxuu ku akhriyaa qoraalka luqadaha hooyo iyo kuwa ajnabiga ah xawaare kala duwan. Waxaad hoos u dhigi kartaa hadalka qalaad si aad si fiican u fahanto.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Wuxuu ku turjumayaa qoraalka turjumaano ku dhex jira ama AI aad dooratay.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Waxay taageertaa adeegyada ku habboon OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Ka shaqeeya gadaal. Waxaad damin kartaa shaashadda, akhrinta iyo maamulka qoraalka ayaa sii socon doona.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Waxay taageertaa xakamaynta badhamada kasta: taleefanka, mouse Bluetooth, kontoroolka fog ama kiiboodhka.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Wax badan oo ku saabsan tababarka hadalka ka akhri bogga internetka.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Wax badan oo ku saabsan codsiga</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Codsigan wuxuu xalliyaa dhibaatooyinka ugu waaweyn ee barashada luqadaha.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Dhibaatooyinka ugu waaweyn ee barashada luqadaha</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Bilawga tababarka, qofku waa inuu maqlo kaliya 100-300 ereyada ugu caansan. Laakiin hadalka caadiga ah waxaa la maqlaa dhammaan erayada af qalaad. Taas awgeed, waxbarashadu aad ayay u gaabis u tahay. Bilawga, 70-80% ereyada looma baahna. Kaliya waxay farageliyaan xusuusta erayada muhiimka ah. Sidaa darteed, codsigayagu wuxuu ka saarayaa erayada aan loo baahnayn hadalka.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Bilawga waxbarashada, qofku waa inuu maqlo 100-300 oo kelmadood ee ugu badan ee luqadda qalaad. Laakiin markaad wax ku baranayso filimada iyo taxanaha TV-ga, waxaad maqashaa luqadda qalaad oo dhan, taas aawadeed si tartiib ah ayaad wax u baranaysaa. Bilawga, 70-80% ereyada qalaad looma baahna; waxay kaa ilaalinayaan inaad noqoto qof ku hadla af-qalaad. Codsigan wuxuu ka saarayaa ereyada aan loo baahnayn hadalka qalaad.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Waxaa jira fiidiyowyo waxbarasho oo kaliya laga maqlo ereyo fudud. Laakiin aad bay u caajiseen, dadkuna waxbarashadii way iska daayeen. Waxaad weli ka heli kartaa fiidiyowyo waxbarasho oo xiiso leh oo loogu talagalay shanta luqadood ee ugu caansan adduunka. Luqadaha kale tani waa wax aan macquul aheyn. Laakiin dadku waxay rabaan inay luqadaha ka bartaan nooc kasta oo muuqaal ah, sida kuwa ay daawadaan maalin kasta.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Waxaa jira fiidiyowyo halkaas oo kaliya erayada ajnabiga ah ee fudud la maqlo, tusaale ahaan, kartoonnada carruurta, laakiin tani waa mid caajis ah. Waxaad ka heli kartaa fiidiyowyo xiiso leh shanta luqadood ee ugu caansan adduunka, laakiin luqadaha kale waa wax aan macquul aheyn. Codsigan waxa uu si fudud u siinayaa muuqaalo ku qoran luqadda qalaad ee aad baranayso ee aad daawato maalin kasta.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Diyaarinta</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Sida loo isticmaalo codsiga</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Dooro cabbirka qaamuuska. Tilmaan inta kelmadood ee aad rabto inaad ku tababarto. Tusaale ahaan, laga bilaabo 100 ilaa 300 erey.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Daar tarjumaada AI Tani waa waajib. AI la'aanteed, turjumaada joogtada ah iyo ku shaqaynta codka Google ama Bing ayaa shaqayn doona.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Dooro cabbirka hore ee qaamuuska qalaad. Tilmaan inta eray ee qalaad ee aad u baahan tahay si aad u bilowdo, tusaale ahaan, 10-300 oo erey qalaad. Inta yar, inta badan AI waxay isku dayi doontaa inay fududayso kakanaanta qoraal-hoosaadyada.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Dooro luqado Fadlan sheeg afkaaga hooyo iyo luqadda aad baranayso.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Dooro afkaaga hooyo iyo afka qalaad ee aad baranayso.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Daar tarjumaada AI, haddii kale turjumaada Google-Bing ee joogtada ah iyo cod-bixinta ayaa shaqayn doona. Tayada tarjumaadda iyo dhimista kakanaanta qoraal hoosaadka waxay aad ugu tiirsan tahay qaabka AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Deji talaabada dib u dabaysha Dooro dib-u-celinta iyo wakhtiga soo-celinta. Kuwa bilowga ah, doorashada ugu fiican waa 1 ilbiriqsi.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Deji talaabada dib u dabaysha Dooro wakhtiga aad dib u soo celinayso oo aad hore ugu dheereeyso. Kuwa bilowga ah, doorashada ugu fiican waa 1 ilbiriqsi.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Sida loo tababaro</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Daar fiidyow kasta oo luqadaada hooyo ku qoran oo aad jeceshahay.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Guji meel kasta oo qoraalka ka mid ah bogga internetka ama buug. Appku waxa uu ku akhriyi doonaa kelmada koowaad ee afkaaga hooyo.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Daar qoraal-hoosaadyada koowaad iyo labaad ee cayaaryahanka YouTube-kaaga, sug dhowr ilbiriqsi ilaa inta uu ka billaabanayo cod ku hadlaya luqad qalaad.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Isku day inaad odhaahdan kor ugu sheegto luqadda aad baranayso.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Guji badhanka si aad u maqasho weedhan oo af qalaad ku jirta. Is barbar dhig doorashadaada iyo doorashada AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Guji badhanka xiga Appku wuxuu ku akhrin doonaa kelmada xigta ee afkaaga hooyo.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Marka xigta, ka eeg algorithm-ka barashada luqadda qalaad buuggayga.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

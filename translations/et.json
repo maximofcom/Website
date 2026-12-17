@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Täpsemalt rakendusest</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Peamised probleemid õppimisel</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Rakendus lahendab peamised võõrkeelte õppimise probleemid:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Liiga palju tarbetuid sõnu. Kui hakkate õppima, peate kuulma ja kasutama ainult 100–300 levinumat sõna. Kuid tavaelus kuulete kogu võõrkeelt korraga. Tänu sellele õpid aeglaselt. 70–80% sõnadest pole alguses vaja - need segavad oluliste sõnade meeldejätmist. Meie rakendus eemaldab võõrkeelsest kõnest mittevajalikud sõnad.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Liiga palju tarbetuid võõrsõnu. Õppimise alguses tuleb kuulda ja rääkida vaid 100–300 levinumat võõrsõna. Alguses pole 70–80% sõnadest vaja – need takistavad saamast võõrkeele emakeelena kõnelejaks. See rakendus eemaldab võõrkeelsest kõnest mittevajalikud sõnad.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Huvitavaid tekste on raske leida. Õpitavas keeles raamatuid ja veebisaite on raske leida. Selles rakenduses saate kuulata mis tahes raamatuid ja saite. Neid võib kirjutada isegi kolmandas keeles, mida sa üldse ei oska.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Õpitavas keeles on raske leida huvitavaid raamatuid ja veebisaite. Selles rakenduses saate kuulata, lugeda raamatuid, veebisaite oma emakeeles ja õpitavas võõrkeeles, isegi kui need on kirjutatud mõnes muus võõrkeeles.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Mugav treenida liikvel olles. Parim viis kõne harjutamiseks on kõndides või teel tööle. Ekraanile vaatamise vältimiseks saate rakendust juhtida kõrvaklappide, telefoni, Bluetooth-hiire, kaugjuhtimispuldi või juhtkangi nuppude abil.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Võõrkõnet on kõige parem harjutada kõndides, sportides või teel tööle. Ekraanile vaatamise vältimiseks saate rakendust juhtida kõrvaklappide, telefoni, Bluetooth-hiire, kaugjuhtimispuldi või juhtkangi nuppude abil.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Saate korraga kuulata muusikat ja uudiseid.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Tööks valmistumine</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Kuidas rakendust kasutada</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Valige sõnastiku suurus. Märkige, mitu sõna soovite treenida. Näiteks 100–300 sõna. Kindlasti lülitage AI tõlge sisse. Ilma selleta töötab tavaline tõlkija (Google või Bing), kes ei tea, kuidas teksti lihtsustada.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Valige sõnastiku suurus. Märkige, mitu võõrsõna peate alustama, näiteks 10-300 võõrsõna. Mida vähem, seda rohkem püüab AI teksti keerukust lihtsustada. Lubage rakenduses kindlasti AI tõlge. Ilma selleta töötab tavaline tõlkija (Google või Bing), kes ei tea, kuidas võõrteksti keerukust vähendada. Tõlke kvaliteet ja teksti keerukuse vähendamine sõltub suuresti AI mudelist.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Valige fraasi pikkus. Määrake minimaalsed ja maksimaalsed sõnad, mida rakendus korraga loeb. Alustuseks on parem valida 2–5 sõna (või hieroglüüfi).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Valige keeled. Märkige oma emakeel ja võõrkeel, mida õpite.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Valige mugav viis võõrkeele õppimiseks:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Seadistage juhtnupud. Määrake oma telefonil ja kõrvaklappidel pühkimine või nupud kaheks toiminguks: hääletage praegune fraas võõrkeeles; liikuge järgmise fraasi juurde ja esitage see oma emakeeles (see on parim viis harjutamiseks).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Kui istud metroos, siis sobib sulle režiim “Sünkroontõlk”. Emakeeles lugedes sosistad huvitavaid tekstikatkeid võõrkeelde ja kuulad, kuidas Google AI selle võõrkeelde tõlkis ja häälestas.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kuidas treenida</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Kui lähete tööle, siis sobib teile režiim “Kõnni väljalülitatud ekraaniga”. Klõpsad tekstil, kust alustada ja aku säästmiseks lülitad ekraani välja. Kuulate lauset oma emakeeles, proovite seda lauset võõrkeeles sosinal või valjusti öelda ja kuulate Google AI-st häältõlget. Kui te ei saa Google-AI häältõlkevalikust aru, vajutage kordamisklahvi. Kui te ei ole pakkumisest enam huvitatud, vajutage järgmise pakkumise juurde liikumiseks klahvi.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klõpsake veebisaidil või raamatus tekstis. Rakendus loeb esimese fraasi teie emakeeles.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Proovige see fraas valjusti öelda selles keeles, mida õpite.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Selle fraasi võõrkeeles kuulamiseks klõpsake nuppu. Võrrelge oma valikut tehisintellekti valikuga.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klõpsake nuppu järgmine. Rakendus loeb järgmist fraasi teie emakeeles.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Rakenduse funktsioonid</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Avab saidid seadme vahekaartidel ja failides (FB2, EPUB, DOCX, TXT ja arhiivid).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Loeb ema- ja võõrkeelset teksti erineva kiirusega. Saate võõrkeelset kõnet aeglustada, et seda paremini mõista.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Tõlgib teksti sisseehitatud tõlkijate või teie valitud AI kaudu.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Toetab OpenAI-ga ühilduvaid teenuseid: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Töötab taustal. Saate ekraani välja lülitada, lugemine ja tekstihaldus jätkub.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Toetab mis tahes nuppude juhtimist: telefonil, Bluetooth-hiirel, kaugjuhtimispuldil või klaviatuuril.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Loe kõnekoolituse kohta lähemalt kodulehelt.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Täpsemalt rakendusest</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>See rakendus lahendab peamised keeleõppe probleemid.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Peamised probleemid keelte õppimisel</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Treeningu alguses peaks inimene kuulma ainult 100–300 levinumat sõna. Kuid tavakõnes kõlavad kõik võõrkeelsed sõnad. Seetõttu on õppimine väga aeglane. Alguses pole 70–80% sõnadest vaja. Need segavad ainult peamiste sõnade meeldejätmist. Seetõttu eemaldab meie rakendus kõnest mittevajalikud sõnad.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Õppimise alguses peaks inimene kuulma vaid 100–300 levinumat võõrkeele sõna. Kuid filmide ja teleseriaalide kaudu õppides kuulete kogu võõrkeelt, tänu sellele õpite aeglaselt. Alguses ei ole vaja 70–80% võõrsõnu; need takistavad teil saamast võõrkeele emakeelena kõnelejaks. See rakendus eemaldab võõrkeelsest kõnest mittevajalikud sõnad.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>On õpetlikke videoid, kus kõlavad vaid lihtsad sõnad. Kuid need on väga igavad ja inimesed jätavad õppimise pooleli. Endiselt leiate huvitavaid õppevideoid viie maailma populaarseima keele jaoks. Teiste keelte puhul on see peaaegu võimatu. Kuid inimesed tahavad keeli õppida mis tahes videost, näiteks nendest, mida nad iga päev vaatavad.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>On videoid, kus kõlavad ainult lihtsad võõrsõnad, näiteks multikad lastele, aga see on väga igav. Leiate huvitavaid videoid viie maailma populaarseima keele jaoks, kuid teiste keelte jaoks on see peaaegu võimatu. See rakendus pakub lihtsalt järelkõnesid õpitavas võõrkeeles videotele, mida vaatate iga päev.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Ettevalmistus</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Kuidas rakendust kasutada.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Valige sõnastiku suurus. Märkige, mitu sõna soovite treenida. Näiteks 100 kuni 300 sõna.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Lubage AI tõlge. See on kohustuslik. Ilma tehisintellektita töötab Google'i või Bingi tavaline tõlge ja häälkäsitlus.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Valige võõrsõnastiku esialgne suurus. Märkige, mitu võõrsõna peate alustama, näiteks 10-300 võõrsõna. Mida vähem, seda rohkem püüab AI subtiitrite keerukust lihtsustada.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Valige keeled. Palun märkige oma emakeel ja keel, mida õpite.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Valige oma emakeel ja võõrkeel, mida õpite.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Lubage tehisintellekti tõlge, vastasel juhul toimivad tavaline Google-Bingi tõlge ja häälkõne. Tõlke kvaliteet ja subtiitrite keerukuse vähendamine sõltub suuresti AI-mudelist.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
+      "hash": "2e0eac0e74f0c141",
       "body": "<li>Määrake tagasikerimise samm. Valige tagasi- ja edasikerimise aeg. Algajatele on parim valik 1 sekund.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Kuidas treenida</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Esitage mis tahes videot oma emakeeles, mis teile meeldib.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klõpsake veebisaidil või raamatus tekstis. Rakendus loeb esimese fraasi teie emakeeles.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Lülitage oma YouTube'i pleieris sisse esimene ja teine ​​subtiitrid, oodake mõni sekund, kuni hakkab kõlama võõrkeelne hääl.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Proovige see fraas valjusti öelda selles keeles, mida õpite.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Selle fraasi võõrkeeles kuulamiseks klõpsake nuppu. Võrrelge oma valikut tehisintellekti valikuga.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klõpsake nuppu järgmine. Rakendus loeb järgmist fraasi teie emakeeles.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Järgmisena vaadake minu raamatust võõrkeele õppimise algoritmi.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

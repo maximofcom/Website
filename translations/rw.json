@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Ibindi bijyanye na porogaramu</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Ibibazo nyamukuru mukwiga</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Porogaramu ikemura ibibazo nyamukuru mukwiga indimi zamahanga:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Amagambo menshi adakenewe. Iyo utangiye kwiga, ukeneye kumva gusa no gukoresha amagambo 100-300 asanzwe. Ariko mubuzima busanzwe, urumva ururimi rwamahanga rwose icyarimwe. Kubera iyi, wiga buhoro. 70-80% yamagambo ntabwo akenewe mugitangira - bibangamira kwibuka amagambo yingenzi. Porogaramu yacu ikuraho amagambo adakenewe mumvugo yamahanga.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Amagambo menshi adakenewe mumahanga. Mugitangira cyo kwiga, ugomba kumva no kuvuga gusa 100-300 amagambo yamahanga asanzwe. Mugitangira, 70-80% yamagambo ntabwo akenewe - bikubuza kuba kavukire kavukire kavukire. Iyi porogaramu ikuraho amagambo adakenewe mumvugo yamahanga.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Biragoye kubona inyandiko zishimishije. Biragoye kubona ibitabo nurubuga mururimi wiga. Muri iyi porogaramu urashobora kumva ibitabo n'imbuga zose. Bashobora no kwandikwa mururimi rwa gatatu utazi na gato.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Biragoye kubona ibitabo bishimishije nurubuga mururimi wiga. Muri iyi porogaramu urashobora kumva, gusoma ibitabo, imbuga za interineti mu rurimi rwawe kavukire ndetse n’ururimi rwamahanga wiga, kabone niyo rwaba rwanditswe mu rundi rurimi urwo arirwo rwose.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Nibyiza kwitoza mugenda. Inzira nziza yo kwitoza kuvuga ni mugihe ugenda cyangwa munzira y'akazi. Kugira ngo wirinde kureba kuri ecran, urashobora kugenzura porogaramu ukoresheje buto kuri terefone yawe, terefone, imbeba ya Bluetooth, igenzura rya kure cyangwa joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Nibyiza kwitoza kuvuga mumahanga mugihe ugenda, ukina siporo, cyangwa munzira y'akazi. Kugira ngo wirinde kureba kuri ecran, urashobora kugenzura porogaramu ukoresheje buto kuri terefone yawe, terefone, imbeba ya Bluetooth, igenzura rya kure cyangwa joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Urashobora icyarimwe kumva umuziki namakuru.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Kwitegura akazi</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Nigute ushobora gukoresha porogaramu</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Hitamo ingano yinkoranyamagambo. Erekana amagambo ushaka gutoza. Kurugero, amagambo 100–300. Witondere gufungura ibisobanuro bya AI. Bitabaye ibyo, umusemuzi usanzwe (Google cyangwa Bing) azakora, utazi koroshya inyandiko.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Hitamo ingano yinkoranyamagambo. Erekana umubare wamagambo wamahanga ukeneye gutangira, kurugero, amagambo 10-300 yamahanga. Buke, niko AI izagerageza koroshya inyandiko igoye. Wemeze gukora ibisobanuro bya AI mubisabwa. Bitabaye ibyo, umusemuzi usanzwe (Google cyangwa Bing) azakora, utazi kugabanya ubunini bwinyandiko zamahanga. Ubwiza bwubuhinduzi no kugabanya inyandiko bigoye biterwa cyane na moderi ya AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Hitamo interuro uburebure. Kugaragaza amagambo ntarengwa kandi ntarengwa porogaramu izasoma icyarimwe. Gutangira, nibyiza guhitamo amagambo 2-5 (cyangwa hieroglyphs).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Hitamo uburebure bw'imvugo. Kugaragaza amagambo ntarengwa kandi ntarengwa porogaramu izasoma icyarimwe. Gutangira, nibyiza guhitamo amagambo 2-5 (cyangwa hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Hitamo indimi. Erekana ururimi rwawe kavukire nururimi rwamahanga wiga.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Hitamo uburyo bworoshye bwo kwiga ururimi rwamahanga:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Shiraho igenzura. Shinga swipes cyangwa buto kuri terefone yawe na terefone kubikorwa bibiri: vuga interuro iriho mururimi rwamahanga; jya ku nteruro ikurikira hanyuma uyivugire mu rurimi rwawe kavukire (ubu ni bwo buryo bwiza bwo kwitoza).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Niba wicaye kuri metero, noneho uburyo bwa \"Icyarimwe Umusobanuzi\" burakwiriye. Mugihe usoma mururimi rwawe kavukire, wongorera ibice bishimishije byinyandiko mururimi rwamahanga hanyuma wumve uburyo Google AI yahinduye ikayivuga mundimi zamahanga.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Uburyo bwo kwitoza</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Niba ugiye kukazi, noneho \"Genda hamwe na ecran ya off\" irakwiriye. Ukanze ahanditse aho utangirira no kuzimya ecran kugirango ubike bateri. Urumva interuro mururimi rwawe kavukire, gerageza kuvuga interuro mwongorera cyangwa mwijwi rirenga mururimi rwamahanga, hanyuma wumve ibisobanuro byijwi riva muri Google AI. Niba udasobanukiwe n'amajwi arenga kuri Google-AI, kanda urufunguzo rwo gusubiramo. Niba utagishishikajwe no gutanga, kanda urufunguzo rwo kwimuka kubutaha.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kanda ahantu hose mumyandiko kurubuga cyangwa mugitabo. Porogaramu izasoma interuro yambere mururimi rwawe kavukire.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gerageza kuvuga iyi nteruro n'ijwi rirenga mururimi wiga.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kanda buto kugirango wumve iyi nteruro mururimi rwamahanga. Gereranya amahitamo yawe nuburyo bwa AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kanda buto ikurikira. Porogaramu izasoma interuro ikurikira mururimi rwawe kavukire.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Ibiranga porogaramu</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Fungura imbuga muri tabs na dosiye ziva mubikoresho (FB2, EPUB, DOCX, TXT na archives).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Soma inyandiko mu ndimi kavukire n’amahanga ku muvuduko utandukanye. Urashobora gutinda kuvuga mumahanga kugirango ubyumve neza.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Guhindura inyandiko ukoresheje abasemuzi bubakiwe cyangwa binyuze muri AI wahisemo.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Shyigikira serivisi zijyanye na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Akazi inyuma. Urashobora kuzimya ecran, gusoma no gucunga inyandiko bizakomeza.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Shyigikira kugenzura buto iyo ari yo yose: kuri terefone, imbeba ya Bluetooth, kugenzura kure cyangwa clavier.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Soma byinshi kubyerekeye imyitozo yo kuvuga kurubuga.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Ibindi bijyanye na porogaramu</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Iyi porogaramu ikemura ibibazo byingenzi mukwiga indimi.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Ibibazo nyamukuru mukwiga indimi</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Mugitangira imyitozo, umuntu agomba kumva amagambo 100-300 gusa. Ariko mumvugo isanzwe amagambo yose yururimi rwamahanga arumvikana. Kubera iyo mpamvu, kwiga biratinda cyane. Mugitangira, 70-80% yamagambo ntabwo akenewe. Babangamira gusa kwibuka amagambo nyamukuru. Kubwibyo, gusaba kwacu gukuraho amagambo adakenewe mumvugo.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Mugitangira cyo kwiga, umuntu agomba kumva gusa amagambo 100-300 akunze gukoreshwa mururimi rwamahanga. Ariko iyo wiga ukoresheje firime na serivise, wumva ururimi rwamahanga rwose, kubwibyo wiga buhoro. Mugitangira, 70-80% yamagambo yamahanga ntabwo akenewe; bakubuza kuba abavuga ururimi kavukire. Iyi porogaramu ikuraho amagambo adakenewe mumvugo yamahanga.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Hano hari amashusho yuburere aho humvikana amagambo yoroshye gusa. Ariko birarambiranye, kandi abantu baretse kwiga. Urashobora kubona amashusho ashimishije yindimi eshanu zizwi kwisi. Ku zindi ndimi ibi ntibishoboka. Ariko abantu bifuza kwiga indimi muburyo ubwo aribwo bwose bwa videwo, nk'izo bareba buri munsi.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Hano hari videwo yunvikana gusa amagambo yamahanga yamahanga, kurugero, amakarito kubana, ariko ibi birarambiranye. Urashobora kubona videwo zishimishije zindimi eshanu zizwi kwisi, ariko kubindi ndimi ntibishoboka. Iyi porogaramu itanga gusa amajwi kuri videwo mururimi rwamahanga wiga ureba buri munsi.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Kwitegura</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Nigute ushobora gukoresha porogaramu.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Hitamo ingano yinkoranyamagambo. Erekana amagambo ushaka gutoza. Kurugero, kuva kumagambo 100 kugeza 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Gushoboza gusobanura AI. Ibi ni ngombwa. Hatari AI, ibisobanuro bisanzwe hamwe nijwi rikora muri Google cyangwa Bing bizakora.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Hitamo ingano yambere yinkoranyamagambo yamahanga. Erekana umubare wamagambo wamahanga ukeneye gutangira, kurugero, amagambo 10-300 yamahanga. Buke, niko AI izagerageza koroshya ibintu bigoye.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Hitamo indimi. Nyamuneka werekane ururimi rwawe kavukire nururimi wiga.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Hitamo ururimi rwawe kavukire nururimi rwamahanga wiga.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Emera ibisobanuro bya AI, ubundi ubusobanuro bwa Google-Bing busanzwe hamwe nijwi bizakora. Ubwiza bwubuhinduzi no kugabanya subtitle bigoye biterwa cyane na moderi ya AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Shiraho intambwe yo gusubiza inyuma. Hitamo igihe cyo gusubiza inyuma no imbere. Kubatangiye, amahitamo meza ni 1 isegonda.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Shiraho intambwe yo gusubiza inyuma. Hitamo igihe cyo gusubira inyuma kandi byihuse imbere. Kubatangiye, amahitamo meza ni 1 isegonda.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Uburyo bwo kwitoza</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Kina videwo iyo ari yo yose mu rurimi rwawe kavukire ukunda.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kanda ahantu hose mumyandiko kurubuga cyangwa mugitabo. Porogaramu izasoma interuro yambere mururimi rwawe kavukire.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Kanda kuri subtitles yambere na kabiri kumukinyi wawe wa YouTube, tegereza amasegonda make kugeza ijwi rikora mururimi rwamahanga ritangiye.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gerageza kuvuga iyi nteruro n'ijwi rirenga mururimi wiga.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kanda buto kugirango wumve iyi nteruro mururimi rwamahanga. Gereranya amahitamo yawe nuburyo bwa AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kanda buto ikurikira. Porogaramu izasoma interuro ikurikira mururimi rwawe kavukire.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Ibikurikira, reba algorithm yo kwiga ururimi rwamahanga mugitabo cyanjye.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

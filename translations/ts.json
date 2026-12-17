@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Swin’wana hi xikombelo</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Swiphiqo leswikulu eku dyondzeni</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Xitirhisiwa lexi xi tlhantlha swiphiqo leswikulu eku dyondzeni ka tindzimi ta matiko mambe:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Marito yo tala ngopfu lama nga lavekiki. Loko u sungula ku dyondza, u lava ntsena ku twa no tirhisa marito ya 100–300 lama tolovelekeke swinene. Kambe evuton’wini lebyi tolovelekeke, u twa ririmi rimbe hinkwaro hi nkarhi wun’we. Hikwalaho ka leswi, u dyondza hakatsongo-tsongo. 70–80% wa marito a ma laveki eku sunguleni - ya kavanyeta ku tsundzuka marito ya nkoka. Xikombelo xa hina xi susa marito lama nga lavekiki eka mbulavulo wa matiko mambe.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Marito yo tala ngopfu ya matiko mambe lama nga lavekiki. Eku sunguleni ka ku dyondza, u fanele ku twa no vulavula ntsena marito ya 100–300 lama tolovelekeke swinene ya matiko mambe. Eku sunguleni, 70-80% wa marito a ma laveki - ma ku sivela ku va muvulavuri wa ririmi ra rikwavo. Xitirhisiwa lexi xi susa marito lama nga lavekiki eka mbulavulo wa matiko mambe.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Swa tika ku kuma matsalwa lama tsakisaka. Swa tika ku kuma tibuku na tiwebsite hi ririmi leri u ri dyondzaka. Eka xitirhisiwa lexi u nga yingisela tibuku tihi na tihi na tisayiti. Swi nga ha tsariwa hambi ku ri hi ririmi ra vunharhu leri u nga ri tiviki nikatsongo.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Swa tika ku kuma tibuku ni tiwebsite leti tsakisaka hi ririmi leri u ri dyondzaka. Eka xitirhisiwa lexi u nga yingisela, u hlaya tibuku, tiwebsite hi ririmi ra rikwavo na ririmi ra matiko mambe leri u ri dyondzaka, hambiloko swi tsariwile hi ririmi rin’wana na rin’wana ra matiko mambe.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Swi olova ku titoloveta loko u ri eku fambeni. Ndlela leyinene yo titoloveta ku vulavula i loko u ri karhi u famba kumbe u ri endleleni yo ya entirhweni. Ku papalata ku languta eka xikirini, u nga lawula xitirhisiwa hi ku tirhisa swikomba-nkarhi eka ti-headphone ta wena, riqingho, mbeva ya Bluetooth, vulawuri bya le kule kumbe joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>I swinene ku titoloveta ku vulavula timbe loko u ri karhi u famba, u tlanga mintlango kumbe loko u ri endleleni yo ya entirhweni. Ku papalata ku languta eka xikirini, u nga lawula xitirhisiwa hi ku tirhisa swikomba-nkarhi eka ti-headphone ta wena, riqingho, mbeva ya Bluetooth, vulawuri bya le kule kumbe joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>U nga yingisela vuyimbeleri ni mahungu hi nkarhi wun’we.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Ku lunghiselela ntirho</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Ndlela yo tirhisa xitirhisiwa lexi</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Hlawula mpimo wa xihlamusela-marito. Kombisa leswaku u lava ku letela marito mangani. Xikombiso, 100–300 wa marito. Tiyiseka leswaku u pfula vuhundzuluxeri bya AI. Handle ka yona, muhundzuluxeri wa nkarhi na nkarhi (Google kumbe Bing) u ta tirha, loyi a nga tiviki ku olovisa tsalwa.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Hlawula mpimo wa xihlamusela-marito. Kombisa leswaku i marito mangani ya matiko mambe lawa u lavaka ku sungula, xikombiso, 10-300 wa marito ya matiko mambe. Loko swi ri switsongo, AI yi ta ringeta ku olovisa ku rharhangana ka tsalwa. Tiyisisa leswaku u pfumelela vuhundzuluxeri bya AI eka xitirhisiwa. Handle ka yona, muhundzuluxeri wa nkarhi na nkarhi (Google kumbe Bing) u ta tirha, loyi a nga tiviki ku hunguta ku rharhangana ka tsalwa ra matiko mambe. Khwalithi ya vuhundzuluxi na ku hunguta ku rharhangana ka matsalwa swi titshege swinene hi modele wa AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Hlawula ku leha ka xivulwa. Boxa marito ya le hansi na ya le henhla lawa xitirhisiwa xi nga ta ma hlaya hi nkarhi wun’we. Ku sungula, swa antswa ku hlawula marito ya 2-5 (kumbe ti hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Hlawula tindzimi. Kombisa ririmi ra rikwavo ni ririmi rimbe leri u ri dyondzaka.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Hlawula ndlela leyi olovaka yo dyondza ririmi rimbe:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Seta swilawuri. Avela swiwipa kumbe swikomba-nkarhi eka riqingho ra wena na ti-headphone eka swiendlo swimbirhi: vulavula hi rito ra xiga xa sweswi hi ririmi rimbe; yana emahlweni eka xivulwa lexi landzelaka u xi vula hi ririmi ra rikwavo (leyi i ndlela ya kahle yo titoloveta).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Loko u tshame exitimeleni xa le hansi ka misava, kutani movha wa “Mutoloki wa Nkarhi wun’we” wu ku fanela. Loko u ri karhi u hlaya hi ririmi ra rikwavo, u hlevetela swiphemu leswi tsakisaka swa matsalwa eka ririmi rimbe naswona u yingisela ndlela leyi Google AI yi hundzuluxeleke ni ku ri humesa ha yona hi ririmi rimbe.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ndlela yo leteriwa</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Loko u ya entirhweni, kutani movha wa “Famba u timiwile hi xikirini” wu ku fanela. U tsindziyela eka tsalwa leri u nga ta sungula kwihi ivi u tima xikirini leswaku u hlayisa betri. U yingisela xivulwa hi ririmi ra rikwavo, u ringeta ku vula xivulwa hi ku hlevetela kumbe hi rito leri tlakukeke hi ririmi rimbe, naswona u yingisela vuhundzuluxeri bya rito ku suka eka Google AI. Loko u nga twisisi ndlela yo hundzuluxela hi rito ku suka eka Google-AI, kutani cinca xikhiya xo phindha. Loko u nga ha tsakeli nyiko, cinca xikhiya leswaku u ya eka nyiko leyi landzelaka.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Click kun’wana na kun’wana eka tsalwa eka website kumbe eka buku. App yi ta hlaya xiga xo sungula hi ririmi ra rikwavo.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Ringeta ku vula xiga lexi hi rito leri tlakukeke hi ririmi leri u ri dyondzaka.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Click button ku twa xiga lexi hi ririmi rimbe. Fanisa xihlawuhlawu xa wena na xihlawuhlawu xa AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Click button leyi landzelaka. App yi ta hlaya xiga lexi landzelaka hi ririmi ra rikwavo.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Swihlawulekisi swa xitirhisiwa</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Ku pfula tisayiti eka tithebhu na tifayela ku suka eka xitirhisiwa (FB2, EPUB, DOCX, TXT na ti-archive).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Ku hlaya matsalwa hi tindzimi ta xintu na tindzimi ta matiko mambe hi rivilo ro hambana. U nga hunguta rivilo ra mavulavulelo ya matiko mambe leswaku u ma twisisa ku antswa.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Ku hundzuluxela matsalwa hi ku tirhisa vahundzuluxeri lava akiweke endzeni kumbe hi ku tirhisa AI leyi u yi hlawulaka.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Yi seketela vukorhokeri lebyi fambelanaka na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Swi tirha endzhaku. U nga tima xikirini, ku hlaya na vulawuri bya matsalwa swi ta ya emahlweni.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Yi seketela vulawuri bya swikomba-nkarhi swihi na swihi: eka riqingho, mbeva ya Bluetooth, vulawuri bya le kule kumbe khibhodi.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Hlaya swo tala hi ndzetelo wo vulavula eka webusayiti.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Swin’wana hi xikombelo</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Xitirhisiwa lexi xi tlhantlha swiphiqo leswikulu eku dyondzeni ka tindzimi.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Swiphiqo leswikulu eku dyondzeni ka tindzimi</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Eku sunguleni ka ndzetelo, munhu u fanele ku twa ntsena marito ya 100–300 lama tolovelekeke swinene. Kambe eka mavulavulelo lama tolovelekeke marito hinkwawo ya ririmi rimbe ma twiwa. Hikwalaho ka leswi, ku dyondza ku nonoka swinene. Eku sunguleni, 70–80% wa marito a ma laveki. Ma kavanyeta ntsena ku tsundzuka marito-nkulu. Hikwalaho, ku tirhisiwa ka hina ku susa marito lama nga lavekiki eka mbulavulo.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Eku sunguleni ka ku dyondza, munhu u fanele ku twa ntsena marito ya 100–300 lama tolovelekeke swinene ya ririmi rimbe. Kambe loko u dyondza hi tifilimi ni minxaxamelo ya TV, u twa ririmi hinkwaro ra matiko mambe, hikwalaho ka leswi u dyondza hakatsongo-tsongo. Eku sunguleni, 70–80% wa marito ya matiko mambe a ma laveki; swi ku sivela ku va muvulavuri wa ririmi ra rikwavo. Xitirhisiwa lexi xi susa marito lama nga lavekiki eka mbulavulo wa matiko mambe.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Ku ni tivhidiyo leti dyondzisaka laha ku twiwaka marito yo olova ntsena. Kambe swa borha swinene, naswona vanhu va tshika ku dyondza. U nga ha kuma tivhidiyo leti tsakisaka leti dyondzisaka ta tindzimi ta ntlhanu leti dumeke swinene emisaveni. Eka tindzimi tin’wana leswi swi lava ku va swi nga koteki. Kambe vanhu va lava ku dyondza tindzimi eka vhidiyo ya muxaka wihi na wihi, yo tanihi leti va ti hlalelaka siku ni siku.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Kuna tivhidiyo laha ku twiwaka marito yo olova ya matiko mambe ntsena, xikombiso, tikhathuni ta vana, kambe leswi swa borha swinene. U nga kuma tivhidiyo leti tsakisaka ta tindzimi ta ntlhanu leti dumeke swinene emisaveni, kambe eka tindzimi tin’wana swi lava ku va swi nga koteki. Xitirhisiwa lexi xi nyika ntsena rito eka tivhidiyo hi ririmi rimbe leri u ri dyondzaka leti u ti hlalelaka siku na siku.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Malulamiselo</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Ndlela yo tirhisa xitirhisiwa lexi.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Hlawula mpimo wa xihlamusela-marito. Kombisa leswaku u lava ku letela marito mangani. Hi xikombiso, ku sukela eka 100 ku ya eka 300 wa marito.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Endla leswaku vuhundzuluxeri bya AI byi tirha. Leswi i swa nkoka. Handle ka AI, vuhundzuluxi bya nkarhi na nkarhi na ku tlanga hi rito ku suka eka Google kumbe Bing swi ta tirha.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Hlawula mpimo wo sungula wa xihlamusela-marito xa matiko mambe. Kombisa leswaku i marito mangani ya matiko mambe lawa u lavaka ku sungula, xikombiso, 10-300 wa marito ya matiko mambe. Loko swi ri switsongo, AI yi ta ringeta ku olovisa ku rharhangana ka swihloko leswitsongo.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Hlawula tindzimi. Hi kombela u kombisa ririmi ra rikwavo ni ririmi leri u ri dyondzaka.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Hlawula ririmi ra rikwavo ni ririmi rimbe leri u ri dyondzaka.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Endla leswaku vuhundzuluxi bya AI byi tirha, handle ka sweswo vuhundzuluxi bya nkarhi na nkarhi bya Google-Bing na ku vulavula hi rito swi ta tirha. Khwalithi ya vuhundzuluxi na ku hunguta ku rharhangana ka swihloko leswitsongo swi titshege swinene hi modele wa AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Seta goza ra ku tlhelela endzhaku. Hlawula nkarhi wa ku tlhelela endzhaku na ku ya emahlweni. Eka lava sungulaka, ndlela leyinene i 1 second.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Seta goza ra ku tlhelela endzhaku. Hlawula nkarhi wo tlhelela endzhaku ivi u hatlisa u ya emahlweni. Eka lava sungulaka, ndlela leyinene i 1 second.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ndlela yo leteriwa</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Tlanga vhidiyo yin’wana ni yin’wana hi ririmi ra rikwavo leyi u yi tsakelaka.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Click kun’wana na kun’wana eka tsalwa eka website kumbe eka buku. App yi ta hlaya xiga xo sungula hi ririmi ra rikwavo.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Vulavula hi subtitles yo sungula na ya vumbirhi eka YouTube player ya wena, yima tisekoni ti nga ri tingani ku kondza rito leri tlangaka hi ririmi rimbe ri sungula.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Ringeta ku vula xiga lexi hi rito leri tlakukeke hi ririmi leri u ri dyondzaka.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Click button ku twa xiga lexi hi ririmi rimbe. Fanisa xihlawuhlawu xa wena na xihlawuhlawu xa AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Click button leyi landzelaka. App yi ta hlaya xiga lexi landzelaka hi ririmi ra rikwavo.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Endzhaku ka sweswo, vona algorithm yo dyondza ririmi rimbe ebukwini ya mina.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

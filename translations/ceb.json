@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Dugang pa bahin sa aplikasyon</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Ang nag-unang mga problema sa pagkat-on</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Gisulbad sa aplikasyon ang mga nag-unang problema sa pagkat-on sa mga langyaw nga sinultian:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Daghan kaayo nga wala kinahanglana nga mga pulong. Kung magsugod ka sa pagkat-on, kinahanglan ra nimo nga madungog ug gamiton ang 100-300 nga kasagarang mga pulong. Apan sa ordinaryong kinabuhi, madungog nimo ang tibuok langyaw nga pinulongan sa usa ka higayon. Tungod niini, hinay ka nga nakakat-on. 70–80% sa mga pulong wala kinahanglana sa pagsugod - kini makabalda sa paghinumdom sa importante nga mga pulong. Ang among aplikasyon nagtangtang sa dili kinahanglan nga mga pulong gikan sa langyaw nga sinultihan.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Daghan kaayo nga wala kinahanglana nga langyaw nga mga pulong. Sa pagsugod sa pagkat-on, kinahanglan nimo nga madungog ug isulti lamang ang 100-300 nga kasagarang langyaw nga mga pulong. Sa pagsugod, 70-80% sa mga pulong dili kinahanglan - kini makapugong kanimo nga mahimong lumad nga mamumulong sa langyaw nga pinulongan. Kini nga aplikasyon nagtangtang sa dili kinahanglan nga mga pulong gikan sa langyaw nga sinultihan.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Lisod ang pagpangitag makaiikag nga mga teksto. Lisud ang pagpangita og mga libro ug mga website sa pinulongan nga imong gitun-an. Sa kini nga aplikasyon mahimo ka maminaw sa bisan unsang mga libro ug site. Mahimo pa gani kining isulat sa ikatulong pinulongan nga wala nimo mahibaloi.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Lisud ang pagpangita og makapaikag nga mga libro ug mga website sa pinulongan nga imong nakat-unan. Sa kini nga aplikasyon mahimo ka maminaw, magbasa mga libro, mga website sa imong lumad nga sinultian ug ang langyaw nga sinultian nga imong nakat-unan, bisan kung kini gisulat sa bisan unsang langyaw nga sinultian.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Sayon sa pagbansay sa paglakaw. Ang labing maayo nga paagi sa pagbansay sa pagsulti mao ang samtang naglakaw o sa dalan padulong sa trabaho. Aron malikayan ang pagtan-aw sa screen, mahimo nimong kontrolon ang aplikasyon gamit ang mga buton sa imong headphone, telepono, Bluetooth mouse, remote control o joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Labing maayo nga magpraktis sa langyaw nga sinultihan samtang naglakaw, nagdula og mga dula, o padulong sa trabaho. Aron malikayan ang pagtan-aw sa screen, mahimo nimong kontrolon ang aplikasyon gamit ang mga buton sa imong headphone, telepono, Bluetooth mouse, remote control o joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Mahimo nimong dungan nga maminaw sa musika ug balita.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Pagpangandam alang sa trabaho</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Giunsa paggamit ang aplikasyon</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Pilia ang gidak-on sa diksyonaryo. Ipakita kung pila ka mga pulong ang gusto nimong bansayon. Pananglitan, 100–300 ka pulong. Siguroha nga i-on ang paghubad sa AI. Kung wala kini, ang usa ka regular nga tighubad (Google o Bing) molihok, nga wala mahibal-an kung giunsa ang pagpasimple sa teksto.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Pilia ang gidak-on sa diksyonaryo. Ipasabut kung pila ka mga langyaw nga pulong ang kinahanglan nimong sugdan, pananglitan, 10-300 nga langyaw nga mga pulong. Ang gamay, labi nga ang AI mosulay sa pagpayano sa pagkakomplikado sa teksto. Siguruha nga mahimo ang paghubad sa AI sa aplikasyon. Kung wala kini, ang usa ka regular nga maghuhubad (Google o Bing) molihok, nga wala mahibal-an kung giunsa ang pagkunhod sa pagkakomplikado sa usa ka langyaw nga teksto. Ang kalidad sa paghubad ug pagkunhod sa pagkakomplikado sa teksto nagdepende kaayo sa modelo sa AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Pilia ang gitas-on sa hugpong sa mga pulong. Tinoa ang minimum ug maximum nga mga pulong nga basahon sa aplikasyon sa usa ka higayon. Sa pagsugod, mas maayo nga mopili og 2-5 ka pulong (o hieroglyphs).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Pilia ang gitas-on sa hugpong sa mga pulong. Ipiho ang minimum ug maximum nga mga pulong nga basahon sa aplikasyon sa usa ka higayon. Sa pagsugod, mas maayo nga mopili og 2-5 ka pulong (o hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Pagpili og mga pinulongan. Itudlo ang imong lumad nga pinulongan ug ang langyaw nga pinulongan nga imong gitun-an.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Pagpili ug sayon ​​nga paagi sa pagkat-on ug langyaw nga pinulongan:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>I-set up ang mga kontrol. I-assign ang mga swipe o butones sa imong telepono ug headphone para sa duha ka aksyon: itingog ang kasamtangan nga hugpong sa mga pulong sa langyaw nga pinulongan; padayon sa sunod nga hugpong sa mga pulong ug itingog kini sa imong lumad nga pinulongan (kini ang pinakamaayong paagi sa pagpraktis).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Kung naglingkod ka sa subway, ang mode nga \"Simultaneous Interpreter\" angay kanimo. Samtang nagbasa sa imong lumad nga lengguwahe, imong gihunghong ang makapaikag nga mga tipik sa teksto sa usa ka langyaw nga sinultian ug naminaw kung giunsa ang paghubad sa Google AI ug gipahayag kini sa langyaw nga sinultian.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Unsaon pagbansay</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Kung moadto ka sa trabaho, nan ang mode nga \"Paglakaw nga wala ang screen\" angay kanimo. Gi-klik nimo ang teksto kung asa magsugod ug i-off ang screen aron makatipig sa baterya. Maminaw ka sa usa ka sentence sa imong lumad nga pinulongan, mosulay sa pagsulti sa sentence sa hunghong o kusog sa langyaw nga pinulongan, ug maminaw sa voice-over nga hubad gikan sa Google AI. Kung dili nimo masabtan ang kapilian sa paghubad sa voice-over gikan sa Google-AI, unya pindota ang repeat key. Kung dili ka na interesado sa usa ka tanyag, pindota ang yawe aron mobalhin sa sunod nga tanyag.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Pag-klik bisan asa sa teksto sa usa ka website o sa usa ka libro. Ang app mobasa sa unang hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Sulayi nga isulti kini nga hugpong sa kusog sa pinulongan nga imong nakat-unan.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>I-klik ang buton aron madungog kini nga hugpong sa mga pulong sa langyaw nga pinulongan. Itandi ang imong kapilian sa kapilian sa AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>I-klik ang sunod nga buton. Ang app mobasa sa sunod nga hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Mga bahin sa aplikasyon</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Gibuksan ang mga site sa mga tab ug mga file gikan sa aparato (FB2, EPUB, DOCX, TXT ug mga archive).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Nagbasa sa teksto sa lumad ug langyaw nga mga sinultian sa lainlaing katulin. Mahimo nimong pahinayon ang pagsulti sa langyaw aron mas masabtan kini.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Naghubad sa teksto pinaagi sa mga built-in nga tighubad o pinaagi sa AI nga imong gusto.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Nagsuporta sa mga serbisyo nga nahiuyon sa OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Nagtrabaho sa background. Mahimo nimong i-off ang screen, ang pagbasa ug pagdumala sa teksto magpadayon.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Nagsuporta sa pagkontrol sa bisan unsang mga buton: sa telepono, Bluetooth mouse, hilit nga kontrol o keyboard.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Basaha ang dugang bahin sa pagbansay sa pagsulti sa website.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Dugang pa bahin sa aplikasyon</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Gisulbad niini nga aplikasyon ang mga nag-unang problema sa pagkat-on sa mga pinulongan.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Ang nag-unang mga problema sa pagkat-on sa mga pinulongan</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Sa sinugdanan sa pagbansay, ang usa ka tawo kinahanglan nga makadungog lamang sa 100-300 nga labing komon nga mga pulong. Apan sa ordinaryong sinultihan ang tanang pulong sa langyaw nga pinulongan madungog. Tungod niini, hinay kaayo ang pagkat-on. Sa pagsugod, 70–80% sa mga pulong wala kinahanglana. Sila lamang makabalda sa paghinumdom sa mga nag-unang mga pulong. Busa, ang among aplikasyon nagtangtang sa dili kinahanglan nga mga pulong gikan sa sinultihan.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Sa pagsugod sa pagkat-on, ang usa ka tawo kinahanglan nga makadungog lamang sa 100-300 nga labing komon nga mga pulong sa langyaw nga pinulongan. Apan kung nagkat-on pinaagi sa mga salida sa sine ug mga serye sa TV, madungog nimo ang tibuuk nga langyaw nga sinultian, tungod niini hinay ka nga nakakat-on. Sa pagsugod, 70–80% sa langyaw nga mga pulong wala kinahanglana; gipugngan ka nila nga mahimong lumad nga mamumulong sa langyaw nga pinulongan. Kini nga aplikasyon nagtangtang sa dili kinahanglan nga mga pulong gikan sa langyaw nga sinultihan.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Adunay mga video nga pang-edukasyon diin yano ra nga mga pulong ang madungog. Apan sila makalaay kaayo, ug ang mga tawo miundang sa pagtuon. Makapangita ka gihapon nga makapaikag nga mga video nga pang-edukasyon alang sa lima ka labing inila nga mga sinultian sa kalibutan. Alang sa ubang mga pinulongan halos imposible kini. Apan gusto sa mga tawo nga makakat-on og mga pinulongan gikan sa bisan unsang matang sa video, sama sa ilang gitan-aw kada adlaw.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Adunay mga video diin ang mga yano nga langyaw nga mga pulong lamang ang madungog, pananglitan, mga cartoons alang sa mga bata, apan kini makalaay kaayo. Makita nimo ang makapaikag nga mga video alang sa lima ka labing inila nga mga sinultian sa kalibutan, apan alang sa ubang mga sinultian halos imposible. Ang kini nga aplikasyon yano nga naghatag mga voiceover sa mga video sa langyaw nga sinultian nga imong nahibal-an nga imong gitan-aw matag adlaw.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Pagpangandam</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Giunsa paggamit ang aplikasyon.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Pilia ang gidak-on sa diksyonaryo. Ipakita kung pila ka mga pulong ang gusto nimong bansayon. Pananglitan, gikan sa 100 ngadto sa 300 ka mga pulong.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>I-enable ang paghubad sa AI. Kinahanglan kini. Kung wala ang AI, ang regular nga paghubad ug paglihok sa tingog gikan sa Google o Bing molihok.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Pilia ang inisyal nga gidak-on sa langyaw nga diksyonaryo. Ipasabut kung pila ka mga langyaw nga pulong ang kinahanglan nimong sugdan, pananglitan, 10-300 nga langyaw nga mga pulong. Ang gamay, labi nga ang AI mosulay sa pagpayano sa pagkakomplikado sa mga subtitle.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Pagpili og mga pinulongan. Palihug ipakita ang imong lumad nga pinulongan ug ang pinulongan nga imong gitun-an.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Pilia ang imong lumad nga pinulongan ug ang langyaw nga pinulongan nga imong gitun-an.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>I-enable ang paghubad sa AI, kung dili ang regular nga paghubad sa Google-Bing ug voiceover molihok. Ang kalidad sa paghubad ug pagkunhod sa pagkakomplikado sa subtitle nagsalig kaayo sa modelo sa AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Ibutang ang lakang sa pag-rewind. Pilia ang rewind ug forward time. Alang sa mga nagsugod, ang labing kaayo nga kapilian mao ang 1 segundo.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Ibutang ang lakang sa pag-rewind. Pilia ang oras sa pag-rewind ug pag-fast forward. Alang sa mga nagsugod, ang labing kaayo nga kapilian mao ang 1 segundo.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Unsaon pagbansay</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Pagdula og bisan unsang video sa imong lumad nga pinulongan nga imong gusto.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Pag-klik bisan asa sa teksto sa usa ka website o sa usa ka libro. Ang app mobasa sa unang hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>I-on ang una ug ikaduha nga subtitle sa imong YouTube player, paghulat pipila ka segundo hangtod magsugod ang tingog nga naglihok sa langyaw nga sinultian.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Sulayi nga isulti kini nga hugpong sa kusog sa pinulongan nga imong nakat-unan.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>I-klik ang buton aron madungog kini nga hugpong sa mga pulong sa langyaw nga pinulongan. Itandi ang imong kapilian sa kapilian sa AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>I-klik ang sunod nga buton. Ang app mobasa sa sunod nga hugpong sa mga pulong sa imong lumad nga pinulongan.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Sunod, tan-awa ang algorithm sa pagkat-on og langyaw nga pinulongan sa akong libro.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

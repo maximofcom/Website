@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Hetave mba’e pe aplicación rehegua</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Umi problema principal oîva aprendizaje-pe</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Ko aplicación osoluciona umi problema principal oñemoarandu haguã pytagua ñe’ẽ:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Hetaiterei ñe’ẽ natekotevẽiva. Reñepyrũvo reaprende, tekotevẽnte rehendu ha reiporu umi 100–300 ñe’ẽ ojepuruvéva. Péro pe vida ordinaria-pe, rehendu peteĩ jeýpe pe idióma pytagua kompletoite. Upévare reaprende mbeguekatu. 70–80% ñe’ẽ noñeikotevẽi oñepyrũvo - ojoko ñanemandu’a hag̃ua ñe’ẽ iñimportánteva rehe. Ñande aplicación oipe’a ñe’ẽ natekotevẽiva ñe’ẽ pytaguágui.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Hetaiterei ñe’ẽ pytagua natekotevẽiva. Oñepyrũvo oñemoarandu, tekotevẽ rehendu ha reñe’ẽ umi 100–300 ñe’ẽ pytagua ojepuruvéva añoite. Ñepyrũrã, 70-80% ñe’ẽ noñeikotevẽi - ojoko ndehegui oiko hag̃ua ndehegui peteĩ ñe’ẽ pytagua ñe’ẽ tee. Ko aplicación oipe’a ñe’ẽ natekotevẽiva ñe’ẽ pytaguágui.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Hasy jajuhu hag̃ua umi téxto iñinteresánteva. Hasy jajuhu hag̃ua aranduka ha página web pe ñe’ẽ ñaaprendévape. Ko aplicación-pe ikatu rehendu oimeraẽ aranduka ha tenda. Ikatu voi ojehai mbohapýha ñe’ẽme nde reikuaa’ỹva mba’eveichavérõ.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Hasy jajuhu haĝua aranduka ha página web iñinteresanteva pe ñe’ẽ reaprendévape. Ko aplicación-pe ikatu rehendu, remoñe’ẽ aranduka, página web ne ñe’ẽ teépe ha pytagua ñe’ẽ reaprendéva, ojehai ramo jepe ambue ñe’ẽ ambuépe.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Conveniente oñeentrena haguã ojeho jave. Iporãvéva ñañembokatupyry hag̃ua ñañeʼẽ haʼe hína jaguata jave térã jaha jave ñambaʼapo jave. Ani hag̃ua remaña pantalla rehe, ikatu econtrola pe aplicación reiporúvo umi botón oĩva nde auricular, teléfono, mouse Bluetooth, mando a distancia térã joystick-pe.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Iporãvéta ñañembokatupyry ñe’ẽ ambue hendáicha jaguata aja, jahuga jave deporte térã jaha jave ñamba’apo jave. Ani hag̃ua remaña pantalla rehe, ikatu econtrola pe aplicación reipuruhápe umi botón oĩva nde auricular, teléfono, mouse Bluetooth, mando a distancia térã joystick-pe.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Ikatu simultáneamente rehendu músika ha notísia.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Oñembosako’ívo tembiaporã</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Mba’éichapa ojeporu pe aplicación</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Eiporavo ñe’ẽryru tuichakue. Ehechauka mboy ñe’ẽpa rembokatupyryse. Techapyrã, 100–300 ñe’ẽ. Katuete emboguejy AI ñembohasa. Hese’ỹre omba’apóta peteĩ ñe’ẽasahára jepivegua (Google térã Bing), ndoikuaáiva mba’éichapa ombohapeve jehaipyre.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Eiporavo ñe’ẽryru tuichakue. Ehechauka mboy ñe’ẽ pytagua reikotevẽ reñepyrũ hag̃ua, techapyrãramo, 10-300 ñe’ẽ pytagua. Sa’ive ramo, AI oñeha’ãta omohesakãve pe jehaipyre complejidad. Ejesareko emboguata hag̃ua AI ñembohasa aplicación-pe. Hese’ỹre omba’apóta peteĩ ñe’ẽasahára jepivegua (Google térã Bing), ndoikuaáiva mba’éichapa omboguejyva’erã peteĩ jehaipyre pytaguáva reko. Pe ñembohasa calidad ha jehaipyre complejidad ñemboguejy tuicha odepende modelo AI rehe.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Eiporavo ñe’ẽjoaju pukukue. Emombe’u ñe’ẽ michĩvéva ha tuichavéva pe aplicación omoñe’ẽtava peteĩ jeýpe. Ñañepyrũrã, iporãve jaiporavo 2-5 ñe’ẽ (térã jeroglífico).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Eiporavo ñe’ẽnguéra. Ehechauka ne ñe’ẽ teépe ha ambue ñe’ẽ restudiáva.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Eiporavo peteĩ tape iporãva reikuaa hag̃ua peteĩ ñeʼẽ pytagua:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Oñemohenda umi control. Emohenda umi swipe térã botón nde teléfono ha auricular-pe mokõi tembiaporãme: eñe’ẽ ñe’ẽjoaju ko’ag̃agua peteĩ ñe’ẽ ambuépe; ehasa pe ñe’ẽjoaju oúvape ha eñe’ẽ ne ñe’ẽ teépe (péva ha’e pe tape iporãvéva reñembokatupyry hag̃ua).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Oiméramo reguapy metro-pe, upéicharõ pe modo “Intérprete Simultáneo” oĩ porã ndéve g̃uarã. Remoñe’ẽ aja ne ñe’ẽ teépe, resusurra umi jehaipyre pehẽngue iñinteresanteva peteĩ ñe’ẽ ambuépe ha rehendu mba’éichapa Google AI ombohasa ha ombopu peteĩ ñe’ẽ pytaguápe.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Mba’éichapa oñembokatupyry</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Rehóramo remba’apo, upéicharõ pe modo “Eguata pantalla apagado reheve” oĩ porã ndéve g̃uarã. Emboguejy pe jehaipyre moõpa reñepyrũta ha embogue pantalla eñongatu hag̃ua batería. Rehendu peteĩ ñe’ẽjoaju ne ñe’ẽ teépe, reñeha’ã ere ñe’ẽjoaju peteĩ ñe’ẽ’asýpe térã hatã peteĩ ñe’ẽ ambuépe, ha rehendu ñe’ẽ’aty ñembohasa Google AI-gui. Nderentendeporãiramo opción ñembohasa ñe’ẽ rupive Google-AI-gui, upéi eity tecla repetición. Oiméramo nde nereinteresavéima peteĩ ofrénda, eity pe tecla reho hag̃ua pe ótra ofréndape.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Emboguejy oimeraẽ hendápe pe téxto oĩva peteĩ sítio de Internétpe térã peteĩ lívrope. Pe app omoñe’ẽta pe ñe’ẽjoaju peteĩha ne ñe’ẽ teépe.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Eñehaʼã ere hatã ko fráse pe idióma reaprendévape.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Emboguejy pe botón rehendu hag̃ua ko ñe’ẽjoaju ambue ñe’ẽme. Embojoja nde opción AI opción ndive.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Emboguejy pe botón oúva. Pe app omoñe’ẽta pe ñe’ẽjoaju oúva ne ñe’ẽ teépe.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Umi mba’ekuaarã aplicación rehegua</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Oipeꞌa umi tenda oĩva ficha ha archivo-pe tembipuru guive (FB2, EPUB, DOCX, TXT ha archivo).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Omoñe’ẽ jehaipyre ñe’ẽ tee ha pytaguápe iñambuéva velocidad-pe. Ikatu rembovevýi ñe’ẽ pytaguáva rentende porãve hag̃ua.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Ombohasa jehaipyre umi traductor incorporado rupive térã AI reiporavóva rupive.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Oipytyvõ umi servicio ojoajúva OpenAI ndive: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Omba’apo tapykue gotyo. Ikatu embogue pantalla, moñe’ẽrã ha jehaipyre jesareko oñemotenondéta.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Oipytyvõ control oimeraẽva botón rehegua: teléfono-pe, mouse Bluetooth-pe, control remoto térã teclado-pe.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Emoñe’ẽve ñe’ẽ ñembokatupyry rehegua página web-pe.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Hetave mba’e pe aplicación rehegua</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ko aplicación osoluciona umi problema principal oñembo’évo ñe’ẽ.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Umi apañuãi tenondegua oñemoarandu haguã ñe’ẽ</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Oñepyrũvo oñembokatupyry, peteĩ tapicha ohenduva’erã umi 100–300 ñe’ẽ ojepuruvéva añoite. Péro ñeʼẽ jepiguápe oñehendupaite umi ñeʼẽ oĩva pytaguápe. Péva rupi, mbeguekatueterei oñemoarandu. Ñepyrũrã, 70–80% ñe’ẽ noñeikotevẽi. Haʼekuéra ointerferi mante ñanemanduʼa hag̃ua umi palávra prinsipálre. Upévare, ñande aplicación oipe’a ñe’ẽ natekotevẽiva ñe’ẽgui.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Oñepyrũvo oñemoarandu, peteĩ tapicha ohenduva’erã umi 100–300 ñe’ẽ ojepuruvéva peteĩ ñe’ẽ pytaguápe añoite. Péro reaprende jave pelíkula ha série de téle rupive, rehendu pe idióma pytagua kompletoite, upévare reaprende mbeguekatu. Ñepyrũrã, 70–80% ñe’ẽ pytagua noñeikotevẽi; ha’ekuéra ojoko ndehegui oiko haĝua ndehegui peteĩ ñe’ẽ pytagua reñe’ẽ ypy. Ko aplicación oipe’a ñe’ẽ natekotevẽiva ñe’ẽ pytaguágui.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Oĩ umi vidéo oporohekomboʼéva oñehenduhápe umi palávra isensíllova añoite. Péro haʼekuéra ningo aburridoiterei, ha umi hénte oheja ostudia. Ikatu gueteri rejuhu umi vidéo iñinteresánteva ñanemboʼéva umi cinco idióma ojeguerohoryvévape g̃uarã ko múndope. Ambue ñe’ẽme g̃uarã haimete ndaikatúi ojejapo upéva. Péro umi hénte oaprendese umi idióma oimeraẽichagua vidéogui, por ehémplo umi ohecháva káda día.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Oĩ video oñehenduhápe ñe’ẽ pytagua simple añónte, techapyrã, dibujos animados mitãnguérape guarã, ha katu péva aburridoiterei. Ikatu rejuhu umi vidéo iñinteresánteva umi cinco idióma ojeguerohoryvévape g̃uarã ko múndope, péro ótro idiómape g̃uarã haimete ndaikatúi. Ko aplicación ome’ẽnte voz umi video-pe pe idioma extranjero reaprendevape rehecháva ára ha ára.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Ñembosako'i</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Mba’éichapa ojeporu pe aplicación.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Eiporavo ñe’ẽryru tuichakue. Ehechauka mboy ñe’ẽpa rembokatupyryse. Techapyrã, 100 guive 300 ñe’ẽme.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Emboguata AI ñembohasa. Kóva ha’e peteĩ mba’e tekotevẽva. AI’ỹre, omba’apóta ñembohasa jepivegua ha ñe’ẽ rupive Google térã Bing-gui.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Eiporavo ñe’ẽryru pytagua tuichakue ñepyrũrã. Ehechauka mboy ñe’ẽ pytagua reikotevẽ reñepyrũ hag̃ua, techapyrãramo, 10-300 ñe’ẽ pytagua. Sa’ive ramo, AI oñeha’ãta omohesakãve pe complejidad subtítulo rehegua.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Eiporavo ñe’ẽnguéra. Emombeʼu porãkena ne idióma ha mbaʼe idiómapa restudia hína.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Eiporavo ne ñe’ẽ tee ha ambue ñe’ẽ restudiáva.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Emboguata AI ñembohasa, ndaupéichairamo Google-Bing ñembohasa jepivegua ha ñe’ẽñemi omba’apóta. Pe calidad ñembohasa rehegua ha oñemboguejy complejidad subtítulo rehegua odepende tuichaiterei pe modelo AI rehe.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Emohenda pe paso rebobinado rehegua. Eiporavo pe tiempo de rebobina ha tenonde gotyo. Umi oñepyrũvape g̃uarã, pe opción iporãvéva ha’e 1 segundo.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Emohenda pe paso rebobinado rehegua. Eiporavo pe aravo rembojere ha pya’e tenonde gotyo. Umi oñepyrũvape g̃uarã, pe opción iporãvéva ha’e 1 segundo.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Mba’éichapa oñembokatupyry</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Embopu oimeraẽ video nde idióma teépe ndegustáva.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Emboguejy oimeraẽ hendápe pe téxto oĩva peteĩ sítio de Internétpe térã peteĩ lívrope. Pe app omoñe’ẽta pe ñe’ẽjoaju peteĩha ne ñe’ẽ teépe.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Emboguejy peteĩha ha mokõiha subtítulo nde YouTube reproductor-pe, eha’arõ mbovymi segúndo oñepyrũ meve ñe’ẽ oactuáva peteĩ ñe’ẽ ambuépe.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Eñehaʼã ere hatã ko fráse pe idióma reaprendévape.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Emboguejy pe botón rehendu hag̃ua ko ñe’ẽjoaju ambue ñe’ẽme. Embojoja nde opción AI opción ndive.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Emboguejy pe botón oúva. Pe app omoñe’ẽta pe ñe’ẽjoaju oúva ne ñe’ẽ teépe.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Upe rire, ehecha algoritmo oñemoarandu hagua pytagua ñe’ẽ che arandukápe.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

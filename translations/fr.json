@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>En savoir plus sur la candidature</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Les principaux problèmes d'apprentissage</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>L'application résout les principaux problèmes d'apprentissage des langues étrangères :</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Trop de mots inutiles. Lorsque vous commencez à apprendre, il vous suffit d’entendre et d’utiliser les 100 à 300 mots les plus courants. Mais dans la vie ordinaire, on entend toute la langue étrangère d’un coup. Pour cette raison, vous apprenez lentement. 70 à 80 % des mots ne sont pas nécessaires au début - ils interfèrent avec la mémorisation des mots importants. Notre application supprime les mots inutiles du discours étranger.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Trop de mots étrangers inutiles. Au début de l’apprentissage, vous devez entendre et prononcer uniquement les 100 à 300 mots étrangers les plus courants. Au début, 70 à 80 % des mots ne sont pas nécessaires - ils vous empêchent de devenir locuteur natif d'une langue étrangère. Cette application supprime les mots inutiles du discours étranger.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Il est difficile de trouver des textes intéressants. Il est difficile de trouver des livres et des sites Web dans la langue que vous apprenez. Dans cette application, vous pouvez écouter n'importe quel livre et site. Ils peuvent même être rédigés dans une troisième langue que vous ne connaissez pas du tout.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Il est difficile de trouver des livres et des sites Web intéressants dans la langue que vous apprenez. Dans cette application, vous pouvez écouter, lire des livres, des sites Web dans votre langue maternelle et dans la langue étrangère que vous apprenez, même s'ils sont écrits dans une autre langue étrangère.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Pratique pour s'entraîner en déplacement. La meilleure façon de pratiquer la parole est en marchant ou sur le chemin du travail. Pour éviter de regarder l'écran, vous pouvez contrôler l'application à l'aide des boutons de votre casque, de votre téléphone, de votre souris Bluetooth, de votre télécommande ou de votre joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Il est préférable de pratiquer la langue étrangère en marchant, en faisant du sport ou sur le chemin du travail. Pour éviter de regarder l'écran, vous pouvez contrôler l'application à l'aide des boutons de votre casque, de votre téléphone, de votre souris Bluetooth, de votre télécommande ou de votre joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Vous pouvez écouter simultanément de la musique et des actualités.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Préparation au travail</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Comment utiliser l'application</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Sélectionnez la taille du dictionnaire. Indiquez combien de mots vous souhaitez entraîner. Par exemple, 100 à 300 mots. Assurez-vous d'activer la traduction AI. Sans cela, un traducteur classique (Google ou Bing) fonctionnera, qui ne sait pas simplifier le texte.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Sélectionnez la taille du dictionnaire. Indiquez le nombre de mots étrangers dont vous avez besoin pour commencer, par exemple 10 à 300 mots étrangers. Moins il y en a, plus l’IA va tenter de simplifier la complexité du texte. Assurez-vous d'activer la traduction AI dans l'application. Sans cela, un traducteur classique (Google ou Bing) fonctionnera, qui ne sait pas réduire la complexité d'un texte étranger. La qualité de la traduction et la réduction de la complexité du texte dépendent grandement du modèle d'IA.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Sélectionnez la longueur de la phrase. Spécifiez les mots minimum et maximum que l'application lira en même temps. Pour commencer, il est préférable de choisir 2 à 5 mots (ou hiéroglyphes).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Sélectionnez les langues. Indiquez votre langue maternelle et la langue étrangère que vous étudiez.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Choisissez une manière pratique d’apprendre une langue étrangère :</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Configurer les contrôles. Attribuez des mouvements ou des boutons sur votre téléphone et vos écouteurs pour deux actions : exprimer la phrase actuelle dans une langue étrangère ; passez à la phrase suivante et exprimez-la dans votre langue maternelle (c'est la meilleure façon de s'entraîner).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Si vous êtes assis dans le métro, alors le mode « Interprète simultané » vous convient. Tout en lisant dans votre langue maternelle, vous murmurez des fragments de texte intéressants dans une langue étrangère et écoutez comment l'IA de Google les a traduits et exprimés dans une langue étrangère.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Comment s'entraîner</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Si vous allez travailler, alors le mode « Marcher avec l'écran éteint » vous convient. Vous cliquez sur le texte par où commencer et éteignez l'écran pour économiser la batterie. Vous écoutez une phrase dans votre langue maternelle, essayez de la prononcer à voix basse ou à voix haute dans une langue étrangère et écoutez la traduction en voix off de Google AI. Si vous ne comprenez pas l'option de traduction voix off de Google-AI, appuyez sur la touche de répétition. Si une offre ne vous intéresse plus, appuyez sur la touche pour passer à l'offre suivante.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Cliquez n'importe où dans le texte d'un site Web ou d'un livre. L'application lira la première phrase dans votre langue maternelle.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Essayez de prononcer cette phrase à voix haute dans la langue que vous apprenez.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Cliquez sur le bouton pour entendre cette phrase dans une langue étrangère. Comparez votre option avec celle de l'IA.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Cliquez sur le bouton suivant. L'application lira la phrase suivante dans votre langue maternelle.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Fonctionnalités de l'application</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Ouvre les sites dans les onglets et les fichiers de l'appareil (FB2, EPUB, DOCX, TXT et archives).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Lit le texte dans les langues maternelles et étrangères à différentes vitesses. Vous pouvez ralentir le discours étranger pour mieux le comprendre.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Traduit le texte via des traducteurs intégrés ou via l'IA de votre choix.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Prend en charge les services compatibles avec OpenAI : OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Fonctionne en arrière-plan. Vous pouvez éteindre l'écran, la lecture et la gestion des textes continueront.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Prend en charge le contrôle de tous les boutons : sur le téléphone, la souris Bluetooth, la télécommande ou le clavier.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>En savoir plus sur la formation orale sur le site Web.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>En savoir plus sur la candidature</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Cette application résout les principaux problèmes d'apprentissage des langues.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Les principaux problèmes dans l'apprentissage des langues</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Au début de la formation, une personne ne devrait entendre que les 100 à 300 mots les plus courants. Mais dans le discours ordinaire, tous les mots d’une langue étrangère sont entendus. Pour cette raison, l’apprentissage est très lent. Au début, 70 à 80 % des mots ne sont pas nécessaires. Ils interfèrent seulement avec la mémorisation des mots principaux. Par conséquent, notre application supprime les mots inutiles du discours.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Au début de l’apprentissage, une personne ne devrait entendre que les 100 à 300 mots les plus courants d’une langue étrangère. Mais lorsque vous apprenez à travers des films et des séries télévisées, vous entendez toute la langue étrangère, de ce fait, vous apprenez lentement. Au début, 70 à 80 % des mots étrangers ne sont pas nécessaires ; ils vous empêchent de devenir locuteur natif d’une langue étrangère. Cette application supprime les mots inutiles du discours étranger.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Il existe des vidéos éducatives où seuls des mots simples sont entendus. Mais ils sont très ennuyeux et les gens arrêtent d’étudier. Vous pouvez toujours trouver des vidéos éducatives intéressantes sur les cinq langues les plus populaires au monde. Pour d'autres langues, c'est presque impossible. Mais les gens veulent apprendre des langues à partir de n’importe quel type de vidéo, comme celles qu’ils regardent quotidiennement.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Il existe des vidéos dans lesquelles seuls de simples mots étrangers sont entendus, par exemple des dessins animés pour enfants, mais c'est très ennuyeux. Vous pouvez trouver des vidéos intéressantes pour les cinq langues les plus populaires au monde, mais pour d'autres langues, c'est presque impossible. Cette application fournit simplement des voix off aux vidéos dans la langue étrangère que vous apprenez et que vous regardez quotidiennement.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Préparation</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Comment utiliser l'application.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Sélectionnez la taille du dictionnaire. Indiquez combien de mots vous souhaitez entraîner. Par exemple, de 100 à 300 mots.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Activez la traduction IA. C'est un must. Sans IA, la traduction régulière et le doublage de Google ou Bing fonctionneront.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Sélectionnez la taille initiale du dictionnaire étranger. Indiquez le nombre de mots étrangers dont vous avez besoin pour commencer, par exemple 10 à 300 mots étrangers. Moins il y en a, plus l’IA va tenter de simplifier la complexité des sous-titres.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Sélectionnez les langues. Veuillez indiquer votre langue maternelle et la langue que vous étudiez.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Sélectionnez votre langue maternelle et la langue étrangère que vous étudiez.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Activez la traduction IA, sinon la traduction et la voix off Google-Bing classiques fonctionneront. La qualité de la traduction et la réduction de la complexité des sous-titres dépendent fortement du modèle d'IA.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Définissez l'étape de rembobinage. Sélectionnez le temps de rembobinage et d'avance. Pour les débutants, la meilleure option est 1 seconde.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Définissez l'étape de rembobinage. Sélectionnez l’heure du retour en arrière et de l’avance rapide. Pour les débutants, la meilleure option est 1 seconde.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Comment s'entraîner</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Lisez n'importe quelle vidéo dans votre langue maternelle que vous aimez.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Cliquez n'importe où dans le texte d'un site Web ou d'un livre. L'application lira la première phrase dans votre langue maternelle.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Activez les premier et deuxième sous-titres sur votre lecteur YouTube, attendez quelques secondes jusqu'à ce que le doublage dans une langue étrangère démarre.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Essayez de prononcer cette phrase à voix haute dans la langue que vous apprenez.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Cliquez sur le bouton pour entendre cette phrase dans une langue étrangère. Comparez votre option avec celle de l'IA.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Cliquez sur le bouton suivant. L'application lira la phrase suivante dans votre langue maternelle.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Ensuite, consultez l'algorithme pour apprendre une langue étrangère dans mon livre.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

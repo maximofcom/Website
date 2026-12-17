@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zaidi kuhusu maombi</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Matatizo kuu katika kujifunza</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Maombi hutatua shida kuu katika kujifunza lugha za kigeni:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Maneno mengi sana yasiyo ya lazima. Unapoanza kujifunza, unahitaji tu kusikia na kutumia maneno 100–300 ya kawaida zaidi. Lakini katika maisha ya kawaida, unasikia lugha nzima ya kigeni mara moja. Kwa sababu hii, unajifunza polepole. 70-80% ya maneno hayahitajiki mwanzoni - yanaingilia kati na kukumbuka maneno muhimu. Maombi yetu huondoa maneno yasiyo ya lazima kutoka kwa hotuba ya kigeni.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Maneno mengi ya kigeni yasiyo ya lazima. Mwanzoni mwa kujifunza, unahitaji kusikia na kuzungumza tu maneno 100-300 ya kawaida ya kigeni. Mwanzoni, 70-80% ya maneno hayahitajiki - yanakuzuia kuwa mzungumzaji wa asili wa lugha ya kigeni. Programu hii huondoa maneno yasiyo ya lazima kutoka kwa hotuba ya kigeni.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Ni vigumu kupata maandiko ya kuvutia. Ni vigumu kupata vitabu na tovuti katika lugha unayojifunza. Katika programu hii unaweza kusikiliza vitabu na tovuti yoyote. Zinaweza hata kuandikwa kwa lugha ya tatu ambayo huijui kabisa.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Ni vigumu kupata vitabu na tovuti za kuvutia katika lugha unayojifunza. Katika programu hii unaweza kusikiliza, kusoma vitabu, tovuti katika lugha yako ya asili na lugha ya kigeni unayojifunza, hata kama zimeandikwa katika lugha nyingine yoyote ya kigeni.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Rahisi kutoa mafunzo popote ulipo. Njia bora ya kufanya mazoezi ya hotuba ni wakati wa kutembea au njiani kwenda kazini. Ili kuepuka kutazama skrini, unaweza kudhibiti programu kwa kutumia vitufe kwenye vipokea sauti vyako vya masikioni, simu, kipanya cha Bluetooth, kidhibiti cha mbali au kijiti cha furaha.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Ni bora kufanya mazoezi ya hotuba ya kigeni wakati wa kutembea, kucheza michezo, au njiani kwenda kazini. Ili kuepuka kutazama skrini, unaweza kudhibiti programu kwa kutumia vitufe kwenye vipokea sauti vyako vya masikioni, simu, kipanya cha Bluetooth, kidhibiti cha mbali au kijiti cha furaha.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Unaweza kusikiliza muziki na habari wakati huo huo.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Kujiandaa kwa kazi</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Jinsi ya kutumia maombi</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Chagua ukubwa wa kamusi. Onyesha ni maneno mangapi unataka kutoa mafunzo. Kwa mfano, maneno 100-300. Hakikisha kuwasha tafsiri ya AI. Bila hivyo, mtafsiri wa kawaida (Google au Bing) atafanya kazi, ambayo hajui jinsi ya kurahisisha maandishi.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Chagua ukubwa wa kamusi. Onyesha ni maneno ngapi ya kigeni unayohitaji kuanza, kwa mfano, maneno ya kigeni 10-300. Kidogo, zaidi AI itajaribu kurahisisha ugumu wa maandishi. Hakikisha kuwasha tafsiri ya AI kwenye programu. Bila hivyo, mtafsiri wa kawaida (Google au Bing) atafanya kazi, ambayo hajui jinsi ya kupunguza utata wa maandishi ya kigeni. Ubora wa tafsiri na upunguzaji wa ugumu wa maandishi hutegemea sana mfano wa AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Chagua urefu wa maneno. Bainisha maneno ya chini na ya juu zaidi ambayo programu itasoma kwa wakati mmoja. Kuanza, ni bora kuchagua maneno 2-5 (au hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Chagua lugha. Onyesha lugha yako ya asili na lugha ya kigeni unayosoma.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Chagua njia rahisi ya kujifunza lugha ya kigeni:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Weka vidhibiti. Agiza swipes au vifungo kwenye simu yako na vipokea sauti vya masikioni kwa vitendo viwili: sauti ya maneno ya sasa katika lugha ya kigeni; nenda kwenye kishazi kinachofuata na uise sauti katika lugha yako ya asili (hii ndiyo njia bora ya kufanya mazoezi).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ikiwa umekaa kwenye barabara ya chini, basi hali ya \"Mkalimani wa Wakati huo huo\" inafaa kwako. Unaposoma katika lugha yako ya asili, unanong'ona vipande vya maandishi vya kupendeza kwa lugha ya kigeni na kusikiliza jinsi Google AI ilivyotafsiri na kuitoa katika lugha ya kigeni.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Jinsi ya kutoa mafunzo</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ikiwa unakwenda kazini, basi hali ya \"Tembea na skrini imezimwa\" inafaa kwako. Unabofya kwenye maandishi pa kuanzia na kuzima skrini ili kuokoa betri. Unasikiliza sentensi katika lugha yako ya asili, jaribu kusema sentensi kwa kunong'ona au kwa sauti kubwa katika lugha ya kigeni, na usikilize tafsiri ya sauti kutoka kwa Google AI. Ikiwa huelewi chaguo la kutafsiri kwa kutamka kutoka Google-AI, basi bonyeza kitufe cha kurudia. Ikiwa huvutiwi tena na ofa, bonyeza kitufe ili kwenda kwenye ofa inayofuata.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Bofya popote katika maandishi kwenye tovuti au katika kitabu. Programu itasoma kifungu cha kwanza katika lugha yako ya asili.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Jaribu kusema kifungu hiki kwa sauti katika lugha unayojifunza.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bofya kitufe ili kusikia kifungu hiki katika lugha ya kigeni. Linganisha chaguo lako na chaguo la AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Bofya kitufe kinachofuata. Programu itasoma kifungu kifuatacho katika lugha yako ya asili.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Vipengele vya maombi</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Hufungua tovuti katika vichupo na faili kutoka kwa kifaa (FB2, EPUB, DOCX, TXT na kumbukumbu).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Husoma maandishi katika lugha asilia na za kigeni kwa kasi tofauti. Unaweza kupunguza kasi ya hotuba ya kigeni ili kuielewa vyema.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Hutafsiri maandishi kupitia watafsiri waliojengewa ndani au kupitia AI ya chaguo lako.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Inasaidia huduma zinazoendana na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Inafanya kazi chinichini. Unaweza kuzima skrini, usomaji na udhibiti wa maandishi utaendelea.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Inasaidia udhibiti wa vifungo vyovyote: kwenye simu, panya ya Bluetooth, udhibiti wa kijijini au kibodi.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Soma zaidi juu ya mafunzo ya kuzungumza kwenye wavuti.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zaidi kuhusu maombi</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Programu hii hutatua matatizo makuu katika lugha za kujifunza.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Matatizo kuu katika kujifunza lugha</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Mwanzoni mwa mafunzo, mtu anapaswa kusikia tu maneno 100-300 ya kawaida. Lakini katika hotuba ya kawaida maneno yote ya lugha ya kigeni yanasikika. Kwa sababu hii, kujifunza ni polepole sana. Mwanzoni, 70-80% ya maneno haihitajiki. Wanaingilia tu kukumbuka maneno kuu. Kwa hivyo, maombi yetu huondoa maneno yasiyo ya lazima kutoka kwa hotuba.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Mwanzoni mwa kujifunza, mtu anapaswa kusikia tu maneno 100-300 ya kawaida ya lugha ya kigeni. Lakini unapojifunza kupitia filamu na mfululizo wa TV, unasikia lugha nzima ya kigeni, kwa sababu ya hili unajifunza polepole. Mwanzoni, 70-80% ya maneno ya kigeni hayahitajiki; vinakuzuia kuwa mzungumzaji wa asili wa lugha ya kigeni. Programu hii huondoa maneno yasiyo ya lazima kutoka kwa hotuba ya kigeni.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Kuna video za elimu ambapo maneno rahisi tu yanasikika. Lakini zinachosha sana, na watu huacha kusoma. Bado unaweza kupata video za kuvutia za elimu kwa lugha tano maarufu zaidi duniani. Kwa lugha zingine hii ni karibu haiwezekani. Lakini watu wanataka kujifunza lugha kutoka kwa aina yoyote ya video, kama zile wanazotazama kila siku.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Kuna video ambapo maneno rahisi tu ya kigeni yanasikika, kwa mfano, katuni kwa watoto, lakini hii ni boring sana. Unaweza kupata video za kupendeza za lugha tano maarufu ulimwenguni, lakini kwa lugha zingine ni karibu haiwezekani. Programu tumizi hii hutoa tu sauti za sauti kwa video katika lugha ya kigeni unayojifunza ambayo unatazama kila siku.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Maandalizi</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Jinsi ya kutumia maombi.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Chagua ukubwa wa kamusi. Onyesha ni maneno mangapi unataka kutoa mafunzo. Kwa mfano, kutoka kwa maneno 100 hadi 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Washa tafsiri ya AI. Hii ni lazima. Bila AI, utafsiri wa kawaida na uigizaji wa sauti kutoka Google au Bing utafanya kazi.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Chagua saizi ya awali ya kamusi ya kigeni. Onyesha ni maneno ngapi ya kigeni unayohitaji kuanza, kwa mfano, maneno ya kigeni 10-300. Kidogo, ndivyo AI itajaribu kurahisisha ugumu wa manukuu.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Chagua lugha. Tafadhali onyesha lugha yako ya asili na lugha unayosoma.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Chagua lugha yako ya asili na lugha ya kigeni unayosoma.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Washa utafsiri wa AI, vinginevyo tafsiri ya kawaida ya Google-Bing na sauti itafanya kazi. Ubora wa tafsiri na upunguzaji wa utata wa manukuu unategemea sana muundo wa AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Weka hatua ya kurudi nyuma. Chagua wakati wa kurejesha nyuma na mbele. Kwa Kompyuta, chaguo bora ni sekunde 1.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Weka hatua ya kurudi nyuma. Chagua wakati wa kurejesha nyuma na kusonga mbele kwa kasi. Kwa Kompyuta, chaguo bora ni sekunde 1.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Jinsi ya kutoa mafunzo</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Cheza video yoyote katika lugha yako ya asili unayopenda.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Bofya popote katika maandishi kwenye tovuti au katika kitabu. Programu itasoma kifungu cha kwanza katika lugha yako ya asili.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Washa manukuu ya kwanza na ya pili kwenye kicheza YouTube chako, subiri sekunde chache hadi sauti inayotenda katika lugha ya kigeni ianze.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Jaribu kusema kifungu hiki kwa sauti katika lugha unayojifunza.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bofya kitufe ili kusikia kifungu hiki katika lugha ya kigeni. Linganisha chaguo lako na chaguo la AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Bofya kitufe kinachofuata. Programu itasoma kifungu kifuatacho katika lugha yako ya asili.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Ifuatayo, angalia kanuni ya kujifunza lugha ya kigeni kwenye kitabu changu.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

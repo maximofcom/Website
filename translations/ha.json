@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Karin bayani game da aikace-aikacen</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Babban matsalolin ilmantarwa</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aikace-aikacen yana magance manyan matsalolin koyon harsunan waje:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Kalmomin da ba dole ba da yawa. Lokacin da kuka fara koyo, kawai kuna buƙatar ji da amfani da kalmomin gama gari 100-300. Amma a rayuwar yau da kullun, kuna jin duk yaren waje lokaci guda. Saboda wannan, kuna koyo a hankali. 70-80% na kalmomi ba a buƙata a farkon - suna tsoma baki tare da tunawa da mahimman kalmomi. Aikace-aikacen mu yana cire kalmomin da ba dole ba daga maganganun waje.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Kalmomin waje da ba dole ba da yawa. A farkon koyo, kuna buƙatar ji da magana kawai 100-300 mafi yawan kalmomin waje. A farkon, 70-80% na kalmomi ba a buƙata - suna hana ku zama mai magana da harshen waje. Wannan aikace-aikacen yana cire kalmomin da ba dole ba daga maganganun waje.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Yana da wuya a sami rubutu mai ban sha'awa. Yana da wuya a sami littattafai da gidajen yanar gizo a cikin yaren da kuke koyo. A cikin wannan aikace-aikacen zaku iya sauraron kowane littafi da shafuka. Har ma ana iya rubuta su da yare na uku wanda ba ku sani ba kwata-kwata.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Yana da wuya a sami littattafai masu ban sha'awa da gidajen yanar gizo a cikin yaren da kuke koyo. A cikin wannan aikace-aikacen za ku iya saurare, karanta littattafai, shafukan yanar gizo a cikin harshenku na asali da kuma harshen waje da kuke koyo, koda kuwa an rubuta su da kowane harshe na waje.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Dace don horarwa akan tafiya. Hanya mafi kyau don aiwatar da magana ita ce lokacin tafiya ko kan hanyar zuwa aiki. Don guje wa kallon allon, zaku iya sarrafa aikace-aikacen ta amfani da maɓalli akan belun kunne, wayarku, linzamin kwamfuta na Bluetooth, nesa ko joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Zai fi kyau a yi magana a waje yayin tafiya, wasa, ko kan hanyar zuwa aiki. Don guje wa kallon allon, zaku iya sarrafa aikace-aikacen ta amfani da maɓalli akan belun kunne, wayarku, linzamin kwamfuta na Bluetooth, nesa ko joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Kuna iya sauraron kiɗa da labarai lokaci guda.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Ana shirya don aiki</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Yadda ake amfani da aikace-aikacen</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Zaɓi girman ƙamus. Nuna kalmomi nawa kuke son horarwa. Misali, kalmomi 100-300. Tabbatar kun kunna fassarar AI. Idan ba tare da shi ba, mai fassara na yau da kullun (Google ko Bing) zai yi aiki, wanda bai san yadda ake sauƙaƙa rubutun ba.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Zaɓi girman ƙamus. Nuna kalmomin waje nawa kuke buƙatar farawa, misali, kalmomin waje 10-300. Kadan, yawan AI zai yi ƙoƙarin sauƙaƙa rikitaccen rubutun. Tabbatar kun kunna fassarar AI a cikin aikace-aikacen. Idan ba tare da shi ba, mai fassara na yau da kullun (Google ko Bing) zai yi aiki, wanda bai san yadda za a rage rikitaccen rubutun baƙon ba. Ingancin fassarar da raguwar rikitaccen rubutu ya dogara sosai akan ƙirar AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Zaɓi tsayin jumlar. Ƙayyade mafi ƙanƙanta da matsakaicin kalmomi waɗanda aikace-aikacen za su karanta a lokaci ɗaya. Don farawa, yana da kyau a zaɓi kalmomi 2-5 (ko hieroglyphs).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Zaɓi tsayin jumla. Ƙayyade mafi ƙanƙanta da matsakaicin kalmomi waɗanda aikace-aikacen za su karanta a lokaci ɗaya. Don farawa, yana da kyau a zaɓi kalmomi 2-5 (ko hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Zaɓi harsuna. Nuna yarenku na asali da kuma yaren waje da kuke karantawa.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Zaɓi hanya mai dacewa don koyan yaren waje:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Saita sarrafawa. Sanya maɓallai ko maɓalli akan wayarka da belun kunne don ayyuka biyu: muryar magana ta yanzu cikin yaren waje; matsa zuwa jimla ta gaba kuma ku faɗi ta cikin yarenku na asali (wannan ita ce hanya mafi kyau don yin aiki).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Idan kana zaune a kan jirgin karkashin kasa, to, yanayin \"Mai fassara na lokaci ɗaya\" ya dace da ku. Yayin karantawa a cikin yarenku na asali, kuna rada ɓangarorin rubutu masu ban sha'awa zuwa yaren waje kuma kuna sauraron yadda Google AI ke fassara da bayyana shi cikin yaren waje.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Yadda ake horarwa</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Idan kun je aiki, to yanayin \"Tafiya tare da kashe allo\" ya dace da ku. Kuna danna rubutun inda zaku fara kuma kashe allon don ajiye baturi. Kuna sauraron jumla a cikin yarenku na asali, kuna ƙoƙarin faɗin jimlar a cikin rada ko da babbar murya a cikin yaren waje, kuma kuna sauraron fassarar murya ta Google AI. Idan baku fahimci zaɓin fassarar murya daga Google-AI ba, sannan danna maɓallin maimaitawa. Idan baku da sha'awar tayin, danna maɓallin don matsawa zuwa tayin na gaba.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Danna ko'ina a cikin rubutun akan gidan yanar gizo ko a cikin littafi. Ka'idar za ta karanta jumla ta farko a cikin yarenku na asali.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gwada faɗin wannan jumla da ƙarfi a cikin yaren da kuke koyo.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Danna maɓallin don jin wannan jumla a cikin yaren waje. Kwatanta zaɓinku tare da zaɓi na AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Danna maballin na gaba. Ka'idar za ta karanta jumla ta gaba a cikin yarenku na asali.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Siffofin aikace-aikacen</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Yana buɗe shafuka a shafuka da fayiloli daga na'urar (FB2, EPUB, DOCX, TXT da ma'ajiyar bayanai).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Yana karanta rubutu cikin yarukan asali da na waje a cikin sauri daban-daban. Kuna iya rage yawan maganganun waje don fahimtar shi da kyau.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Fassara rubutu ta hanyar ginanniyar masu fassara ko ta AI da kuka zaɓa.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Yana goyan bayan ayyukan da suka dace da OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Yana aiki a bango. Kuna iya kashe allon, karantawa da sarrafa rubutu za su ci gaba.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Yana goyan bayan sarrafa kowane maɓalli: akan wayar, linzamin kwamfuta na Bluetooth, sarrafa nesa ko madannai.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Kara karantawa game da horon magana akan gidan yanar gizon.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Karin bayani game da aikace-aikacen</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Wannan aikace-aikacen yana magance manyan matsalolin cikin koyon harsuna.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Babban matsalolin koyon harsuna</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>A farkon horo, mutum ya kamata ya ji kawai kalmomin 100-300 da aka fi sani. Amma a cikin magana ta yau da kullun ana jin duk kalmomin wani harshe na waje. Saboda haka, ilmantarwa yana da sannu a hankali. A farkon, 70-80% na kalmomi ba a buƙata. Suna tsoma baki ne kawai tare da tunawa da manyan kalmomi. Don haka, aikace-aikacen mu yana cire kalmomin da ba dole ba daga magana.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>A farkon koyo, mutum ya kamata ya ji kawai 100-300 mafi yawan kalmomi na harshen waje. Amma lokacin koyo ta hanyar fina-finai da shirye-shiryen talabijin, za ku ji dukan yaren waje, saboda wannan kuna koyan sannu a hankali. A farkon, 70-80% na kalmomin waje ba a buƙata; suna hana ku zama ɗan asalin yaren waje. Wannan aikace-aikacen yana cire kalmomin da ba dole ba daga maganganun waje.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Akwai bidiyoyi masu ilmantarwa inda kawai ake jin kalmomi masu sauƙi. Amma suna da ban sha'awa sosai, kuma mutane sun daina karatu. Har yanzu kuna iya samun bidiyoyin ilimi masu ban sha'awa don shahararrun yaruka biyar a duniya. Ga sauran harsuna wannan kusan ba zai yiwu ba. Amma mutane suna son su koyi harsuna daga kowane irin bidiyo, kamar waɗanda suke kallo kowace rana.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Akwai bidiyo inda kawai kalmomi na waje kawai ake ji, misali, zane mai ban dariya ga yara, amma wannan yana da ban sha'awa sosai. Kuna iya samun bidiyoyi masu ban sha'awa don manyan yarukan biyar a duniya, amma ga sauran yarukan kusan ba zai yiwu ba. Wannan aikace-aikacen yana ba da sauti kawai ga bidiyo a cikin yaren waje da kuke koyo waɗanda kuke kallo kowace rana.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Shiri</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Yadda ake amfani da aikace-aikacen.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Zaɓi girman ƙamus. Nuna kalmomi nawa kuke son horarwa. Misali, daga kalmomi 100 zuwa 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Kunna fassarar AI. Wannan wajibi ne. Ba tare da AI ba, fassarar yau da kullun da aikin murya daga Google ko Bing za su yi aiki.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Zaɓi girman farkon ƙamus na ƙasashen waje. Nuna kalmomin waje nawa kuke buƙatar farawa, misali, kalmomin waje 10-300. Kadan, da ƙari AI zai yi ƙoƙarin sauƙaƙa rikitattun rubutun kalmomi.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Zaɓi harsuna. Da fatan za a nuna yarenku na asali da harshen da kuke karantawa.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Zaɓi yarenku na asali da kuma yaren waje da kuke karantawa.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Kunna fassarar AI, in ba haka ba na yau da kullun na fassarar Google-Bing da ƙarar murya za su yi aiki. Ingancin fassarar da raguwar ƙayyadaddun rubutun suna ya dogara sosai akan ƙirar AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Saita matakin maidowa. Zaɓi lokacin juyawa da turawa. Don masu farawa, mafi kyawun zaɓi shine 1 seconds.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Saita matakin maidowa. Zaɓi lokacin da za a mayar da sauri gaba. Don masu farawa, mafi kyawun zaɓi shine 1 seconds.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Yadda ake horarwa</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Kunna kowane bidiyo a cikin yarenku na asali wanda kuke so.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Danna ko'ina a cikin rubutun akan gidan yanar gizo ko a cikin littafi. Ka'idar za ta karanta jumla ta farko a cikin yarenku na asali.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Kunna juzu'i na farko da na biyu akan mai kunna YouTube ɗinku, jira ƴan daƙiƙa kaɗan har sai muryar da ke aiki a cikin yaren waje ta fara.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gwada faɗin wannan jumla da ƙarfi a cikin yaren da kuke koyo.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Danna maɓallin don jin wannan jumla a cikin yaren waje. Kwatanta zaɓinku tare da zaɓi na AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Danna maballin na gaba. Ka'idar za ta karanta jumla ta gaba a cikin yarenku na asali.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Na gaba, duba algorithm don koyan yaren waje a cikin littafina.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Tse dingwe ka ga tirišo</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Mathata a magolo a go ithuta</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Kopo e rarolla mathata a magolo a go ithuta maleme a šele:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Mantšu a mantši kudu ao a sa nyakegego. Ge o thoma go ithuta, o swanetše go kwa le go šomiša fela mantšu a 100–300 ao a tlwaelegilego kudu. Eupša bophelong bjo bo tlwaelegilego, o kwa leleme le šele ka moka ka nako e tee. Ka baka la se, o ithuta ka go nanya. 70–80% ya mantšu ga a nyakege mathomong - a šitišana le go gopola mantšu a bohlokwa. Tirišo ya rena e tloša mantšu ao a sa nyakegego polelong ya dinaga dišele.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Mantšu a mantši kudu a sešele ao a sa nyakegego. Mathomong a go ithuta, o swanetše go kwa le go bolela fela mantšu a 100–300 ao a tlwaelegilego kudu a dinaga dišele. Mathomong, 70-80% ya mantšu ga a nyakege - a go thibela go ba seboledi sa setlogo sa leleme le šele. Tirišo ye e tloša mantšu ao a sa nyakegego polelong ya dinaga dišele.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Go thata go hwetša dingwalwa tše di kgahlišago. Go thata go hwetša dipuku le diwepesaete ka leleme leo o ithutago lona. Mo tirišong ye o ka theeletša dipuku le mafelo afe goba afe. Di ka ba tša ngwalwa ka leleme la boraro leo o sa le tsebego le gatee.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Go thata go hwetša dipuku le diwepesaete tše di kgahlišago ka leleme leo o ithutago lona. Mo tirišong ye o ka theeletša, wa bala dipuku, diwepesaete ka leleme la gabo le leleme lešele leo o ithutago lona, ​​le ge di ngwadilwe ka leleme lefe goba lefe le lengwe.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Loketseng go itlwaetša ge o le leetong. Tsela e kaone ya go itlwaetša polelo ke ge o sepela goba o le tseleng ya go ya mošomong. Go efoga go lebelela skrine, o ka laola tirišo o diriša dikonope go di-headphone tša gago, mogala, toeba ya Bluetooth, taolo ya kgole goba joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Go kaone go itlwaetša polelo e šele ge o sepela, o bapala dipapadi goba o le tseleng ya go ya mošomong. Go efoga go lebelela skrine, o ka laola tirišo o diriša dikonope go di-headphone tša gago, mogala, toeba ya Bluetooth, taolo ya kgole goba joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>O ka theeletša mmino le ditaba ka nako e tee.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Go itokišeletša mošomo</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Tsela ya go šomiša tirišo</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Kgetha bogolo bja pukuntšu. Bontšha gore o nyaka go tlwaetša mantšu a makae. Mohlala, mantšu a 100-300. Kgonthišetša gore o bulela phetolelo ya AI. Ka ntle le yona, mofetoledi wa ka mehla (Google goba Bing) o tla šoma, yo a sa tsebego go nolofatša sengwalwa.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Kgetha bogolo bja pukuntšu. Laetša gore ke mantšu a makae a sešele ao o swanetšego go thoma, mohlala, mantšu a 10-300 a sešele. Ge e le ka tlase, ke moo AI e tlago leka go nolofatša go raragana ga sengwalwa. Kgonthiša gore o kgontšha phetolelo ya AI ka tirišong. Ka ntle le yona, mofetoledi wa ka mehla (Google goba Bing) o tla šoma, yo a sa tsebego go fokotša go raragana ga sengwalwa sa ka ntle. Boleng bja phetolelo le phokotšo ya go raragana ga sengwalwa di ithekgile kudu ka mohlala wa AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Kgetha bolelele bja polelwana. Laetša mantšu a bonnyane le bjo bogolo ao tirišo e tlago go a bala ka nako e tee. Go thoma, go kaone go kgetha mantšu a 2-5 (goba di-hieroglyph).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Kgetha maleme. Bontšha leleme la geno le leleme le šele leo o ithutago lona.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Kgetha tsela e loketšego ya go ithuta leleme le šele:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Beha ditaolo. Abela di-swipe goba dikonope mo founong ya gago le di-headphone bakeng sa ditiro tše pedi: hlagiša lentšu la polelwana ya bjale ka leleme le šele; tšwela pele go polelwana ye e latelago gomme o e hlagiše ka leleme la gabo (ye ke tsela ye kaone ya go itlwaetša).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ge e ba o dutše ka setimela sa ka tlase ga mobu, gona mokgwa wa “Mofetoledi wa nako e tee” o go loketše. Ge o dutše o bala ka leleme la geno, o sebela dikarolwana tše di kgahlišago tša sengwalwa ka leleme le šele gomme o theeletša kamoo Google AI e e fetoletšego le go e hlagiša ka leleme le šele.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Tsela ya go tlwaetša</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ge e ba o eya mošomong, gona mokgwa wa “Sepela o timilwe ka skrine” o go loketše. O kgotla sengwalwa seo o swanetšego go thoma kae gomme o tima skrine go boloka betri. O theeletša polelo ka leleme la geno, o leka go bolela polelo ka go sebela goba ka go hlaboša ka leleme le šele, gomme o theeletša phetolelo ya lentšu go tšwa go Google AI. Ge e ba o sa kwešiše kgetho ya phetolelo ya lentšu go tšwa go Google-AI, gona tobetša konope ya go boeletša. Ge e ba o se sa kgahlegela mpho, tobetša senotlelo go ya go mpho e latelago.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klika kae goba kae mo sengwalong mo wepsaeteng goba ka pukung. Sedirišwa se tla bala polelwana ya mathomo ka leleme la gago la setlogo.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Leka go bolela polelwana ye ka go hlaboša leleme leo o ithutago lona.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klika konope go kwa polelwana ye ka leleme le šele. Bapetša kgetho ya gago le kgetho ya AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klika konope ye e latelago. Sedirišwa se tla bala polelwana ye e latelago ka leleme la gago la setlogo.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Dikarolo tša tirišo</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Bula libaka ka dithepo le difaele ho tloha sesebediswa (FB2, EPUB, DOCX, TXT le dipolokelo).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Bala sengwalwa ka maleme a setlogo le a šele ka lebelo le le fapanego. O ka diegiša polelo ya dinaga dišele gore o e kwešiše gakaone.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>E fetolela sengwalwa ka bafetoledi bao ba agetšwego ka gare goba ka AI yeo o e kgethilego.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>E thekga ditirelo tšeo di sepelelanago le OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>E šoma ka morago. O ka tima skrine, go bala le taolo ya sengwalwa go tla tšwela pele.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Supports taolo ya dikonopo leha e le efe: ka fono, Bluetooth toeba, taolo ya remoutu kapa khiboto.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Bala ka botlalo ka ga tlwaetšo ya go bolela mo wepsaeteng.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Tse dingwe ka ga tirišo</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Tirišo ye e rarolla mathata a magolo a go ithuta maleme.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Mathata a magolo a go ithuta maleme</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Mathomong a tlwaetšo, motho o swanetše go kwa fela mantšu a 100–300 ao a tlwaelegilego kudu. Eupša polelong e tlwaelegilego mantšu ka moka a leleme le šele a a kwewa. Ka lebaka la se, go ithuta go nanya kudu. Mathomong, 70–80% ya mantšu ga a nyakege. Di šitišana fela go gopola mantšu a magolo. Ka fao, tirišo ya rena e tloša mantšu ao a sa nyakegego polelong.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Mathomong a go ithuta, motho o swanetše go kwa fela mantšu a 100–300 ao a tlwaelegilego kudu a leleme le šele. Eupša ge o ithuta ka difilimi le lelokelelo la dipapadi tša TV, o kwa leleme ka moka le šele, ka baka la se o ithuta ka go nanya. Mathomong, 70–80% ya mantšu a šele ga a nyakege; di go thibela go ba seboledi sa setlogo sa leleme le šele. Tirišo ye e tloša mantšu ao a sa nyakegego polelong ya dinaga dišele.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Go na le dibidio tše di rutago moo go kwewago mantšu a bonolo feela. Eupša di a tena kudu, gomme batho ba tlogela go ithuta. O sa dutše o ka hwetša dibidio tše di kgahlišago tše di rutago bakeng sa maleme a mahlano ao a tumilego kudu lefaseng. Go maleme a mangwe se se nyakile se sa kgonege. Eupša batho ba nyaka go ithuta maleme go tšwa go mohuta le ge e le ofe wa bidio, go swana le ao ba a bogelago letšatši le letšatši.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Go na le dibidio moo go kwewago mantšu a bonolo feela a šele, mohlala, dikhathune tša bana, eupša se se a tena kudu. O ka hwetša dibidio tše di kgahlišago tša maleme a mahlano ao a tumilego kudu lefaseng, eupša go maleme a mangwe go nyakile go sa kgonege. Tirišo ye e fo nea di- voiceover go dibidio ka leleme le šele leo o ithutago lona tšeo o di bogelago letšatši le letšatši.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Boitokišo</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Tsela ya go šomiša tirišo.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Kgetha bogolo bja pukuntšu. Bontšha gore o nyaka go tlwaetša mantšu a makae. Ka mohlala, go tloga go mantšu a 100 go ya go a 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Kgontšha phetolelo ya AI. Se ke selo seo se swanetšego. Ka ntle le AI, phetolelo ya ka mehla le go bapala ka lentšu go tšwa go Google goba Bing di tla šoma.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Kgetha bogolo bja mathomo bja pukuntšu ya dinaga dišele. Laetša gore ke mantšu a makae a sešele ao o swanetšego go thoma, mohlala, mantšu a 10-300 a sešele. Ge e le ka tlase, ke moo AI e tlago go leka go nolofatša go raragana ga ditlhalošo tša ka tlase.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Kgetha maleme. Hle bontšha leleme la gabo le leleme leo o ithutago lona.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Kgetha leleme la geno le leleme le šele leo o ithutago lona.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Kgontšha phetolelo ya AI, go sego bjalo phetolelo ya ka mehla ya Google-Bing le go bolela ka lentšu di tla šoma. Boleng bja phetolelo le phokotšo ya go raragana ga sehlogo se senyenyane bo ithekgile kudu ka mohlala wa AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Beakanya kgato ya go boela morago. Kgetha nako ya go boela morago le ya go ya pele. Bakeng sa ba qalang, kgetho e molemo ka ho fetisisa ke 1 motsotsoana.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Beakanya kgato ya go boela morago. Kgetha nako ya go boela morago le go ya pele ka lebelo. Bakeng sa ba qalang, kgetho e molemo ka ho fetisisa ke 1 motsotsoana.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Tsela ya go tlwaetša</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Bapala bidio le ge e le efe ka leleme la geno yeo o e ratago.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klika kae goba kae mo sengwalong mo wepsaeteng goba ka pukung. Sedirišwa se tla bala polelwana ya mathomo ka leleme la gago la setlogo.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Bulela ditlhalošo tša ka fasana tša mathomo le tša bobedi go sebapala sa gago sa YouTube, ema metsotswana ye mmalwa go fihlela lentšu leo ​​le šomago ka leleme le šele le thoma.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Leka go bolela polelwana ye ka go hlaboša leleme leo o ithutago lona.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klika konope go kwa polelwana ye ka leleme le šele. Bapetša kgetho ya gago le kgetho ya AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klika konope ye e latelago. Sedirišwa se tla bala polelwana ye e latelago ka leleme la gago la setlogo.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Se se latelago, bona algorithm ya go ithuta leleme le šele ka pukung ya-ka.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

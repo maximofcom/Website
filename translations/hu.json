@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Bővebben az alkalmazásról</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>A tanulás fő problémái</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Az alkalmazás megoldja az idegen nyelvek tanulásának főbb problémáit:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Túl sok felesleges szó. Amikor elkezdi a tanulást, csak a 100–300 leggyakoribb szót kell hallania és használnia. De a hétköznapi életben az egész idegen nyelvet egyszerre hallja. Emiatt lassan tanulsz. A szavak 70-80%-ára nincs szükség az elején - zavarják a fontos szavak emlékezését. Alkalmazásunk eltávolítja a felesleges szavakat az idegen beszédből.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Túl sok a felesleges idegen szó. A tanulás kezdetén csak a 100-300 leggyakoribb idegen szót kell hallania és beszélnie. Kezdetben a szavak 70-80%-ára nincs szükség – ez megakadályozza, hogy egy idegen nyelv anyanyelvén beszélővé váljon. Ez az alkalmazás eltávolítja a felesleges szavakat az idegen beszédből.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Nehéz érdekes szövegeket találni. Nehéz könyveket és webhelyeket találni azon a nyelven, amelyet tanul. Ebben az alkalmazásban bármilyen könyvet és webhelyet hallgathat. Akár egy harmadik nyelven is megírhatók, amit egyáltalán nem ismersz.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Nehéz érdekes könyveket és webhelyeket találni azon a nyelven, amelyet tanul. Ebben az alkalmazásban könyveket, webhelyeket hallgathat, olvashat az anyanyelvén és a tanult idegen nyelven, még akkor is, ha bármely más idegen nyelven íródott.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Kényelmes edzeni útközben. A beszéd gyakorlásának legjobb módja séta vagy munkába menet. A képernyő nézésének elkerülése érdekében az alkalmazást a fejhallgató, a telefon, a Bluetooth-egér, a távirányító vagy a joystick gombjaival vezérelheti.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>A legjobb az idegen beszédet séta, sportolás vagy munkába menet közben gyakorolni. A képernyő nézésének elkerülése érdekében az alkalmazást a fejhallgató, a telefon, a Bluetooth-egér, a távirányító vagy a joystick gombjaival vezérelheti.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Egyszerre hallgathat zenét és híreket.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Felkészülés a munkára</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Az alkalmazás használata</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Válassza ki a szótár méretét. Jelölje meg, hány szót szeretne betanítani. Például 100-300 szó. Feltétlenül kapcsolja be az AI fordítást. Enélkül egy normál fordító (Google vagy Bing) működik, amely nem tudja, hogyan kell leegyszerűsíteni a szöveget.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Válassza ki a szótár méretét. Adja meg, hány idegen szót kell kezdenie, például 10-300 idegen szót. Minél kevesebb, az AI annál inkább megpróbálja leegyszerűsíteni a szöveg összetettségét. Ügyeljen arra, hogy engedélyezze az AI fordítást az alkalmazásban. Enélkül egy normál fordító (Google vagy Bing) működik, amely nem tudja, hogyan csökkentse az idegen szöveg bonyolultságát. A fordítás minősége és a szöveg bonyolultságának csökkentése nagyban függ az AI-modelltől.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Válassza ki a kifejezés hosszát. Adja meg az alkalmazás által egyszerre felolvasandó minimális és maximális szavakat. Kezdetben jobb 2-5 szót (vagy hieroglifát) választani.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Válasszon nyelveket. Adja meg anyanyelvét és azt az idegen nyelvet, amelyet tanul.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Válasszon egy kényelmes módot az idegen nyelv tanulására:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Állítsa be a vezérlőket. Csúsztatásokat vagy gombokat rendelhet telefonjához és fejhallgatójához két művelethez: az aktuális kifejezés hangosítása idegen nyelven; lépjen tovább a következő kifejezésre, és hangoztassa azt anyanyelvén (ez a gyakorlás legjobb módja).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ha a metrón ül, akkor a „Szinkrontolmács” mód megfelelő az Ön számára. Miközben anyanyelvén olvas, érdekes szövegrészleteket suttoghat idegen nyelvre, és meghallgathatja, hogyan fordította le és hangoztatta azt idegen nyelvre a Google AI.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hogyan kell edzeni</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ha dolgozni megy, akkor a „Séta kikapcsolt képernyővel” mód megfelelő az Ön számára. Kattintson a szövegre, ahol kezdje, és kikapcsolja a képernyőt, hogy kímélje az akkumulátort. Meghallgat egy mondatot az anyanyelvén, megpróbálja kimondani a mondatot suttogva vagy hangosan idegen nyelven, és meghallgatja a Google AI-ból származó hangos fordítást. Ha nem érti a Google-AI szöveges hangos fordítási opcióját, nyomja meg az ismétlés gombot. Ha már nem érdekli egy ajánlat, nyomja meg a gombot a következő ajánlatra lépéshez.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kattintson bárhová a szövegben egy webhelyen vagy egy könyvben. Az alkalmazás felolvassa az első kifejezést az Ön anyanyelvén.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Próbáld meg hangosan kimondani ezt a kifejezést azon a nyelven, amelyet tanulsz.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kattintson a gombra, ha ezt a kifejezést idegen nyelven szeretné hallani. Hasonlítsa össze az opciót az AI lehetőségével.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kattintson a következő gombra. Az alkalmazás a következő kifejezést az Ön anyanyelvén olvassa fel.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Alkalmazás jellemzői</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Megnyitja a webhelyeket lapokon és fájlokban az eszközről (FB2, EPUB, DOCX, TXT és archívum).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Különböző sebességgel olvassa be a szöveget anyanyelven és idegen nyelven. Lelassíthatja az idegen beszédet, hogy jobban megértse.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Lefordítja a szöveget beépített fordítókkal vagy az Ön által választott mesterséges intelligencia segítségével.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Támogatja az OpenAI-val kompatibilis szolgáltatásokat: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>A háttérben működik. Kikapcsolhatja a képernyőt, az olvasás és a szövegkezelés folytatódik.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Bármilyen gomb vezérlését támogatja: a telefonon, a Bluetooth egéren, a távirányítón vagy a billentyűzeten.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>A beszédképzésről bővebben a weboldalon olvashat.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Bővebben az alkalmazásról</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ez az alkalmazás megoldja a nyelvtanulás fő problémáit.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>A nyelvtanulás fő problémái</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>A képzés elején az embernek csak a 100-300 leggyakoribb szót kell hallania. De a hétköznapi beszédben minden idegen nyelv szava hallatszik. Emiatt a tanulás nagyon lassú. Kezdetben a szavak 70-80%-ára nincs szükség. Csak a fő szavak emlékezésében zavarják. Ezért alkalmazásunk eltávolítja a felesleges szavakat a beszédből.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>A tanulás kezdetén az embernek csak a 100-300 leggyakoribb szót kell hallania egy idegen nyelvből. De amikor filmeken és tévésorozatokon keresztül tanulsz, az egész idegen nyelvet hallod, emiatt lassan tanulsz. Kezdetben az idegen szavak 70–80%-ára nincs szükség; megakadályozzák, hogy egy idegen nyelv anyanyelvén beszélővé váljon. Ez az alkalmazás eltávolítja a felesleges szavakat az idegen beszédből.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Vannak oktatóvideók, ahol csak egyszerű szavak hallhatók. De nagyon unalmasak, és az emberek abbahagyják a tanulást. Továbbra is találhat érdekes oktatóvideókat a világ öt legnépszerűbb nyelvéhez. Más nyelveknél ez szinte lehetetlen. De az emberek nyelveket akarnak tanulni bármilyen videóból, például abból, amit naponta néznek.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Vannak videók, ahol csak egyszerű idegen szavak hallatszanak, például gyerekeknek szóló rajzfilmek, de ez nagyon unalmas. Érdekes videókat találhat a világ öt legnépszerűbb nyelvéhez, de más nyelveken ez szinte lehetetlen. Ez az alkalmazás egyszerűen hangfelvételeket biztosít a tanult idegen nyelvű videókhoz, amelyeket minden nap néz.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Készítmény</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Az alkalmazás használata.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Válassza ki a szótár méretét. Jelölje meg, hány szót szeretne betanítani. Például 100-300 szó.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>AI fordítás engedélyezése. Ez kötelező. AI nélkül a Google vagy a Bing rendszeres fordítása és hangvezérlése működni fog.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Válassza ki az idegen szótár kezdeti méretét. Adja meg, hány idegen szót kell kezdenie, például 10-300 idegen szót. Minél kevesebb, az AI annál inkább megpróbálja leegyszerűsíteni a feliratok bonyolultságát.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Válasszon nyelveket. Kérjük, adja meg anyanyelvét és azt a nyelvet, amelyet tanul.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Válassza ki az anyanyelvét és az idegen nyelvet, amelyet tanul.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Engedélyezze a mesterséges intelligencia fordítását, különben a szokásos Google-Bing-fordítás és hangtovábbítás működni fog. A fordítás minősége és a feliratok bonyolultságának csökkentése nagymértékben függ az AI-modelltől.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
+      "hash": "2e0eac0e74f0c141",
       "body": "<li>Állítsa be a visszatekerés lépését. Válassza ki a vissza- és előretekerési időt. Kezdők számára a legjobb lehetőség 1 másodperc.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hogyan kell edzeni</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Játsszon le minden olyan videót anyanyelvén, amelyik tetszik.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Kattintson bárhová a szövegben egy webhelyen vagy egy könyvben. Az alkalmazás felolvassa az első kifejezést az Ön anyanyelvén.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Kapcsolja be az első és a második feliratot a YouTube-lejátszón, várjon néhány másodpercet, amíg az idegen nyelvű hang megszólal.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Próbáld meg hangosan kimondani ezt a kifejezést azon a nyelven, amelyet tanulsz.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kattintson a gombra, ha ezt a kifejezést idegen nyelven szeretné hallani. Hasonlítsa össze az opciót az AI lehetőségével.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Kattintson a következő gombra. Az alkalmazás a következő kifejezést az Ön anyanyelvén olvassa fel.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Ezután tekintse meg könyvemben az idegen nyelv tanulásának algoritmusát.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

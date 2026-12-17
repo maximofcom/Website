@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Meer over de toepassing</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>De belangrijkste problemen bij het leren</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>De applicatie lost de belangrijkste problemen op bij het leren van vreemde talen:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Te veel onnodige woorden. Wanneer u begint met leren, hoeft u alleen de 100 tot 300 meest voorkomende woorden te horen en te gebruiken. Maar in het gewone leven hoor je de hele vreemde taal in één keer. Hierdoor leer je langzaam. 70-80% van de woorden zijn in het begin niet nodig; ze belemmeren het onthouden van belangrijke woorden. Onze applicatie verwijdert onnodige woorden uit vreemde spraak.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Te veel onnodige buitenlandse woorden. Aan het begin van het leren hoeft u alleen de 100 tot 300 meest voorkomende vreemde woorden te horen en te spreken. In het begin zijn 70-80% van de woorden niet nodig - ze voorkomen dat je moedertaalspreker van een vreemde taal wordt. Deze applicatie verwijdert onnodige woorden uit vreemde spraak.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Het is lastig om interessante teksten te vinden. Het is moeilijk om boeken en websites te vinden in de taal die u leert. In deze applicatie kun je naar alle boeken en sites luisteren. Ze kunnen zelfs in een derde taal zijn geschreven die u helemaal niet kent.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Het is moeilijk om interessante boeken en websites te vinden in de taal die je leert. In deze applicatie kun je boeken en websites beluisteren en lezen in je moedertaal en de vreemde taal die je leert, zelfs als ze in een andere vreemde taal zijn geschreven.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Handig om onderweg te trainen. De beste manier om spraak te oefenen is tijdens het lopen of op weg naar het werk. Om te voorkomen dat u naar het scherm hoeft te kijken, kunt u de applicatie bedienen met de knoppen op uw hoofdtelefoon, telefoon, Bluetooth-muis, afstandsbediening of joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Het is het beste om vreemde taal te oefenen tijdens het wandelen, sporten of op weg naar het werk. Om te voorkomen dat u naar het scherm hoeft te kijken, kunt u de applicatie bedienen met de knoppen op uw hoofdtelefoon, telefoon, Bluetooth-muis, afstandsbediening of joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Je kunt tegelijkertijd naar muziek en nieuws luisteren.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Voorbereiden op werk</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Hoe de applicatie te gebruiken</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Selecteer de woordenboekgrootte. Geef aan hoeveel woorden je wilt trainen. Bijvoorbeeld 100-300 woorden. Zorg ervoor dat u AI-vertaling inschakelt. Zonder dit zal een gewone vertaler (Google of Bing) werken, die niet weet hoe hij de tekst moet vereenvoudigen.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Selecteer de woordenboekgrootte. Geef aan hoeveel buitenlandse woorden je nodig hebt om te beginnen, bijvoorbeeld 10-300 buitenlandse woorden. Hoe minder, hoe meer de AI zal proberen de complexiteit van de tekst te vereenvoudigen. Zorg ervoor dat u AI-vertaling in de toepassing inschakelt. Zonder dit zal een gewone vertaler (Google of Bing) werken, die niet weet hoe hij de complexiteit van een buitenlandse tekst moet verminderen. De kwaliteit van de vertaling en het verminderen van de tekstcomplexiteit is sterk afhankelijk van het AI-model.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Selecteer de fraselengte. Geef de minimum- en maximumwoorden op die de toepassing in één keer zal lezen. Om te beginnen is het beter om 2-5 woorden (of hiërogliefen) te kiezen.</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Selecteer de lengte van de zin. Geef de minimum- en maximumwoorden op die de toepassing in één keer zal lezen. Om te beginnen is het beter om 2-5 woorden (of hiërogliefen) te kiezen.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Selecteer talen. Vermeld uw moedertaal en de vreemde taal die u studeert.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Kies een handige manier om een ​​vreemde taal te leren:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Regelingen instellen. Wijs veegbewegingen of knoppen op uw telefoon en hoofdtelefoon toe voor twee acties: spreek de huidige zin uit in een vreemde taal; ga verder met de volgende zin en spreek deze uit in uw moedertaal (dit is de beste manier om te oefenen).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Zit u in de metro, dan is de modus “Simultaantolk” geschikt voor u. Terwijl je in je moedertaal leest, fluister je interessante tekstfragmenten in een vreemde taal en luister je hoe Google AI deze in een vreemde taal vertaalt en uitspreekt.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hoe te trainen</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ga je naar je werk, dan is de modus ‘Loop met het scherm uit’ geschikt voor jou. Je klikt op de tekst waar je moet beginnen en zet het scherm uit om de batterij te sparen. Je luistert naar een zin in je moedertaal, probeert de zin fluisterend of hardop uit te spreken in een vreemde taal en luistert naar de voice-oververtaling van Google AI. Als u de voice-over-vertaaloptie van Google-AI niet begrijpt, drukt u op de herhaaltoets. Als u niet langer geïnteresseerd bent in een aanbieding, drukt u op de toets om naar de volgende aanbieding te gaan.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik ergens in de tekst op een website of in een boek. De app leest de eerste zin in uw moedertaal.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Probeer deze zin hardop uit te spreken in de taal die u leert.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik op de knop om deze zin in een vreemde taal te horen. Vergelijk uw optie met de optie van de AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik op de knop Volgende. De app leest de volgende zin in uw moedertaal.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Applicatiefuncties</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Opent sites in tabbladen en bestanden vanaf het apparaat (FB2, EPUB, DOCX, TXT en archieven).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Leest tekst in moedertaal en vreemde talen met verschillende snelheden. Je kunt vreemde spraak vertragen om het beter te begrijpen.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Vertaalt tekst via ingebouwde vertalers of via AI naar keuze.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Ondersteunt services die compatibel zijn met OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Werkt op de achtergrond. U kunt het scherm uitschakelen, het lezen en het tekstbeheer gaan door.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Ondersteunt de bediening van alle knoppen: op de telefoon, Bluetooth-muis, afstandsbediening of toetsenbord.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Lees meer over de spreektraining op de website.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Meer over de toepassing</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Deze applicatie lost de belangrijkste problemen bij het leren van talen op.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>De belangrijkste problemen bij het leren van talen</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Aan het begin van de training hoort een persoon alleen de 100 tot 300 meest voorkomende woorden. Maar in gewone spraak worden alle woorden van een vreemde taal gehoord. Hierdoor gaat het leren erg langzaam. In het begin zijn 70-80% van de woorden niet nodig. Ze interfereren alleen met het onthouden van de hoofdwoorden. Daarom verwijdert onze applicatie onnodige woorden uit spraak.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Aan het begin van het leren hoort een persoon alleen de 100 tot 300 meest voorkomende woorden van een vreemde taal. Maar bij het leren via films en tv-series hoor je de hele vreemde taal, hierdoor leer je langzaam. In het begin is 70-80% van de buitenlandse woorden niet nodig; ze voorkomen dat u moedertaalspreker van een vreemde taal wordt. Deze applicatie verwijdert onnodige woorden uit vreemde spraak.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Er zijn educatieve video's waarin alleen eenvoudige woorden worden gehoord. Maar ze zijn erg saai en mensen stoppen met studeren. Voor de vijf populairste talen ter wereld kun je nog steeds interessante educatieve video’s vinden. Voor andere talen is dit vrijwel onmogelijk. Maar mensen willen talen leren van welke video dan ook, zoals de video's die ze elke dag bekijken.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Er zijn video's waarin alleen eenvoudige buitenlandse woorden worden gehoord, bijvoorbeeld tekenfilms voor kinderen, maar dit is erg saai. Voor de vijf populairste talen ter wereld kun je interessante video’s vinden, maar voor andere talen is dat vrijwel onmogelijk. Deze applicatie biedt eenvoudigweg voice-overs voor video's in de vreemde taal die u leert en die u elke dag bekijkt.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Voorbereiding</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Hoe de applicatie te gebruiken.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Selecteer de woordenboekgrootte. Geef aan hoeveel woorden je wilt trainen. Bijvoorbeeld van 100 tot 300 woorden.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Schakel AI-vertaling in. Dit is een must. Zonder AI zullen reguliere vertalingen en stemacteurs van Google of Bing werken.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Selecteer de initiële grootte van het buitenlandse woordenboek. Geef aan hoeveel buitenlandse woorden je nodig hebt om te beginnen, bijvoorbeeld 10-300 buitenlandse woorden. Hoe minder, hoe meer de AI zal proberen de complexiteit van ondertitels te vereenvoudigen.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Selecteer talen. Vermeld uw moedertaal en de taal die u studeert.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Selecteer uw moedertaal en de vreemde taal die u studeert.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Schakel AI-vertaling in, anders werken reguliere Google-Bing-vertalingen en voice-over. De kwaliteit van de vertaling en het verminderen van de complexiteit van ondertitels is sterk afhankelijk van het AI-model.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Stel de terugspoelstap in. Selecteer de tijd voor terugspoelen en vooruitspoelen. Voor beginners is de beste optie 1 seconde.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Stel de terugspoelstap in. Selecteer de tijd om terug en vooruit te spoelen. Voor beginners is de beste optie 1 seconde.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Hoe te trainen</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Speel elke video af in uw moedertaal die u leuk vindt.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik ergens in de tekst op een website of in een boek. De app leest de eerste zin in uw moedertaal.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Zet de eerste en tweede ondertiteling aan op je YouTube-speler, wacht een paar seconden tot de stemacteurs in een vreemde taal beginnen.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Probeer deze zin hardop uit te spreken in de taal die u leert.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik op de knop om deze zin in een vreemde taal te horen. Vergelijk uw optie met de optie van de AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik op de knop Volgende. De app leest de volgende zin in uw moedertaal.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Zie vervolgens het algoritme voor het leren van een vreemde taal in mijn boek.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

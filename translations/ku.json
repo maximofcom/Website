@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zêdetir di derbarê serîlêdanê de</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Pirsgirêkên sereke di fêrbûnê de</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Serlêdan di fêrbûna zimanên biyanî de pirsgirêkên sereke çareser dike:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Pir gotinên nehewce. Dema ku hûn dest bi fêrbûnê dikin, hûn tenê hewce ne ku 100-300 peyvên herî gelemperî bibihîzin û bikar bînin. Lê di jiyana asayî de, hûn hemî zimanê biyanî yekcar dibihîzin. Ji ber vê yekê, hûn hêdî hêdî fêr dibin. 70-80% ji peyvan di destpêkê de ne hewce ne - ew di bîranîna peyvên girîng de asteng dikin. Serlêdana me peyvên nehewce ji axaftina biyanî radike.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Gelek peyvên biyanî yên nehewce. Di destpêka fêrbûnê de, hûn hewce ne ku tenê 100-300 peyvên biyanî yên herî gelemperî bibihîzin û biaxivin. Di destpêkê de, 70-80% ji peyvan ne hewce ne - ew nahêlin ku hûn bibin axêverek zikmakî ya zimanek biyanî. Ev serîlêdan peyvên nepêwist ji axaftina biyanî radike.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Zehmet e ku meriv nivîsên balkêş bibîne. Zehmet e ku meriv pirtûk û malperên bi zimanê ku hûn fêr dibin bibînin. Di vê serîlêdanê de hûn dikarin li her pirtûk û malperan guhdarî bikin. Ew dikarin bi zimanek sêyemîn ku hûn qet nizanin jî bêne nivîsandin.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Zehmet e ku meriv bi zimanê ku hûn fêr dibin pirtûk û malperên balkêş bibînin. Di vê serîlêdanê de hûn dikarin pirtûk, malperên bi zimanê xwe yê zikmakî û zimanê biyanî yê ku hûn fêr dibin, bixwînin, bixwînin, her çend ew bi zimanekî din ê biyanî hatine nivîsandin.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Ji bo perwerdekirina li ser rêwîtiyê hêsan e. Awayê herî baş ji bo pratîkkirina axaftinê dema meşîn an jî li ser riya kar e. Ji bo ku hûn li ekranê nenihêrin, hûn dikarin bi bişkokên li ser guh, têlefon, mişka Bluetooth, kontrola dûr an joystikê serîlêdanê kontrol bikin.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Çêtir e ku meriv axaftina biyanî dema dimeşe, werzîş dilîzin an jî li ser riya xebatê ye. Ji bo ku hûn li ekranê nenihêrin, hûn dikarin bi bişkokên li ser guh, têlefon, mişka Bluetooth, kontrola dûr an joystikê serîlêdanê kontrol bikin.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Hûn dikarin di heman demê de muzîk û nûçeyan guhdarî bikin.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Amadekirina ji bo xebatê</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Meriv çawa serîlêdanê bikar tîne</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Mezinahiya ferhengê hilbijêre. Nîşan bidin ka hûn çend peyvan dixwazin perwerde bikin. Ji bo nimûne, 100-300 peyvan. Bawer bikin ku wergera AI-ê vekin. Bêyî wê, wergêrek birêkûpêk (Google an Bing) dê bixebite, ku nizane nivîsê çawa hêsan bike.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Mezinahiya ferhengê hilbijêre. Nîşan bidin ku hûn çend peyvên biyanî hewce ne ku hûn dest pê bikin, mînakî, 10-300 peyvên biyanî. Kêmtir, bêtir AI dê hewl bide ku tevliheviya nivîsê hêsan bike. Bawer bikin ku wergera AI-ê di serîlêdanê de çalak bikin. Bêyî wê, wergêrek birêkûpêk (Google an Bing) dê bixebite, ku nizane ka meriv çawa tevliheviya nivîsek biyanî kêm dike. Qalîteya wergerê û kêmkirina tevliheviya nivîsê pir bi modela AI-yê ve girêdayî ye.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Dirêjahiya hevokê hilbijêrin. Peyvên herî kêm û herî zêde yên ku serîlêdan dê yek carî bixwîne diyar bikin. Ji bo destpêkê, çêtir e ku hûn 2-5 peyvan (an hieroglyphs) hilbijêrin.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Zimanan hilbijêrin. Zimanê xwe yê zikmakî û zimanê biyanî yê ku hûn dixwînin nîşan bidin.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Ji bo fêrbûna zimanek biyanî rêyek hêsan hilbijêrin:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Kontrolan saz bikin. Ji bo du çalakiyan li ser têlefon û guhên xwe swipe an bişkokan destnîşan bikin: peyva heyî bi zimanekî biyanî deng bidin; derbasî hevoka din bibin û bi zimanê xwe yê zikmakî deng bidin (ev awayê herî baş ê pratîkê ye).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ger hûn li metroyê rûnin, wê hingê moda \"Tercumankera Hevdem\" ji we re guncan e. Dema ku hûn bi zimanê xwe yê zikmakî dixwînin, hûn perçeyên balkêş ên nivîsê bi zimanekî biyanî pist dikin û guhdarî dikin ka Google AI çawa ew wergerand û deng da zimanek biyanî.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Meriv çawa perwerde dike</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ger hûn biçin ser kar, wê hingê moda \"Bi ekranê vekêşandî bimeşin\" ji we re guncan e. Hûn li ser nivîsê bikirtînin ku li ku derê dest pê bikin û dîmenderê bişkînin da ku batterê xilas bikin. Hûn li hevokek bi zimanê xwe yê zikmakî guhdarî dikin, hewl didin ku hevokê bi pistepist an jî bi dengekî bilind bi zimanekî biyanî bibêjin, û guhdariya wergera dengbêjî ya ji Google AI-ê bikin. Heke hûn vebijarka wergera dengbêjiyê ya ji Google-AI-ê fêm nakin, wê hingê bişkojka dubare bikirtînin. Heke hûn êdî ne eleqedar in pêşniyarek, bişkojkê bikirtînin da ku hûn biçin pêşniyara din.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Li cîhê nivîsê li ser malperek an pirtûkek bikirtînin. Serlêdan dê hevoka yekem bi zimanê weya zikmakî bixwîne.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Biceribînin ku vê hevokê bi zimanê ku hûn hîn dibin bi dengekî bilind bibêjin.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bişkojkê bikirtînin da ku vê hevokê bi zimanekî biyanî bibihîzin. Vebijarka xwe bi vebijarka AI-yê re bidin hev.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Bişkojka paşîn bikirtînin. Serlêdan dê hevoka paşîn bi zimanê weya zikmakî bixwîne.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Taybetmendiyên serîlêdanê</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Malperan di tablo û pelên cîhazê de vedike (FB2, EPUB, DOCX, TXT û arşîv).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Nivîsên bi zimanên xwemalî û biyanî bi lez û bez dixwîne. Hûn dikarin axaftina biyanî hêdî bikin da ku wê çêtir fam bikin.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Nivîsan bi navgîniya wergêrên çêkirî an bi AI-ya bijareya we werdigerîne.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Karûbarên bi OpenAI-ê re hevaheng piştgirî dike: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Di paşperdeyê de dixebite. Hûn dikarin ekranê vekin, xwendin û rêveberiya nivîsê dê berdewam bike.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Kontrolkirina her bişkokan piştgirî dike: li ser têlefonê, mişka Bluetooth, kontrolê ji dûr ve an klavyeyê.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Li ser malpera perwerdehiya axaftinê bêtir bixwînin.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zêdetir di derbarê serîlêdanê de</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ev serîlêdan di fêrbûna zimanan de pirsgirêkên sereke çareser dike.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Pirsgirêkên sereke di fêrbûna zimanan de</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Di destpêka perwerdehiyê de, divê mirov tenê 100-300 peyvên herî gelemperî bibihîze. Lê di axaftina asayî de hemû peyvên zimanekî biyanî tên bihîstin. Ji ber vê yekê, fêrbûn pir hêdî ye. Di destpêkê de, 70-80% ji peyvan ne hewce ne. Ew tenê di bîranîna peyvên sereke de asteng dikin. Ji ber vê yekê, serlêdana me peyvên nehewce ji axaftinê derdixe.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Di destpêka hînbûnê de, divê mirov tenê 100-300 peyvên herî gelemperî yên zimanekî biyanî bibihîze. Lê dema ku bi fîlim û rêzefîlmên TV-yê fêr dibe, hûn hemî zimanê biyanî dibihîzin, ji ber vê yekê hûn hêdî hêdî fêr dibin. Di destpêkê de, 70-80% ji peyvên biyanî ne hewce ne; ew nahêlin ku hûn bibin axêverê zimanê biyanî. Ev serîlêdan peyvên nepêwist ji axaftina biyanî radike.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Vîdyoyên perwerdehiyê hene ku tenê peyvên hêsan têne bihîstin. Lê ew pir bêzar in, û mirov dev ji xwendinê berdidin. Hûn hîn jî dikarin ji bo pênc zimanên herî populer ên cîhanê vîdyoyên perwerdehiya balkêş bibînin. Ji bo zimanên din ev hema hema ne gengaz e. Lê mirov dixwazin ji her cûre vîdyoyê, wekî yên ku her roj temaşe dikin, zimanan fêr bibin.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Vîdyo hene ku tenê peyvên biyanî yên hêsan têne bihîstin, mînakî, kartonên ji bo zarokan, lê ev pir bêzar e. Hûn dikarin ji bo pênc zimanên herî populer ên cîhanê vîdyoyên balkêş bibînin, lê ji bo zimanên din ew hema hema ne gengaz e. Ev serîlêdan bi tenê dengbêjan dide vîdyoyên bi zimanê biyanî ku hûn fêr dibin ku hûn her roj temaşe dikin.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Amadekarî</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Meriv çawa serîlêdanê bikar tîne.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Mezinahiya ferhengê hilbijêre. Nîşan bidin ka hûn çend peyvan dixwazin perwerde bikin. Ji bo nimûne, ji 100 heta 300 peyvan.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Wergera AI-ê çalak bike. Ev pêdivî ye. Bêyî AI-ê, wergera birêkûpêk û çalakiya deng ji Google an Bing dê bixebite.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Mezinahiya destpêkê ya ferhenga biyanî hilbijêrin. Nîşan bidin ku hûn çend peyvên biyanî hewce ne ku hûn dest pê bikin, mînakî, 10-300 peyvên biyanî. Kêmtir, ew qas bêtir AI dê hewl bide ku tevliheviya jêrnivîsan hêsan bike.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Zimanan hilbijêrin. Ji kerema xwe zimanê xwe yê zikmakî û zimanê ku hûn dixwînin nîşan bidin.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Zimanê xwe yê zikmakî û zimanê biyanî yê ku hûn dixwînin hilbijêrin.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Wergera AI-ê çalak bike, wekî din wergera birêkûpêk û dengbêjiya Google-Bing dê bixebite. Qalîteya wergerê û kêmkirina tevliheviya jêrnivîsê pir bi modela AI-ê ve girêdayî ye.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Pêngava paşvekişandinê saz bikin. Dema paşveçûn û pêşdebirinê hilbijêrin. Ji bo destpêk, vebijarka çêtirîn 1 çirk e.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Pêngava paşvekişandinê saz bikin. Wextê ji bo paşvekişandinê û bi lez pêş ve hilbijêrin. Ji bo destpêk, vebijarka çêtirîn 1 duyemîn e.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Meriv çawa perwerde dike</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Vîdyoyek ku hûn jê hez dikin bi zimanê xweya zikmakî bilîzin.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Li cîhê nivîsê li ser malperek an pirtûkek bikirtînin. Serlêdan dê hevoka yekem bi zimanê weya zikmakî bixwîne.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Jêrnivîsa yekem û duyemîn li ser lîstikvana xwe ya YouTube-ê vekin, çend saniyan bisekinin heya ku dengê ku bi zimanekî biyanî tevdigere dest pê bike.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Biceribînin ku vê hevokê bi zimanê ku hûn hîn dibin bi dengekî bilind bibêjin.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Bişkojkê bikirtînin da ku vê hevokê bi zimanekî biyanî bibihîzin. Vebijarka xwe bi vebijarka AI-yê re bidin hev.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Bişkojka paşîn bikirtînin. Serlêdan dê hevoka paşîn bi zimanê weya zikmakî bixwîne.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Piştre, algorîtmaya fêrbûna zimanek biyanî di pirtûka min de bibînin.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

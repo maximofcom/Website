@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Maggiori informazioni sull'applicazione</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>I principali problemi nell'apprendimento</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>L'applicazione risolve i principali problemi nell'apprendimento delle lingue straniere:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Troppe parole inutili. Quando inizi a imparare, devi solo ascoltare e utilizzare le 100-300 parole più comuni. Ma nella vita ordinaria si sente l'intera lingua straniera contemporaneamente. Per questo motivo impari lentamente. Il 70-80% delle parole non sono necessarie all'inizio: interferiscono con la memorizzazione delle parole importanti. La nostra applicazione rimuove le parole non necessarie dal discorso straniero.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Troppe parole straniere inutili. All'inizio dell'apprendimento, devi ascoltare e pronunciare solo le 100-300 parole straniere più comuni. All'inizio il 70-80% delle parole non sono necessarie: ti impediscono di diventare madrelingua di una lingua straniera. Questa applicazione rimuove le parole non necessarie dal linguaggio straniero.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Difficile trovare testi interessanti. È difficile trovare libri e siti web nella lingua che stai imparando. In questa applicazione puoi ascoltare qualsiasi libro e sito. Possono anche essere scritti in una terza lingua che non conosci affatto.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>È difficile trovare libri e siti web interessanti nella lingua che stai imparando. In questa applicazione puoi ascoltare, leggere libri, siti web nella tua lingua madre e nella lingua straniera che stai imparando, anche se sono scritti in qualsiasi altra lingua straniera.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Comodo per allenarsi in movimento. Il modo migliore per esercitarsi nel parlare è mentre si cammina o si va al lavoro. Per evitare di guardare lo schermo, puoi controllare l'applicazione utilizzando i pulsanti delle cuffie, del telefono, del mouse Bluetooth, del telecomando o del joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>È meglio esercitarsi nel parlare straniero mentre si cammina, si fa sport o si va al lavoro. Per evitare di guardare lo schermo, puoi controllare l'applicazione utilizzando i pulsanti delle cuffie, del telefono, del mouse Bluetooth, del telecomando o del joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Puoi ascoltare contemporaneamente musica e notizie.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Preparazione per il lavoro</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Come utilizzare l'applicazione</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Seleziona la dimensione del dizionario. Indica quante parole vuoi allenare. Ad esempio, 100-300 parole. Assicurati di attivare la traduzione AI. Senza di esso funzionerà un normale traduttore (Google o Bing), che non sa come semplificare il testo.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Seleziona la dimensione del dizionario. Indica quante parole straniere ti servono per iniziare, ad esempio 10-300 parole straniere. Meno sono, più l’IA cercherà di semplificare la complessità del testo. Assicurati di abilitare la traduzione AI nell'applicazione. Senza di esso funzionerà un normale traduttore (Google o Bing), che non sa come ridurre la complessità di un testo straniero. La qualità della traduzione e la riduzione della complessità del testo dipendono in gran parte dal modello di intelligenza artificiale.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Seleziona la lunghezza della frase. Specificare le parole minime e massime che l'applicazione leggerà contemporaneamente. Per cominciare, è meglio scegliere 2-5 parole (o geroglifici).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Seleziona le lingue. Indica la tua lingua madre e la lingua straniera che stai studiando.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Scegli un modo conveniente per imparare una lingua straniera:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Imposta i controlli. Assegna scorrimenti o pulsanti sul telefono e sulle cuffie per due azioni: pronunciare la frase corrente in una lingua straniera; passa alla frase successiva e pronunciala nella tua lingua madre (questo è il modo migliore per esercitarti).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Se sei seduto in metropolitana, la modalità \"Interprete simultaneo\" è adatta a te. Mentre leggi nella tua lingua madre, sussurri interessanti frammenti di testo in una lingua straniera e ascolti come l'intelligenza artificiale di Google lo ha tradotto e espresso in una lingua straniera.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Come allenarsi</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Se vai al lavoro, la modalità \"Cammina con lo schermo spento\" è adatta a te. Fai clic sul testo da cui iniziare e spegni lo schermo per risparmiare batteria. Ascolti una frase nella tua lingua madre, provi a pronunciarla sottovoce o ad alta voce in una lingua straniera e ascolti la traduzione vocale fuori campo di Google AI. Se non capisci l'opzione di traduzione della voce fuori campo di Google-AI, premi il tasto Ripeti. Se non sei più interessato ad un'offerta, premi il tasto per passare all'offerta successiva.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Fai clic in un punto qualsiasi del testo su un sito Web o in un libro. L'app leggerà la prima frase nella tua lingua madre.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Prova a dire questa frase ad alta voce nella lingua che stai imparando.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Fare clic sul pulsante per ascoltare questa frase in una lingua straniera. Confronta la tua opzione con l'opzione dell'IA.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Fare clic sul pulsante successivo. L'app leggerà la frase successiva nella tua lingua madre.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Funzionalità dell'applicazione</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Apre siti in schede e file dal dispositivo (FB2, EPUB, DOCX, TXT e archivi).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Legge il testo in lingue native e straniere a velocità diverse. Puoi rallentare il discorso straniero per capirlo meglio.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Traduce il testo tramite traduttori integrati o tramite l'intelligenza artificiale di tua scelta.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Supporta servizi compatibili con OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Funziona in background. Puoi spegnere lo schermo, la lettura e la gestione del testo continueranno.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Supporta il controllo di qualsiasi pulsante: sul telefono, mouse Bluetooth, telecomando o tastiera.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Maggiori informazioni sulla formazione orale sul sito web.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Maggiori informazioni sull'applicazione</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Questa applicazione risolve i principali problemi nell'apprendimento delle lingue.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>I principali problemi nell'apprendimento delle lingue</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>All'inizio della formazione, una persona dovrebbe ascoltare solo le 100-300 parole più comuni. Ma nel linguaggio comune si sentono tutte le parole di una lingua straniera. Per questo motivo l’apprendimento è molto lento. All’inizio non sono necessarie il 70-80% delle parole. Interferiscono solo nel ricordare le parole principali. Pertanto, la nostra applicazione rimuove le parole non necessarie dal discorso.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>All'inizio dell'apprendimento, una persona dovrebbe ascoltare solo le 100-300 parole più comuni di una lingua straniera. Ma quando impari attraverso film e serie TV, ascolti tutta la lingua straniera, per questo impari lentamente. All’inizio il 70-80% delle parole straniere non sono necessarie; ti impediscono di diventare madrelingua di una lingua straniera. Questa applicazione rimuove le parole non necessarie dal linguaggio straniero.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Ci sono video educativi in ​​cui si sentono solo parole semplici. Ma sono molto noiosi e la gente smette di studiare. Puoi ancora trovare interessanti video didattici per le cinque lingue più popolari al mondo. Per altre lingue questo è quasi impossibile. Ma le persone vogliono imparare le lingue da qualsiasi tipo di video, come quelli che guardano ogni giorno.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Ci sono video in cui si sentono solo semplici parole straniere, ad esempio i cartoni animati per bambini, ma questo è molto noioso. Puoi trovare video interessanti per le cinque lingue più popolari al mondo, ma per le altre lingue è quasi impossibile. Questa applicazione fornisce semplicemente la voce fuori campo ai video nella lingua straniera che stai imparando e che guardi ogni giorno.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Preparazione</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Come utilizzare l'applicazione.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Seleziona la dimensione del dizionario. Indica quante parole vuoi allenare. Ad esempio, da 100 a 300 parole.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Abilita la traduzione AI. Questo è un must. Senza l’intelligenza artificiale, funzioneranno la traduzione regolare e la recitazione vocale di Google o Bing.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Seleziona la dimensione iniziale del dizionario straniero. Indica quante parole straniere ti servono per iniziare, ad esempio 10-300 parole straniere. Meno sono, più l'intelligenza artificiale cercherà di semplificare la complessità dei sottotitoli.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Seleziona le lingue. Per favore indica la tua lingua madre e la lingua che stai studiando.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Seleziona la tua lingua madre e la lingua straniera che stai studiando.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Abilita la traduzione AI, altrimenti funzioneranno la normale traduzione di Google-Bing e la voce fuori campo. La qualità della traduzione e la riduzione della complessità dei sottotitoli dipendono fortemente dal modello AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Imposta il passo di riavvolgimento. Seleziona il tempo di riavvolgimento e avanzamento. Per i principianti, l'opzione migliore è 1 secondo.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Imposta il passo di riavvolgimento. Seleziona il tempo per riavvolgere e avanzare velocemente. Per i principianti, l'opzione migliore è 1 secondo.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Come allenarsi</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Riproduci qualsiasi video nella tua lingua madre che preferisci.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Fai clic in un punto qualsiasi del testo su un sito Web o in un libro. L'app leggerà la prima frase nella tua lingua madre.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Attiva il primo e il secondo sottotitolo sul tuo player YouTube, attendi qualche secondo finché non inizia la recitazione vocale in una lingua straniera.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Prova a dire questa frase ad alta voce nella lingua che stai imparando.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Fare clic sul pulsante per ascoltare questa frase in una lingua straniera. Confronta la tua opzione con l'opzione dell'IA.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Fare clic sul pulsante successivo. L'app leggerà la frase successiva nella tua lingua madre.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Successivamente, guarda l'algoritmo per l'apprendimento di una lingua straniera nel mio libro.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

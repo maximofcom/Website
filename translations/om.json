@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Waa'ee application kanaa caalaatti</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Rakkoolee ijoo barumsaa keessatti mul’atan</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Appilikeeshinichi rakkoolee ijoo afaanota alagaa barachuu keessatti mul’atan ni fura:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Jechoota hin barbaachifne baay'ee. Yeroo barachuu jalqabdu jechoota baay’inaan beekaman 100–300 qofa dhaga’uu fi itti fayyadamuu si barbaachisa. Garuu jireenya idilee keessatti afaan alagaa guutuu al tokkotti dhageessa. Sababa kanaan suuta jettee baratta. Jechoonni %70–80 jalqaba irratti hin barbaachisan - jechoota barbaachisoo yaadachuu gidduu seenu. Appilikeeshiniin keenya jechoota hin barbaachifne haasawa alagaa irraa ni balleessa.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Jechoota alagaa hin barbaachifne baay'ee. Jalqaba barumsaa irratti jechoota alagaa baay’inaan beekaman 100–300 qofa dhaga’uu fi dubbachuu qabda. Jalqaba irratti jechootni %70-80 hin barbaachisan - nama afaan alagaa akka hin dubbanne si dhorku. Appilikeeshiniin kun jechoota hin barbaachifne haasawa alagaa irraa ni balleessa.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Barreeffamoota hawwataa ta’an argachuun rakkisaadha. Afaan barachaa jirtuun kitaabota fi weebsaayitii argachuun rakkisaadha. Appilikeeshinii kana keessatti kitaabota fi marsariitii kamiyyuu dhaggeeffachuu dandeessu. Afaan sadaffaa tasumaa hin beekneen illee barreeffamuu danda'u.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Afaan barachaa jirtuun kitaabota hawwataa fi marsariitiiwwan hawwataa ta’an argachuun rakkisaadha. Appilikeeshinii kana keessatti kitaabota, weebsaayitii afaan dhaloota keessanii fi afaan alagaa barattan afaan alagaa kamiinuu yoo barreeffamellee dhaggeeffachuu, dubbisuu dandeessu.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Deemsa irratti leenji'uuf mijataa dha. Karaan dubbii shaakaluu dandeenyu hundarra gaariin yeroo deemnu ykn karaa hojiitti deemnudha. Iskiriinii ilaaluu dhiisuuf, buttons headphone, bilbila, Bluetooth mouse, remote control ykn joystick keessan irratti fayyadamuun application to'achuu dandeessu.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Yeroo deemnu, ispoortii taphachaa ykn gara hojiitti osoo deemnu dubbii alagaa shaakaluun gaariidha. Iskiriinii ilaaluu dhiisuuf, buttons headphone, bilbila, Bluetooth mouse, remote control ykn joystick keessan irratti fayyadamuun application to'achuu dandeessu.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Yeroo tokkotti muuziqaa fi oduu dhaggeeffachuu dandeessa.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Hojiif qophaa'uu</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Akkaataa itti fayyadama application</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Hammangaa galmee jechootaa fili. Jechoota meeqa leenjisuu akka barbaaddu agarsiisi. Fakkeenyaaf, jechoota 100–300. Hiikkaa AI ibsuu kee mirkaneessi. Isa malee hiikaan idilee (Google ykn Bing) ni hojjeta, innis barreeffamicha akkamitti akka salphisu hin beeku.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Hammangaa galmee jechootaa fili. Jechoota alagaa meeqa jalqabuuf akka si barbaachisu agarsiisi, fakkeenyaaf jechoota alagaa 10-300. Hamma xiqqaate, AIn walxaxiinsa barreeffamichaa salphisuuf ni yaala. Appilikeeshinii keessatti hiikkaa AI dandeessisuun kee mirkaneessi. Isa malee, hiikaan idilee (Google ykn Bing) ni hojjeta, innis walxaxiinsa barreeffama alagaa akkamitti akka hir’isu hin beeku. Qulqullinni hiikkaa fi hir’inni walxaxiinsa barreeffamaa moodeela AI irratti baay’ee hundaa’a.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Dheerinni gaalee filadhu. Jechoota xiqqaa fi guddaa aplikeeshiniin yeroo tokkotti dubbisu ifteessi. Jalqaba irratti jechoota 2-5 (ykn hieroglyphs) filachuun gaariidha.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Afaanota filadhu. Afaan dhalootaa fi afaan alagaa barachaa jirtu agarsiisi.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Afaan alagaa barachuuf karaa mijataa filadhu:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>To'annoowwan saagi. Bilbilaa fi headphone keessan irratti swipe ykn button gocha lamaaf ramadi: gaalee ammaa afaan alagaatiin sagalee dhageessisuu; gara gaalee itti aanutti ce’ii afaan dhaloota keetiin sagalee dhageessisi (kun karaa shaakala gaarii dha).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Yoo meetroo lafa jalaa irra taa’aa jirtan ta’e, haala “Simultaneous Interpreter” jedhu siif mijata. Afaan dhaloota keetiin osoo dubbistuu, barreeffama hawwataa ta’e gara afaan alagaatti xuxxuqxee akkaataa Google AI gara afaan alagaatti hiikee fi sagalee itti kenne dhaggeeffatta.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Akkaataa itti leenji'an</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Yoo gara hojiitti deemte, sana booda haalli “Walk with the screen off” jedhu siif mijata. Barreeffama eessaa akka jalqabdu cuqaastee baatirii qusachuuf iskiriinii cufta. Hima tokko afaan dhaloota keetiin dhaggeeffatta, hima sana afaan alagaatiin xuxxuquudhaan ykn sagalee ol kaastee dubbachuuf yaalta, akkasumas hiika sagaleedhaan Google AI irraa dhaggeeffatta. Yoo filannoo hiikkaa sagalee Google-AI irraa hin hubanne, sana booda furtuu irra deebi'uu dhiibi. Yoo kana booda dhiyeessii tokkoof fedhii hin qabne taʼe, gara dhiyeessii itti aanutti ceʼuuf furtuu sana dhiibi.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Barreeffama marsariitii ykn kitaaba tokko keessa jiru bakka kamiyyuu cuqaasaa. Appichi gaalee jalqabaa afaan dhaloota keessaniin ni dubbisa.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gaalee kana afaan barachaa jirtuun sagalee ol kaastee dubbachuuf yaali.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Gaalee kana afaan alagaatiin dhaga'uuf button cuqaasaa. Filannoo kee filannoo AI wajjin wal bira qabi ilaali.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Qabduu itti aanu cuqaasaa. Appichi gaalee itti aanu afaan dhaloota keessaniin ni dubbisa.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Amaloota application</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Saayitoota caancalaa fi faayilii meeshaa irraa (FB2, EPUB, DOCX, TXT fi kuusaa) bana.</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Barreeffama afaan dhalootaa fi afaan alagaatiin saffisa adda addaatiin dubbisa. Haasawa alagaa akka gaariitti hubachuuf suuta jechuu dandeessa.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Barreeffama karaa hiiktoota keessaa ijaaramaniin ykn karaa AI filannoo keetiin hiika.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Tajaajiloota OpenAI wajjin walsimu ni deeggara: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Duubaan hojjeta. Iskiriinii cufuu dandeessu, dubbisuu fi bulchiinsi barruu itti fufa.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>To'annoo buttooni kamiyyuu ni deeggara: bilbila irratti, hantuutee Biltuutii, to'annoo fagoo ykn kiiboordii irratti.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Waa’ee leenjii dubbii bal’inaan marsariitii irratti dubbisaa.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Waa'ee application kanaa caalaatti</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Appilikeeshiniin kun rakkoolee ijoo afaanota barachuu keessatti mul’atan ni fura.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Rakkoolee ijoo afaanota barachuu keessatti mul’atan</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Jalqaba leenjii irratti namni tokko jechoota baay’inaan beekaman 100–300 qofa dhaga’uu qaba. Garuu dubbii idilee keessatti jechoonni afaan alagaa hundi ni dhagahama. Sababa kanaan barumsi baayyee suuta jedha. Jalqaba irratti jechoonni %70–80 hin barbaachisan. Jechoota ijoo yaadachuu qofa gidduu seenu. Kanaaf, application keenya jechoota hin barbaachifne dubbii keessaa ni balleessa.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Jalqaba barumsaa irratti namni tokko jechoota afaan alagaa baay’inaan beekaman 100–300 qofa dhaga’uu qaba. Garuu yeroo fiilmii fi TV series barattu afaan alagaa guutuu dhageessa, sababa kanaan suuta baratta. Jalqaba irratti jechootni alagaa %70–80 hin barbaachisan; afaan alagaa akka hin dubbanne si dhorku. Appilikeeshiniin kun jechoota hin barbaachifne haasawa alagaa irraa ni balleessa.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Viidiyoon barsiisaa jechoota salphaa qofatu dhagahamu jiru. Garuu baay'ee nuffisiisaa waan ta'aniif namoonni barachuu dhiisu. Ammallee viidiyoo barsiisaa hawwataa afaanota addunyaa irratti beekamoo ta’an shanan argachuu dandeessu. Afaanota birootiif kun hin danda’amu jechuun ni danda’ama. Garuu namoonni afaanota viidiyoo gosa kamirraayyuu, kan akka guyyaa guyyaan ilaalan irraa barachuu barbaadu.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Viidiyoon jechoota alagaa salphaa qofti itti dhaga'amu jiru, fakkeenyaaf kaartuunii daa'immaniif, garuu kun baay'ee nama nuffisiisa. Afaanota addunyaa irratti beekamoo ta'an shanan viidiyoo hawwataa ta'e argachuu dandeessu, afaanota biroof garuu hin danda'amu jechuun ni danda'ama. Appilikeeshiniin kun salphaatti viidiyoo afaan alagaa barachaa jirtaniin guyyaa guyyaan ilaaltan sagalee kenna.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Qophii</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Akkaataa itti fayyadama application.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Hammangaa galmee jechootaa fili. Jechoota meeqa leenjisuu akka barbaaddu agarsiisi. Fakkeenyaaf jecha 100 hanga 300.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Hiikkaa AI dandeessisi. Kun dirqama. AI malee hiikkaa idilee fi tapha sagalee Google ykn Bing irraa ni hojjeta.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Hammangaa jalqabaa galmee jechootaa alagaa fili. Jechoota alagaa meeqa jalqabuuf akka si barbaachisu agarsiisi, fakkeenyaaf jechoota alagaa 10-300. Hamma xiqqaate, AI'n walxaxiinsa mata duree xiqqaa salphisuuf ni yaala.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Afaanota filadhu. Mee afaan dhaloota keessanii fi afaan barattan agarsiisaa.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Afaan dhaloota keetii fi afaan alagaa barattu filadhu.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Hiikkaa AI dandeessisi, yoo kana hin taane hiikkaan idilee fi sagalee Google-Bing ni hojjeta. Qulqullinni hiikkaa fi hir’isuun walxaxiinsa mata duree xiqqaa moodeela AI irratti hirkataa guddaa qaba.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Tarkaanfii duubatti deebi'uu saagi. Yeroo duubatti deebi'uu fi fuulduratti deebisuu filadhu. Jalqabaaf filannoo hundarra gaariin sekondii 1 dha.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Tarkaanfii duubatti deebi'uu saagi. Yeroo duubatti deebi'uu fi saffisaan fuulduratti deemuuf filadhu. Jalqabaaf filannoo hundarra gaariin sekondii 1 dha.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Akkaataa itti leenji'an</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Viidiyoo afaan dhaloota keessaniin jaallattan kamiyyuu taphachiisi.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Barreeffama marsariitii ykn kitaaba tokko keessa jiru bakka kamiyyuu cuqaasaa. Appichi gaalee jalqabaa afaan dhaloota keessaniin ni dubbisa.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>YouTube player keessan irratti subtitle jalqabaa fi lammaffaa ibsaa, hanga sagalee afaan alagaatiin taphatu jalqabutti sekondii muraasa eegaa.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gaalee kana afaan barachaa jirtuun sagalee ol kaastee dubbachuuf yaali.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Gaalee kana afaan alagaatiin dhaga'uuf button cuqaasaa. Filannoo kee filannoo AI wajjin wal bira qabi ilaali.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Qabduu itti aanu cuqaasaa. Appichi gaalee itti aanu afaan dhaloota keessaniin ni dubbisa.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Itti aansuudhaan, algorithm afaan alagaa barachuuf gargaaru kitaaba koo keessatti ilaalaa.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

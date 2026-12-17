@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Higit pa tungkol sa application</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Ang mga pangunahing problema sa pag-aaral</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Ang application ay malulutas ang mga pangunahing problema sa pag-aaral ng mga banyagang wika:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Masyadong maraming hindi kinakailangang salita. Kapag nagsimula kang matuto, kailangan mo lang marinig at gamitin ang 100–300 pinakakaraniwang salita. Ngunit sa ordinaryong buhay, maririnig mo ang buong wikang banyaga nang sabay-sabay. Dahil dito, dahan-dahan kang natututo. 70–80% ng mga salita ay hindi kailangan sa simula - nakakasagabal sila sa pag-alala ng mahahalagang salita. Ang aming application ay nag-aalis ng mga hindi kinakailangang salita mula sa dayuhang pananalita.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Napakaraming hindi kailangang banyagang salita. Sa simula ng pag-aaral, kailangan mong marinig at sabihin lamang ang 100–300 pinakakaraniwang banyagang salita. Sa simula, 70-80% ng mga salita ang hindi kailangan - pinipigilan ka nitong maging isang katutubong nagsasalita ng isang banyagang wika. Ang application na ito ay nag-aalis ng mga hindi kinakailangang salita mula sa dayuhang pananalita.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Mahirap maghanap ng mga kawili-wiling teksto. Mahirap maghanap ng mga libro at website sa wikang iyong pinag-aaralan. Sa application na ito maaari kang makinig sa anumang mga libro at site. Maaari pa nga silang isulat sa ikatlong wika na hindi mo alam.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Mahirap makahanap ng mga kawili-wiling libro at website sa wikang iyong pinag-aaralan. Sa application na ito maaari kang makinig, magbasa ng mga libro, mga website sa iyong sariling wika at ang wikang banyaga na iyong pinag-aaralan, kahit na nakasulat ang mga ito sa anumang ibang wikang banyaga.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Maginhawa upang sanayin on the go. Ang pinakamahusay na paraan upang magsanay ng pagsasalita ay habang naglalakad o papunta sa trabaho. Upang maiwasan ang pagtingin sa screen, maaari mong kontrolin ang application gamit ang mga button sa iyong headphone, telepono, Bluetooth mouse, remote control o joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Pinakamainam na magsanay ng dayuhang pananalita habang naglalakad, naglalaro ng sports, o papunta sa trabaho. Upang maiwasan ang pagtingin sa screen, maaari mong kontrolin ang application gamit ang mga button sa iyong headphone, telepono, Bluetooth mouse, remote control o joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Maaari kang makinig sa musika at balita nang sabay-sabay.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Paghahanda para sa trabaho</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Paano gamitin ang application</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Piliin ang laki ng diksyunaryo. Ipahiwatig kung gaano karaming mga salita ang gusto mong sanayin. Halimbawa, 100–300 salita. Tiyaking i-on ang pagsasalin ng AI. Kung wala ito, gagana ang isang regular na tagasalin (Google o Bing), na hindi alam kung paano pasimplehin ang teksto.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Piliin ang laki ng diksyunaryo. Ipahiwatig kung gaano karaming mga banyagang salita ang kailangan mong simulan, halimbawa, 10-300 banyagang salita. Kung mas kaunti, mas susubukan ng AI na gawing simple ang pagiging kumplikado ng teksto. Tiyaking paganahin ang pagsasalin ng AI sa application. Kung wala ito, gagana ang isang regular na tagasalin (Google o Bing), na hindi alam kung paano bawasan ang pagiging kumplikado ng isang banyagang teksto. Ang kalidad ng pagsasalin at pagbabawas ng pagiging kumplikado ng teksto ay lubos na nakasalalay sa modelo ng AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Piliin ang haba ng parirala. Tukuyin ang minimum at maximum na mga salita na babasahin ng application sa isang pagkakataon. Upang magsimula sa, ito ay mas mahusay na pumili ng 2-5 salita (o hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Pumili ng mga wika. Ipahiwatig ang iyong sariling wika at ang wikang banyaga na iyong pinag-aaralan.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Pumili ng isang maginhawang paraan upang matuto ng wikang banyaga:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>I-set up ang mga kontrol. Magtalaga ng mga swipe o button sa iyong telepono at headphone para sa dalawang pagkilos: boses ang kasalukuyang parirala sa isang wikang banyaga; lumipat sa susunod na parirala at boses ito sa iyong sariling wika (ito ang pinakamahusay na paraan upang magsanay).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Kung nakaupo ka sa subway, kung gayon ang mode na \"Simultaneous Interpreter\" ay angkop para sa iyo. Habang nagbabasa sa iyong sariling wika, bumubulong ka ng mga interesanteng fragment ng teksto sa isang wikang banyaga at nakikinig sa kung paano isinalin at binibigkas ng Google AI ito sa isang wikang banyaga.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Paano magsanay</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Kung pupunta ka sa trabaho, ang mode na \"Walk with the screen off\" ay angkop para sa iyo. Mag-click ka sa teksto kung saan magsisimula at i-off ang screen upang makatipid ng baterya. Nakikinig ka sa isang pangungusap sa iyong sariling wika, subukang sabihin ang pangungusap sa isang bulong o malakas sa isang wikang banyaga, at makinig sa voice-over na pagsasalin mula sa Google AI. Kung hindi mo naiintindihan ang opsyong voice-over na pagsasalin mula sa Google-AI, pagkatapos ay pindutin ang repeat key. Kung hindi ka na interesado sa isang alok, pindutin ang key upang lumipat sa susunod na alok.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Mag-click saanman sa teksto sa isang website o sa isang aklat. Babasahin ng app ang unang parirala sa iyong sariling wika.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Subukang sabihin ang pariralang ito nang malakas sa wikang iyong pinag-aaralan.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>I-click ang button para marinig ang pariralang ito sa isang wikang banyaga. Ihambing ang iyong opsyon sa opsyon ng AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>I-click ang susunod na button. Babasahin ng app ang susunod na parirala sa iyong sariling wika.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Mga tampok ng application</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Nagbubukas ng mga site sa mga tab at file mula sa device (FB2, EPUB, DOCX, TXT at mga archive).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Nagbabasa ng teksto sa katutubong at banyagang wika sa iba't ibang bilis. Maaari mong pabagalin ang banyagang pananalita upang mas maunawaan ito.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Nagsasalin ng teksto sa pamamagitan ng mga built-in na tagapagsalin o sa pamamagitan ng AI na iyong pinili.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Sinusuportahan ang mga serbisyong tugma sa OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Gumagana sa background. Maaari mong i-off ang screen, magpapatuloy ang pagbabasa at pamamahala ng text.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Sinusuportahan ang kontrol ng anumang mga pindutan: sa telepono, Bluetooth mouse, remote control o keyboard.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Magbasa pa tungkol sa pagsasanay sa pagsasalita sa website.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Higit pa tungkol sa application</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ang application na ito ay malulutas ang mga pangunahing problema sa pag-aaral ng mga wika.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Ang mga pangunahing problema sa pag-aaral ng mga wika</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Sa simula ng pagsasanay, dapat marinig lamang ng isang tao ang 100–300 pinakakaraniwang salita. Ngunit sa ordinaryong pananalita ang lahat ng mga salita ng isang wikang banyaga ay naririnig. Dahil dito, napakabagal ng pag-aaral. Sa simula, 70–80% ng mga salita ang hindi kailangan. Nakikialam lamang sila sa pag-alala sa mga pangunahing salita. Samakatuwid, ang aming application ay nag-aalis ng mga hindi kinakailangang salita mula sa pagsasalita.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Sa simula ng pag-aaral, dapat marinig lamang ng isang tao ang 100–300 pinakakaraniwang salita ng isang wikang banyaga. Ngunit kapag nag-aaral sa pamamagitan ng mga pelikula at serye sa TV, maririnig mo ang buong wikang banyaga, dahil dito dahan-dahan kang natututo. Sa simula, 70–80% ng mga salitang banyaga ay hindi kailangan; pinipigilan ka nilang maging isang katutubong nagsasalita ng isang wikang banyaga. Ang application na ito ay nag-aalis ng mga hindi kinakailangang salita mula sa dayuhang pananalita.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>May mga video na pang-edukasyon kung saan simpleng salita lang ang maririnig. Ngunit sila ay napaka-boring, at ang mga tao ay huminto sa pag-aaral. Makakahanap ka pa rin ng mga kawili-wiling pang-edukasyon na video para sa limang pinakasikat na wika sa mundo. Para sa iba pang mga wika, ito ay halos imposible. Ngunit nais ng mga tao na matuto ng mga wika mula sa anumang uri ng video, tulad ng mga pinapanood nila araw-araw.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Mayroong mga video kung saan ang mga simpleng banyagang salita lamang ang naririnig, halimbawa, mga cartoon para sa mga bata, ngunit ito ay napaka-boring. Makakahanap ka ng mga kawili-wiling video para sa limang pinakasikat na wika sa mundo, ngunit para sa iba pang mga wika ay halos imposible. Ang application na ito ay nagbibigay lamang ng mga voiceover sa mga video sa wikang banyaga na iyong natututuhan na pinapanood mo araw-araw.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Paghahanda</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Paano gamitin ang application.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Piliin ang laki ng diksyunaryo. Ipahiwatig kung gaano karaming mga salita ang gusto mong sanayin. Halimbawa, mula 100 hanggang 300 salita.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Paganahin ang pagsasalin ng AI. Ito ay kinakailangan. Kung walang AI, gagana ang regular na pagsasalin at voice acting mula sa Google o Bing.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Piliin ang paunang sukat ng dayuhang diksyunaryo. Ipahiwatig kung gaano karaming mga banyagang salita ang kailangan mong simulan, halimbawa, 10-300 banyagang salita. Kung mas kaunti, mas susubukan ng AI na gawing simple ang pagiging kumplikado ng mga subtitle.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Pumili ng mga wika. Mangyaring ipahiwatig ang iyong sariling wika at ang wikang iyong pinag-aaralan.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Piliin ang iyong sariling wika at ang wikang banyaga na iyong pinag-aaralan.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Paganahin ang pagsasalin ng AI, kung hindi, gagana ang regular na pagsasalin ng Google-Bing at voiceover. Ang kalidad ng pagsasalin at pagbabawas ng pagiging kumplikado ng subtitle ay lubos na nakadepende sa modelo ng AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Itakda ang hakbang sa pag-rewind. Piliin ang rewind at forward time. Para sa mga nagsisimula, ang pinakamagandang opsyon ay 1 segundo.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Itakda ang hakbang sa pag-rewind. Piliin ang oras upang mag-rewind at mag-fast forward. Para sa mga nagsisimula, ang pinakamagandang opsyon ay 1 segundo.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Paano magsanay</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Mag-play ng anumang video sa iyong sariling wika na gusto mo.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Mag-click saanman sa teksto sa isang website o sa isang aklat. Babasahin ng app ang unang parirala sa iyong sariling wika.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>I-on ang una at pangalawang subtitle sa iyong YouTube player, maghintay ng ilang segundo hanggang sa magsimula ang boses na kumikilos sa isang banyagang wika.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Subukang sabihin ang pariralang ito nang malakas sa wikang iyong pinag-aaralan.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>I-click ang button para marinig ang pariralang ito sa isang wikang banyaga. Ihambing ang iyong opsyon sa opsyon ng AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>I-click ang susunod na button. Babasahin ng app ang susunod na parirala sa iyong sariling wika.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Susunod, tingnan ang algorithm para sa pag-aaral ng wikang banyaga sa aking aklat.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

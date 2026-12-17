@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Plis sou aplikasyon an</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Pwoblèm prensipal yo nan aprantisaj</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikasyon an rezoud pwoblèm prensipal yo nan aprann lang etranje:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Twòp mo pa nesesè. Lè w kòmanse aprann, ou bezwen sèlman tande epi itilize 100-300 mo ki pi komen yo. Men, nan lavi òdinè, ou tande tout lang etranje a nan yon fwa. Poutèt sa, ou aprann tou dousman. 70-80% nan mo yo pa nesesè nan kòmansman an - yo entèfere ak sonje mo enpòtan yo. Aplikasyon nou an retire mo ki pa nesesè nan diskou etranje.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Twòp mo etranje ki pa nesesè. Nan kòmansman aprantisaj la, ou bezwen tande epi pale sèlman 100-300 mo etranje ki pi komen yo. Nan kòmansman an, 70-80% nan mo yo pa nesesè - yo anpeche ou vin yon moun ki pale natif natal nan yon lang etranje. Aplikasyon sa a retire mo ki pa nesesè nan diskou etranje.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Li difisil pou jwenn tèks enteresan. Li difisil pou jwenn liv ak sit entènèt nan lang w ap aprann nan. Nan aplikasyon sa a ou ka koute nenpòt liv ak sit. Yo ka menm ekri nan yon twazyèm lang ou pa konnen ditou.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Li difisil pou jwenn liv enteresan ak sit entènèt nan lang w ap aprann nan. Nan aplikasyon sa a ou ka koute, li liv, sit entènèt nan lang natif natal ou ak lang etranje w ap aprann nan, menm si yo ekri nan nenpòt lòt lang etranje.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Pratik pou antrene sou ale la. Pi bon fason pou pratike lapawòl se pandan w ap mache oswa sou wout pou w travay. Pou evite gade nan ekran an, ou ka kontwole aplikasyon an lè l sèvi avèk bouton sou kas ekoutè ou, telefòn, sourit Bluetooth, kontwòl remote oswa joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Li pi bon pou pratike pale etranje pandan w ap mache, pandan w ap fè espò, oswa sou wout pou w travay. Pou evite gade nan ekran an, ou ka kontwole aplikasyon an lè l sèvi avèk bouton sou kas ekoutè ou, telefòn, sourit Bluetooth, kontwòl remote oswa joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Ou ka tande mizik ak nouvèl ansanm.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Preparasyon pou travay</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Ki jan yo sèvi ak aplikasyon an</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Chwazi gwosè diksyonè a. Endike konbyen mo ou vle antrene. Pa egzanp, 100–300 mo. Asire w ou vire sou tradiksyon AI. San li, yon tradiktè regilye (Google oswa Bing) ap travay, ki pa konnen ki jan yo senplifye tèks la.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Chwazi gwosè diksyonè a. Endike konbyen mo etranje ou bezwen kòmanse, pou egzanp, 10-300 mo etranje. Mwens, plis AI a pral eseye senplifye konpleksite tèks la. Asire w ke w pèmèt tradiksyon AI nan aplikasyon an. San li, yon tradiktè regilye (Google oswa Bing) ap travay, ki pa konnen ki jan diminye konpleksite a nan yon tèks etranje. Kalite tradiksyon ak rediksyon konpleksite tèks depann anpil sou modèl AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Chwazi longè fraz la. Espesifye mo minimòm ak maksimòm aplikasyon an pral li alafwa. Pou kòmanse, li pi bon yo chwazi 2-5 mo (oswa yeroglif).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Chwazi longè fraz. Espesifye mo minimòm ak maksimòm aplikasyon an pral li alafwa. Pou kòmanse, li pi bon yo chwazi 2-5 mo (oswa yeroglif).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Chwazi lang. Endike lang natif natal ou ak lang etranje w ap etidye a.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Chwazi yon fason pratik pou aprann yon lang etranje:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Mete kanpe kontwòl yo. Bay glise oswa bouton sou telefòn ou ak kas ekoutè pou de aksyon: vwa fraz aktyèl la nan yon lang etranje; ale nan pwochen fraz la epi vwa li nan lang natif natal ou (sa a se pi bon fason pou pratike).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Si w chita nan tren an, mòd \"Entèprèt Similtane\" a apwopriye pou ou. Pandan w ap li nan lang natif natal ou, ou chichote fragman enteresan nan tèks nan yon lang etranje epi koute ki jan Google AI tradui ak vwa li nan yon lang etranje.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ki jan yo antrene</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Si ou ale nan travay, Lè sa a, mòd nan \"Mache ak ekran an koupe\" se apwopriye pou ou. Ou klike sou tèks la kote yo kòmanse epi fèmen ekran an pou konsève pou batri. Ou koute yon fraz nan lang natif natal ou, eseye di fraz la nan yon chichote oswa byen fò nan yon lang etranje, epi koute tradiksyon vwa-over soti nan Google AI. Si ou pa konprann opsyon tradiksyon vwa-over soti nan Google-AI, Lè sa a, peze kle a repete. Si w pa enterese nan yon òf ankò, peze kle a pou w ale nan pwochen òf la.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klike nenpòt kote nan tèks la sou yon sit entènèt oswa nan yon liv. Aplikasyon an pral li premye fraz nan lang natif natal ou.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Eseye di fraz sa a byen fò nan lang w ap aprann nan.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klike sou bouton an pou w tande fraz sa a nan yon lang etranje. Konpare opsyon ou a ak opsyon AI a.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klike sou bouton kap vini an. Aplikasyon an pral li pwochen fraz la nan lang natif natal ou.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Karakteristik aplikasyon yo</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Louvri sit nan onglè ak dosye ki soti nan aparèy la (FB2, EPUB, DOCX, TXT ak achiv).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Li tèks nan lang natif natal ak lang etranje nan diferan vitès. Ou ka ralanti diskou etranje pou w konprann li pi byen.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Tradwi tèks atravè tradiktè entegre oswa atravè AI ou chwazi.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Sipòte sèvis konpatib ak OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Travay nan background nan. Ou ka fèmen ekran an, lekti ak jesyon tèks yo ap kontinye.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Sipòte kontwòl nenpòt bouton: sou telefòn la, sourit Bluetooth, kontwòl remote oswa klavye.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Li plis sou fòmasyon pale sou sit entènèt la.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Plis sou aplikasyon an</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aplikasyon sa a rezoud pwoblèm prensipal yo nan aprann lang.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Pwoblèm prensipal yo nan aprann lang yo</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Nan kòmansman fòmasyon an, yon moun ta dwe tande sèlman 100-300 mo ki pi komen yo. Men, nan diskou òdinè tout mo yo nan yon lang etranje yo tande. Poutèt sa, aprann se trè dousman. Nan kòmansman an, 70-80% nan mo yo pa nesesè. Yo sèlman entèfere ak sonje mo prensipal yo. Se poutèt sa, aplikasyon nou an retire mo ki pa nesesè nan diskou.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Nan kòmansman aprann, yon moun ta dwe tande sèlman 100-300 mo ki pi komen nan yon lang etranje. Men, lè aprann nan fim ak seri televizyon, ou tande tout lang etranje a, poutèt sa ou aprann tou dousman. Nan kòmansman an, 70-80% nan mo etranje yo pa nesesè; yo anpeche w vin yon moun ki pale natif natal yon lang etranje. Aplikasyon sa a retire mo ki pa nesesè nan diskou etranje.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Gen videyo edikatif kote yo tande sèlman mo senp. Men, yo trè raz, ak moun kite etidye. Ou ka toujou jwenn videyo edikatif enteresan pou senk lang ki pi popilè nan mond lan. Pou lòt lang sa a se prèske enposib. Men, moun vle aprann lang nan nenpòt kalite videyo, tankou sa yo gade chak jou.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Gen videyo kote sèlman senp mo etranje yo tande, pou egzanp, desen anime pou timoun, men sa a trè raz. Ou ka jwenn videyo enteresan pou senk lang ki pi popilè nan mond lan, men pou lòt lang li prèske enposib. Aplikasyon sa a tou senpleman bay vwa off videyo nan lang etranje w ap aprann ke w ap gade chak jou.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Preparasyon</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Ki jan yo sèvi ak aplikasyon an.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Chwazi gwosè diksyonè a. Endike konbyen mo ou vle antrene. Pou egzanp, soti nan 100 a 300 mo.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Pèmèt AI tradiksyon. Sa a se yon dwe. San AI, tradiksyon regilye ak aji vwa soti nan Google oswa Bing ap travay.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Chwazi gwosè inisyal diksyonè etranje a. Endike konbyen mo etranje ou bezwen kòmanse, pou egzanp, 10-300 mo etranje. Mwens, plis AI a pral eseye senplifye konpleksite nan subtitles.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Chwazi lang. Tanpri endike lang natif natal ou ak lang w ap etidye a.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Chwazi lang natif natal ou ak lang etranje w ap etidye a.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Pèmèt tradiksyon AI, otreman tradiksyon regilye Google-Bing ak vwa off ap travay. Kalite tradiksyon ak rediksyon konpleksite soustit yo depann anpil de modèl AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Mete etap la remonte. Chwazi tan an remonte ak pi devan. Pou débutan, opsyon ki pi bon an se 1 segonn.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Mete etap la remonte. Chwazi tan an pou remonte ak vit devan. Pou débutan, opsyon ki pi bon an se 1 segonn.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Ki jan yo antrene</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Jwe nenpòt videyo nan lang natif natal ou ke ou renmen.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klike nenpòt kote nan tèks la sou yon sit entènèt oswa nan yon liv. Aplikasyon an pral li premye fraz nan lang natif natal ou.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Limen premye ak dezyèm sous-titres sou jwè YouTube ou a, tann kèk segond jiskaske vwa a ap aji nan yon lang etranje kòmanse.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Eseye di fraz sa a byen fò nan lang w ap aprann nan.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klike sou bouton an pou w tande fraz sa a nan yon lang etranje. Konpare opsyon ou a ak opsyon AI a.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klike sou bouton kap vini an. Aplikasyon an pral li pwochen fraz la nan lang natif natal ou.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Apre sa, gade algorithm pou aprann yon lang etranje nan liv mwen an.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

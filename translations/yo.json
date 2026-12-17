@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Diẹ ẹ sii nipa ohun elo</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Awọn iṣoro akọkọ ni ẹkọ</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Ohun elo naa yanju awọn iṣoro akọkọ ni kikọ awọn ede ajeji:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Ọpọlọpọ awọn ọrọ ti ko wulo. Nigbati o ba bẹrẹ ikẹkọ, iwọ nikan nilo lati gbọ ati lo awọn ọrọ 100-300 ti o wọpọ julọ. Ṣugbọn ni igbesi aye lasan, o gbọ gbogbo ede ajeji ni ẹẹkan. Nitori eyi, o kọ ẹkọ laiyara. 70-80% awọn ọrọ ko nilo ni ibẹrẹ - wọn dabaru pẹlu iranti awọn ọrọ pataki. Ohun elo wa yọ awọn ọrọ ti ko wulo kuro ni ọrọ ajeji.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Ọpọlọpọ awọn ọrọ ajeji ti ko wulo. Ni ibẹrẹ ẹkọ, o nilo lati gbọ ati sọrọ nikan 100-300 awọn ọrọ ajeji ti o wọpọ julọ. Ni ibẹrẹ, 70-80% awọn ọrọ ko nilo - wọn ṣe idiwọ fun ọ lati di agbọrọsọ abinibi ti ede ajeji. Ohun elo yii yọ awọn ọrọ ti ko wulo kuro ninu ọrọ ajeji.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>O ti wa ni soro lati ri awon awọn ọrọ. O nira lati wa awọn iwe ati awọn oju opo wẹẹbu ni ede ti o nkọ. Ninu ohun elo yii o le tẹtisi awọn iwe ati awọn aaye eyikeyi. Wọn le paapaa kọ ni ede kẹta ti o ko mọ rara.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>O nira lati wa awọn iwe ti o nifẹ ati awọn oju opo wẹẹbu ni ede ti o nkọ. Ninu ohun elo yii o le tẹtisi, ka awọn iwe, awọn oju opo wẹẹbu ni ede abinibi rẹ ati ede ajeji ti o nkọ, paapaa ti wọn ba kọ ni eyikeyi ede ajeji miiran.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Rọrun lati ṣe ikẹkọ lori lilọ. Ọna ti o dara julọ lati ṣe adaṣe ọrọ jẹ lakoko ti nrin tabi ni ọna lati ṣiṣẹ. Lati yago fun wiwo iboju, o le ṣakoso ohun elo nipa lilo awọn bọtini lori agbekọri rẹ, foonu, Asin Bluetooth, isakoṣo latọna jijin tabi joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>O dara julọ lati ṣe adaṣe ọrọ ajeji nigba ti nrin, ti ndun awọn ere idaraya, tabi ni ọna lati ṣiṣẹ. Lati yago fun wiwo iboju, o le ṣakoso ohun elo nipa lilo awọn bọtini lori agbekọri rẹ, foonu, Asin Bluetooth, isakoṣo latọna jijin tabi joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>O le tẹtisi orin ati awọn iroyin nigbakanna.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Ngbaradi fun iṣẹ</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Bii o ṣe le lo ohun elo naa</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Yan iwọn iwe-itumọ. Tọkasi iye awọn ọrọ ti o fẹ kọ. Fun apẹẹrẹ, awọn ọrọ 100-300. Rii daju lati tan itumọ AI. Laisi rẹ, onitumọ deede (Google tabi Bing) yoo ṣiṣẹ, eyiti ko mọ bi o ṣe le ṣe irọrun ọrọ naa.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Yan iwọn iwe-itumọ. Tọkasi iye awọn ọrọ ajeji ti o nilo lati bẹrẹ, fun apẹẹrẹ, awọn ọrọ ajeji 10-300. Ti o kere si, diẹ sii AI yoo gbiyanju lati jẹ ki o rọrun idiju ti ọrọ naa. Rii daju lati mu itumọ AI ṣiṣẹ ninu ohun elo naa. Laisi rẹ, onitumọ deede (Google tabi Bing) yoo ṣiṣẹ, eyiti ko mọ bi o ṣe le dinku idiju ti ọrọ ajeji. Didara itumọ ati idinku idiju ọrọ da lori awoṣe AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Yan ipari gbolohun naa. Pato awọn ọrọ ti o kere julọ ati ti o pọju ti ohun elo naa yoo ka ni akoko kan. Lati bẹrẹ pẹlu, o jẹ dara lati yan 2-5 ọrọ (tabi hieroglyphs).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Yan gigun gbolohun ọrọ. Pato awọn ọrọ ti o kere julọ ati ti o pọju ti ohun elo naa yoo ka ni akoko kan. Lati bẹrẹ pẹlu, o jẹ dara lati yan 2-5 ọrọ (tabi hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Yan awọn ede. Tọkasi ede abinibi rẹ ati ede ajeji ti o nkọ.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Yan ọna ti o rọrun lati kọ ede ajeji kan:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Ṣeto awọn idari. Fi awọn fifa tabi awọn bọtini lori foonu rẹ ati awọn agbekọri fun awọn iṣe meji: sọ gbolohun ọrọ lọwọlọwọ ni ede ajeji; tẹsiwaju si gbolohun ti o tẹle ki o sọ ọ ni ede abinibi rẹ (eyi ni ọna ti o dara julọ lati ṣe adaṣe).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ti o ba joko lori ọkọ oju-irin alaja, lẹhinna ipo “Olutumọ Igbakana” dara fun ọ. Lakoko kika ni ede abinibi rẹ, o sọ awọn ajẹkù ọrọ ti o nifẹ si ede ajeji ati tẹtisi bii Google AI ṣe tumọ ati sọ ọ sinu ede ajeji.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Bawo ni lati ṣe ikẹkọ</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ti o ba lọ si iṣẹ, lẹhinna ipo “Rin pẹlu iboju kuro” ipo dara fun ọ. O tẹ ọrọ ibiti o ti bẹrẹ ati pa iboju lati fi batiri pamọ. O tẹtisi gbolohun kan ni ede abinibi rẹ, gbiyanju lati sọ gbolohun naa ni whisper tabi pariwo ni ede ajeji, ki o tẹtisi itumọ-ohun lati Google AI. Ti o ko ba loye aṣayan itumọ ohun-lori lati Google-AI, lẹhinna tẹ bọtini atunwi naa. Ti o ko ba nifẹ si ipese kan, tẹ bọtini naa lati lọ si ipese atẹle.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Tẹ ibikibi ninu ọrọ lori oju opo wẹẹbu tabi ninu iwe kan. Ohun elo naa yoo ka gbolohun akọkọ ni ede abinibi rẹ.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gbiyanju lati sọ gbolohun yii ni ariwo ni ede ti o nkọ.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Tẹ bọtini naa lati gbọ gbolohun yii ni ede ajeji. Ṣe afiwe aṣayan rẹ pẹlu aṣayan AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Tẹ bọtini atẹle. Ìfilọlẹ naa yoo ka gbolohun ti o tẹle ni ede abinibi rẹ.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Awọn ẹya ara ẹrọ ohun elo</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Ṣii awọn aaye ni awọn taabu ati awọn faili lati inu ẹrọ naa (FB2, EPUB, DOCX, TXT ati awọn ibi ipamọ).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Ka ọrọ ni awọn ede abinibi ati ajeji ni awọn iyara oriṣiriṣi. O le fa fifalẹ ọrọ ajeji lati loye rẹ daradara.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Tumọ ọrọ nipasẹ awọn onitumọ ti a ṣe sinu tabi nipasẹ AI ti o fẹ.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Ṣe atilẹyin awọn iṣẹ ti o ni ibamu pẹlu OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Ṣiṣẹ ni abẹlẹ. O le pa iboju naa, kika ati iṣakoso ọrọ yoo tẹsiwaju.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Ṣe atilẹyin iṣakoso awọn bọtini eyikeyi: lori foonu, Asin Bluetooth, iṣakoso latọna jijin tabi keyboard.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Ka diẹ sii nipa ikẹkọ sisọ lori oju opo wẹẹbu.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Diẹ ẹ sii nipa ohun elo</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ohun elo yii yanju awọn iṣoro akọkọ ni awọn ede kikọ.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Awọn iṣoro akọkọ ni kikọ awọn ede</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Ni ibẹrẹ ikẹkọ, eniyan yẹ ki o gbọ nikan 100-300 awọn ọrọ ti o wọpọ julọ. Ṣugbọn ni ọrọ lasan gbogbo awọn ọrọ ti ede ajeji ni a gbọ. Nitori eyi, ẹkọ jẹ o lọra pupọ. Ni ibẹrẹ, 70-80% awọn ọrọ ko nilo. Wọn nikan dabaru pẹlu iranti awọn ọrọ akọkọ. Nitorinaa, ohun elo wa yọ awọn ọrọ ti ko wulo kuro ninu ọrọ sisọ.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Ni ibẹrẹ ẹkọ, eniyan yẹ ki o gbọ nikan 100-300 awọn ọrọ ti o wọpọ julọ ti ede ajeji. Ṣugbọn nigbati o ba kọ ẹkọ nipasẹ awọn fiimu ati jara TV, o gbọ gbogbo ede ajeji, nitori eyi o kọ ẹkọ laiyara. Ni ibẹrẹ, 70-80% awọn ọrọ ajeji ko nilo; wọn ṣe idiwọ fun ọ lati di agbọrọsọ abinibi ti ede ajeji. Ohun elo yii yọ awọn ọrọ ti ko wulo kuro ninu ọrọ ajeji.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Awọn fidio ẹkọ wa nibiti awọn ọrọ ti o rọrun nikan ti gbọ. Ṣugbọn wọn jẹ alaidun pupọ, awọn eniyan si fi ikẹkọ silẹ. O tun le rii awọn fidio ẹkọ ti o nifẹ fun awọn ede marun ti o gbajumọ julọ ni agbaye. Fun awọn ede miiran eyi ko ṣee ṣe. Ṣugbọn awọn eniyan fẹ lati kọ awọn ede lati eyikeyi iru fidio, gẹgẹbi awọn ti wọn nwo lojoojumọ.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Awọn fidio wa nibiti awọn ọrọ ajeji ti o rọrun nikan ti gbọ, fun apẹẹrẹ, awọn aworan efe fun awọn ọmọde, ṣugbọn eyi jẹ alaidun pupọ. O le wa awọn fidio ti o nifẹ fun awọn ede marun olokiki julọ ni agbaye, ṣugbọn fun awọn ede miiran ko ṣee ṣe. Ohun elo yii n pese awọn ohun afetigbọ si awọn fidio ni ede ajeji ti o nkọ ti o wo ni gbogbo ọjọ.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Igbaradi</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Bii o ṣe le lo ohun elo naa.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Yan iwọn iwe-itumọ. Tọkasi iye awọn ọrọ ti o fẹ kọ. Fun apẹẹrẹ, lati 100 si 300 ọrọ.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Mu itumọ AI ṣiṣẹ. Eleyi jẹ a gbọdọ. Laisi AI, itumọ deede ati ṣiṣe ohun lati Google tabi Bing yoo ṣiṣẹ.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Yan iwọn ibẹrẹ ti iwe-itumọ ajeji. Tọkasi iye awọn ọrọ ajeji ti o nilo lati bẹrẹ, fun apẹẹrẹ, awọn ọrọ ajeji 10-300. Ti o kere si, diẹ sii AI yoo gbiyanju lati jẹ ki o rọrun idiju ti awọn atunkọ.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Yan awọn ede. Jọwọ tọka ede abinibi rẹ ati ede ti o nkọ.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Yan ede abinibi rẹ ati ede ajeji ti o nkọ.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Mu itumọ AI ṣiṣẹ, bibẹẹkọ, itumọ deede Google-Bing ati fifi ohun kan ṣiṣẹ. Didara itumọ ati idinku ti idiju atunkọ jẹ igbẹkẹle pupọ lori awoṣe AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Ṣeto igbesẹ ẹhin. Yan akoko igbapada ati siwaju. Fun awọn olubere, aṣayan ti o dara julọ jẹ iṣẹju 1.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Ṣeto igbesẹ ẹhin. Yan akoko lati dapada sẹhin ki o yara siwaju. Fun awọn olubere, aṣayan ti o dara julọ jẹ iṣẹju 1.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Bawo ni lati ṣe ikẹkọ</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Mu fidio eyikeyi ṣiṣẹ ni ede abinibi rẹ ti o fẹ.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Tẹ ibikibi ninu ọrọ lori oju opo wẹẹbu tabi ninu iwe kan. Ohun elo naa yoo ka gbolohun akọkọ ni ede abinibi rẹ.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Tan awọn atunkọ akọkọ ati keji lori ẹrọ orin YouTube rẹ, duro fun iṣẹju diẹ titi ti ohun ti n ṣiṣẹ ni ede ajeji yoo bẹrẹ.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gbiyanju lati sọ gbolohun yii ni ariwo ni ede ti o nkọ.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Tẹ bọtini naa lati gbọ gbolohun yii ni ede ajeji. Ṣe afiwe aṣayan rẹ pẹlu aṣayan AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Tẹ bọtini atẹle. Ìfilọlẹ naa yoo ka gbolohun ti o tẹle ni ede abinibi rẹ.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Nigbamii, wo algorithm fun kikọ ede ajeji ninu iwe mi.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

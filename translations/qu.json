@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Astawan aplicacionmanta</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Yachaypi hatun llakikuna</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Chay aplicacionqa hawa simikunata yachaypi hatun sasachakuykunatan allichan:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Nishu achka mana necesario rimaykuna. Yachayta qallarispaqa, 100–300 aswan riqsisqa simikunallata uyarinayki tiyan, apaykachanayki tiyan. Ichaqa común kawsaypiqa huk kutillapin uyarinki llapan hawa simita. Chayraykum pisi-pisimanta yachanki. 70–80% simikunaqa qallariypiqa manan necesitakunchu - importante simikunata yuyarinapaqmi hark’an. Aplicacionniykuqa hawa llaqta rimaymanta mana necesario simikunatam hurqun.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Nishu askha mana necesario hawa llaqta simikuna. Yachay qallariypiqa 100–300 aswan riqsisqa hawa simikunallatam uyarinayki hinaspa rimanayki. Qallariypi, 70-80% simikuna mana necesitakunchu - hark'asunki huk hawa simipi mama rimaq kayta. Kay aplicacionqa hawa llaqtamanta rimaymanta mana necesario simikunata hurqun.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Sasam sumaq qillqakunata tariyqa. Sasam yachasqayki simipi librokunata, web nisqakunata tariyqa. Kay aplicacionpiqa uyariwaqmi ima librokunatapas, sitiokunatapas. Chaykunataqa kimsa kaq simipipas qillqachwanmi, chaytaqa manam imallapipas yachankichu.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Sasam tariy munay librokunata hinaspa web nisqakunata yachasqayki simipi. Kay aplicacionpi uyariyta, ñawiriyta atikunki librokunata, web kitikunata mama simiykipi chaymanta wak simi yachasqaykipi, wak wak simipi qillqasqa kaptinpas.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Allinmi purichkaspa entrenanapaq. Rimayta yachanapaqqa aswan allinqa purishaspa otaq llank’anaman rina ñanpin. Pantalla mana qhawanaykipaq, auriculares, telefono, Bluetooth mouse, control remoto utaq joystick kaqpi botones kaqwan ruwayta kamachiyta atikunki.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Aswan allinmi kanman huklawmanta rimayta ensayay purichkaspa, pukllaypi utaq llamkayman richkaspa. Pantalla mana qhawanaykipaq, auriculares, telefono, Bluetooth mouse, control remoto utaq joystick kaqpi botones kaqwan ruwayta kamachiyta atikunki.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Huk kutillapim uyariwaq takikunata hinaspa noticiakunata.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Llamkanapaq wakichiy</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Imaynatataq chay aplicacionta servichikuna</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Diccionariopa sayayninta akllay. Hayka simikunata yachachiyta munasqaykita qawachiy. Ejemplopaq, 100–300 simikuna. Aswan allinta AI tikrayta llank’achiy. Mana chaywanqa, sapa kuti tikraq (Google utaq Bing) llamkanqa, chaytaq mana yachanchu imaynatachus qillqasqata pisiyachiyta.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Diccionariopa sayayninta akllay. Qallarinapaq hayk’a hawa simikunatachus necesitanki chayta rikuchiy, ejemplopaq, 10-300 hawa simikunata. Aswan pisi kaqtinqa, aswanta AI kallpachakunqa qillqasqapa sasachakuyninta pisiyachinanpaq. Aswan allinta AI tikrayta atichiyta ruwanapi. Mana chaywanqa, sapa kuti tikraq (Google utaq Bing) llamkanqa, chaytaq mana yachanchu hawa llaqtamanta qillqap sasachakuyninta pisiyachiyta. Tikraypa allin kaynin chaymanta qillqap sasachakuynin pisiyachiyqa anchata AI modelomanta dependen.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Frasepa largonta akllay. Huk kutillapi aplicacionpa ñawinchanan aswan pisi simikunata, aswan hatun simikunatapas niy. Qallarinapaq, aswan allinmi 2-5 simikunata (utaq jeroglíficos) akllay.</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Frasepa largonta akllay. Huk kutillapi aplicacionpa ñawinchanan aswan pisi hinaspa aswan achka simikunata niy. Qallarinapaq, aswan allinmi 2-5 simikunata (utaq jeroglíficos) akllay.</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Simikunata akllay. Mama rimaynikita, yachasqayki huk simitawan willay.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Huk simita yachanaykipaq allin ñanta akllay:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Controles nisqakunata churay. Assign swipes or buttons on your phone and headphones for two actions: voice the current phrase in a foreign language; move on to the next phrase and voice it in your native language (this is the best way to practice).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Sichus metropi tiyashanki chayqa, “Intérprete Simultáneo” nisqa modoqa allinmi qanpaq. Mama simiykipi ñawirichkaspa, sumaq qillqa t’aqakunata wak simiman susuykunki chaymanta uyarinki imaynatachus Google AI wak simiman tikrarqa chaymanta kunkarqa.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Imaynatataq yachachina</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Sichus llank’anaman rinki chayqa, “Pantalla apagasqa puriy” nisqa modoqa allinmi qanpaq. Maypi qallarinaykipaq qillqasqapi ñit’inki hinaspa pantallata wañuchinki pilata waqaychanaykipaq. Huk rimayta mama simiykipi uyarinki, chay rimayta huk simipi susurquspa utaq kallpawan niyta munanki, chaymanta Google AI kaqmanta kunkawan tikrayta uyarinki. Sichus mana Google-AI kaqmanta kunkawan tikray akllanata entiendenkichu, chaymanta kutichiy llaveta ñit'iy. Manaña huk ofrecimientota munaspaqa, llaveta ñit’iy qatiqnin ofrecimientoman rinaykipaq.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Web nisqapi otaq libropi maypipas qelqapi ñit’iy. Chay app nisqa ñawpaq kaq rimayta nacesqayki simipi leenqa.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Kay rimayta kallpawan rimayta kallpachakuy yachasqayki simipi.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kay rimayta huk simipi uyarinaykipaq ñit’iy. Akllasqaykita AI akllanawan tupachiy.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Qatiqnin botonpi ñitiy. Chay app nisqataqmi qatiqnin rimayta nacesqayki simipi leenqa.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Yanapakuypa ruwayninkuna</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Sitikunata kichan tablakunapi chaymanta archivokunapi dispositivomanta (FB2, EPUB, DOCX, TXT chaymanta waqaychasqakuna).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Mama simikunapi, hawa simikunapipas qillqakunata hukniray utqaylla ñawinchan. Huk lawmanta rimaykunataqa pisiyachiwaqmi aswan allinta entiendenaykipaq.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Qillqata tikran ruwasqa tikraqkunawan utaq akllasqayki AI kaqnintakama.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>OpenAI kaqwan tupaq yanapakuykunata yanapan: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Qhipaman llamk’an. Pantalla wañuchiyta atikunki, ñawiriy chaymanta qillqa kamachiyqa hinalla kanqa.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Yanapakun control mayqin botones kaqmanta: telefono kaqpi, Bluetooth mouse kaqpi, karu kamachiypi utaq teclado kaqpi.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Astawan ñawinchay rimay yachachiymanta web nisqapi.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Astawan aplicacionmanta</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Kay aplicacionqa simikuna yachaypi hatun sasachakuykunata allichan.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Simikuna yachaypi hatun llakikuna</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Yachachiy qallariypiqa, runaqa 100–300 aswan riqsisqa simikunallata uyarinan tiyan. Ichaqa común rimaypiqa huk simipi llapa rimaykunan uyarikun. Chayna kasqanraykum yachayqa ancha pisilla. Qallariypiqa 70–80% simikuna mana necesitakunchu. Paykunaqa hatun simikunata yuyarinallapin hark’anku. Chayraykum aplicacionninchikqa rimaymanta mana necesario palabrakunata hurqun.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Yachay qallariypiqa, runaqa hawa simipi 100–300 aswan riqsisqa simikunallata uyarinan tiyan. Ichaqa peliculakunawan, TV seriekunawan yachaspaqa, llapan hawa simita uyarinki, chayrayku pisi pisimanta yachanki. Qallariypiqa 70–80% hawa simikuna mana necesitakunchu; paykunan hark’asunki huk simipi nativo rimaq kanaykipaq. Kay aplicacionqa hawa llaqtamanta rimaymanta mana necesario simikunata hurqun.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Kanmi yachachinapaq videokuna, chaypin uyarikun facil simikunalla. Ichaqa sinchi aburrikuqmi kanku, chaymi runakunaqa estudiayta saqepunku. Kunankamapas tariwaqmi kay pachapi pichqa aswan riqsisqa rimaykunapaq sumaq yachachinapaq videokunata. Huk simikunapaqqa yaqa mana atikuqmi kayqa. Ichaqa runakunaqa ima clase videomantapas rimaykunata yachayta munanku, sapa p’unchay qhawasqanku videokunamantapas.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Kanmi videokuna maypichus hawa llaqtamanta sasan simikunalla uyarikun, ejemplopaq, dibujo animado wawakunapaq, ichaqa kayqa ancha aburrido. Kay pachapi pichqa aswan riqsisqa rimaykunapaqmi sumaq videokunata tarinki, huk rimaykunapaq ichaqa yaqa mana atikuqmi. Kay aplicacionqa sapa p’unchay qhawasqayki huk simipi yachasqayki videokunaman kunkawan rimayllata qon.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Ruwana</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Imaynatataq chay aplicacionta servichikuna.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Diccionariopa sayayninta akllay. Hayka simikunata yachachiyta munasqaykita qawachiy. Ejemplopaq, 100 palabramanta 300 palabrakama.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>AI tikrayta atichiy. Kayqa huk ruwanapunim. Mana AI kaqwan, sapa kuti tikray chaymanta kunka ruway Google utaq Bing kaqmanta llamkanqa.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Hawa llaqta simi pirwapa qallariy sayayninta akllay. Qallarinapaq hayk’a hawa simikunatachus necesitanki chayta rikuchiy, ejemplopaq, 10-300 hawa simikunata. Aswan pisi kaqtinqa, aswan AI kallpachakunqa subtítulos nisqap complejidadninta pisiyachiyta.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Simikunata akllay. Ama hina kaspa, nacesqayki simita, estudiasqayki simitapas willay.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Mama simiykita, yachasqayki wak simita akllay.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>AI tikrayta atichiy, mana hina kaqtinqa sapa kuti Google-Bing tikray chaymanta kunka tikray llamkanqa. Tikraypa calidadnin chaymanta subtítulo complejidad pisiyachiyqa anchata AI modelomanta hapirin.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Kutichiy llamkayta churay. Akllay kutiy hinaspa ñawpaqman kutichiy pachata. Qallariykunapaq, aswan allin akllana 1 segundo.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Kutichiy llamkayta churay. Akllay tiempota qhepaman kutinaykipaq hinaspa usqhaylla ñawpaqman. Qallariykunapaq, aswan allin akllana 1 segundo.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Imaynatataq yachachina</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Ima videotapas nacesqayki simipi gustasqaykiman hina qaway.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Web nisqapi otaq libropi maypipas qelqapi ñit’iy. Chay app nisqa ñawpaq kaq rimayta nacesqayki simipi leenqa.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>YouTube pukllaqniykipi ñawpaq kaq iskay kaq subtítulos nisqakunata llank’achiy, iskay kimsa segundos suyay wak simipi kunka ruwaq qallarinankama.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Kay rimayta kallpawan rimayta kallpachakuy yachasqayki simipi.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Kay rimayta huk simipi uyarinaykipaq ñit’iy. Akllasqaykita AI akllanawan tupachiy.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Qatiqnin botonpi ñitiy. Chay app nisqataqmi qatiqnin rimayta nacesqayki simipi leenqa.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Chaymanta, huk hawa simita yachanapaq algoritmo nisqa qillqaypi qhaway.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

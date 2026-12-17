@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zvimwe pamusoro pekushandisa</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Matambudziko makuru pakudzidza</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Chishandiso chinogadzirisa matambudziko makuru mukudzidza mitauro yekunze:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Mashoko akawanda asina basa. Paunotanga kudzidza, unongoda chete kunzwa uye kushandisa 100–300 mazwi anonyanya kuzivikanwa. Asi muupenyu hwemazuva ose, unonzwa mutauro wokumwe wose panguva imwe chete. Nokuda kweizvi, unodzidza zvishoma nezvishoma. 70–80% yemazwi haadiwe pakutanga - anokanganisa kurangarira mazwi akakosha. Chishandiso chedu chinobvisa mazwi asina basa kubva mukutaura kwekunze.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Mazwi ekunze akawanda asina basa. Pakutanga kwekudzidza, iwe unofanirwa kunzwa uye kutaura chete 100-300 akajairika mazwi ekunze. Pakutanga, 70-80% yemashoko haidiwi - inokudzivirira kubva pakuva mutauri wemutauro wekunze. Ichi chishandiso chinobvisa mazwi asina kufanira kubva mukutaura kwekunze.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Zvakaoma kuwana zvinyorwa zvinonakidza. Zvakaoma kuwana mabhuku nemawebhusaiti mumutauro wauri kudzidza. Muchishandiso ichi unogona kuteerera chero mabhuku nemasaiti. Dzinogona kutonyorwa nemutauro wechitatu wausingatomboziva.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Zvakaoma kuwana mabhuku anonakidza uye mawebhusaiti mumutauro wauri kudzidza. Muchishandiso ichi unogona kuteerera, kuverenga mabhuku, mawebhusaiti mumutauro wako wekuzvarwa uye mutauro wekunze wauri kudzidza, kunyangwe akanyorwa mune chero mumwe mutauro wekunze.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Yakanakira kudzidzisa paunenge uchienda. Nzira yakanakisisa yekudzidzira kutaura ndeyekufamba kana kuenda kubasa. Kuti usatarise skrini, unogona kudzora chishandiso uchishandisa mabhatani ari pamahedhifoni ako, foni, Bluetooth mbeva, kuremote control kana joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Zvakanakisisa kudzidzira kutaura kune dzimwe nyika paunenge uchifamba, uchitamba mitambo, kana kuenda kubasa. Kuti usatarise skrini, unogona kudzora chishandiso uchishandisa mabhatani ari pamahedhifoni ako, foni, Bluetooth mbeva, kuremote control kana joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Iwe unogona panguva imwe chete kuteerera mimhanzi uye nhau.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Kugadzirira basa</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Maitiro ekushandisa application</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Sarudza saizi yeduramazwi. Ratidza kuti mazwi mangani aunoda kudzidzisa. Somuenzaniso, 100-300 mazwi. Iva nechokwadi chekubatidza shanduro yeAI. Pasina iyo, mushanduri wenguva dzose (Google kana Bing) achashanda, uyo asingazivi nzira yekurerutsa zvinyorwa.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Sarudza saizi yeduramazwi. Ratidza kuti vangani mazwi ekunze aunoda kutanga, semuenzaniso, 10-300 mazwi ekunze. Izvo zvishoma, iyo yakawanda iyo AI inoedza kurerutsa kuoma kwechinyorwa. Ita shuwa yekugonesa AI kududzira mukushandisa. Pasina iyo, mushanduri wenguva dzose (Google kana Bing) achashanda, uyo asingazivi nzira yekuderedza kuoma kwezvinyorwa zvekunze. Hunhu hwekududzira uye kudzikiswa kwekuoma kwemavara kunoenderana neiyo AI modhi.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
+      "hash": "4888e1baf6337502",
       "body": "<li>Sarudza urefu hwechirevo. Taura iwo mashoma uye epamusoro mazwi ayo application inozoverenga panguva imwe chete. Kutanga, zviri nani kusarudza 2-5 mazwi (kana hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Sarudza mitauro. Ratidza mutauro wako uye mutauro wekunze wauri kudzidza.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Sarudza nzira iri nyore yekudzidza mutauro wekunze:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Seta zvidzoreso. Ipa swipes kana mabhatani pafoni yako uye mahedhifoni ezviito zviviri: taura mutsara wazvino mumutauro wekunze; enda pamutsara unotevera woutaura mumutauro wako (iyi ndiyo nzira yakanakisa yekudzidzira).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Kana iwe wakagara pachiteshi chepasi, saka iyo \"Simultaneous Interpreter\" modhi yakakodzera iwe. Paunenge uchiverenga mumutauro wako, unozevezera zvidimbu zvinonakidza zvemavara mumutauro wekunze uye teerera kuti Google AI yakashandura sei nekuiburitsa mumutauro wekunze.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Nzira yekudzidzisa</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Kana iwe ukaenda kubasa, ipapo iyo \"Famba uine iyo skrini yakavharwa\" modhi yakakukodzera iwe. Iwe unodzvanya pane iyo mavara kwekutanga uye kudzima skrini kuti uchengetedze bhatiri. Iwe unoteerera mutsara mumutauro wako, edza kutaura mutsara nekazevezeve kana zvinonzwika nemutauro wekune imwe nyika, uye teerera kushanduro yezwi-pamusoro kubva kuGoogle AI. Kana iwe usinganzwisise sarudzo yekushandura izwi-pamusoro kubva kuGoogle-AI, wobva wadzvanya kiyi yekudzokorora. Kana usisafarire chinopihwa, dzvanya kiyi kuti uende kune imwe inotevera.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Baya pese pane zvinyorwa pawebhusaiti kana mubhuku. Iyo app ichaverenga mutsara wekutanga mumutauro wako.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Edza kutaura chirevo ichi zvinonzwika mumutauro wauri kudzidza.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Baya bhatani kuti unzwe mutsara uyu mumutauro wemumwe mutauro. Enzanisa sarudzo yako nesarudzo yeAI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Baya bhatani rinotevera. Iyo app ichaverenga mutsara unotevera mumutauro wako.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Zvishandiso zvekushandisa</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Inovhura saiti mumatabu uye mafaera kubva kuchishandiso (FB2, EPUB, DOCX, TXT uye dura).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Inoverenga zvinyorwa mumitauro yemuno neyekunze nekumhanya kwakasiyana. Iwe unogona kunonoka kutaura kune dzimwe nyika kuti unzwisise zviri nani.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Inoshandura mavara kuburikidza nevashanduri vakazvivakwa kana kuburikidza neAI yesarudzo yako.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Inotsigira masevhisi anoenderana neOpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Inoshanda kumashure. Iwe unogona kudzima skrini, kuverenga uye kutonga kwemavara kunoenderera.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Inotsigira kutonga kwechero mabhatani: parunhare, Bluetooth mbeva, kure kure kana keyboard.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Verenga zvakawanda nezve kudzidziswa kwekutaura pawebhusaiti.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Zvimwe pamusoro pekushandisa</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ichi chishandiso chinogadzirisa matambudziko makuru mumitauro yekudzidza.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Matambudziko makuru mukudzidza mitauro</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Pakutanga kwekudzidziswa, munhu anofanira kunzwa chete 100-300 mazwi akajairika. Asi mumutauro wemazuva ose mashoko ose omutauro wokumwe anonzwika. Nekuda kweizvi, kudzidza kunonoka. Pakutanga, 70-80% yemashoko haidiwi. Vanongokanganisa chete kurangarira mazwi makuru. Naizvozvo, kushandisa kwedu kunobvisa mazwi asina basa kubva mukutaura.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Pakutanga kwekudzidza, munhu anofanira kunzwa chete 100-300 mazwi akajairika emumwe mutauro. Asi kana uchidzidza kuburikidza nemabhaisikopo uye nhepfenyuro yeTV, unonzwa mutauro wekunze wese, nekuda kweizvi unodzidza zvishoma nezvishoma. Pakutanga, 70-80% yemashoko ekunze haadiwi; zvinokutadzisa kuva mutauri wechizvarwa chemumwe mutauro. Ichi chishandiso chinobvisa mazwi asina kufanira kubva mukutaura kwekunze.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Kune mavhidhiyo edzidzo umo mazwi ari nyore chete anonzwika. Asi vanofinha zvikuru, uye vanhu vanorega kudzidza. Unogona kuwana mavhidhiyo anonakidza edzidzo emitauro mishanu inonyanya kufarirwa munyika. Kune mimwe mitauro izvi zvinenge zvisingaiti. Asi vanhu vanoda kudzidza mitauro kubva kune chero mhando yevhidhiyo, seyavanoona mazuva ese.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Kune mavhidhiyo apo chete mazwi ekunze akareruka anonzwika, semuenzaniso, katuni yevana, asi izvi zvinofinha. Unogona kuwana mavhidhiyo anonakidza emitauro mishanu inonyanya kufarirwa munyika, asi kune mimwe mitauro zvinenge zvisingaite. Ichi chishandiso chinongopa manzwi kumavhidhiyo mumutauro wekunze wauri kudzidza waunoona mazuva ese.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Kugadzirira</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Maitiro ekushandisa application.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Sarudza saizi yeduramazwi. Ratidza kuti mazwi mangani aunoda kudzidzisa. Somuenzaniso, kubva 100 kusvika 300 mazwi.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Bvisa shanduro yeAI. Izvi zvinofanirwa. Pasina AI, kushandura nguva dzose uye kuita izwi kubva kuGoogle kana Bing kuchashanda.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Sarudza saizi yekutanga yeduramazwi rekunze. Ratidza kuti vangani mazwi ekunze aunoda kutanga, semuenzaniso, 10-300 mazwi ekunze. Izvo zvishoma, iyo yakawanda iyo AI inoedza kurerutsa kuoma kwema subtitles.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Sarudza mitauro. Tapota ratidza mutauro wako uye mutauro wauri kudzidza.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Sarudza mutauro wako uye mutauro wekunze wauri kudzidza.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Gonesa shanduro yeAI, kana zvisina kudaro shanduro yeGoogle-Bing uye voiceover ichashanda. Hunhu hwekududzira uye kudzikisira kwe subtitle kuomarara kunoenderana zvakanyanya neAI modhi.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Isa danho rekudzosera kumashure. Sarudza nguva yekudzosera uye yekumberi. Kune vanotanga, sarudzo yakanakisa ndeye 1 sekondi.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Isa danho rekudzosera kumashure. Sarudza nguva yekudzosera kumashure uye nekukurumidza kumberi. Kune vanotanga, sarudzo yakanakisa ndeye 1 sekondi.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Nzira yekudzidzisa</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Tamba chero vhidhiyo mumutauro wako waunoda.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Baya pese pane zvinyorwa pawebhusaiti kana mubhuku. Iyo app ichaverenga mutsara wekutanga mumutauro wako.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Batidza ekutanga uye echipiri madikidiki pane yako YouTube player, mirira masekondi mashoma kusvika izwi richiita mumutauro wekunze ratanga.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Edza kutaura chirevo ichi zvinonzwika mumutauro wauri kudzidza.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Baya bhatani kuti unzwe mutsara uyu mumutauro wemumwe mutauro. Enzanisa sarudzo yako nesarudzo yeAI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Baya bhatani rinotevera. Iyo app ichaverenga mutsara unotevera mumutauro wako.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Tevere, ona algorithm yekudzidza mutauro wekunze mubhuku rangu.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

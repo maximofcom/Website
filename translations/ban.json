@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Sajangkepnyané indik aplikasi</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Pikobet sane utama ring sajeroning paplajahan .</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikasi puniki muputang pikobet-pikobet sane utama ring sajeroning malajah basa asing:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Kaliwat akeh kruna sane nenten perlu. Ritatkala ngawitin malajah, wantah perlu mirengang lan nganggen 100-300 kruna sane pinih lumrah. Nanging ring kahuripan biasa, ragane mirengang makasami basa asing punika apisan. Ulian keto, cening malajah alon-alon. 70-80% kruna nenten kabuatang ring pangawit - ipun ngganggu ngelingang kruna-kruna sane mabuat. Aplikasi titiange ngicalang kruna-kruna sane nenten perlu saking bebaosan asing.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Kaliwat akeh kruna asing sane nenten perlu. Ring pangawit malajah, iraga patut mirengang lan mawicara wantah 100-300 kruna asing sane pinih sering. Ring pangawit, 70-80% kruna nenten kabuatang - ipun ngalanglangin ragane dados penutur asli basa asing. Aplikasi puniki ngicalang kruna-kruna sane nenten perlu saking bebaosan asing.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Meweh pisan ngrereh teks sane menarik. Meweh pisan ngerereh buku lan situs web sane nganggen basa sane kaplajahin. Ring aplikasi puniki semeton prasida mirengang buku lan situs napi kemanten. Malah prasida kasurat antuk basa kaping tiga sane nenten kauningin pisan.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Meweh pisan ngerereh buku lan situs web sane menarik ring basa sane kaplajahin. Ring aplikasi puniki semeton prasida mirengang, ngwacen buku, situs web antuk basa asli lan basa asing sane kaplajahin, yadiastun kasurat antuk basa asing sane lianan.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Nyaman antuk melatih ring perjalanan. Cara sane pinih becik anggen mlajahin pidarta inggih punika ritatkala mamargi utawi ring margi nuju makarya. Mangda nenten nyingakin layar, semeton prasida ngontrol aplikasi punika nganggen tombol ring headphone, ponsel, mouse Bluetooth, remote control utawi joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Sane pinih becik inggih punika latihan bebaosan asing ritatkala mamargi, olahraga, utawi ring margi nuju makarya. Mangda nenten nyingakin layar, semeton prasida ngontrol aplikasi punika nganggen tombol ring headphone, hp, mouse Bluetooth, remote control utawi joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Sameton prasida sinarengan mirengang musik miwah orti.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Nyayagayang pakaryan</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Cara nganggén aplikasi punika</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Pilih ukuran kamus. Cihnayang makudang-kudang kruna sane jagi kalatih. Upaminyané, 100-300 kruna. Pastikayang ngaktipang terjemahan AI. Tan wenten punika, penerjemah biasa (Google utawi Bing) pacang mamargi, sane nenten uning carane nyederhanayang teks.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Pilih ukuran kamus. Cihnayang makudang-kudang kruna asing sane patut kakawitin, umpaminyane 10-300 kruna asing. Sayan kidik, sayan AI pacang mautsaha mangda prasida nyederhanayang kompleksitas teks. Pastikayang ngaktipang terjemahan AI ring aplikasi. Tan wenten punika, penerjemah biasa (Google utawi Bing) pacang mamargi, sane nenten uning cara ngirangin kompleksitas teks asing. Kualitas terjemahan miwah ngirangin kompleksitas teks banget magantung sareng model AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Pilih panjang frasa punika. Tentuang kruna-kruna minimal lan maksimal sane pacang kawacen aplikasi ring galah sane pateh. Kapertama, becikan yening milih 2-5 kruna (utawi hieroglif).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Pilih lantang frasa. Tentuang kruna-kruna minimal lan maksimal sane pacang kawacen aplikasi ring galah sane pateh. Kapertama, becikan yening milih 2-5 kruna (utawi hieroglif).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Pilih basa. Cihnayang basa asli lan basa asing sane kaplajahin.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Pilih cara sané dangan anggén malajah basa asing:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Setél kontrol Tetepang gesekan utawi tombol ring ponsél lan headphone Sameton antuk kalih tindakan: suarayang frasa sané mangkin nganggén basa asing; nglanturang ka frasa selanturnyane lan suarayang antuk basa asli druene (niki cara sane pinih becik anggen latihan).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Yening semeton negak ring subway, sinah mode “Penerjemah Serentak” puniki cocok antuk semeton. Rikala ngwacen nganggen basa asli, ragane mabisik-bisik fragmen teks sane menarik ka basa asing lan mirengang sapunapi Google AI nerjemahang lan nyuarayang ka basa asing.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Carane melatih</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Yening semeton jagi makarya, sinah mode “Majalan dengan layar mati” sampun cocok antuk semeton. Sameton ngeklik teks ring dija jagi ngawitin lan matiang layar mangda hemat baterai. Sameton mirengang lengkara nganggén basa asli, indayang ucapang lengkara punika antuk bisikan utawi antuk suara sané keras nganggén basa asing, lan mirengang terjemahan suara saking Google AI. Yéning Sameton nénten ngresepang opsi terjemahan suara saking Google-AI, raris tekan tombol ulang. Yéning Sameton nénten malih seneng ring penawaran, teken tombol mangda prasida ngranjing ka penawaran selanturnyané.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik ring dija ja ring teks ring situs wéb utawi ring buku. Aplikasi puniki pacang ngwacén frasa kapertama nganggén basa asli Sametoné.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Indayang ucapang frasa puniki antuk suara sané keras nganggén basa sané kaplajahin.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik tombol mangda prasida mirengang frasa puniki ring basa asing. Bandingang opsi Sametoné sareng opsi AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol selanturnyané. Aplikasi puniki pacang ngwacén frasa selanturnyané nganggén basa asli Sametoné.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Fitur aplikasi</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Mungkah situs ring tab lan berkas saking piranti (FB2, EPUB, DOCX, TXT lan arsip).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Ngwacen teks nganggen basa asli miwah asing antuk kecepatan sane matiosan. Sameton prasida ngambekang bebaosan asing mangda sayan ngresepang.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Nerjemahang teks nganggén penerjemah built-in utawi nganggén AI sané kapilih.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Mendukung layanan sané manut sareng OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Karya ring latar belakang. Sameton dados matiang layar, ngwacén lan ngatur teks pacang kalanturang.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Mendukung kontrol tombol napi manten: ring telpon, mouse Bluetooth, kontrol jarak jauh utawi papan tombol.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Wacen malih indik pelatihan mabebaosan ring situs web.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Sajangkepnyané indik aplikasi</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aplikasi puniki muputang pikobet sane utama ring sajeroning malajah basa.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Pikobet sane utama ring sajeroning malajahin basa .</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Ring pangawit latihan, jadma patut mirengang wantah 100-300 kruna sane pinih lumrah. Nanging ring bebaosan sane lumrah samian kruna-kruna basa asing punika kapireng. Duaning asapunika, paplajahan punika alon pisan. Ring pangawit, 70-80% kruna nenten kabuatang. Ipun wantah nglangkungin ngelingang kruna-kruna sane utama. Punika mawinan, aplikasi iraga ngicalang kruna-kruna sane nenten perlu saking bebaosan.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Ring pangawit malajah, jadma patut mirengang wantah 100-300 kruna sane pinih lumrah saking basa asing. Nanging ritatkala malajah malarapan antuk pilem lan serial TV, ragane mirengang makasami basa asing, santukan punika ragane malajah alon-alon. Ring pangawit, 70–80% kruna asing nenten kabuatang; ipun ngalanglangin semeton mangda nenten dados penutur asli basa asing. Aplikasi puniki ngicalang kruna-kruna sane nenten perlu saking bebaosan asing.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Wenten video pendidikan sane wantah kruna-kruna sane sederhana sane kapireng. Nanging ipun banget membosankan, tur anake suud malajah. Sameton kantun prasida manggihin video pendidikan sane menarik antuk limang basa sane pinih kaloktah ring jagate. Antuk basa sane lianan indike puniki meh-mehan nenten prasida. Nanging jadmane meled malajah basa saking video napi kemanten, sakadi sane kacingak nyabran rahina.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Wenten video sane wantah kruna asing sane sederhana sane kapireng, umpaminyane kartun antuk alit-alit, nanging indike puniki membosankan pisan. Sameton prasida manggihin video sane menarik antuk limang basa sane pinih kaloktah ring jagate, nanging antuk basa sane lianan punika meh-mehan nenten prasida. Aplikasi puniki wantah ngicenin voiceover ring video ring basa asing sane kaplajahin sane katon nyabran rahina.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Parsiapan</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Carane nganggen aplikasi punika.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Pilih ukuran kamus. Cihnayang makudang-kudang kruna sane jagi kalatih. Upaminyane, saking 100 ngantos 300 kruna.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Aktipang terjemahan AI. Puniki sane patut. Tanpa AI, terjemahan lan akting suara biasa saking Google utawi Bing pacang mamargi.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Pilih ukuran pangawit kamus asing. Cihnayang makudang-kudang kruna asing sane patut kakawitin, umpaminyane 10-300 kruna asing. Sayan kirang, sayan AI pacang mautsaha nyederhanayang kompleksitas subtitle.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Pilih basa. Cihnayang basa ibu miwah basa sané kaplajahin.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Pilih basa asli lan basa asing sane kaplajahin.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Aktipang terjemahan AI, yéning nénten terjemahan lan suara Google-Bing biasa pacang mamargi. Kualitas terjemahan miwah ngirangin kompleksitas subjudul banget magantung sareng model AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Atur langkah mundur. Pilih galah mundur lan maju. Majeng ring pangawit, pilihan sane pinih becik inggih punika 1 detik.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Atur langkah mundur. Pilih galah jagi mundur lan maju gelis. Majeng ring pangawit, pilihan sane pinih becik inggih punika 1 detik.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Carane melatih</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Puter video napi manten nganggén basa asli Sameton sané senengin Sameton.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik ring dija ja ring teks ring situs wéb utawi ring buku. Aplikasi puniki pacang ngwacén frasa kapertama nganggén basa asli Sametoné.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Idupang subtitle kapertama lan kaping kalih ring pamuter YouTube, antosang makudang detik ngantos akting suara nganggén basa asing kakawitin.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Indayang ucapang frasa puniki antuk suara sané keras nganggén basa sané kaplajahin.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik tombol mangda prasida mirengang frasa puniki ring basa asing. Bandingang opsi Sametoné sareng opsi AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol selanturnyané. Aplikasi puniki pacang ngwacén frasa selanturnyané nganggén basa asli Sametoné.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Selanturnyane, cingakin algoritma malajah basa asing ring buku titiang.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

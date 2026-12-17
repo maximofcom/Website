@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Mwy am y cais</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Y prif broblemau mewn dysgu</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Mae'r cymhwysiad yn datrys y prif broblemau wrth ddysgu ieithoedd tramor:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Gormod o eiriau diangen. Pan fyddwch chi'n dechrau dysgu, dim ond y 100-300 o eiriau mwyaf cyffredin sydd angen i chi eu clywed a'u defnyddio. Ond mewn bywyd cyffredin, rydych chi'n clywed yr iaith dramor gyfan ar unwaith. Oherwydd hyn, rydych chi'n dysgu'n araf. Nid oes angen 70–80% o eiriau ar y dechrau – maent yn amharu ar gofio geiriau pwysig. Mae ein cymhwysiad yn dileu geiriau diangen o araith dramor.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Gormod o eiriau tramor diangen. Ar ddechrau dysgu, dim ond y 100-300 o eiriau tramor mwyaf cyffredin y mae angen ichi eu clywed a'u siarad. Ar y dechrau, nid oes angen 70-80% o eiriau - maent yn eich atal rhag dod yn siaradwr brodorol iaith dramor. Mae'r cymhwysiad hwn yn dileu geiriau diangen o araith dramor.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Mae'n anodd dod o hyd i destunau diddorol. Mae'n anodd dod o hyd i lyfrau a gwefannau yn yr iaith rydych chi'n ei dysgu. Yn y cais hwn gallwch wrando ar unrhyw lyfrau a gwefannau. Gellir hyd yn oed eu hysgrifennu mewn trydedd iaith nad ydych chi'n ei hadnabod o gwbl.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Mae'n anodd dod o hyd i lyfrau a gwefannau diddorol yn yr iaith rydych chi'n ei dysgu. Yn y cymhwysiad hwn gallwch chi wrando ar, darllen llyfrau, gwefannau yn eich iaith frodorol a'r iaith dramor rydych chi'n ei dysgu, hyd yn oed os ydyn nhw wedi'u hysgrifennu mewn unrhyw iaith dramor arall.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Cyfleus i hyfforddi wrth fynd. Y ffordd orau o ymarfer lleferydd yw wrth gerdded neu ar y ffordd i'r gwaith. Er mwyn osgoi edrych ar y sgrin, gallwch reoli'r rhaglen gan ddefnyddio botymau ar eich clustffonau, ffôn, llygoden Bluetooth, teclyn rheoli o bell neu ffon reoli.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Mae'n well ymarfer lleferydd tramor wrth gerdded, chwarae chwaraeon, neu ar y ffordd i'r gwaith. Er mwyn osgoi edrych ar y sgrin, gallwch reoli'r rhaglen gan ddefnyddio botymau ar eich clustffonau, ffôn, llygoden Bluetooth, teclyn rheoli o bell neu ffon reoli.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Gallwch wrando ar gerddoriaeth a newyddion ar yr un pryd.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Paratoi ar gyfer gwaith</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Sut i ddefnyddio'r cais</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Dewiswch faint y geiriadur. Nodwch faint o eiriau rydych chi am eu hyfforddi. Er enghraifft, 100-300 o eiriau. Byddwch yn siwr i droi cyfieithu AI ymlaen. Hebddo, bydd cyfieithydd rheolaidd (Google neu Bing) yn gweithio, nad yw'n gwybod sut i symleiddio'r testun.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Dewiswch faint y geiriadur. Nodwch faint o eiriau tramor sydd angen i chi ddechrau, er enghraifft, 10-300 o eiriau tramor. Y lleiaf, y mwyaf y bydd yr AI yn ceisio symleiddio cymhlethdod y testun. Gwnewch yn siŵr eich bod yn galluogi cyfieithu AI yn y cais. Hebddo, bydd cyfieithydd rheolaidd (Google neu Bing) yn gweithio, nad yw'n gwybod sut i leihau cymhlethdod testun tramor. Mae ansawdd y cyfieithu a lleihau cymhlethdod testun yn dibynnu'n fawr ar y model AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Dewiswch hyd yr ymadrodd. Nodwch y geiriau lleiaf ac uchaf y bydd y cais yn eu darllen ar yr un pryd. I ddechrau, mae'n well dewis 2-5 gair (neu hieroglyffau).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Dewiswch hyd ymadrodd. Nodwch y geiriau lleiaf ac uchaf y bydd y cais yn eu darllen ar yr un pryd. I ddechrau, mae'n well dewis 2-5 gair (neu hieroglyffau).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Dewiswch ieithoedd. Nodwch eich iaith frodorol a'r iaith dramor rydych chi'n ei hastudio.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Dewiswch ffordd gyfleus o ddysgu iaith dramor:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Gosod rheolyddion. Neilltuo swipes neu fotymau ar eich ffôn a chlustffonau ar gyfer dwy weithred: lleisio'r ymadrodd cyfredol mewn iaith dramor; symud ymlaen i'r ymadrodd nesaf a'i leisio yn eich iaith frodorol (dyma'r ffordd orau o ymarfer).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Os ydych chi'n eistedd ar yr isffordd, yna mae'r modd \"Dehonglydd ar y Cyd\" yn addas i chi. Wrth ddarllen yn eich iaith frodorol, rydych chi'n sibrwd darnau diddorol o destun i iaith dramor ac yn gwrando ar sut mae Google AI yn ei gyfieithu a'i leisio i iaith dramor.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Sut i hyfforddi</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Os ewch chi i'r gwaith, yna mae'r modd \"Cerdded gyda'r sgrin i ffwrdd\" yn addas i chi. Rydych chi'n clicio ar y testun ble i ddechrau ac yn diffodd y sgrin i arbed batri. Rydych chi'n gwrando ar frawddeg yn eich iaith frodorol, yn ceisio dweud y frawddeg yn sibrwd neu'n uchel mewn iaith dramor, ac yn gwrando ar y cyfieithiad troslais gan Google AI. Os nad ydych chi'n deall yr opsiwn cyfieithu troslais gan Google-AI, yna pwyswch yr allwedd ailadrodd. Os nad oes gennych ddiddordeb mewn cynnig mwyach, pwyswch yr allwedd i symud i'r cynnig nesaf.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Cliciwch unrhyw le yn y testun ar wefan neu mewn llyfr. Bydd yr ap yn darllen yr ymadrodd cyntaf yn eich iaith frodorol.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Ceisiwch ddweud yr ymadrodd hwn yn uchel yn yr iaith rydych chi'n ei dysgu.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Cliciwch y botwm i glywed yr ymadrodd hwn mewn iaith dramor. Cymharwch eich opsiwn ag opsiwn yr AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Cliciwch ar y botwm nesaf. Bydd yr ap yn darllen yr ymadrodd nesaf yn eich iaith frodorol.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Nodweddion cais</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Yn agor gwefannau mewn tabiau a ffeiliau o'r ddyfais (FB2, EPUB, DOCX, TXT ac archifau).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Yn darllen testun mewn ieithoedd brodorol a thramor ar gyflymder gwahanol. Gallwch chi arafu lleferydd tramor i'w ddeall yn well.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Yn cyfieithu testun trwy gyfieithwyr adeiledig neu drwy AI o'ch dewis.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Yn cefnogi gwasanaethau sy'n gydnaws ag OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Yn gweithio yn y cefndir. Gallwch ddiffodd y sgrin, bydd darllen a rheoli testun yn parhau.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Yn cefnogi rheolaeth ar unrhyw fotymau: ar y ffôn, llygoden Bluetooth, teclyn rheoli o bell neu fysellfwrdd.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Darllenwch fwy am hyfforddiant siarad ar y wefan.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Mwy am y cais</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Mae'r cymhwysiad hwn yn datrys y prif broblemau wrth ddysgu ieithoedd.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Y prif broblemau wrth ddysgu ieithoedd</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Ar ddechrau'r hyfforddiant, dim ond y 100-300 o eiriau mwyaf cyffredin y dylai person eu clywed. Ond mewn lleferydd cyffredin clywir holl eiriau iaith dramor. Oherwydd hyn, mae dysgu yn araf iawn. Ar y dechrau, nid oes angen 70–80% o eiriau. Maent ond yn ymyrryd â chofio'r prif eiriau. Felly, mae ein cais yn dileu geiriau diangen o leferydd.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Ar ddechrau dysgu, dim ond y 100-300 o eiriau mwyaf cyffredin mewn iaith dramor y dylai person eu clywed. Ond wrth ddysgu trwy ffilmiau a chyfresi teledu, rydych chi'n clywed yr iaith dramor gyfan, oherwydd hyn rydych chi'n dysgu'n araf. Ar y dechrau, nid oes angen 70–80% o eiriau tramor; maent yn eich atal rhag dod yn siaradwr brodorol iaith dramor. Mae'r cymhwysiad hwn yn dileu geiriau diangen o araith dramor.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Mae yna fideos addysgol lle clywir geiriau syml yn unig. Ond maen nhw'n ddiflas iawn, ac mae pobl yn rhoi'r gorau i astudio. Gallwch chi ddod o hyd i fideos addysgol diddorol o hyd ar gyfer y pum iaith fwyaf poblogaidd yn y byd. Ar gyfer ieithoedd eraill mae hyn bron yn amhosibl. Ond mae pobl eisiau dysgu ieithoedd o unrhyw fath o fideo, fel y rhai maen nhw'n eu gwylio bob dydd.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Mae yna fideos lle clywir geiriau tramor syml yn unig, er enghraifft, cartwnau i blant, ond mae hyn yn ddiflas iawn. Gallwch ddod o hyd i fideos diddorol ar gyfer y pum iaith fwyaf poblogaidd yn y byd, ond ar gyfer ieithoedd eraill mae bron yn amhosibl. Yn syml, mae'r cymhwysiad hwn yn darparu troslais i fideos yn yr iaith dramor rydych chi'n ei dysgu rydych chi'n ei gwylio bob dydd.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Paratoi</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Sut i ddefnyddio'r cais.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Dewiswch faint y geiriadur. Nodwch faint o eiriau rydych chi am eu hyfforddi. Er enghraifft, rhwng 100 a 300 o eiriau.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Galluogi cyfieithu AI. Mae hyn yn hanfodol. Heb AI, bydd cyfieithu rheolaidd ac actio llais gan Google neu Bing yn gweithio.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Dewiswch faint cychwynnol y geiriadur tramor. Nodwch faint o eiriau tramor sydd angen i chi ddechrau, er enghraifft, 10-300 o eiriau tramor. Y lleiaf, y mwyaf y bydd yr AI yn ceisio symleiddio cymhlethdod is-deitlau.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Dewiswch ieithoedd. Nodwch eich iaith frodorol a'r iaith yr ydych yn ei hastudio.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Dewiswch eich iaith frodorol a'r iaith dramor rydych chi'n ei hastudio.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Galluogi cyfieithu AI, fel arall bydd cyfieithu Google-Bing rheolaidd a throsleisio yn gweithio. Mae ansawdd y cyfieithu a lleihau cymhlethdod isdeitlau yn dibynnu'n fawr ar y model AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Gosodwch y cam ailddirwyn. Dewiswch yr amser ailddirwyn ac ymlaen. Ar gyfer dechreuwyr, yr opsiwn gorau yw 1 eiliad.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Gosodwch y cam ailddirwyn. Dewiswch yr amser i ailddirwyn a chyflymu ymlaen. Ar gyfer dechreuwyr, yr opsiwn gorau yw 1 eiliad.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Sut i hyfforddi</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Chwaraewch unrhyw fideo yn eich iaith frodorol yr ydych yn ei hoffi.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Cliciwch unrhyw le yn y testun ar wefan neu mewn llyfr. Bydd yr ap yn darllen yr ymadrodd cyntaf yn eich iaith frodorol.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Trowch yr is-deitlau cyntaf ac ail ar eich chwaraewr YouTube ymlaen, arhoswch ychydig eiliadau nes bod y llais sy'n actio mewn iaith dramor yn dechrau.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Ceisiwch ddweud yr ymadrodd hwn yn uchel yn yr iaith rydych chi'n ei dysgu.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Cliciwch y botwm i glywed yr ymadrodd hwn mewn iaith dramor. Cymharwch eich opsiwn ag opsiwn yr AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Cliciwch ar y botwm nesaf. Bydd yr ap yn darllen yr ymadrodd nesaf yn eich iaith frodorol.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Nesaf, gweler yr algorithm ar gyfer dysgu iaith dramor yn fy llyfr.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

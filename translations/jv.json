@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Luwih lengkap babagan aplikasi kasebut</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Masalah utama ing sinau</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Aplikasi kasebut ngrampungake masalah utama nalika sinau basa manca:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Kakehan tembung sing ora perlu. Nalika sampeyan miwiti sinau, sampeyan mung perlu ngrungokake lan nggunakake 100-300 tembung sing paling umum. Nanging ing urip biasa, sampeyan krungu kabeh basa manca bebarengan. Amarga iki, sampeyan sinau alon-alon. 70-80% tembung ora dibutuhake ing wiwitan - padha ngganggu ngelingi tembung-tembung penting. Aplikasi kita mbusak tembung sing ora perlu saka wicara manca.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Kakehan tembung manca sing ora perlu. Ing wiwitan sinau, sampeyan kudu ngrungokake lan ngomong mung 100-300 tembung asing sing paling umum. Ing wiwitan, 70-80% tembung ora dibutuhake - padha nyegah sampeyan dadi penutur asli saka basa manca. Aplikasi iki mbusak tembung sing ora perlu saka wicara manca.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>Iku angel golek teks menarik. Pancen angel golek buku lan situs web ing basa sing sampeyan sinau. Ing aplikasi iki, sampeyan bisa ngrungokake buku lan situs apa wae. Malah bisa ditulis nganggo basa katelu sing sampeyan ora ngerti.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>Pancen angel golek buku lan situs web sing menarik ing basa sing sampeyan sinau. Ing aplikasi iki, sampeyan bisa ngrungokake, maca buku, situs web ing basa ibu lan basa manca sing sampeyan sinau, sanajan ditulis ing basa manca liyane.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Trep kanggo olahraga ing Go. Cara sing paling apik kanggo latihan wicara yaiku nalika mlaku-mlaku utawa ing dalan kerja. Supaya ora ndeleng layar, sampeyan bisa ngontrol aplikasi nggunakake tombol ing headphone, telpon, mouse Bluetooth, remot kontrol utawa joystick.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Sing paling apik kanggo latihan wicara manca nalika mlaku-mlaku, olahraga, utawa ing dalan menyang kerja. Supaya ora ndeleng layar, sampeyan bisa ngontrol aplikasi nggunakake tombol ing headphone, telpon, mouse Bluetooth, remot kontrol utawa joystick.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Sampeyan bisa ngrungokake musik lan warta bebarengan.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Nyiapake kanggo karya</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Carane nggunakake aplikasi</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Pilih ukuran kamus. Tuduhake jumlah tembung sing pengin dilatih. Contone, 100-300 tembung. Pesthekake kanggo nguripake terjemahan AI. Tanpa iku, penerjemah biasa (Google utawa Bing) bakal bisa digunakake, sing ora ngerti carane nyederhanakake teks kasebut.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Pilih ukuran kamus. Nuduhake carane akeh tembung manca sampeyan kudu miwiti, contone, 10-300 tembung manca. Sing kurang, luwih akeh AI bakal nyoba nyederhanakake kerumitan teks. Priksa manawa ngaktifake terjemahan AI ing aplikasi kasebut. Tanpa iku, penerjemah biasa (Google utawa Bing) bakal bisa digunakake, sing ora ngerti carane nyuda kerumitan teks manca. Kualitas terjemahan lan nyuda kerumitan teks gumantung banget marang model AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Pilih dawa tembung. Nemtokake tembung minimal lan maksimal sing bakal diwaca aplikasi sekaligus. Kanggo miwiti, luwih becik milih 2-5 tembung (utawa hieroglif).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Pilih dawa frase. Nemtokake tembung minimal lan maksimal sing bakal diwaca aplikasi sekaligus. Kanggo miwiti, luwih becik milih 2-5 tembung (utawa hieroglif).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Pilih basa. Tandhani basa pribumi lan basa manca sing sampeyan sinau.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Pilih cara sing trep kanggo sinau basa manca:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Nggawe kontrol. Temtokake geser utawa tombol ing telpon lan headphone kanggo rong tumindak: swarane tembung saiki ing basa manca; pindhah menyang frasa sabanjuré lan swara ing basa ibu (iki cara paling apik kanggo latihan).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Yen sampeyan lagi lungguh ing subway, banjur mode \"Simultaneous Interpreter\" cocok kanggo sampeyan. Nalika maca ing basa ibu, sampeyan bisik fragmen teks sing menarik menyang basa manca lan ngrungokake carane Google AI nerjemahake lan nyuarake menyang basa manca.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Carane nglatih</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Yen sampeyan arep kerja, banjur mode \"Mlaku karo layar mati\" cocok kanggo sampeyan. Sampeyan klik ing teks ngendi kanggo miwiti lan mateni layar kanggo ngirit baterei. Sampeyan ngrungokake ukara ing basa ibu, nyoba ngucapake ukara kasebut kanthi bisik utawa banter ing basa manca, lan ngrungokake terjemahan swara saka Google AI. Yen sampeyan ora ngerti pilihan terjemahan swara saka Google-AI, banjur pencet tombol baleni. Yen sampeyan ora kasengsem ing tawaran maneh, pencet tombol kanggo pindhah menyang tawaran sabanjuré.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik ing ngendi wae ing teks ing situs web utawa ing buku. Aplikasi bakal maca frasa pisanan ing basa ibu sampeyan.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Coba ucapake tembung iki kanthi banter ing basa sing sampeyan sinau.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik tombol kanggo ngrungokake frasa iki ing basa manca. Bandhingake pilihan sampeyan karo pilihan AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol sabanjure. Aplikasi bakal maca frasa sabanjure ing basa ibu sampeyan.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Fitur aplikasi</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Mbukak situs ing tab lan file saka piranti (FB2, EPUB, DOCX, TXT lan arsip).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Maca teks ing basa pribumi lan manca kanthi kecepatan sing beda. Sampeyan bisa alon mudhun wicara manca kanggo ngerti luwih.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Nerjemahake teks liwat penerjemah sing dibangun utawa liwat AI sing sampeyan pilih.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Ndhukung layanan sing kompatibel karo OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Dianggo ing latar mburi. Sampeyan bisa mateni layar, maca lan manajemen teks bakal terus.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Ndhukung kontrol tombol apa wae: ing telpon, mouse Bluetooth, remot kontrol utawa keyboard.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Waca liyane babagan latihan ngomong ing situs web.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Luwih lengkap babagan aplikasi kasebut</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Aplikasi iki ngrampungake masalah utama ing sinau basa.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Masalah utama ing sinau basa</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Ing wiwitan latihan, wong kudu krungu mung 100-300 tembung sing paling umum. Nanging ing wicara biasa kabeh tembung saka basa manca krungu. Amarga iki, sinau banget alon. Ing wiwitan, 70-80% tembung ora dibutuhake. Padha mung ngganggu ngelingi tembung utama. Mulane, aplikasi kita mbusak tembung sing ora perlu saka wicara.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Ing wiwitan sinau, wong kudu krungu mung 100-300 tembung sing paling umum saka basa manca. Nanging nalika sinau liwat film lan serial TV, sampeyan krungu kabeh basa manca, amarga iki sampeyan sinau alon. Ing wiwitan, 70-80% tembung manca ora dibutuhake; padha nyegah sampeyan dadi penutur asli saka basa manca. Aplikasi iki mbusak tembung sing ora perlu saka wicara manca.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Ana video pendidikan sing mung dirungokake tembung-tembung prasaja. Nanging dheweke bosen banget, lan wong-wong mandheg sinau. Sampeyan isih bisa nemokake video pendidikan sing menarik kanggo limang basa sing paling populer ing donya. Kanggo basa liyane, iki meh ora mungkin. Nanging wong pengin sinau basa saka video apa wae, kayata sing ditonton saben dina.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Ana video sing mung dirungokake tembung asing sing prasaja, contone, kartun kanggo bocah-bocah, nanging iki pancen mboseni. Sampeyan bisa nemokake video menarik kanggo limang basa paling populer ing donya, nanging kanggo basa liyane iku meh mokal. Aplikasi iki mung menehi swara kanggo video ing basa manca sing sampeyan sinau saben dina.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Persiapan</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Carane nggunakake aplikasi.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Pilih ukuran kamus. Tuduhake jumlah tembung sing pengin dilatih. Contone, saka 100 nganti 300 tembung.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Aktifake terjemahan AI. Iki kudu. Tanpa AI, terjemahan reguler lan akting swara saka Google utawa Bing bakal bisa digunakake.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Pilih ukuran awal kamus asing. Nuduhake carane akeh tembung manca sampeyan kudu miwiti, contone, 10-300 tembung manca. Sing kurang, luwih akeh AI bakal nyoba nyederhanakake kerumitan subtitle.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Pilih basa. Tuduhake basa ibu lan basa sing sampeyan sinau.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Pilih basa pribumi lan basa manca sing sampeyan sinau.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Aktifake terjemahan AI, yen ora terjemahan Google-Bing biasa lan sulih swara bakal bisa digunakake. Kualitas terjemahan lan nyuda kerumitan subtitle gumantung banget karo model AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Setel langkah mundur. Pilih wektu mundur lan maju. Kanggo pamula, pilihan sing paling apik yaiku 1 detik.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Setel langkah mundur. Pilih wektu kanggo mundur cepet lan maju cepet. Kanggo pamula, pilihan sing paling apik yaiku 1 detik.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Carane nglatih</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Puter video apa wae ing basa ibu sing disenengi.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Klik ing ngendi wae ing teks ing situs web utawa ing buku. Aplikasi bakal maca frasa pisanan ing basa ibu sampeyan.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Aktifake subtitle pisanan lan kaloro ing pamuter YouTube, ngenteni sawetara detik nganti swara tumindak ing basa manca diwiwiti.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Coba ucapake tembung iki kanthi banter ing basa sing sampeyan sinau.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Klik tombol kanggo ngrungokake frasa iki ing basa manca. Bandhingake pilihan sampeyan karo pilihan AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Klik tombol sabanjure. Aplikasi bakal maca frasa sabanjure ing basa ibu sampeyan.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Sabanjure, deleng algoritma kanggo sinau basa manca ing bukuku.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",

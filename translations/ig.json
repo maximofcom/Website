@@ -599,89 +599,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Ihe ndị ọzọ gbasara ngwa ahụ</summary>"
     },
-    "apps-card1-problems-title": {
-      "hash": "76db86b876bd3fde",
-      "body": "<h4>Isi nsogbu na mmụta</h4>"
+    "apps-card1-intro": {
+      "hash": "fbda76d1b09afcd0",
+      "body": "<p>Ngwa ahụ na-edozi nsogbu ndị bụ isi na ịmụ asụsụ mba ọzọ:</p>"
     },
     "apps-card1-problem-words": {
-      "hash": "58aea94c8acc7721",
-      "body": "<p>Ọtụtụ okwu na-adịghị mkpa. Mgbe ịmalitere mmụta, naanị ị ga-anụ ma jiri okwu 100–300 na-ahụkarị. Ma na ndụ nkịtị, ị na-anụ dum asụsụ mba ọzọ ozugbo. N'ihi nke a, ị na-amụta nwayọọ nwayọọ. 70-80% nke okwu adịghị mkpa na mmalite - ha na-egbochi icheta okwu ndị dị mkpa. Ngwa anyị na-ewepụ okwu ndị na-adịghị mkpa na okwu mba ọzọ.</p>"
+      "hash": "f18a1aa1da764b34",
+      "body": "<p>Ọtụtụ okwu mba ọzọ na-enweghị isi. Ná mmalite nke mmụta, ị chọrọ ịnụ na-ekwu naanị 100-300 kasị nkịtị okwu mba ọzọ. Na mmalite, 70-80% nke okwu adịghị mkpa - ha na-egbochi gị ịghọ onye na-asụ asụsụ ala ọzọ. Ngwa a na-ewepụ okwu ndị na-adịghị mkpa na okwu mba ọzọ.</p>"
     },
     "apps-card1-problem-texts": {
-      "hash": "5bc6240f5660a8f8",
-      "body": "<p>O siri ike ịchọta akụkụ Akwụkwọ Nsọ ndị na-adọrọ mmasị. O siri ike ịchọta akwụkwọ na webụsaịtị n'asụsụ ị na-amụ. N'ime ngwa a ị nwere ike ige akwụkwọ na saịtị ọ bụla. Enwere ike dee ha n'asụsụ nke atọ ị na-amaghị ma ọlị.</p>"
+      "hash": "7311a18e47304d9b",
+      "body": "<p>O siri ike ịchọta akwụkwọ na ebe nrụọrụ weebụ na-adọrọ mmasị n'asụsụ ị na-amụ. N'ime ngwa a ị nwere ike ige ntị, gụọ akwụkwọ, webụsaịtị n'asụsụ obodo gị na asụsụ mba ọzọ ị na-amụ, ọbụlagodi na edere ha n'asụsụ mba ọzọ ọ bụla.</p>"
     },
     "apps-card1-problem-travel": {
-      "hash": "7e63a7ce47c3cd28",
-      "body": "<p>Ọ dị mma ịzụ ọzụzụ na-aga. Ụzọ kacha mma isi na-ekwu okwu bụ mgbe ị na-eje ije ma ọ bụ na-aga ọrụ. Iji zere ikiri ihuenyo, ịnwere ike iji bọtịnụ na ekweisi gị, ekwentị gị, òké Bluetooth, remote control ma ọ bụ joystick gị.</p>"
+      "hash": "01bbb23439e09e69",
+      "body": "<p>Ọ kacha mma ikwu okwu mba ọzọ mgbe ị na-eje ije, na-egwu egwuregwu, ma ọ bụ n'ụzọ ọrụ. Iji zere ikiri ihuenyo, ị nwere ike iji bọtịnụ na ekweisi gị, ekwentị gị, òké Bluetooth, remote control ma ọ bụ joystick gị.</p>"
+    },
+    "apps-card1-problem-music": {
+      "hash": "2382b9f499f8bb56",
+      "body": "<p>Ị nwere ike gee egwu na akụkọ n'otu oge.</p>"
     },
     "apps-card1-setup-title": {
-      "hash": "b88a0698477a5b2c",
-      "body": "<h4>Na-akwado maka ọrụ</h4>"
+      "hash": "6ef6de6af7137c0a",
+      "body": "<h4>Otu esi eji ngwa</h4>"
     },
     "apps-card1-setup-vocabulary": {
-      "hash": "73e36cf67be50826",
-      "body": "<li>Họrọ nha ọkọwa okwu. Gosipụta okwu ole ịchọrọ ịzụ. Dịka ọmụmaatụ, okwu 100–300. Jide n'aka na ịgbanwuo ntụgharị asụsụ AI. Na-enweghị ya, onye ntụgharị mgbe niile (Google ma ọ bụ Bing) ga-arụ ọrụ, nke na-amaghị ka esi eme ka ederede dị mfe.</li>"
+      "hash": "12f623563f36710c",
+      "body": "<li>Họrọ nha ọkọwa okwu. Gosipụta ole okwu mba ọzọ ịchọrọ ịmalite, dịka ọmụmaatụ, okwu mba ọzọ 10-300. Obere ntakịrị, ka AI ga-anwa ime ka mgbagwoju anya nke ederede dị mfe. Jide n'aka na ị ga-eme ka ntụgharị asụsụ AI dị na ngwa ahụ. Na-enweghị ya, onye ntụgharị mgbe niile (Google ma ọ bụ Bing) ga-arụ ọrụ, nke na-amaghị otú e si ebelata mgbagwoju anya nke ederede mba ọzọ. Ogo ntụgharị asụsụ na mbelata mgbagwoju anya ederede dabere na ụdị AI.</li>"
     },
     "apps-card1-setup-length": {
-      "hash": "722756b5d61de685",
-      "body": "<li>Họrọ ogologo akpaokwu ahụ. Ezipụta okwu kacha nta na kacha nke ngwa a ga-agụ n'otu oge. Iji malite, ọ ka mma ịhọrọ okwu 2-5 (ma ọ bụ hieroglyphs).</li>"
+      "hash": "4888e1baf6337502",
+      "body": "<li>Họrọ ogologo akpaokwu. Ezipụta okwu kacha nta na kacha nke ngwa a ga-agụ n'otu oge. Iji malite, ọ ka mma ịhọrọ okwu 2-5 (ma ọ bụ hieroglyphs).</li>"
     },
-    "apps-card1-setup-languages": {
-      "hash": "05243942970410b2",
-      "body": "<li>Họrọ asụsụ. Gosipụta asụsụ obodo gị na asụsụ mba ọzọ ị na-amụ.</li>"
+    "apps-card1-setup-modes": {
+      "hash": "b0d0e444c5ed51ed",
+      "body": "<li>Họrọ ụzọ dabara adaba iji mụọ asụsụ mba ọzọ:</li>"
     },
-    "apps-card1-setup-controls": {
-      "hash": "5a0eb4ac79aa246c",
-      "body": "<li>Tọọ njikwa. Kenye swipes ma ọ bụ bọtịnụ na ekwentị gị na ekweisi maka omume abụọ: kwuo okwu ugbu a n'asụsụ mba ọzọ; gaa n'ihu na nkebi ahịrịokwu na-esote wee kwuo ya n'asụsụ obodo gị (nke a bụ ụzọ kacha mma isi mee ya).</li>"
+    "apps-card1-setup-mode-sync": {
+      "hash": "146cd4a50c722ec5",
+      "body": "<li>Ọ bụrụ na ị na-anọdụ ala na ụzọ ụgbọ oloko, mgbe ahụ, ọnọdụ \"Simultaneous Interpreter\" dabara gị. Mgbe ị na-agụ n'asụsụ obodo gị, ị na-atụgharị iberi ederede na-adọrọ mmasị gaa n'asụsụ mba ọzọ wee gee ntị ka Google AI si sụgharịa ma kwupụta ya ka ọ bụrụ asụsụ mba ọzọ.</li>"
     },
-    "apps-card1-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Otu esi azụ ọzụzụ</h4>"
+    "apps-card1-setup-mode-walk": {
+      "hash": "b68750a2413d42a3",
+      "body": "<li>Ọ bụrụ na ị na-aga ọrụ, mgbe ahụ, \"Gaa na ihuenyo gbanyụọ\" mode kwesịrị gị. Ị pịa ederede ebe ị ga-amalite ma gbanyụọ ihuenyo ka ịchekwaa batrị. Ị na-ege ntị n'ahịrịokwu n'asụsụ obodo gị, gbalịa kwuo ahịrịokwu ahụ n'ime ntakwu nta ma ọ bụ n'olu dara ụda n'asụsụ mba ọzọ, ma gee nsụgharị olu sitere na Google AI. Ọ bụrụ na ị ghọtaghị nhọrọ ntụgharị ụda olu sitere na Google-AI, wee pịa igodo ikwugharị. Ọ bụrụ na ị nwekwaghị mmasị na onyinye, pịa igodo ka ịkwaga na onyinye na-esote.</li>"
     },
-    "apps-card1-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Pịa ebe ọ bụla na ederede na weebụsaịtị ma ọ bụ n'akwụkwọ. Ngwa ahụ ga-agụ akpaokwu nke mbụ n'asụsụ obodo gị.</li>"
-    },
-    "apps-card1-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gbalịa kwuo nkebiokwu a n'olu dara ụda n'asụsụ ị na-amụ.</li>"
-    },
-    "apps-card1-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Pịa bọtịnụ ka ịnụ akpaokwu a n'asụsụ mba ofesi. Tụlee nhọrọ gị na nhọrọ AI.</li>"
-    },
-    "apps-card1-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Pịa bọtịnụ na-esote. Ngwa ahụ ga-agụ nkebi ahịrịokwu na-esote n'asụsụ obodo gị.</li>"
-    },
-    "apps-card1-features-title": {
-      "hash": "a983df21a504d6a8",
-      "body": "<h4>Atụmatụ ngwa</h4>"
-    },
-    "apps-card1-feature-files": {
-      "hash": "cba0934fe59dab06",
-      "body": "<li>Mepee saịtị na taabụ na faịlụ sitere na ngwaọrụ (FB2, EPUB, DOCX, TXT na ebe nchekwa).</li>"
-    },
-    "apps-card1-feature-speed": {
-      "hash": "71cfbf7cd770988f",
-      "body": "<li>Na-agụ ederede n'asụsụ obodo na asụsụ mba ọzọ n'ọsọ ọsọ dị iche iche. Ị nwere ike belata okwu mba ọzọ iji ghọta ya nke ọma.</li>"
-    },
-    "apps-card1-feature-translation": {
-      "hash": "1527403d5195cc23",
-      "body": "<li>Na-atụgharị ederede site na ndị ntụgharị arụnyere arụnyere ma ọ bụ site na AI nke nhọrọ gị.</li>"
-    },
-    "apps-card1-feature-services": {
-      "hash": "2d39dcd6d55c2e17",
-      "body": "<li>Na-akwado ọrụ dakọtara na OpenAI: OpenAI, Claude, Gemini, Grok, Groq, OpenRouter.</li>"
-    },
-    "apps-card1-feature-background": {
-      "hash": "1ac3fb8db8c14762",
-      "body": "<li>Na-arụ ọrụ na ndabere. Ị nwere ike gbanyụọ ihuenyo, ọgụgụ na njikwa ederede ga-aga n'ihu.</li>"
-    },
-    "apps-card1-feature-controls": {
-      "hash": "3ecaa7f392b6ce53",
-      "body": "<li>Na-akwado njikwa bọtịnụ ọ bụla: na ekwentị, òké Bluetooth, njikwa anya ma ọ bụ ahụigodo.</li>"
+    "apps-card1-closing": {
+      "hash": "a6a7dcf0ba2cfb5f",
+      "body": "<p>Gụkwuo maka nkuzi ikwu okwu na webụsaịtị.</p>"
     },
     "apps-card2-title": {
       "hash": "c04c562e92c94315",
@@ -691,57 +655,53 @@
       "hash": "866a958c12e87f27",
       "body": "<summary>Ihe ndị ọzọ gbasara ngwa ahụ</summary>"
     },
+    "apps-card2-intro": {
+      "hash": "476696b52d17a692",
+      "body": "<p>Ngwa a na-edozi isi nsogbu na mmụta asụsụ.</p>"
+    },
     "apps-card2-problems-title": {
       "hash": "de1f0f8e0e5e4af2",
       "body": "<h4>Isi nsogbu na ịmụ asụsụ</h4>"
     },
     "apps-card2-problem-words": {
-      "hash": "eae3b72397a533a0",
-      "body": "<p>Ná mmalite nke ọzụzụ, mmadụ kwesịrị ịnụ naanị 100-300 okwu nkịtị. Ma n'okwu nkịtị, a na-anụ okwu niile nke asụsụ mba ọzọ. N'ihi nke a, mmụta na-adị ngwa ngwa. Na mmalite, 70-80% nke okwu adịghị mkpa. Ha na-egbochi naanị icheta isi okwu. Ya mere, ngwa anyị na-ewepụ okwu ndị na-adịghị mkpa na okwu.</p>"
+      "hash": "be0b6a10f14a055d",
+      "body": "<p>Ná mmalite nke mmụta, mmadụ kwesịrị ịnụ naanị 100-300 okwu a na-ahụkarị nke asụsụ mba ọzọ. Ma mgbe ị na-amụta site na fim na TV usoro, ị na-anụ dum asụsụ mba ọzọ, n'ihi nke a ị na-amụta nwayọọ nwayọọ. Na mmalite, 70-80% nke okwu mba ọzọ adịghị mkpa; ha na-egbochi gị ịghọ onye na-asụ asụsụ ala ọzọ. Ngwa a na-ewepụ okwu ndị na-adịghị mkpa na okwu mba ọzọ.</p>"
     },
     "apps-card2-problem-videos": {
-      "hash": "4dd9f5952a21d565",
-      "body": "<p>Enwere vidiyo nkuzi ebe a na-anụ naanị okwu dị mfe. Ma ha na-agwụ ike nke ukwuu, ndị mmadụ kwụsịrị ịmụ ihe. Ị ka nwere ike ịhụ vidiyo nkuzi na-atọ ụtọ maka asụsụ ise kachasị ewu ewu n'ụwa. Maka asụsụ ndị ọzọ nke a fọrọ nke nta ka ọ gaghị ekwe omume. Mana ndị mmadụ chọrọ ịmụta asụsụ site na ụdị vidiyo ọ bụla, dị ka nke ha na-ekiri kwa ụbọchị.</p>"
+      "hash": "0fc4839092025b37",
+      "body": "<p>Enwere vidiyo ebe a na-anụ naanị okwu mba ọzọ dị mfe, dịka ọmụmaatụ, eserese maka ụmụaka, mana nke a na-agwụ ike. Ị nwere ike ịhụ vidiyo na-adọrọ mmasị maka asụsụ ise kachasị ewu ewu n'ụwa, mana maka asụsụ ndị ọzọ ọ fọrọ nke nta ka ọ gaghị ekwe omume. Ngwa a na-enye naanị vidiyo na asụsụ mba ọzọ ị na-amụ nke ị na-ekiri kwa ụbọchị.</p>"
     },
     "apps-card2-setup-title": {
-      "hash": "5ea5c68f20d4860a",
-      "body": "<h4>Nkwadebe</h4>"
+      "hash": "03d834bfadff4fdd",
+      "body": "<h4>Otu esi eji ngwa.</h4>"
     },
     "apps-card2-setup-vocabulary": {
-      "hash": "97a3fb0a4e06f7ef",
-      "body": "<li>Họrọ nha ọkọwa okwu. Gosipụta okwu ole ịchọrọ ịzụ. Dịka ọmụmaatụ, site na 100 ruo 300 okwu.</li>"
-    },
-    "apps-card2-setup-ai": {
-      "hash": "c406d8d5763383a3",
-      "body": "<li>Kwado ntụgharị asụsụ AI. Nke a bụ iwu. Enweghị AI, ntụgharị oge na ime olu sitere na Google ma ọ bụ Bing ga-arụ ọrụ.</li>"
+      "hash": "c7f69463ac800624",
+      "body": "<li>Họrọ nha mbụ nke ọkọwa okwu mba ofesi. Gosipụta ole okwu mba ọzọ ịchọrọ ịmalite, dịka ọmụmaatụ, okwu mba ọzọ 10-300. Obere obere, ka AI ga-anwa ime ka mgbagwoju anya nke ndepụta okwu dị mfe.</li>"
     },
     "apps-card2-setup-languages": {
-      "hash": "2b958b31762cd617",
-      "body": "<li>Họrọ asụsụ. Biko gosi asụsụ obodo gị na asụsụ ị na-amụ.</li>"
+      "hash": "c365c12ad123ae42",
+      "body": "<li>Họrọ asụsụ obodo gị na asụsụ mba ọzọ ị na-amụ.</li>"
+    },
+    "apps-card2-setup-ai": {
+      "hash": "18fe926cfddbac76",
+      "body": "<li>Kwado ntụgharị asụsụ AI, ma ọ bụghị ya, ntụgharị asụsụ Google-Bing mgbe niile na olu ga-arụ ọrụ. Ogo ntụgharị asụsụ na mbelata mgbagwoju anya ndepụta okwu dabere na ụdị AI.</li>"
     },
     "apps-card2-setup-seek": {
-      "hash": "2fbd8199422dd63c",
-      "body": "<li>Tọọ nzọụkwụ nlọghachi azụ. Họrọ oge mbugharị na mbugharị. Maka ndị mbido, nhọrọ kacha mma bụ 1 sekọnd.</li>"
+      "hash": "2e0eac0e74f0c141",
+      "body": "<li>Tọọ nzọụkwụ nlọghachi azụ. Họrọ oge iweghachite wee gaa n'ihu ngwa ngwa. Maka ndị mbido, nhọrọ kacha mma bụ 1 sekọnd.</li>"
     },
-    "apps-card2-training-title": {
-      "hash": "b5c59c8cdea4e3e2",
-      "body": "<h4>Otu esi azụ ọzụzụ</h4>"
+    "apps-card2-setup-video": {
+      "hash": "4f9fa9cfc77d33cd",
+      "body": "<li>Kpọọ vidiyo ọ bụla n'asụsụ obodo gị nke masịrị gị.</li>"
     },
-    "apps-card2-training-start": {
-      "hash": "008369589690bc8a",
-      "body": "<li>Pịa ebe ọ bụla na ederede na weebụsaịtị ma ọ bụ n'akwụkwọ. Ngwa ahụ ga-agụ akpaokwu nke mbụ n'asụsụ obodo gị.</li>"
+    "apps-card2-setup-subtitles": {
+      "hash": "fd1148f6c1c821af",
+      "body": "<li>Gbanwuo ndepụta okwu nke mbụ na nke abụọ na ihe ọkpụkpọ YouTube gị, chere sekọnd ole na ole ruo mgbe olu na-eme n'asụsụ mba ọzọ malitere.</li>"
     },
-    "apps-card2-training-speak": {
-      "hash": "f569a12b9fc9dcd9",
-      "body": "<li>Gbalịa kwuo nkebiokwu a n'olu dara ụda n'asụsụ ị na-amụ.</li>"
-    },
-    "apps-card2-training-compare": {
-      "hash": "2807bf4721e702ed",
-      "body": "<li>Pịa bọtịnụ ka ịnụ akpaokwu a n'asụsụ mba ofesi. Tụlee nhọrọ gị na nhọrọ AI.</li>"
-    },
-    "apps-card2-training-next": {
-      "hash": "487cb76fc38a56f2",
-      "body": "<li>Pịa bọtịnụ na-esote. Ngwa ahụ ga-agụ nkebi ahịrịokwu na-esote n'asụsụ obodo gị.</li>"
+    "apps-card2-setup-next": {
+      "hash": "6c6fa8d0e905726e",
+      "body": "<li>Ọzọ, hụ algọridim maka ịmụ asụsụ mba ọzọ n'akwụkwọ m.</li>"
     },
     "support-title": {
       "hash": "0a3173e3188c6979",
